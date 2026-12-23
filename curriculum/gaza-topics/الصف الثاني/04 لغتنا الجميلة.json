@@ -1,0 +1,425 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 2,
+  "track": null,
+  "section": "الصف الثاني",
+  "subject": "لغتنا الجميلة",
+  "subject_en": "Arabic Language (Our Beautiful Language)",
+  "language": "ar",
+  "book_title": "لغتنا الجميلة ٢ - الرزمة التعليمية",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/storage/app/gaza/subjects/%D8%A7%D9%84%D9%84%D8%BA%D8%A9%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9%20%D9%A2%20%D8%AC%D9%85%D9%8A%D8%B9%20%D8%A7%D9%84%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9%20%D8%BA%D8%B2%D8%A9.pdf",
+  "pdf": "gaza/الصف الثاني/04 لغتنا الجميلة.pdf",
+  "page_count": 88,
+  "same_book_as": [],
+  "notes": "Grade 2. Lessons only (no units). Each lesson: conversation picture (المحادثة), a reading text, comprehension, then letter/word/writing exercises. Package objectives (p.3): read 50-70-word texts aloud, naskh handwriting, copied/seen dictation up to 20 words, songs, and values (freedom, cooperation, love of homeland, etc.).",
+  "units": [
+    {
+      "number": null,
+      "title": null,
+      "title_en": null,
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "الحرية أجمل",
+          "title_en": "Freedom Is Most Beautiful",
+          "start_page": 4,
+          "end_page": 10,
+          "summary_ar": "يقرأ الطالب قصة عصفور جائع يلتقي بلبلًا في قفص، فيتعلم أن الحرية أجمل من الطعام الكثير في السجن، ويتدرب على المحادثة والقراءة والكتابة.",
+          "summary_en": "Students read a story about a hungry sparrow who meets a caged nightingale and learn that freedom is better than plenty of food in a cage, while practising speaking, reading and writing.",
+          "key_ideas_ar": [
+            "قيمة الحرية",
+            "فهم أحداث القصة والإجابة عن الأسئلة",
+            "المحادثة حول اللوحة",
+            "قراءة الكلمات وكتابتها"
+          ],
+          "key_ideas_en": [
+            "The value of freedom",
+            "Understanding the story and answering questions",
+            "Talking about the picture",
+            "Reading and writing words"
+          ],
+          "keywords_ar": [
+            "الحرية أجمل",
+            "قصة العصفور والبلبل",
+            "لغتنا الجميلة الصف الثاني",
+            "قراءة"
+          ],
+          "keywords_en": [
+            "freedom is most beautiful",
+            "sparrow and nightingale story",
+            "grade 2 Arabic",
+            "reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "الأرض",
+          "title_en": "The Land",
+          "start_page": 11,
+          "end_page": 17,
+          "summary_ar": "يقرأ الطالب قصة فلاح يخبر أبناءه أن في الأرض كنزًا، فيبحثون ولا يجدون شيئًا، ثم يتعلمون أن الأرض نفسها هي الكنز.",
+          "summary_en": "Students read a story about a farmer who tells his sons there is treasure in the land; they find nothing and learn the land itself is the treasure.",
+          "key_ideas_ar": [
+            "حب الأرض والمحافظة عليها",
+            "فهم المقروء وترتيب الأحداث",
+            "قراءة جمل وكلمات جديدة"
+          ],
+          "key_ideas_en": [
+            "Love of the land and caring for it",
+            "Understanding and ordering events",
+            "Reading new words and sentences"
+          ],
+          "keywords_ar": [
+            "الأرض",
+            "الفلاح وأبناؤه",
+            "الكنز",
+            "قصة",
+            "قراءة الصف الثاني"
+          ],
+          "keywords_en": [
+            "the land",
+            "farmer and his sons",
+            "treasure story",
+            "grade 2 reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "جحا وحميره العشرة",
+          "title_en": "Juha and His Ten Donkeys",
+          "start_page": 18,
+          "end_page": 23,
+          "summary_ar": "يقرأ الطالب قصة طريفة عن جحا الذي اشترى عشرة حمير وأخطأ في عدّها لأنه نسي الحمار الذي يركبه.",
+          "summary_en": "Students read a funny story about Juha, who bought ten donkeys and miscounted them because he forgot the one he was riding.",
+          "key_ideas_ar": [
+            "فهم الفكرة الطريفة في القصة",
+            "الإجابة الشفوية عن أسئلة النص",
+            "القراءة الجهرية السليمة"
+          ],
+          "key_ideas_en": [
+            "Understanding the joke in the story",
+            "Answering questions orally",
+            "Reading aloud correctly"
+          ],
+          "keywords_ar": [
+            "جحا وحميره العشرة",
+            "قصص جحا",
+            "قصة مضحكة",
+            "قراءة"
+          ],
+          "keywords_en": [
+            "Juha and his ten donkeys",
+            "Juha stories",
+            "funny story",
+            "reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "طبيبة القرية",
+          "title_en": "The Village Doctor",
+          "start_page": 24,
+          "end_page": 30,
+          "summary_ar": "يقرأ الطالب قصة سميرة التي درست الطب وعادت لتساعد أهل قريتها وتحدثت إلى الأطفال عن أهمية النظافة.",
+          "summary_en": "Students read about Samira, who studied medicine and returned to help her village, talking to children about the importance of cleanliness.",
+          "key_ideas_ar": [
+            "قيمة العلم وخدمة المجتمع",
+            "أهمية النظافة للصحة",
+            "فهم المقروء والإجابة عن الأسئلة"
+          ],
+          "key_ideas_en": [
+            "Value of learning and serving the community",
+            "Cleanliness and health",
+            "Reading comprehension"
+          ],
+          "keywords_ar": [
+            "طبيبة القرية",
+            "النظافة",
+            "قصة سميرة",
+            "قراءة"
+          ],
+          "keywords_en": [
+            "the village doctor",
+            "cleanliness",
+            "Samira story",
+            "reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "الصياد",
+          "title_en": "The Fisherman",
+          "start_page": 31,
+          "end_page": 36,
+          "summary_ar": "يقرأ الطالب نصًا عن صياد يخرج بقاربه إلى البحر ويلقي شباكه ثم يبيع السمك في السوق لينفق على عياله.",
+          "summary_en": "Students read about a fisherman who sails out, casts his net, then sells his fish at the market to support his family.",
+          "key_ideas_ar": [
+            "مهنة الصيد وخطواتها",
+            "قيمة العمل والكسب",
+            "ترتيب أحداث النص"
+          ],
+          "key_ideas_en": [
+            "The job of fishing and its steps",
+            "Value of work and earning a living",
+            "Ordering events in the text"
+          ],
+          "keywords_ar": [
+            "الصياد",
+            "صيد السمك",
+            "المهن",
+            "قراءة"
+          ],
+          "keywords_en": [
+            "the fisherman",
+            "fishing",
+            "jobs",
+            "reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 6,
+          "title": "الباحثات الصغيرات",
+          "title_en": "The Little Researchers",
+          "start_page": 37,
+          "end_page": 43,
+          "summary_ar": "يقرأ الطالب قصة طالبات يبحثن عن معلومات عن مدن فلسطينية مثل غزة والخليل وأريحا باستخدام الإنترنت والمكتبة والتلفاز.",
+          "summary_en": "Students read about girls researching Palestinian cities such as Gaza, Hebron and Jericho using the internet, the library and television.",
+          "key_ideas_ar": [
+            "مصادر المعلومات: الإنترنت والمكتبة والتلفاز",
+            "التعرف على مدن فلسطينية",
+            "العمل الجماعي في البحث"
+          ],
+          "key_ideas_en": [
+            "Sources of information: internet, library, TV",
+            "Learning about Palestinian cities",
+            "Teamwork in research"
+          ],
+          "keywords_ar": [
+            "الباحثات الصغيرات",
+            "مدن فلسطين",
+            "البحث عن المعلومات",
+            "قراءة"
+          ],
+          "keywords_en": [
+            "the little researchers",
+            "Palestinian cities",
+            "finding information",
+            "reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 7,
+          "title": "وطن يسكن فينا",
+          "title_en": "A Homeland That Lives in Us",
+          "start_page": 44,
+          "end_page": 50,
+          "summary_ar": "يقرأ الطالب حوارًا بين ياسر وأخته عبير يكتبان فيه مقالة عن فلسطين، الوطن الذي يسكن فيهم، ويتعرفان على الأماكن المقدسة في القدس.",
+          "summary_en": "Students read a dialogue in which Yasser and his sister Abeer write an article about Palestine, the homeland that lives in them, and learn about holy places in Jerusalem.",
+          "key_ideas_ar": [
+            "حب الوطن والانتماء إليه",
+            "التعرف على مدن فلسطينية والأماكن المقدسة في القدس",
+            "قراءة الحوار وفهمه"
+          ],
+          "key_ideas_en": [
+            "Love of and belonging to the homeland",
+            "Palestinian cities and holy sites in Jerusalem",
+            "Reading and understanding dialogue"
+          ],
+          "keywords_ar": [
+            "وطن يسكن فينا",
+            "فلسطين",
+            "القدس",
+            "حب الوطن",
+            "قراءة"
+          ],
+          "keywords_en": [
+            "a homeland that lives in us",
+            "Palestine",
+            "Jerusalem",
+            "love of homeland",
+            "reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 8,
+          "title": "نبني ونبني",
+          "title_en": "We Build and Build",
+          "start_page": 51,
+          "end_page": 57,
+          "summary_ar": "يقرأ الطالب قصة كريم الذي يشاهد هدم بيت عائلته القديم في القدس، ويتعلم معنى التمسك بالبيت والبناء من جديد.",
+          "summary_en": "Students read about Karim, who watches his family's old house in Jerusalem being demolished, and learn about holding on to home and rebuilding.",
+          "key_ideas_ar": [
+            "التعلق بالبيت والوطن",
+            "التعبير عن المشاعر",
+            "فهم أحداث القصة"
+          ],
+          "key_ideas_en": [
+            "Attachment to home and homeland",
+            "Expressing feelings",
+            "Understanding story events"
+          ],
+          "keywords_ar": [
+            "نبني ونبني",
+            "البيت",
+            "القدس",
+            "قصة كريم",
+            "قراءة"
+          ],
+          "keywords_en": [
+            "we build and build",
+            "home",
+            "Jerusalem",
+            "Karim story",
+            "reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 9,
+          "title": "في مدينة الخليل",
+          "title_en": "In the City of Hebron",
+          "start_page": 58,
+          "end_page": 65,
+          "summary_ar": "يقرأ الطالب عن جولة علياء وخالها في البلدة القديمة في الخليل وأسواقها ومعالمها.",
+          "summary_en": "Students read about Alia's tour with her uncle through the old city of Hebron, its markets and landmarks.",
+          "key_ideas_ar": [
+            "معالم مدينة الخليل",
+            "الأسواق والصناعات الشعبية",
+            "فهم النص والإجابة عن الأسئلة"
+          ],
+          "key_ideas_en": [
+            "Landmarks of Hebron",
+            "Traditional markets and crafts",
+            "Reading comprehension"
+          ],
+          "keywords_ar": [
+            "في مدينة الخليل",
+            "الخليل",
+            "البلدة القديمة",
+            "مدن فلسطين",
+            "قراءة"
+          ],
+          "keywords_en": [
+            "in the city of Hebron",
+            "Hebron",
+            "old city",
+            "Palestinian cities",
+            "reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 10,
+          "title": "عمر والغلام",
+          "title_en": "Umar and the Boy",
+          "start_page": 66,
+          "end_page": 71,
+          "summary_ar": "يقرأ الطالب قصة الخليفة عمر بن الخطاب الذي يختبر أمانة غلام يرعى الغنم، فيرفض الغلام بيع خروف ليس له.",
+          "summary_en": "Students read the story of Caliph Umar ibn al-Khattab testing the honesty of a shepherd boy, who refuses to sell a sheep that is not his.",
+          "key_ideas_ar": [
+            "قيمة الأمانة",
+            "تفقد الحاكم لأحوال الناس",
+            "فهم أحداث القصة"
+          ],
+          "key_ideas_en": [
+            "The value of honesty",
+            "A ruler checking on his people",
+            "Understanding the story"
+          ],
+          "keywords_ar": [
+            "عمر والغلام",
+            "الأمانة",
+            "عمر بن الخطاب",
+            "قصة الراعي",
+            "قراءة"
+          ],
+          "keywords_en": [
+            "Umar and the boy",
+            "honesty",
+            "Umar ibn al-Khattab",
+            "shepherd story",
+            "reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 11,
+          "title": "والدي الحبيب",
+          "title_en": "My Dear Father",
+          "start_page": 72,
+          "end_page": 79,
+          "summary_ar": "يقرأ الطالب رسالة كتبتها دعاء لوالدها المغترب تخبره فيها بأخبار العائلة وشوقها إليه، ويتعرف على شكل الرسالة.",
+          "summary_en": "Students read a letter Duaa writes to her father working abroad, sharing family news and how much they miss him, and learn the form of a letter.",
+          "key_ideas_ar": [
+            "كتابة الرسالة وأجزاؤها",
+            "التعبير عن الشوق والمحبة للأسرة",
+            "فهم المقروء"
+          ],
+          "key_ideas_en": [
+            "Writing a letter and its parts",
+            "Expressing love and missing family",
+            "Reading comprehension"
+          ],
+          "keywords_ar": [
+            "والدي الحبيب",
+            "رسالة",
+            "كتابة رسالة",
+            "الأسرة",
+            "قراءة"
+          ],
+          "keywords_en": [
+            "my dear father",
+            "letter writing",
+            "family",
+            "reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 12,
+          "title": "سعيد والصقر",
+          "title_en": "Saeed and the Falcon",
+          "start_page": 80,
+          "end_page": 88,
+          "summary_ar": "يقرأ الطالب قصة سعيد وصقره الذي أسقط كأس الماء من يده أثناء رحلة صيد، فيغضب سعيد ثم يكتشف سبب تصرف الصقر.",
+          "summary_en": "Students read about Saeed and his falcon, which knocks the water cup from his hand on a hunting trip; Saeed gets angry, then discovers why the falcon did it.",
+          "key_ideas_ar": [
+            "عدم التسرع في الحكم والغضب",
+            "الوفاء بين الإنسان والحيوان",
+            "فهم أحداث القصة ونهايتها"
+          ],
+          "key_ideas_en": [
+            "Not judging or acting in anger too fast",
+            "Loyalty between people and animals",
+            "Understanding the story and its ending"
+          ],
+          "keywords_ar": [
+            "سعيد والصقر",
+            "الصقر",
+            "قصة",
+            "التسرع والغضب",
+            "قراءة"
+          ],
+          "keywords_en": [
+            "Saeed and the falcon",
+            "falcon story",
+            "anger",
+            "reading"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 88
+    }
+  ]
+}

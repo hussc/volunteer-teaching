@@ -1,0 +1,7 @@
+# Ministry PDFs: copyrighted and ~3 GB. Rebuild them with the scripts (see README).
+*.pdf
+*.pdf.part
+
+*.log
+__pycache__/
+.DS_Store

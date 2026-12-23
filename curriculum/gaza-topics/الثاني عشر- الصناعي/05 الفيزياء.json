@@ -1,0 +1,981 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 12,
+  "track": "الصناعي",
+  "section": "الثاني عشر- الصناعي",
+  "subject": "الفيزياء",
+  "subject_en": "Physics",
+  "language": "ar",
+  "book_title": "الفيزياء - الصف الثاني عشر العلمي (الرزمة التعليمية)",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/storage/app/gaza/subjects/12v/%D9%81%D9%8A%D8%B2%D9%8A%D8%A7%D8%A1%20%D9%A1%D9%A2%20%D8%AC%D9%85%D9%8A%D8%B9%20%D8%A7%D9%84%D9%81%D8%AA%D8%B1%D8%A7%D8%AA%20%D8%BA%D8%B2%D8%A9.pdf",
+  "pdf": "gaza/الثاني عشر- الصناعي/05 الفيزياء.pdf",
+  "page_count": 75,
+  "same_book_as": [
+    "gaza/الثاني عشر- علمي/05 الفيزياء.pdf"
+  ],
+  "notes": "Units here are the book's chapters (الفصل), numbered as printed (chapter 3 is not included in this package). Chapters are grouped in three larger units: الوحدة الأولى الميكانيكا (ch.1-2), الوحدة الثانية الكهرباء المتحركة (ch.4-5), الوحدة الثالثة الكهرومغناطيسية (ch.6-8). Sections (e.g. 1-1) from body headings; section 7-5 is absent. Chapter and unit question pages excluded. PDF page = printed page + 2.",
+  "units": [
+    {
+      "number": 1,
+      "title": "الزخم (كمية التحرك) الخطي والدفع",
+      "title_en": "Linear momentum and impulse",
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "الزخم الخطي",
+          "title_en": "Linear momentum",
+          "start_page": 4,
+          "end_page": 4,
+          "summary_ar": "مفهوم الزخم الخطي (كمية التحرك) كحاصل ضرب الكتلة في السرعة، وأنه كمية متجهة.",
+          "summary_en": "Linear momentum as mass times velocity, and the fact that it is a vector quantity.",
+          "key_ideas_ar": [
+            "تعريف الزخم الخطي p = m v",
+            "الزخم كمية متجهة",
+            "وحدة قياس الزخم"
+          ],
+          "key_ideas_en": [
+            "Definition p = m v",
+            "Momentum is a vector",
+            "Unit of momentum"
+          ],
+          "keywords_ar": [
+            "الزخم الخطي",
+            "كمية التحرك",
+            "الزخم",
+            "فيزياء"
+          ],
+          "keywords_en": [
+            "linear momentum",
+            "momentum",
+            "mass and velocity",
+            "physics"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "الدفع",
+          "title_en": "Impulse",
+          "start_page": 5,
+          "end_page": 5,
+          "summary_ar": "مفهوم الدفع وتطبيقاته مثل ضرب الكرات، ومتوسط قوة الدفع.",
+          "summary_en": "Impulse and its applications such as hitting balls, and the average impulsive force.",
+          "key_ideas_ar": [
+            "تعريف الدفع = القوة × زمن التأثير",
+            "متوسط قوة الدفع",
+            "تطبيقات حياتية للدفع"
+          ],
+          "key_ideas_en": [
+            "Impulse = force × time",
+            "Average impulsive force",
+            "Everyday applications"
+          ],
+          "keywords_ar": [
+            "الدفع",
+            "قوة الدفع",
+            "الزخم",
+            "فيزياء"
+          ],
+          "keywords_en": [
+            "impulse",
+            "impulsive force",
+            "momentum",
+            "physics"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "نظرية الدفع - الزخم",
+          "title_en": "Impulse-momentum theorem",
+          "start_page": 6,
+          "end_page": 7,
+          "summary_ar": "نظرية الدفع-الزخم: الدفع المؤثر في جسم يساوي التغير في زخمه، وتطبيقاتها في تقليل القوة بإطالة زمن التأثير.",
+          "summary_en": "The impulse-momentum theorem: impulse equals change in momentum, and using longer contact time to reduce force.",
+          "key_ideas_ar": [
+            "الدفع = التغير في الزخم",
+            "العلاقة بين القوة وزمن التأثير",
+            "تطبيقات مثل الركض والوسائد الهوائية"
+          ],
+          "key_ideas_en": [
+            "Impulse equals change in momentum",
+            "Force versus contact time",
+            "Applications such as running and airbags"
+          ],
+          "keywords_ar": [
+            "نظرية الدفع والزخم",
+            "التغير في الزخم",
+            "الدفع",
+            "فيزياء"
+          ],
+          "keywords_en": [
+            "impulse-momentum theorem",
+            "change in momentum",
+            "impulse",
+            "physics"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "حفظ الزخم",
+          "title_en": "Conservation of momentum",
+          "start_page": 8,
+          "end_page": 10,
+          "summary_ar": "قانون حفظ الزخم في النظام المعزول: يبقى الزخم الكلي ثابتا عندما تكون محصلة القوى الخارجية صفرا.",
+          "summary_en": "Conservation of momentum in an isolated system: total momentum stays constant when net external force is zero.",
+          "key_ideas_ar": [
+            "مفهوم النظام المعزول",
+            "قانون حفظ الزخم",
+            "تطبيقات مثل الارتداد والانفجار"
+          ],
+          "key_ideas_en": [
+            "Isolated system",
+            "Law of conservation of momentum",
+            "Applications such as recoil"
+          ],
+          "keywords_ar": [
+            "حفظ الزخم",
+            "النظام المعزول",
+            "قانون حفظ كمية التحرك",
+            "فيزياء"
+          ],
+          "keywords_en": [
+            "conservation of momentum",
+            "isolated system",
+            "recoil",
+            "physics"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 10
+    },
+    {
+      "number": 2,
+      "title": "التصادمات",
+      "title_en": "Collisions",
+      "start_page": 11,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "التصادم",
+          "title_en": "Collision",
+          "start_page": 11,
+          "end_page": 23,
+          "summary_ar": "التصادم بين الأجسام في العالم الجاهري والمجهري وتطبيق حفظ الزخم عليه.",
+          "summary_en": "Collisions between objects at large and microscopic scales and applying conservation of momentum to them.",
+          "key_ideas_ar": [
+            "أمثلة على التصادم",
+            "حفظ الزخم في التصادمات",
+            "تحليل التصادم في بعد واحد"
+          ],
+          "key_ideas_en": [
+            "Examples of collisions",
+            "Momentum conservation in collisions",
+            "Analysing one-dimensional collisions"
+          ],
+          "keywords_ar": [
+            "التصادم",
+            "تصادم الأجسام",
+            "حفظ الزخم",
+            "فيزياء"
+          ],
+          "keywords_en": [
+            "collision",
+            "colliding objects",
+            "momentum conservation",
+            "physics"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "أنواع التصادمات",
+          "title_en": "Types of collisions",
+          "start_page": 11,
+          "end_page": 23,
+          "summary_ar": "أنواع التصادمات المرنة وغير المرنة والفرق بينها في حفظ الطاقة الحركية.",
+          "summary_en": "Types of collisions, elastic and inelastic, and how they differ in conserving kinetic energy.",
+          "key_ideas_ar": [
+            "التصادم المرن",
+            "التصادم غير المرن والتام عدم المرونة",
+            "حفظ الطاقة الحركية"
+          ],
+          "key_ideas_en": [
+            "Elastic collision",
+            "Inelastic and perfectly inelastic collisions",
+            "Kinetic energy conservation"
+          ],
+          "keywords_ar": [
+            "التصادم المرن",
+            "التصادم غير المرن",
+            "أنواع التصادمات",
+            "فيزياء"
+          ],
+          "keywords_en": [
+            "elastic collision",
+            "inelastic collision",
+            "types of collisions",
+            "physics"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 23
+    },
+    {
+      "number": 4,
+      "title": "التيار الكهربائي والمقاومة",
+      "title_en": "Electric current and resistance",
+      "start_page": 24,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "التيار الكهربائي",
+          "title_en": "Electric current",
+          "start_page": 24,
+          "end_page": 25,
+          "summary_ar": "التيار الكهربائي كحركة للشحنات بفعل فرق الجهد، بالمقارنة مع جريان الماء بفعل فرق الضغط.",
+          "summary_en": "Electric current as the flow of charge caused by a potential difference, compared with water flow caused by pressure difference.",
+          "key_ideas_ar": [
+            "تعريف التيار الكهربائي",
+            "فرق الجهد سبب سريان التيار",
+            "وحدة الأمبير"
+          ],
+          "key_ideas_en": [
+            "Definition of electric current",
+            "Potential difference drives current",
+            "The ampere"
+          ],
+          "keywords_ar": [
+            "التيار الكهربائي",
+            "شدة التيار",
+            "الأمبير",
+            "فيزياء"
+          ],
+          "keywords_en": [
+            "electric current",
+            "current",
+            "ampere",
+            "physics"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "المقاومة الكهربائية وقانون أوم",
+          "title_en": "Electrical resistance and Ohm's law",
+          "start_page": 26,
+          "end_page": 28,
+          "summary_ar": "المقاومة الكهربائية والمقاومية وعلاقة المقاومة بطول الموصل ومساحة مقطعه، وقانون أوم.",
+          "summary_en": "Electrical resistance and resistivity, how resistance depends on length and cross-section, and Ohm's law.",
+          "key_ideas_ar": [
+            "المقاومة R = ρL/A",
+            "تعريف المقاومية",
+            "قانون أوم V = I R"
+          ],
+          "key_ideas_en": [
+            "R = ρL/A",
+            "Definition of resistivity",
+            "Ohm's law V = IR"
+          ],
+          "keywords_ar": [
+            "المقاومة الكهربائية",
+            "قانون أوم",
+            "المقاومية",
+            "فيزياء"
+          ],
+          "keywords_en": [
+            "resistance",
+            "Ohm's law",
+            "resistivity",
+            "physics"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 28
+    },
+    {
+      "number": 5,
+      "title": "دارات التيار المستمر",
+      "title_en": "Direct current (DC) circuits",
+      "start_page": 29,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "القوة الدافعة الكهربائية",
+          "title_en": "Electromotive force",
+          "start_page": 29,
+          "end_page": 30,
+          "summary_ar": "القوة الدافعة الكهربائية لمصادر الجهد مثل البطارية والمولد والخلية الشمسية.",
+          "summary_en": "Electromotive force (emf) of sources such as batteries, generators and solar cells.",
+          "key_ideas_ar": [
+            "مصادر فرق الجهد",
+            "تعريف القوة الدافعة الكهربائية",
+            "المقاومة الداخلية للمصدر"
+          ],
+          "key_ideas_en": [
+            "Sources of potential difference",
+            "Definition of emf",
+            "Internal resistance"
+          ],
+          "keywords_ar": [
+            "القوة الدافعة الكهربائية",
+            "البطارية",
+            "المقاومة الداخلية",
+            "فيزياء"
+          ],
+          "keywords_en": [
+            "electromotive force",
+            "emf",
+            "battery",
+            "internal resistance",
+            "physics"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "معادلة الدارة الكهربائية البسيطة",
+          "title_en": "Simple circuit equation",
+          "start_page": 29,
+          "end_page": 30,
+          "summary_ar": "معادلة الدارة الكهربائية البسيطة لحساب شدة التيار من القوى الدافعة والمقاومات.",
+          "summary_en": "The simple circuit equation for finding current from emfs and resistances.",
+          "key_ideas_ar": [
+            "معادلة الدارة البسيطة I = Σε / ΣR",
+            "توصيل المقاومات على التوالي والتوازي",
+            "حل مسائل الدارات"
+          ],
+          "key_ideas_en": [
+            "Simple circuit equation I = Σε/ΣR",
+            "Series and parallel resistors",
+            "Solving circuit problems"
+          ],
+          "keywords_ar": [
+            "معادلة الدارة",
+            "دارة كهربائية بسيطة",
+            "المقاومات",
+            "فيزياء"
+          ],
+          "keywords_en": [
+            "circuit equation",
+            "simple circuit",
+            "resistors",
+            "physics"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "فرق الجهد بين نقطتين في دارة كهربائية",
+          "title_en": "Potential difference between two points in a circuit",
+          "start_page": 31,
+          "end_page": 35,
+          "summary_ar": "حساب فرق الجهد بين نقطتين في دارة كهربائية بتتبع المسار بين النقطتين.",
+          "summary_en": "Calculating the potential difference between two points in a circuit by following the path between them.",
+          "key_ideas_ar": [
+            "تتبع المسار بين نقطتين",
+            "إشارات الجهد عبر المقاومات والمصادر",
+            "حساب فرق الجهد"
+          ],
+          "key_ideas_en": [
+            "Following the path between points",
+            "Sign rules across resistors and sources",
+            "Computing the potential difference"
+          ],
+          "keywords_ar": [
+            "فرق الجهد",
+            "الجهد بين نقطتين",
+            "دارات",
+            "فيزياء"
+          ],
+          "keywords_en": [
+            "potential difference",
+            "voltage between points",
+            "circuits",
+            "physics"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "فرق الجهد بين قطبي مصدر كهربائي في دارة كهربائية",
+          "title_en": "Terminal voltage of a source in a circuit",
+          "start_page": 36,
+          "end_page": 36,
+          "summary_ar": "فرق الجهد بين قطبي مصدر كهربائي في حالتي التفريغ والشحن وعلاقته بالقوة الدافعة والمقاومة الداخلية.",
+          "summary_en": "Terminal voltage of a source during discharging and charging, and its relation to emf and internal resistance.",
+          "key_ideas_ar": [
+            "فرق الجهد بين قطبي البطارية",
+            "حالة التفريغ وحالة الشحن",
+            "القدرة الكهربائية في المصدر"
+          ],
+          "key_ideas_en": [
+            "Terminal voltage",
+            "Discharging and charging cases",
+            "Power in the source"
+          ],
+          "keywords_ar": [
+            "فرق الجهد بين القطبين",
+            "شحن البطارية",
+            "القوة الدافعة",
+            "فيزياء"
+          ],
+          "keywords_en": [
+            "terminal voltage",
+            "battery charging",
+            "emf",
+            "physics"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "قانونا كيرتشوف",
+          "title_en": "Kirchhoff's laws",
+          "start_page": 37,
+          "end_page": 45,
+          "summary_ar": "قانونا كيرتشوف للتيار والجهد وتطبيقهما في تحليل الدارات المعقدة.",
+          "summary_en": "Kirchhoff's current and voltage laws and using them to analyse complex circuits.",
+          "key_ideas_ar": [
+            "قانون كيرتشوف الأول (الوصلة)",
+            "قانون كيرتشوف الثاني (المسار المغلق)",
+            "حل دارات متعددة المصادر"
+          ],
+          "key_ideas_en": [
+            "Kirchhoff's junction rule",
+            "Kirchhoff's loop rule",
+            "Solving multi-source circuits"
+          ],
+          "keywords_ar": [
+            "قانونا كيرتشوف",
+            "قانون كيرتشوف",
+            "دارات معقدة",
+            "فيزياء"
+          ],
+          "keywords_en": [
+            "Kirchhoff's laws",
+            "junction rule",
+            "loop rule",
+            "physics"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 45
+    },
+    {
+      "number": 6,
+      "title": "المجال المغناطيسي",
+      "title_en": "Magnetic field",
+      "start_page": 46,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "المجال المغناطيسي",
+          "title_en": "Magnetic field",
+          "start_page": 46,
+          "end_page": 46,
+          "summary_ar": "مفهوم المجال المغناطيسي وخطوطه وتخطيطه باستخدام برادة الحديد أو البوصلة.",
+          "summary_en": "The magnetic field, its field lines and mapping it using iron filings or a compass.",
+          "key_ideas_ar": [
+            "تعريف المجال المغناطيسي",
+            "خطوط المجال المغناطيسي",
+            "تخطيط المجال بالبوصلة"
+          ],
+          "key_ideas_en": [
+            "Definition of magnetic field",
+            "Magnetic field lines",
+            "Mapping the field with a compass"
+          ],
+          "keywords_ar": [
+            "المجال المغناطيسي",
+            "المغناطيس",
+            "خطوط المجال",
+            "فيزياء"
+          ],
+          "keywords_en": [
+            "magnetic field",
+            "magnet",
+            "field lines",
+            "physics"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "مصادر المجال المغناطيسي",
+          "title_en": "Sources of the magnetic field",
+          "start_page": 46,
+          "end_page": 46,
+          "summary_ar": "مصادر المجال المغناطيسي ومنها المغناطيس والتيار الكهربائي.",
+          "summary_en": "Sources of the magnetic field, including magnets and electric currents.",
+          "key_ideas_ar": [
+            "المغناطيس الدائم",
+            "التيار الكهربائي مصدر للمجال المغناطيسي",
+            "قانون بيو-سافار"
+          ],
+          "key_ideas_en": [
+            "Permanent magnets",
+            "Electric current produces a magnetic field",
+            "Biot-Savart law"
+          ],
+          "keywords_ar": [
+            "مصادر المجال المغناطيسي",
+            "بيو سافار",
+            "المجال المغناطيسي",
+            "فيزياء"
+          ],
+          "keywords_en": [
+            "sources of magnetic field",
+            "Biot-Savart",
+            "magnetic field",
+            "physics"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "المجال المغناطيسي الناشئ عن تيار كهربائي في سلك طويل مستقيم",
+          "title_en": "Magnetic field of a long straight current-carrying wire",
+          "start_page": 47,
+          "end_page": 47,
+          "summary_ar": "حساب شدة المجال المغناطيسي واتجاهه حول سلك طويل مستقيم يسري فيه تيار.",
+          "summary_en": "Finding the strength and direction of the magnetic field around a long straight current-carrying wire.",
+          "key_ideas_ar": [
+            "شدة المجال حول سلك مستقيم",
+            "العلاقة مع التيار والبعد عن السلك",
+            "قاعدة اليد اليمنى للاتجاه"
+          ],
+          "key_ideas_en": [
+            "Field around a straight wire",
+            "Dependence on current and distance",
+            "Right-hand rule for direction"
+          ],
+          "keywords_ar": [
+            "مجال سلك مستقيم",
+            "قاعدة اليد اليمنى",
+            "المجال المغناطيسي",
+            "فيزياء"
+          ],
+          "keywords_en": [
+            "straight wire field",
+            "right-hand rule",
+            "magnetic field",
+            "physics"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "المجال المغناطيسي لملف دائري يسري فيه تيار كهربائي",
+          "title_en": "Magnetic field of a circular current loop",
+          "start_page": 48,
+          "end_page": 50,
+          "summary_ar": "المجال المغناطيسي في مركز ملف دائري يسري فيه تيار كهربائي وتحديد اتجاهه.",
+          "summary_en": "The magnetic field at the centre of a circular current loop and its direction.",
+          "key_ideas_ar": [
+            "شدة المجال في مركز الملف الدائري",
+            "أثر عدد اللفات ونصف القطر",
+            "تحديد الاتجاه"
+          ],
+          "key_ideas_en": [
+            "Field at the centre of a loop",
+            "Effect of turns and radius",
+            "Finding the direction"
+          ],
+          "keywords_ar": [
+            "ملف دائري",
+            "المجال المغناطيسي",
+            "حلقة تيار",
+            "فيزياء"
+          ],
+          "keywords_en": [
+            "circular coil",
+            "current loop",
+            "magnetic field",
+            "physics"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "قانون أمبير",
+          "title_en": "Ampère's law",
+          "start_page": 51,
+          "end_page": 51,
+          "summary_ar": "قانون أمبير لحساب شدة المجال المغناطيسي حول الأسلاك التي يسري فيها تيار.",
+          "summary_en": "Ampère's law for calculating the magnetic field around current-carrying wires.",
+          "key_ideas_ar": [
+            "نص قانون أمبير",
+            "المسار المغلق حول التيار",
+            "تطبيقه على سلك مستقيم لا نهائي"
+          ],
+          "key_ideas_en": [
+            "Statement of Ampère's law",
+            "Closed path around current",
+            "Applying it to an infinite wire"
+          ],
+          "keywords_ar": [
+            "قانون أمبير",
+            "المجال المغناطيسي",
+            "مسار أمبير",
+            "فيزياء"
+          ],
+          "keywords_en": [
+            "Ampère's law",
+            "magnetic field",
+            "Amperian loop",
+            "physics"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 6,
+          "title": "المجال المغناطيسي لملف حلزوني يسري فيه تيار كهربائي",
+          "title_en": "Magnetic field of a solenoid",
+          "start_page": 52,
+          "end_page": 55,
+          "summary_ar": "المجال المغناطيسي داخل ملف حلزوني (لولبي) يسري فيه تيار كهربائي.",
+          "summary_en": "The magnetic field inside a solenoid carrying an electric current.",
+          "key_ideas_ar": [
+            "شدة المجال داخل الملف الحلزوني",
+            "أثر عدد اللفات لوحدة الطول",
+            "تشابه الملف الحلزوني مع المغناطيس"
+          ],
+          "key_ideas_en": [
+            "Field inside a solenoid",
+            "Effect of turns per length",
+            "Solenoid behaves like a magnet"
+          ],
+          "keywords_ar": [
+            "الملف الحلزوني",
+            "الملف اللولبي",
+            "المجال المغناطيسي",
+            "فيزياء"
+          ],
+          "keywords_en": [
+            "solenoid",
+            "coil",
+            "magnetic field",
+            "physics"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 55
+    },
+    {
+      "number": 7,
+      "title": "القوة المغناطيسية",
+      "title_en": "Magnetic force",
+      "start_page": 56,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "القوة المغناطيسية المؤثرة في شحنة كهربائية متحركة",
+          "title_en": "Magnetic force on a moving charge",
+          "start_page": 56,
+          "end_page": 56,
+          "summary_ar": "القوة المغناطيسية المؤثرة في شحنة كهربائية متحركة في مجال مغناطيسي ومقدارها واتجاهها.",
+          "summary_en": "The magnetic force on a moving electric charge in a magnetic field, its size and direction.",
+          "key_ideas_ar": [
+            "F = q v B sinθ",
+            "تحديد اتجاه القوة بقاعدة اليد اليمنى",
+            "الفرق بين القوة الكهربائية والمغناطيسية"
+          ],
+          "key_ideas_en": [
+            "F = qvB sinθ",
+            "Direction by the right-hand rule",
+            "Electric vs magnetic force"
+          ],
+          "keywords_ar": [
+            "القوة المغناطيسية",
+            "شحنة متحركة",
+            "قاعدة اليد اليمنى",
+            "فيزياء"
+          ],
+          "keywords_en": [
+            "magnetic force",
+            "moving charge",
+            "right-hand rule",
+            "physics"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "حركة جسيم مشحون في مجال مغناطيسي منتظم",
+          "title_en": "Motion of a charged particle in a uniform magnetic field",
+          "start_page": 57,
+          "end_page": 58,
+          "summary_ar": "حركة جسيم مشحون في مجال مغناطيسي منتظم ومسارها الدائري.",
+          "summary_en": "Motion of a charged particle in a uniform magnetic field and its circular path.",
+          "key_ideas_ar": [
+            "حساب القوة المغناطيسية على الجسيم",
+            "المسار الدائري ونصف قطره",
+            "أثر اتجاه السرعة"
+          ],
+          "key_ideas_en": [
+            "Force on the particle",
+            "Circular path and its radius",
+            "Effect of velocity direction"
+          ],
+          "keywords_ar": [
+            "جسيم مشحون",
+            "مجال منتظم",
+            "الحركة الدائرية",
+            "فيزياء"
+          ],
+          "keywords_en": [
+            "charged particle",
+            "uniform field",
+            "circular motion",
+            "physics"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "القوة المغناطيسية المؤثرة في موصل يسري فيه تيار كهربائي",
+          "title_en": "Magnetic force on a current-carrying conductor",
+          "start_page": 59,
+          "end_page": 59,
+          "summary_ar": "القوة المغناطيسية المؤثرة في موصل يسري فيه تيار كهربائي داخل مجال مغناطيسي.",
+          "summary_en": "The magnetic force on a current-carrying conductor placed in a magnetic field.",
+          "key_ideas_ar": [
+            "F = I L B sinθ",
+            "تحديد اتجاه القوة",
+            "تطبيقات مثل رفع سلك"
+          ],
+          "key_ideas_en": [
+            "F = ILB sinθ",
+            "Finding the direction",
+            "Applications such as lifting a wire"
+          ],
+          "keywords_ar": [
+            "القوة على موصل",
+            "سلك يحمل تيار",
+            "القوة المغناطيسية",
+            "فيزياء"
+          ],
+          "keywords_en": [
+            "force on conductor",
+            "current-carrying wire",
+            "magnetic force",
+            "physics"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "القوة المتبادلة بين سلكين متوازيين طويلين يحمل كل منهما تياراً كهربائياً",
+          "title_en": "Force between two long parallel current-carrying wires",
+          "start_page": 60,
+          "end_page": 61,
+          "summary_ar": "القوة المتبادلة بين سلكين متوازيين طويلين يحمل كل منهما تيارا، ومتى تكون تجاذبا أو تنافرا.",
+          "summary_en": "The force between two long parallel current-carrying wires, and when it attracts or repels.",
+          "key_ideas_ar": [
+            "حساب القوة بين سلكين متوازيين",
+            "تجاذب عند تيارين بالاتجاه نفسه",
+            "تنافر عند تيارين متعاكسين"
+          ],
+          "key_ideas_en": [
+            "Force between parallel wires",
+            "Same direction currents attract",
+            "Opposite currents repel"
+          ],
+          "keywords_ar": [
+            "سلكان متوازيان",
+            "القوة المتبادلة",
+            "تجاذب وتنافر",
+            "فيزياء"
+          ],
+          "keywords_en": [
+            "parallel wires",
+            "mutual force",
+            "attraction and repulsion",
+            "physics"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 6,
+          "title": "قوة لورنتز وحركة الشحنات في المجالين الكهربائي والمغناطيسي",
+          "title_en": "Lorentz force and motion of charges in electric and magnetic fields",
+          "start_page": 62,
+          "end_page": 65,
+          "summary_ar": "قوة لورنتز وحركة الشحنات تحت تأثير المجالين الكهربائي والمغناطيسي معا وتطبيقاتها.",
+          "summary_en": "The Lorentz force and the motion of charges under combined electric and magnetic fields, with applications.",
+          "key_ideas_ar": [
+            "تعريف قوة لورنتز",
+            "محصلة القوتين الكهربائية والمغناطيسية",
+            "تطبيقات مثل منتقي السرعات"
+          ],
+          "key_ideas_en": [
+            "Definition of Lorentz force",
+            "Combined electric and magnetic forces",
+            "Applications such as velocity selector"
+          ],
+          "keywords_ar": [
+            "قوة لورنتز",
+            "المجال الكهربائي والمغناطيسي",
+            "منتقي السرعات",
+            "فيزياء"
+          ],
+          "keywords_en": [
+            "Lorentz force",
+            "electric and magnetic fields",
+            "velocity selector",
+            "physics"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 65
+    },
+    {
+      "number": 8,
+      "title": "الحث الكهرومغناطيسي",
+      "title_en": "Electromagnetic induction",
+      "start_page": 66,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "الحث الكهرومغناطيسي",
+          "title_en": "Electromagnetic induction",
+          "start_page": 66,
+          "end_page": 66,
+          "summary_ar": "ظاهرة الحث الكهرومغناطيسي وتوليد تيار كهربائي من تغير المجال المغناطيسي.",
+          "summary_en": "Electromagnetic induction: producing an electric current from a changing magnetic field.",
+          "key_ideas_ar": [
+            "العلاقة بين الكهرباء والمغناطيسية",
+            "توليد تيار حثي",
+            "تجارب الحث"
+          ],
+          "key_ideas_en": [
+            "Link between electricity and magnetism",
+            "Producing induced current",
+            "Induction experiments"
+          ],
+          "keywords_ar": [
+            "الحث الكهرومغناطيسي",
+            "التيار الحثي",
+            "فارادي",
+            "فيزياء"
+          ],
+          "keywords_en": [
+            "electromagnetic induction",
+            "induced current",
+            "Faraday",
+            "physics"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "التدفق المغناطيسي",
+          "title_en": "Magnetic flux",
+          "start_page": 66,
+          "end_page": 66,
+          "summary_ar": "التدفق المغناطيسي عبر سطح وحسابه من شدة المجال والمساحة والزاوية.",
+          "summary_en": "Magnetic flux through a surface and calculating it from field strength, area and angle.",
+          "key_ideas_ar": [
+            "تعريف التدفق المغناطيسي",
+            "Φ = B A cosθ",
+            "وحدة الويبر"
+          ],
+          "key_ideas_en": [
+            "Definition of magnetic flux",
+            "Φ = BA cosθ",
+            "The weber"
+          ],
+          "keywords_ar": [
+            "التدفق المغناطيسي",
+            "الويبر",
+            "الحث",
+            "فيزياء"
+          ],
+          "keywords_en": [
+            "magnetic flux",
+            "weber",
+            "induction",
+            "physics"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "القوة الدافعة الكهربائية الحثية وقانون فارادي",
+          "title_en": "Induced EMF and Faraday's law",
+          "start_page": 67,
+          "end_page": 68,
+          "summary_ar": "القوة الدافعة الكهربائية الحثية وقانون فارادي والعوامل التي يتوقف عليها مقدارها.",
+          "summary_en": "Induced emf and Faraday's law, and the factors that determine its size.",
+          "key_ideas_ar": [
+            "تغير التدفق يولد قوة دافعة حثية",
+            "قانون فارادي",
+            "أثر عدد اللفات وسرعة التغير"
+          ],
+          "key_ideas_en": [
+            "Changing flux induces emf",
+            "Faraday's law",
+            "Effect of turns and rate of change"
+          ],
+          "keywords_ar": [
+            "قانون فارادي",
+            "القوة الدافعة الحثية",
+            "الحث الكهرومغناطيسي",
+            "فيزياء"
+          ],
+          "keywords_en": [
+            "Faraday's law",
+            "induced emf",
+            "electromagnetic induction",
+            "physics"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "قانون لنز",
+          "title_en": "Lenz's law",
+          "start_page": 69,
+          "end_page": 75,
+          "summary_ar": "قانون لنز لتحديد اتجاه التيار الحثي اعتمادا على مبدأ حفظ الطاقة.",
+          "summary_en": "Lenz's law for finding the direction of induced current, based on conservation of energy.",
+          "key_ideas_ar": [
+            "نص قانون لنز",
+            "اتجاه التيار الحثي يعاكس سبب حدوثه",
+            "دلالة الإشارة السالبة في قانون فارادي"
+          ],
+          "key_ideas_en": [
+            "Statement of Lenz's law",
+            "Induced current opposes its cause",
+            "Meaning of the minus sign in Faraday's law"
+          ],
+          "keywords_ar": [
+            "قانون لنز",
+            "اتجاه التيار الحثي",
+            "حفظ الطاقة",
+            "فيزياء"
+          ],
+          "keywords_en": [
+            "Lenz's law",
+            "induced current direction",
+            "energy conservation",
+            "physics"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 75
+    }
+  ]
+}

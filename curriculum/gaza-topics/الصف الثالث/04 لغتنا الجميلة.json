@@ -1,0 +1,436 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 3,
+  "track": null,
+  "section": "الصف الثالث",
+  "subject": "لغتنا الجميلة",
+  "subject_en": "Arabic Language (Our Beautiful Language)",
+  "language": "ar",
+  "book_title": "لغتنا الجميلة – الصف الثالث – الرزمة التعليمية",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/storage/app/gaza/subjects/%D8%A7%D9%84%D9%84%D8%BA%D8%A9%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9%20%D9%A3%20%D8%AC%D9%85%D9%8A%D8%B9%20%D8%A7%D9%84%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9%20%D8%BA%D8%B2%D8%A9.pdf",
+  "pdf": "gaza/الصف الثالث/04 لغتنا الجميلة.pdf",
+  "page_count": 111,
+  "same_book_as": [],
+  "notes": "Learning package with 12 lessons and no units. Each lesson follows the pattern: conversation picture (محادثة), reading text with comprehension, vocabulary/language exercises, writing/handwriting and dictation. Outcomes (p. 3) include reading aloud, ta marbuta/maftuha, singular/dual/plural, absent pronouns, punctuation, naskh handwriting, copied dictation, memorizing songs. Printed page = PDF page - 2.",
+  "units": [
+    {
+      "number": null,
+      "title": null,
+      "title_en": null,
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "ذهب الأرض",
+          "title_en": "The Gold of the Land",
+          "start_page": 4,
+          "end_page": 13,
+          "summary_ar": "قراءة قصة أخوين اقتسما ثروة أبيهما، فاختار الصغير الذهب والكبير الأرض، لنتعلم أن الأرض المزروعة هي الخير الدائم، مع أسئلة فهم وتدريبات لغوية.",
+          "summary_en": "Reading a story of two brothers who split their father's wealth, the younger taking gold and the elder the land, showing that farmed land is lasting wealth, with comprehension and language exercises.",
+          "key_ideas_ar": [
+            "قراءة النص وفهمه والإجابة شفوياً",
+            "قيمة الأرض والعمل في زراعتها",
+            "معاني الكلمات الجديدة",
+            "المحافظة على الأرض"
+          ],
+          "key_ideas_en": [
+            "Reading and answering orally",
+            "Value of land and farming it",
+            "Meanings of new words",
+            "Protecting our land"
+          ],
+          "keywords_ar": [
+            "ذهب الأرض",
+            "درس ذهب الأرض",
+            "لغة عربية ثالث",
+            "قراءة"
+          ],
+          "keywords_en": [
+            "The Gold of the Land",
+            "grade 3 Arabic reading",
+            "land and farming",
+            "story"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "قريتنا نظيفة",
+          "title_en": "Our Village Is Clean",
+          "start_page": 14,
+          "end_page": 22,
+          "summary_ar": "قراءة نص عن طالبات اقترحن حملة نظافة في قريتهن يوم الجمعة، للتعرف على أهمية النظافة والعمل التطوعي، مع أسئلة وتدريبات.",
+          "summary_en": "Reading about schoolgirls who organise a Friday clean-up campaign in their village, learning the value of cleanliness and volunteering, with questions and exercises.",
+          "key_ideas_ar": [
+            "قراءة النص وفهمه",
+            "أهمية نظافة البيئة",
+            "العمل الجماعي والتطوعي",
+            "معاني المفردات الجديدة"
+          ],
+          "key_ideas_en": [
+            "Reading and comprehension",
+            "Keeping the environment clean",
+            "Teamwork and volunteering",
+            "New vocabulary"
+          ],
+          "keywords_ar": [
+            "قريتنا نظيفة",
+            "حملة نظافة",
+            "النظافة",
+            "لغة عربية ثالث"
+          ],
+          "keywords_en": [
+            "Our Village Is Clean",
+            "clean-up campaign",
+            "cleanliness",
+            "grade 3 Arabic"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "العصفورة تبني عشها",
+          "title_en": "The Sparrow Builds Her Nest",
+          "start_page": 23,
+          "end_page": 30,
+          "summary_ar": "قراءة نص عن عصفورة تجمع القش لتبني عشها وتسكن فيه مع فراخها، كما تشاهده سناء وتسأل أمها عنه، مع أسئلة وتدريبات.",
+          "summary_en": "Reading about a sparrow collecting straw to build a nest for her chicks, as watched by Sanaa and explained by her mother, with questions and exercises.",
+          "key_ideas_ar": [
+            "قراءة النص وفهمه",
+            "كيف تبني العصفورة عشها",
+            "رعاية الأم لصغارها",
+            "معاني الكلمات الجديدة"
+          ],
+          "key_ideas_en": [
+            "Reading and comprehension",
+            "How a sparrow builds its nest",
+            "A mother caring for her young",
+            "New word meanings"
+          ],
+          "keywords_ar": [
+            "العصفورة تبني عشها",
+            "العصفورة",
+            "العش",
+            "لغة عربية ثالث"
+          ],
+          "keywords_en": [
+            "The Sparrow Builds Her Nest",
+            "sparrow",
+            "nest",
+            "grade 3 Arabic"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "الخباز",
+          "title_en": "The Baker",
+          "start_page": 31,
+          "end_page": 39,
+          "summary_ar": "قراءة نص عن باسم الذي يذهب لشراء الخبز فيشاهد عمل الخباز الماهر في المخبز، مع أسئلة فهم وتدريبات لغوية.",
+          "summary_en": "Reading about Basim who goes to buy bread and watches the skilled baker at work, with comprehension and language exercises.",
+          "key_ideas_ar": [
+            "قراءة النص وفهمه",
+            "مراحل عمل الخباز",
+            "احترام المهن والعمل",
+            "معاني الكلمات الجديدة"
+          ],
+          "key_ideas_en": [
+            "Reading and comprehension",
+            "Steps of the baker's work",
+            "Respect for jobs and work",
+            "New vocabulary"
+          ],
+          "keywords_ar": [
+            "الخباز",
+            "المخبز",
+            "المهن",
+            "لغة عربية ثالث"
+          ],
+          "keywords_en": [
+            "The Baker",
+            "bakery",
+            "jobs",
+            "grade 3 Arabic"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "عروس البحر",
+          "title_en": "The Bride of the Sea (Jaffa)",
+          "start_page": 40,
+          "end_page": 49,
+          "summary_ar": "نص تتحدث فيه مدينة يافا عن نفسها: مدينة فلسطينية قديمة على ساحل البحر المتوسط بناها العرب، وميناؤها بوابة إلى العالم.",
+          "summary_en": "A text in which the city of Jaffa speaks about itself: an ancient Palestinian city on the Mediterranean coast built by Arabs, whose port was a gateway to the world.",
+          "key_ideas_ar": [
+            "قراءة النص وفهمه",
+            "التعرف على مدينة يافا وتاريخها",
+            "موقع يافا على البحر المتوسط ومينائها",
+            "الانتماء للوطن"
+          ],
+          "key_ideas_en": [
+            "Reading and comprehension",
+            "Learning about Jaffa and its history",
+            "Jaffa's coastal location and port",
+            "Belonging to the homeland"
+          ],
+          "keywords_ar": [
+            "عروس البحر",
+            "يافا",
+            "مدن فلسطين",
+            "لغة عربية ثالث"
+          ],
+          "keywords_en": [
+            "Bride of the Sea",
+            "Jaffa",
+            "Palestinian cities",
+            "grade 3 Arabic"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 6,
+          "title": "براء لا يعرف اليأس",
+          "title_en": "Baraa Never Gives Up",
+          "start_page": 50,
+          "end_page": 58,
+          "summary_ar": "قصة براء الذي أصيب بإعاقة في يديه بسبب صعقة كهربائية لكنه لم ييأس، فاجتهد ونجح وتخرج من الجامعة بتفوق.",
+          "summary_en": "The story of Baraa, who was disabled in both hands by an electric shock but did not give up, studied hard and graduated from university with distinction.",
+          "key_ideas_ar": [
+            "قراءة القصة وفهمها",
+            "الإصرار وعدم اليأس",
+            "الحذر من أسلاك الكهرباء",
+            "معاني الكلمات الجديدة"
+          ],
+          "key_ideas_en": [
+            "Reading and understanding the story",
+            "Determination and not giving up",
+            "Being careful with electric wires",
+            "New vocabulary"
+          ],
+          "keywords_ar": [
+            "براء لا يعرف اليأس",
+            "الإصرار",
+            "عدم اليأس",
+            "لغة عربية ثالث"
+          ],
+          "keywords_en": [
+            "Baraa Never Gives Up",
+            "determination",
+            "perseverance",
+            "grade 3 Arabic"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 7,
+          "title": "حيفا والنورس",
+          "title_en": "Haifa and the Seagull",
+          "start_page": 59,
+          "end_page": 68,
+          "summary_ar": "قراءة قصة حيفا، بنت تعيش قرب البحر وتحب الخروج مع جدها الصياد في قاربه، مع ذكر مدينة حيفا وطائر النورس.",
+          "summary_en": "Reading the story of Haifa, a girl who lives by the sea and loves going out with her fisherman grandfather in his boat, linked to the city of Haifa and the seagull.",
+          "key_ideas_ar": [
+            "المحادثة حول الصورة",
+            "قراءة القصة وفهمها",
+            "البحر والصيد",
+            "مدينة حيفا الفلسطينية"
+          ],
+          "key_ideas_en": [
+            "Talking about the picture",
+            "Reading and understanding the story",
+            "Sea and fishing",
+            "The Palestinian city of Haifa"
+          ],
+          "keywords_ar": [
+            "حيفا والنورس",
+            "النورس",
+            "حيفا",
+            "لغة عربية ثالث"
+          ],
+          "keywords_en": [
+            "Haifa and the Seagull",
+            "seagull",
+            "Haifa",
+            "grade 3 Arabic"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 8,
+          "title": "من أخلاقنا",
+          "title_en": "From Our Morals",
+          "start_page": 69,
+          "end_page": 75,
+          "summary_ar": "قصة علي الذي ترك مقعده لعجوز في الحافلة وحمل حقيبتها إلى بيتها، للتعرف على احترام كبار السن ومساعدة الآخرين.",
+          "summary_en": "The story of Ali, who gave his bus seat to an elderly woman and carried her bag home, about respecting elders and helping others.",
+          "key_ideas_ar": [
+            "قراءة القصة وفهمها",
+            "احترام كبار السن",
+            "مساعدة المحتاجين",
+            "إبداء الرأي في تصرف الشخصية"
+          ],
+          "key_ideas_en": [
+            "Reading and understanding the story",
+            "Respecting the elderly",
+            "Helping those in need",
+            "Giving an opinion on a character's behaviour"
+          ],
+          "keywords_ar": [
+            "من أخلاقنا",
+            "احترام الكبير",
+            "مساعدة الآخرين",
+            "لغة عربية ثالث"
+          ],
+          "keywords_en": [
+            "From Our Morals",
+            "respecting elders",
+            "good manners",
+            "grade 3 Arabic"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 9,
+          "title": "في ميناء غزة",
+          "title_en": "At Gaza Port",
+          "start_page": 76,
+          "end_page": 83,
+          "summary_ar": "قراءة نص عن سمير ووالده في ميناء غزة ضيفين عند صياد مشهور، ومشاهدة نشاط الصيادين في الميناء.",
+          "summary_en": "Reading about Samir and his father visiting Gaza port as guests of a well-known fisherman, and watching the fishermen at work.",
+          "key_ideas_ar": [
+            "المحادثة حول الصورة",
+            "قراءة النص وفهمه",
+            "عمل الصيادين في ميناء غزة",
+            "معاني الكلمات الجديدة"
+          ],
+          "key_ideas_en": [
+            "Talking about the picture",
+            "Reading and comprehension",
+            "Fishermen's work at Gaza port",
+            "New vocabulary"
+          ],
+          "keywords_ar": [
+            "في ميناء غزة",
+            "ميناء غزة",
+            "الصيادون",
+            "لغة عربية ثالث"
+          ],
+          "keywords_en": [
+            "At Gaza Port",
+            "Gaza port",
+            "fishermen",
+            "grade 3 Arabic"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 10,
+          "title": "المبدعة الصغيرة",
+          "title_en": "The Little Innovator",
+          "start_page": 84,
+          "end_page": 92,
+          "summary_ar": "قصة عرين الطالبة المجتهدة التي تحب الحاسوب، فتعلمت البرمجة وأنشأت موقعاً تعليمياً لمدرستها فلقبت بالمبدعة الصغيرة.",
+          "summary_en": "The story of Areen, a hardworking student who loves computers, learns programming and builds an educational website for her school, earning the title \"the little innovator\".",
+          "key_ideas_ar": [
+            "قراءة القصة وفهمها",
+            "الإبداع والتميز",
+            "الاستخدام المفيد للحاسوب والإنترنت",
+            "التوازن بين الدراسة والهوايات"
+          ],
+          "key_ideas_en": [
+            "Reading and understanding the story",
+            "Creativity and excellence",
+            "Useful use of computers and the internet",
+            "Balancing study and hobbies"
+          ],
+          "keywords_ar": [
+            "المبدعة الصغيرة",
+            "الإبداع",
+            "الحاسوب",
+            "لغة عربية ثالث"
+          ],
+          "keywords_en": [
+            "The Little Innovator",
+            "creativity",
+            "computer",
+            "grade 3 Arabic"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 11,
+          "title": "قمح بلادي",
+          "title_en": "The Wheat of My Country",
+          "start_page": 93,
+          "end_page": 101,
+          "summary_ar": "قراءة نص عن سعيد الذي يرافق أباه إلى حقول القمح ليشاهد عملية الحصاد في موسم جيد.",
+          "summary_en": "Reading about Saeed who goes with his father to the wheat fields to watch the harvest in a good season.",
+          "key_ideas_ar": [
+            "المحادثة حول الصورة",
+            "قراءة النص وفهمه",
+            "مراحل حصاد القمح",
+            "حب الأرض والزراعة"
+          ],
+          "key_ideas_en": [
+            "Talking about the picture",
+            "Reading and comprehension",
+            "Stages of the wheat harvest",
+            "Love of land and farming"
+          ],
+          "keywords_ar": [
+            "قمح بلادي",
+            "حصاد القمح",
+            "القمح",
+            "لغة عربية ثالث"
+          ],
+          "keywords_en": [
+            "The Wheat of My Country",
+            "wheat harvest",
+            "farming",
+            "grade 3 Arabic"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 12,
+          "title": "زيارة إلى مدينة العنب",
+          "title_en": "A Visit to the City of Grapes (Hebron)",
+          "start_page": 102,
+          "end_page": 111,
+          "summary_ar": "قراءة نص عن سماح طالبة الزراعة التي تزور مهرجان العنب في جامعة الخليل، للتعرف على مدينة الخليل وشهرتها بالعنب.",
+          "summary_en": "Reading about Samah, an agriculture student who visits the grape festival at Hebron University, learning about Hebron and its famous grapes.",
+          "key_ideas_ar": [
+            "المحادثة حول الصورة",
+            "قراءة النص وفهمه",
+            "مدينة الخليل والعنب",
+            "معاني الكلمات الجديدة"
+          ],
+          "key_ideas_en": [
+            "Talking about the picture",
+            "Reading and comprehension",
+            "Hebron and its grapes",
+            "New vocabulary"
+          ],
+          "keywords_ar": [
+            "زيارة إلى مدينة العنب",
+            "الخليل",
+            "مهرجان العنب",
+            "لغة عربية ثالث"
+          ],
+          "keywords_en": [
+            "A Visit to the City of Grapes",
+            "Hebron",
+            "grape festival",
+            "grade 3 Arabic"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 111
+    }
+  ]
+}

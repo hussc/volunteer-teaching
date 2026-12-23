@@ -1,0 +1,1247 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 4,
+  "track": null,
+  "section": "الصف الرابع",
+  "subject": "الرياضيات",
+  "subject_en": "Mathematics",
+  "language": "ar",
+  "book_title": "الرياضيات - الرزمة التعليمية (الصف الرابع)",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/storage/app/gaza/subjects/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA%20%D9%A4%20%D8%AC%D9%85%D9%8A%D8%B9%20%D8%A7%D9%84%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9%20%D8%BA%D8%B2%D8%A9.pdf",
+  "pdf": "gaza/الصف الرابع/03 الرياضيات.pdf",
+  "page_count": 99,
+  "same_book_as": [],
+  "notes": "2024 condensed learning package; lessons only (38 lessons, no units), so one unit with null title. Printed page = PDF page - 2. Lesson 8 is printed with the same title as lesson 7 ('... دون باق'), but its content covers division with a remainder. Evaluation worksheets (ورقة عمل تقويمية) and tasks (مهمة تقويمية) follow most lessons.",
+  "units": [
+    {
+      "number": null,
+      "title": null,
+      "title_en": null,
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "الأعداد ضمن 999 999",
+          "title_en": "Numbers up to 999,999",
+          "start_page": 4,
+          "end_page": 6,
+          "summary_ar": "قراءة الأعداد حتى 999 999 وكتابتها بالصورة الموسعة ومعرفة القيمة المنزلية لأرقامها.",
+          "summary_en": "Reading numbers up to 999,999, writing them in expanded form and knowing the place value of each digit.",
+          "key_ideas_ar": [
+            "قراءة الأعداد ضمن 999 999 وكتابتها",
+            "الصورة الموسعة للعدد",
+            "القيمة المنزلية للرقم"
+          ],
+          "key_ideas_en": [
+            "Reading and writing numbers up to 999,999",
+            "Expanded form",
+            "Place value of digits"
+          ],
+          "keywords_ar": [
+            "الأعداد ضمن 999999",
+            "القيمة المنزلية",
+            "الصورة الموسعة",
+            "رياضيات رابع"
+          ],
+          "keywords_en": [
+            "numbers up to 999999",
+            "place value",
+            "expanded form",
+            "grade 4 math"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "الأعداد الكبيرة",
+          "title_en": "Large numbers",
+          "start_page": 7,
+          "end_page": 10,
+          "summary_ar": "التعرف إلى الأعداد الكبيرة من المليون فما فوق وقراءتها وكتابتها ومنازلها.",
+          "summary_en": "Learning large numbers from one million upward: reading, writing and their place values.",
+          "key_ideas_ar": [
+            "العدد مليون",
+            "قراءة الأعداد بالملايين وكتابتها",
+            "منازل الملايين"
+          ],
+          "key_ideas_en": [
+            "The number one million",
+            "Reading and writing numbers in millions",
+            "Millions place values"
+          ],
+          "keywords_ar": [
+            "الأعداد الكبيرة",
+            "المليون",
+            "منزلة الملايين",
+            "قراءة الأعداد"
+          ],
+          "keywords_en": [
+            "large numbers",
+            "million",
+            "millions place value",
+            "reading big numbers"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "الجمع ضمن الملايين مع حمل",
+          "title_en": "Addition within millions with regrouping",
+          "start_page": 11,
+          "end_page": 11,
+          "summary_ar": "جمع الأعداد ضمن الملايين مع الحمل وحل مسائل حياتية مثل عدد السكان.",
+          "summary_en": "Adding numbers within the millions with regrouping (carrying) and solving word problems like population totals.",
+          "key_ideas_ar": [
+            "جمع عموديّ بترتيب المنازل",
+            "الجمع مع الحمل",
+            "مسائل كلامية على الجمع"
+          ],
+          "key_ideas_en": [
+            "Column addition by place value",
+            "Addition with carrying",
+            "Addition word problems"
+          ],
+          "keywords_ar": [
+            "الجمع مع الحمل",
+            "جمع الأعداد الكبيرة",
+            "الجمع ضمن الملايين",
+            "مسائل جمع"
+          ],
+          "keywords_en": [
+            "addition with regrouping",
+            "adding large numbers",
+            "carrying",
+            "addition word problems"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "الطرح ضمن الملايين مع استلاف",
+          "title_en": "Subtraction within millions with borrowing",
+          "start_page": 12,
+          "end_page": 12,
+          "summary_ar": "طرح الأعداد ضمن الملايين مع الاستلاف وحل مسائل حياتية.",
+          "summary_en": "Subtracting numbers within the millions with borrowing and solving word problems.",
+          "key_ideas_ar": [
+            "الطرح العمودي بترتيب المنازل",
+            "الطرح مع الاستلاف",
+            "مسائل كلامية على الطرح"
+          ],
+          "key_ideas_en": [
+            "Column subtraction by place value",
+            "Subtraction with borrowing",
+            "Subtraction word problems"
+          ],
+          "keywords_ar": [
+            "الطرح مع الاستلاف",
+            "طرح الأعداد الكبيرة",
+            "الطرح ضمن الملايين",
+            "مسائل طرح"
+          ],
+          "keywords_en": [
+            "subtraction with borrowing",
+            "subtracting large numbers",
+            "regrouping",
+            "subtraction word problems"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "التقريب",
+          "title_en": "Rounding",
+          "start_page": 13,
+          "end_page": 15,
+          "summary_ar": "تقريب الأعداد إلى أقرب عشرة أو مئة أو ألف أو منزلة أكبر.",
+          "summary_en": "Rounding numbers to the nearest ten, hundred, thousand or a higher place.",
+          "key_ideas_ar": [
+            "قاعدة التقريب",
+            "التقريب لأقرب عشرة ومئة وألف",
+            "استخدام التقريب في التقدير"
+          ],
+          "key_ideas_en": [
+            "The rounding rule",
+            "Rounding to the nearest 10, 100, 1000",
+            "Using rounding to estimate"
+          ],
+          "keywords_ar": [
+            "التقريب",
+            "تقريب الأعداد",
+            "التقريب لأقرب ألف",
+            "التقدير"
+          ],
+          "keywords_en": [
+            "rounding",
+            "rounding numbers",
+            "round to nearest thousand",
+            "estimation"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 6,
+          "title": "ضرب عدد من منزلة واحدة بعدد من منزلتين أو أكثر",
+          "title_en": "Multiplying a 1-digit number by a number of 2 or more digits",
+          "start_page": 16,
+          "end_page": 17,
+          "summary_ar": "ضرب عدد من منزلة واحدة في عدد من منزلتين أو أكثر.",
+          "summary_en": "Multiplying a one-digit number by a number with two or more digits.",
+          "key_ideas_ar": [
+            "الضرب العمودي",
+            "الضرب مع الحمل",
+            "مسائل كلامية على الضرب"
+          ],
+          "key_ideas_en": [
+            "Column multiplication",
+            "Multiplication with carrying",
+            "Multiplication word problems"
+          ],
+          "keywords_ar": [
+            "الضرب",
+            "ضرب عدد من منزلة",
+            "الضرب العمودي",
+            "جدول الضرب"
+          ],
+          "keywords_en": [
+            "multiplication",
+            "multiply by one digit",
+            "long multiplication",
+            "times tables"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 7,
+          "title": "قسمة عدد من منزلتين على عدد من منزلة دون باق",
+          "title_en": "Dividing a 2-digit number by a 1-digit number without remainder",
+          "start_page": 18,
+          "end_page": 20,
+          "summary_ar": "قسمة عدد من منزلتين على عدد من منزلة واحدة قسمة دون باقٍ.",
+          "summary_en": "Dividing a two-digit number by a one-digit number with no remainder.",
+          "key_ideas_ar": [
+            "مفهوم القسمة كتوزيع متساوٍ",
+            "العلاقة بين الضرب والقسمة",
+            "القسمة الطويلة دون باقٍ"
+          ],
+          "key_ideas_en": [
+            "Division as equal sharing",
+            "Relation between multiplication and division",
+            "Long division without remainder"
+          ],
+          "keywords_ar": [
+            "القسمة",
+            "القسمة دون باق",
+            "القسمة الطويلة",
+            "قسمة على عدد من منزلة"
+          ],
+          "keywords_en": [
+            "division",
+            "division without remainder",
+            "long division",
+            "divide by one digit"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 8,
+          "title": "قسمة عدد من منزلتين على عدد من منزلة دون باق",
+          "title_en": "Dividing a 2-digit number by a 1-digit number (with remainder)",
+          "start_page": 21,
+          "end_page": 23,
+          "summary_ar": "قسمة عدد من منزلتين على عدد من منزلة واحدة مع وجود باقٍ، وتفسير الباقي في المسائل.",
+          "summary_en": "Dividing a two-digit number by a one-digit number with a remainder, and interpreting the remainder in problems.",
+          "key_ideas_ar": [
+            "القسمة الطويلة مع باقٍ",
+            "الباقي أصغر من المقسوم عليه",
+            "التحقق: المقسوم = المقسوم عليه × الناتج + الباقي"
+          ],
+          "key_ideas_en": [
+            "Long division with remainder",
+            "The remainder is less than the divisor",
+            "Check: dividend = divisor × quotient + remainder"
+          ],
+          "keywords_ar": [
+            "القسمة مع باق",
+            "باقي القسمة",
+            "القسمة الطويلة",
+            "قسمة"
+          ],
+          "keywords_en": [
+            "division with remainder",
+            "remainder",
+            "long division",
+            "division check"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 9,
+          "title": "الكسور المتكافئة",
+          "title_en": "Equivalent fractions",
+          "start_page": 24,
+          "end_page": 25,
+          "summary_ar": "التعرف إلى الكسور المتكافئة التي تمثل الجزء نفسه وإيجادها بالضرب أو القسمة.",
+          "summary_en": "Learning equivalent fractions that represent the same part, and finding them by multiplying or dividing.",
+          "key_ideas_ar": [
+            "مفهوم الكسور المتكافئة",
+            "إيجاد كسر مكافئ بضرب البسط والمقام في العدد نفسه",
+            "تبسيط الكسر"
+          ],
+          "key_ideas_en": [
+            "Meaning of equivalent fractions",
+            "Multiplying numerator and denominator by the same number",
+            "Simplifying fractions"
+          ],
+          "keywords_ar": [
+            "الكسور المتكافئة",
+            "كسر مكافئ",
+            "تبسيط الكسور",
+            "الكسور"
+          ],
+          "keywords_en": [
+            "equivalent fractions",
+            "equal fractions",
+            "simplify fractions",
+            "fractions"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 10,
+          "title": "مقارنة الكسور",
+          "title_en": "Comparing fractions",
+          "start_page": 26,
+          "end_page": 28,
+          "summary_ar": "مقارنة الكسور ذات البسوط المتساوية أو المقامات المتساوية باستخدام الإشارات < و > و =.",
+          "summary_en": "Comparing fractions with equal numerators or equal denominators using <, > and =.",
+          "key_ideas_ar": [
+            "مقارنة كسرين لهما المقام نفسه",
+            "مقارنة كسرين لهما البسط نفسه",
+            "استخدام الأشكال للمقارنة"
+          ],
+          "key_ideas_en": [
+            "Comparing fractions with the same denominator",
+            "Comparing fractions with the same numerator",
+            "Using pictures to compare"
+          ],
+          "keywords_ar": [
+            "مقارنة الكسور",
+            "أكبر من أصغر من",
+            "ترتيب الكسور",
+            "الكسور"
+          ],
+          "keywords_en": [
+            "comparing fractions",
+            "greater than less than",
+            "ordering fractions",
+            "fractions"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 11,
+          "title": "جمع وطرح الكسور",
+          "title_en": "Adding and subtracting fractions",
+          "start_page": 29,
+          "end_page": 30,
+          "summary_ar": "جمع الكسور المتجانسة وطرحها بجمع البسوط أو طرحها مع إبقاء المقام.",
+          "summary_en": "Adding and subtracting like fractions by adding or subtracting numerators and keeping the denominator.",
+          "key_ideas_ar": [
+            "جمع كسرين متجانسين",
+            "طرح كسرين متجانسين",
+            "تمثيل الجمع والطرح بالأشكال"
+          ],
+          "key_ideas_en": [
+            "Adding like fractions",
+            "Subtracting like fractions",
+            "Showing fraction addition with diagrams"
+          ],
+          "keywords_ar": [
+            "جمع الكسور",
+            "طرح الكسور",
+            "كسور متجانسة",
+            "الكسور"
+          ],
+          "keywords_en": [
+            "adding fractions",
+            "subtracting fractions",
+            "like fractions",
+            "same denominator"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 12,
+          "title": "العدد الكسري",
+          "title_en": "Mixed numbers",
+          "start_page": 31,
+          "end_page": 35,
+          "summary_ar": "التعرف إلى العدد الكسري المكون من عدد صحيح وكسر، والتحويل بينه وبين الكسر غير الفعلي.",
+          "summary_en": "Learning mixed numbers made of a whole number and a fraction, and converting between them and improper fractions.",
+          "key_ideas_ar": [
+            "مفهوم العدد الكسري",
+            "تحويل العدد الكسري إلى كسر غير فعلي",
+            "تحويل الكسر غير الفعلي إلى عدد كسري"
+          ],
+          "key_ideas_en": [
+            "Meaning of a mixed number",
+            "Mixed number to improper fraction",
+            "Improper fraction to mixed number"
+          ],
+          "keywords_ar": [
+            "العدد الكسري",
+            "الكسر غير الفعلي",
+            "تحويل الكسور",
+            "الكسور"
+          ],
+          "keywords_en": [
+            "mixed numbers",
+            "improper fractions",
+            "convert mixed numbers",
+            "fractions"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 13,
+          "title": "الجمع والطرح على الأعداد الكسرية",
+          "title_en": "Adding and subtracting mixed numbers",
+          "start_page": 36,
+          "end_page": 39,
+          "summary_ar": "جمع الأعداد الكسرية وطرحها وحل مسائل حياتية عليها.",
+          "summary_en": "Adding and subtracting mixed numbers and solving word problems with them.",
+          "key_ideas_ar": [
+            "جمع الأعداد الصحيحة ثم الكسور",
+            "طرح الأعداد الكسرية",
+            "مسائل حياتية على الأعداد الكسرية"
+          ],
+          "key_ideas_en": [
+            "Add whole parts then fraction parts",
+            "Subtracting mixed numbers",
+            "Word problems with mixed numbers"
+          ],
+          "keywords_ar": [
+            "جمع الأعداد الكسرية",
+            "طرح الأعداد الكسرية",
+            "العدد الكسري",
+            "الكسور"
+          ],
+          "keywords_en": [
+            "adding mixed numbers",
+            "subtracting mixed numbers",
+            "mixed numbers",
+            "fractions"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 14,
+          "title": "المستقيمات المتوازية والمتعامدة",
+          "title_en": "Parallel and perpendicular lines",
+          "start_page": 40,
+          "end_page": 42,
+          "summary_ar": "التمييز بين المستقيمات المتوازية والمتعامدة وتسميتها بالرموز.",
+          "summary_en": "Distinguishing parallel and perpendicular lines and naming them with symbols.",
+          "key_ideas_ar": [
+            "المستقيمات المتوازية لا تلتقي",
+            "المستقيمات المتعامدة تكوّن زاوية قائمة",
+            "التسمية بالرموز"
+          ],
+          "key_ideas_en": [
+            "Parallel lines never meet",
+            "Perpendicular lines form a right angle",
+            "Naming lines with symbols"
+          ],
+          "keywords_ar": [
+            "المستقيمات المتوازية",
+            "المستقيمات المتعامدة",
+            "التوازي والتعامد",
+            "هندسة"
+          ],
+          "keywords_en": [
+            "parallel lines",
+            "perpendicular lines",
+            "lines",
+            "geometry"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 15,
+          "title": "الزوايا",
+          "title_en": "Angles",
+          "start_page": 43,
+          "end_page": 45,
+          "summary_ar": "التعرف إلى أنواع الزوايا: الحادة والقائمة والمنفرجة والمستقيمة ورسمها.",
+          "summary_en": "Learning the types of angles, acute, right, obtuse and straight, and drawing them.",
+          "key_ideas_ar": [
+            "الزاوية الحادة",
+            "الزاوية القائمة",
+            "الزاوية المنفرجة والمستقيمة",
+            "رسم الزوايا بالمسطرة"
+          ],
+          "key_ideas_en": [
+            "Acute angle",
+            "Right angle",
+            "Obtuse and straight angles",
+            "Drawing angles with a ruler"
+          ],
+          "keywords_ar": [
+            "الزوايا",
+            "أنواع الزوايا",
+            "زاوية حادة",
+            "زاوية قائمة",
+            "زاوية منفرجة"
+          ],
+          "keywords_en": [
+            "angles",
+            "types of angles",
+            "acute angle",
+            "right angle",
+            "obtuse angle"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 16,
+          "title": "زوايا المثلث",
+          "title_en": "Angles of a triangle",
+          "start_page": 46,
+          "end_page": 48,
+          "summary_ar": "تصنيف المثلثات حسب زواياها ومعرفة أن مجموع زوايا المثلث يساوي 180 درجة.",
+          "summary_en": "Classifying triangles by their angles and learning that the angles of a triangle add up to 180°.",
+          "key_ideas_ar": [
+            "أنواع المثلث حسب زواياه",
+            "مجموع زوايا المثلث = 180°",
+            "إيجاد زاوية مجهولة في مثلث"
+          ],
+          "key_ideas_en": [
+            "Types of triangles by angles",
+            "Angle sum of a triangle = 180°",
+            "Finding a missing angle"
+          ],
+          "keywords_ar": [
+            "زوايا المثلث",
+            "مجموع زوايا المثلث",
+            "أنواع المثلثات",
+            "180 درجة"
+          ],
+          "keywords_en": [
+            "angles of a triangle",
+            "triangle angle sum",
+            "types of triangles",
+            "180 degrees"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 17,
+          "title": "تنظيم البيانات في جداول",
+          "title_en": "Organising data in tables",
+          "start_page": 49,
+          "end_page": 50,
+          "summary_ar": "تنظيم البيانات في جداول تكرارية باستخدام إشارات العد وقراءتها.",
+          "summary_en": "Organising data in frequency tables using tally marks and reading them.",
+          "key_ideas_ar": [
+            "جمع البيانات",
+            "إشارات العد",
+            "الجدول التكراري وقراءته"
+          ],
+          "key_ideas_en": [
+            "Collecting data",
+            "Tally marks",
+            "Making and reading a frequency table"
+          ],
+          "keywords_ar": [
+            "تنظيم البيانات",
+            "الجداول",
+            "إشارات العد",
+            "جدول تكراري"
+          ],
+          "keywords_en": [
+            "organising data",
+            "tables",
+            "tally marks",
+            "frequency table"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 18,
+          "title": "تمثيل البيانات بالأعمدة",
+          "title_en": "Bar graphs",
+          "start_page": 51,
+          "end_page": 52,
+          "summary_ar": "تمثيل البيانات بالأعمدة البيانية وقراءتها والإجابة عن أسئلة حولها.",
+          "summary_en": "Representing data with bar graphs, reading them and answering questions about them.",
+          "key_ideas_ar": [
+            "رسم الأعمدة البيانية من جدول",
+            "قراءة التمثيل بالأعمدة",
+            "المقارنة بين القيم"
+          ],
+          "key_ideas_en": [
+            "Drawing a bar graph from a table",
+            "Reading bar graphs",
+            "Comparing values"
+          ],
+          "keywords_ar": [
+            "التمثيل بالأعمدة",
+            "الأعمدة البيانية",
+            "تمثيل البيانات",
+            "إحصاء"
+          ],
+          "keywords_en": [
+            "bar graph",
+            "bar chart",
+            "representing data",
+            "statistics"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 19,
+          "title": "مضاعفات العدد",
+          "title_en": "Multiples of a number",
+          "start_page": 53,
+          "end_page": 54,
+          "summary_ar": "إيجاد مضاعفات العدد بضربه في الأعداد الطبيعية.",
+          "summary_en": "Finding the multiples of a number by multiplying it by whole numbers.",
+          "key_ideas_ar": [
+            "مفهوم مضاعفات العدد",
+            "إيجاد مضاعفات عدد معطى",
+            "المضاعفات المشتركة"
+          ],
+          "key_ideas_en": [
+            "Meaning of multiples",
+            "Listing multiples of a number",
+            "Common multiples"
+          ],
+          "keywords_ar": [
+            "مضاعفات العدد",
+            "المضاعفات",
+            "مضاعف",
+            "جدول الضرب"
+          ],
+          "keywords_en": [
+            "multiples",
+            "multiples of a number",
+            "common multiples",
+            "times tables"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 20,
+          "title": "قابلية القسمة على 2",
+          "title_en": "Divisibility by 2",
+          "start_page": 55,
+          "end_page": 56,
+          "summary_ar": "معرفة قاعدة قابلية القسمة على 2: العدد الزوجي الذي آحاده 0 أو 2 أو 4 أو 6 أو 8.",
+          "summary_en": "Learning the divisibility rule for 2: an even number whose ones digit is 0, 2, 4, 6 or 8.",
+          "key_ideas_ar": [
+            "قاعدة القسمة على 2",
+            "الأعداد الزوجية والفردية",
+            "اختبار قابلية القسمة"
+          ],
+          "key_ideas_en": [
+            "Divisibility rule for 2",
+            "Even and odd numbers",
+            "Testing divisibility"
+          ],
+          "keywords_ar": [
+            "قابلية القسمة على 2",
+            "الأعداد الزوجية",
+            "الأعداد الفردية",
+            "قواعد القسمة"
+          ],
+          "keywords_en": [
+            "divisibility by 2",
+            "even numbers",
+            "odd numbers",
+            "divisibility rules"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 21,
+          "title": "قابلية القسمة على 3",
+          "title_en": "Divisibility by 3",
+          "start_page": 57,
+          "end_page": 58,
+          "summary_ar": "معرفة قاعدة قابلية القسمة على 3 باستخدام مجموع أرقام العدد.",
+          "summary_en": "Learning the divisibility rule for 3 using the sum of the digits.",
+          "key_ideas_ar": [
+            "قاعدة القسمة على 3: مجموع الأرقام يقبل القسمة على 3",
+            "اختبار أعداد",
+            "مضاعفات العدد 3"
+          ],
+          "key_ideas_en": [
+            "Rule for 3: the digit sum is divisible by 3",
+            "Testing numbers",
+            "Multiples of 3"
+          ],
+          "keywords_ar": [
+            "قابلية القسمة على 3",
+            "مجموع الأرقام",
+            "قواعد القسمة",
+            "مضاعفات 3"
+          ],
+          "keywords_en": [
+            "divisibility by 3",
+            "sum of digits",
+            "divisibility rules",
+            "multiples of 3"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 22,
+          "title": "قابلية القسمة على 6",
+          "title_en": "Divisibility by 6",
+          "start_page": 59,
+          "end_page": 59,
+          "summary_ar": "معرفة قاعدة قابلية القسمة على 6: العدد الذي يقبل القسمة على 2 و 3 معاً.",
+          "summary_en": "Learning the divisibility rule for 6: a number divisible by both 2 and 3.",
+          "key_ideas_ar": [
+            "قاعدة القسمة على 6",
+            "الربط بين القسمة على 2 والقسمة على 3",
+            "تطبيقات حياتية"
+          ],
+          "key_ideas_en": [
+            "Divisibility rule for 6",
+            "Combining the rules for 2 and 3",
+            "Real-life applications"
+          ],
+          "keywords_ar": [
+            "قابلية القسمة على 6",
+            "قواعد القسمة",
+            "القسمة على 2 و 3",
+            "مضاعفات 6"
+          ],
+          "keywords_en": [
+            "divisibility by 6",
+            "divisibility rules",
+            "divisible by 2 and 3",
+            "multiples of 6"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 23,
+          "title": "قابلية القسمة على 5",
+          "title_en": "Divisibility by 5",
+          "start_page": 60,
+          "end_page": 61,
+          "summary_ar": "معرفة قاعدة قابلية القسمة على 5: العدد الذي آحاده 0 أو 5.",
+          "summary_en": "Learning the divisibility rule for 5: a number whose ones digit is 0 or 5.",
+          "key_ideas_ar": [
+            "قاعدة القسمة على 5",
+            "مضاعفات العدد 5",
+            "اختبار قابلية القسمة"
+          ],
+          "key_ideas_en": [
+            "Divisibility rule for 5",
+            "Multiples of 5",
+            "Testing divisibility"
+          ],
+          "keywords_ar": [
+            "قابلية القسمة على 5",
+            "مضاعفات 5",
+            "قواعد القسمة",
+            "رياضيات رابع"
+          ],
+          "keywords_en": [
+            "divisibility by 5",
+            "multiples of 5",
+            "divisibility rules",
+            "grade 4 math"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 24,
+          "title": "ضرب عدد من منزلتين في عدد آخر من منزلتين",
+          "title_en": "Multiplying two 2-digit numbers",
+          "start_page": 62,
+          "end_page": 62,
+          "summary_ar": "ضرب عدد من منزلتين في عدد آخر من منزلتين بالطريقة العمودية.",
+          "summary_en": "Multiplying a two-digit number by another two-digit number using the column method.",
+          "key_ideas_ar": [
+            "الضرب في الآحاد ثم العشرات",
+            "جمع النواتج الجزئية",
+            "مسائل كلامية"
+          ],
+          "key_ideas_en": [
+            "Multiply by ones then tens",
+            "Adding partial products",
+            "Word problems"
+          ],
+          "keywords_ar": [
+            "ضرب عدد من منزلتين",
+            "الضرب العمودي",
+            "الضرب الطويل",
+            "ضرب"
+          ],
+          "keywords_en": [
+            "two-digit multiplication",
+            "long multiplication",
+            "column multiplication",
+            "partial products"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 25,
+          "title": "ضرب عدد من ثلاث منازل في عدد آخر من منزلتين",
+          "title_en": "Multiplying a 3-digit number by a 2-digit number",
+          "start_page": 63,
+          "end_page": 64,
+          "summary_ar": "ضرب عدد من ثلاث منازل في عدد من منزلتين وحل مسائل حياتية.",
+          "summary_en": "Multiplying a three-digit number by a two-digit number and solving word problems.",
+          "key_ideas_ar": [
+            "الضرب الطويل بنواتج جزئية",
+            "الضرب مع الحمل",
+            "تطبيقات حياتية على الضرب"
+          ],
+          "key_ideas_en": [
+            "Long multiplication with partial products",
+            "Multiplication with carrying",
+            "Real-life problems"
+          ],
+          "keywords_ar": [
+            "ضرب عدد من ثلاث منازل",
+            "الضرب الطويل",
+            "الضرب العمودي",
+            "ضرب"
+          ],
+          "keywords_en": [
+            "three-digit by two-digit multiplication",
+            "long multiplication",
+            "multiplication word problems"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 26,
+          "title": "قسمة عدد من منزلتين على عدد آخر من منزلتين",
+          "title_en": "Dividing a 2-digit number by a 2-digit number",
+          "start_page": 65,
+          "end_page": 65,
+          "summary_ar": "قسمة عدد من منزلتين على عدد آخر من منزلتين باتباع خطوات القسمة الطويلة.",
+          "summary_en": "Dividing a two-digit number by another two-digit number using the long division steps.",
+          "key_ideas_ar": [
+            "خطوات القسمة: أقسم، أضرب، أطرح، أنزل",
+            "المقسوم والمقسوم عليه والناتج والباقي",
+            "تقدير ناتج القسمة"
+          ],
+          "key_ideas_en": [
+            "Division steps: divide, multiply, subtract, bring down",
+            "Dividend, divisor, quotient and remainder",
+            "Estimating the quotient"
+          ],
+          "keywords_ar": [
+            "القسمة على عدد من منزلتين",
+            "القسمة الطويلة",
+            "خطوات القسمة",
+            "قسمة"
+          ],
+          "keywords_en": [
+            "division by two-digit number",
+            "long division",
+            "division steps",
+            "quotient remainder"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 27,
+          "title": "قسمة عدد من ثلاث منازل على عدد آخر من منزلتين",
+          "title_en": "Dividing a 3-digit number by a 2-digit number",
+          "start_page": 66,
+          "end_page": 68,
+          "summary_ar": "قسمة عدد من ثلاث منازل على عدد من منزلتين وحل مسائل حياتية.",
+          "summary_en": "Dividing a three-digit number by a two-digit number and solving word problems.",
+          "key_ideas_ar": [
+            "القسمة الطويلة على عدد من منزلتين",
+            "تقدير ناتج القسمة",
+            "تفسير الباقي في المسائل"
+          ],
+          "key_ideas_en": [
+            "Long division by a two-digit number",
+            "Estimating the quotient",
+            "Interpreting the remainder"
+          ],
+          "keywords_ar": [
+            "قسمة عدد من ثلاث منازل",
+            "القسمة الطويلة",
+            "القسمة على منزلتين",
+            "قسمة"
+          ],
+          "keywords_en": [
+            "dividing three-digit numbers",
+            "long division",
+            "divide by two digits",
+            "division word problems"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 28,
+          "title": "الكسور العشرية",
+          "title_en": "Decimal fractions",
+          "start_page": 69,
+          "end_page": 70,
+          "summary_ar": "التعرف إلى الكسور العشرية (الأعشار) وكتابة الكسر العادي الذي مقامه 10 على صورة كسر عشري.",
+          "summary_en": "Learning decimal fractions (tenths) and writing a fraction with denominator 10 as a decimal.",
+          "key_ideas_ar": [
+            "الأعشار",
+            "كتابة الكسر العادي كسراً عشرياً",
+            "الفاصلة العشرية"
+          ],
+          "key_ideas_en": [
+            "Tenths",
+            "Writing a fraction as a decimal",
+            "The decimal point"
+          ],
+          "keywords_ar": [
+            "الكسور العشرية",
+            "الأعشار",
+            "الفاصلة العشرية",
+            "كسر عشري"
+          ],
+          "keywords_en": [
+            "decimal fractions",
+            "tenths",
+            "decimal point",
+            "decimals"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 29,
+          "title": "الأعداد العشرية",
+          "title_en": "Decimal numbers",
+          "start_page": 71,
+          "end_page": 73,
+          "summary_ar": "التعرف إلى الأعداد العشرية المكونة من جزء صحيح وجزء عشري واستخدامها في القياس.",
+          "summary_en": "Learning decimal numbers with a whole part and a decimal part, and using them in measurement.",
+          "key_ideas_ar": [
+            "الجزء الصحيح والجزء العشري",
+            "الأعشار والأجزاء من مئة",
+            "التحويل بين المتر والسنتيمتر بالأعداد العشرية"
+          ],
+          "key_ideas_en": [
+            "Whole part and decimal part",
+            "Tenths and hundredths",
+            "Metres and centimetres as decimals"
+          ],
+          "keywords_ar": [
+            "الأعداد العشرية",
+            "الأجزاء من مئة",
+            "العدد العشري",
+            "القيمة المنزلية العشرية"
+          ],
+          "keywords_en": [
+            "decimal numbers",
+            "hundredths",
+            "decimals",
+            "decimal place value"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 30,
+          "title": "جمع الكسور العشرية وطرحها",
+          "title_en": "Adding and subtracting decimal fractions",
+          "start_page": 74,
+          "end_page": 76,
+          "summary_ar": "جمع الكسور العشرية وطرحها وحل مسائل حياتية عليها مثل النقود.",
+          "summary_en": "Adding and subtracting decimal fractions and solving word problems such as money.",
+          "key_ideas_ar": [
+            "ترتيب الفواصل العشرية عمودياً",
+            "جمع الكسور العشرية",
+            "طرح الكسور العشرية"
+          ],
+          "key_ideas_en": [
+            "Lining up the decimal points",
+            "Adding decimal fractions",
+            "Subtracting decimal fractions"
+          ],
+          "keywords_ar": [
+            "جمع الكسور العشرية",
+            "طرح الكسور العشرية",
+            "الكسور العشرية",
+            "النقود"
+          ],
+          "keywords_en": [
+            "adding decimals",
+            "subtracting decimals",
+            "decimal fractions",
+            "money problems"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 31,
+          "title": "جمع الأعداد العشرية وطرحها",
+          "title_en": "Adding and subtracting decimal numbers",
+          "start_page": 77,
+          "end_page": 80,
+          "summary_ar": "جمع الأعداد العشرية وطرحها مع مراعاة ترتيب المنازل والفاصلة.",
+          "summary_en": "Adding and subtracting decimal numbers while lining up place values and decimal points.",
+          "key_ideas_ar": [
+            "جمع الأعداد العشرية",
+            "طرح الأعداد العشرية",
+            "مسائل حياتية على الأعداد العشرية"
+          ],
+          "key_ideas_en": [
+            "Adding decimal numbers",
+            "Subtracting decimal numbers",
+            "Word problems with decimals"
+          ],
+          "keywords_ar": [
+            "جمع الأعداد العشرية",
+            "طرح الأعداد العشرية",
+            "الأعداد العشرية",
+            "الفاصلة العشرية"
+          ],
+          "keywords_en": [
+            "adding decimal numbers",
+            "subtracting decimal numbers",
+            "decimals",
+            "decimal word problems"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 32,
+          "title": "مقارنة الكسور العشرية والأعداد العشرية وترتيبها",
+          "title_en": "Comparing and ordering decimals",
+          "start_page": 81,
+          "end_page": 82,
+          "summary_ar": "مقارنة الكسور والأعداد العشرية وترتيبها تصاعدياً أو تنازلياً.",
+          "summary_en": "Comparing decimal fractions and decimal numbers and ordering them ascending or descending.",
+          "key_ideas_ar": [
+            "مقارنة الجزء الصحيح أولاً ثم الأعشار",
+            "ترتيب الأعداد العشرية تصاعدياً وتنازلياً",
+            "استخدام الإشارات < > ="
+          ],
+          "key_ideas_en": [
+            "Compare whole parts first, then tenths",
+            "Ordering decimals ascending and descending",
+            "Using <, > and ="
+          ],
+          "keywords_ar": [
+            "مقارنة الأعداد العشرية",
+            "ترتيب الأعداد العشرية",
+            "الكسور العشرية",
+            "أكبر أصغر"
+          ],
+          "keywords_en": [
+            "comparing decimals",
+            "ordering decimals",
+            "decimal numbers",
+            "greater less than"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 33,
+          "title": "المربع وخواصه",
+          "title_en": "The square and its properties",
+          "start_page": 83,
+          "end_page": 84,
+          "summary_ar": "التعرف إلى المربع وخواصه من أضلاع متساوية وزوايا قائمة ورؤوس.",
+          "summary_en": "Learning the square and its properties: equal sides, right angles and vertices.",
+          "key_ideas_ar": [
+            "أضلاع المربع الأربعة متساوية",
+            "زوايا المربع قائمة",
+            "رؤوس المربع وتسميته"
+          ],
+          "key_ideas_en": [
+            "Four equal sides",
+            "Four right angles",
+            "Vertices and naming a square"
+          ],
+          "keywords_ar": [
+            "المربع",
+            "خواص المربع",
+            "أضلاع المربع",
+            "أشكال هندسية"
+          ],
+          "keywords_en": [
+            "square",
+            "properties of a square",
+            "sides of a square",
+            "shapes"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 34,
+          "title": "محيط المربع",
+          "title_en": "Perimeter of a square",
+          "start_page": 85,
+          "end_page": 86,
+          "summary_ar": "حساب محيط المربع بضرب طول الضلع في 4 وحل مسائل حياتية.",
+          "summary_en": "Calculating the perimeter of a square by multiplying the side length by 4 and solving word problems.",
+          "key_ideas_ar": [
+            "مفهوم المحيط",
+            "محيط المربع = طول الضلع × 4",
+            "إيجاد طول الضلع من المحيط"
+          ],
+          "key_ideas_en": [
+            "Meaning of perimeter",
+            "Perimeter of a square = side × 4",
+            "Finding the side from the perimeter"
+          ],
+          "keywords_ar": [
+            "محيط المربع",
+            "المحيط",
+            "قانون محيط المربع",
+            "هندسة"
+          ],
+          "keywords_en": [
+            "perimeter of a square",
+            "perimeter",
+            "square perimeter formula",
+            "geometry"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 35,
+          "title": "المستطيل وخواصه",
+          "title_en": "The rectangle and its properties",
+          "start_page": 87,
+          "end_page": 88,
+          "summary_ar": "التعرف إلى المستطيل وخواصه: كل ضلعين متقابلين متساويان وزواياه قائمة.",
+          "summary_en": "Learning the rectangle and its properties: opposite sides are equal and all angles are right angles.",
+          "key_ideas_ar": [
+            "الطول والعرض في المستطيل",
+            "كل ضلعين متقابلين متساويان",
+            "زوايا المستطيل قائمة"
+          ],
+          "key_ideas_en": [
+            "Length and width",
+            "Opposite sides are equal",
+            "All angles are right angles"
+          ],
+          "keywords_ar": [
+            "المستطيل",
+            "خواص المستطيل",
+            "الطول والعرض",
+            "أشكال هندسية"
+          ],
+          "keywords_en": [
+            "rectangle",
+            "properties of a rectangle",
+            "length and width",
+            "shapes"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 36,
+          "title": "محيط المستطيل",
+          "title_en": "Perimeter of a rectangle",
+          "start_page": 89,
+          "end_page": 90,
+          "summary_ar": "حساب محيط المستطيل بوصفه مجموع أطوال أضلاعه، واستنتاج قانونه.",
+          "summary_en": "Calculating the perimeter of a rectangle as the sum of its sides and deriving the formula.",
+          "key_ideas_ar": [
+            "محيط المستطيل = مجموع أطوال أضلاعه",
+            "محيط المستطيل = (الطول + العرض) × 2",
+            "قياس أطوال حقيقية وإيجاد المحيط"
+          ],
+          "key_ideas_en": [
+            "Perimeter = sum of the sides",
+            "Perimeter = (length + width) × 2",
+            "Measuring real objects to find perimeter"
+          ],
+          "keywords_ar": [
+            "محيط المستطيل",
+            "المحيط",
+            "قانون محيط المستطيل",
+            "هندسة"
+          ],
+          "keywords_en": [
+            "perimeter of a rectangle",
+            "perimeter",
+            "rectangle perimeter formula",
+            "geometry"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 37,
+          "title": "التحويل بين وحدات القياس",
+          "title_en": "Converting between units of measurement",
+          "start_page": 91,
+          "end_page": 96,
+          "summary_ar": "التحويل بين وحدات قياس الطول وغيرها مثل الكيلومتر والمتر والسنتيمتر والمليمتر.",
+          "summary_en": "Converting between units of measurement, such as kilometres, metres, centimetres and millimetres.",
+          "key_ideas_ar": [
+            "وحدات الطول والعلاقة بينها",
+            "التحويل بالضرب في 10 و 100 و 1000",
+            "التحويل من وحدة كبيرة إلى صغيرة والعكس"
+          ],
+          "key_ideas_en": [
+            "Length units and how they relate",
+            "Converting by ×10, ×100, ×1000",
+            "Converting large to small units and back"
+          ],
+          "keywords_ar": [
+            "التحويل بين وحدات القياس",
+            "وحدات الطول",
+            "المتر والكيلومتر",
+            "السنتيمتر"
+          ],
+          "keywords_en": [
+            "unit conversion",
+            "units of length",
+            "metres and kilometres",
+            "centimetres"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 38,
+          "title": "التجربة العشوائية",
+          "title_en": "Random experiments",
+          "start_page": 97,
+          "end_page": 99,
+          "summary_ar": "التعرف إلى التجربة العشوائية ونواتجها الممكنة مثل سحب بطاقة من صندوق.",
+          "summary_en": "Learning about random experiments and their possible outcomes, such as drawing a card from a box.",
+          "key_ideas_ar": [
+            "مفهوم التجربة العشوائية",
+            "النواتج الممكنة للتجربة",
+            "الحدث المؤكد والممكن والمستحيل"
+          ],
+          "key_ideas_en": [
+            "What a random experiment is",
+            "Possible outcomes",
+            "Certain, possible and impossible events"
+          ],
+          "keywords_ar": [
+            "التجربة العشوائية",
+            "الاحتمالات",
+            "النواتج الممكنة",
+            "الحظ"
+          ],
+          "keywords_en": [
+            "random experiment",
+            "probability",
+            "possible outcomes",
+            "chance"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 99
+    }
+  ]
+}

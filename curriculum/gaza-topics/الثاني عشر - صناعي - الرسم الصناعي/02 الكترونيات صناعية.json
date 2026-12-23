@@ -1,0 +1,1620 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 12,
+  "track": "صناعي - الرسم الصناعي",
+  "section": "الثاني عشر - صناعي - الرسم الصناعي",
+  "subject": "الكترونيات صناعية",
+  "subject_en": "Technical Drawing (Electronics family)",
+  "language": "ar",
+  "book_title": "الرسم الصناعي - عائلة الإلكترونيات - الفرع الصناعي - الصف الثاني عشر",
+  "year": 2019,
+  "source_url": "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Industrial/Industrial_drawing/Industrial_Electronics.pdf",
+  "pdf": "gaza/الثاني عشر - صناعي - الرسم الصناعي/02 الكترونيات صناعية.pdf",
+  "page_count": 180,
+  "same_book_as": [],
+  "notes": "Full textbook (2019 trial edition) for the whole electronics family; TOC lists units only, with the specialization each unit serves (unit 1 all; unit 2 computer maintenance/mobile apps/web design; 3 computer maintenance; 4 industrial electronics; 5 communications; 6 acoustics; 7 graphic design). For the Industrial Electronics track the relevant units are 1 and 4 (plus 2 not listed for it). Lessons are unnumbered topic headings derived from the body; the book is mostly drawing exercises (تمرين). Unit 6 reuses the amplifier and block-diagram material of unit 5 almost verbatim. Pages 67-78 are drawing exercises with no extractable text.",
+  "units": [
+    {
+      "number": 1,
+      "title": "وحدة مجموعة الإلكترونيات (عامة لجميع التخصصات)",
+      "title_en": "Electronics group unit (common to all specializations)",
+      "start_page": 6,
+      "lessons": [
+        {
+          "number": null,
+          "title": "رسم الإشارات الكهربائية وإشارة التيار المستمر",
+          "title_en": "Drawing electrical signals and DC signals",
+          "start_page": 7,
+          "end_page": 8,
+          "summary_ar": "تمثيل الإشارات الكهربائية بالرسم البياني وتحديد المحاور، والبدء برسم إشارة التيار المستمر.",
+          "summary_en": "Representing electrical signals graphically, setting up the axes, and starting with drawing a DC signal.",
+          "key_ideas_ar": [
+            "تمثيل الإشارة كعلاقة رياضية أو رسم بياني",
+            "تحديد المحاور ومقياس الرسم",
+            "رسم إشارة التيار المستمر"
+          ],
+          "key_ideas_en": [
+            "Representing a signal as a formula or a graph",
+            "Choosing axes and scale",
+            "Drawing a DC signal"
+          ],
+          "keywords_ar": [
+            "رسم الإشارات الكهربائية",
+            "إشارة التيار المستمر",
+            "رسم صناعي",
+            "إلكترونيات"
+          ],
+          "keywords_en": [
+            "drawing electrical signals",
+            "DC signal",
+            "signal graph",
+            "industrial drawing"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "رسم الموجة الجيبية",
+          "title_en": "Drawing the sine wave",
+          "start_page": 9,
+          "end_page": 12,
+          "summary_ar": "رسم الموجة الجيبية لإشارة التيار المتردد بأدوات رسم بسيطة اعتماداً على اقتران الجيب.",
+          "summary_en": "Drawing the sine wave of an AC signal with simple drawing tools, based on the sine function.",
+          "key_ideas_ar": [
+            "الإشارة الجيبية وإشارة التيار المتردد AC",
+            "العلاقة الرياضية للموجة الجيبية",
+            "خطوات رسم الموجة الجيبية"
+          ],
+          "key_ideas_en": [
+            "Sinusoidal signals and AC current",
+            "The mathematical form of a sine wave",
+            "Steps to draw a sine wave"
+          ],
+          "keywords_ar": [
+            "الموجة الجيبية",
+            "رسم الموجة الجيبية",
+            "التيار المتردد",
+            "إشارة AC"
+          ],
+          "keywords_en": [
+            "sine wave",
+            "drawing a sine wave",
+            "AC signal",
+            "alternating current"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الموجة المربعة",
+          "title_en": "The square wave",
+          "start_page": 13,
+          "end_page": 18,
+          "summary_ar": "التعرف إلى الموجة المربعة التي تتغير بين مستويين ثابتين بشكل دوري ورسمها.",
+          "summary_en": "Learning the square wave, which switches periodically between two fixed levels, and drawing it.",
+          "key_ideas_ar": [
+            "تعريف الموجة المربعة",
+            "القيمة العليا والدنيا للموجة",
+            "رسم الموجة المربعة وتحديد زمنها الدوري"
+          ],
+          "key_ideas_en": [
+            "Definition of a square wave",
+            "High and low levels",
+            "Drawing a square wave and its period"
+          ],
+          "keywords_ar": [
+            "الموجة المربعة",
+            "رسم الموجة المربعة",
+            "الإشارات غير الجيبية",
+            "إلكترونيات"
+          ],
+          "keywords_en": [
+            "square wave",
+            "drawing a square wave",
+            "non-sinusoidal signals",
+            "electronics"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الدارات التماثلية ورموز العناصر الإلكترونية",
+          "title_en": "Analog circuits and electronic component symbols",
+          "start_page": 19,
+          "end_page": 19,
+          "summary_ar": "التعرف إلى الدارات التماثلية وأهمية قراءة المخططات الإلكترونية ورموز العناصر الإلكترونية.",
+          "summary_en": "Introducing analog circuits, why reading electronic schematics matters, and electronic component symbols.",
+          "key_ideas_ar": [
+            "مفهوم الدارات التماثلية",
+            "قراءة المخططات الكهربائية ومخططات الصيانة",
+            "رموز العناصر الإلكترونية"
+          ],
+          "key_ideas_en": [
+            "What analog circuits are",
+            "Reading electrical and service diagrams",
+            "Electronic component symbols"
+          ],
+          "keywords_ar": [
+            "الدارات التماثلية",
+            "رموز العناصر الإلكترونية",
+            "المخططات الإلكترونية",
+            "قراءة المخططات"
+          ],
+          "keywords_en": [
+            "analog circuits",
+            "electronic symbols",
+            "schematic diagrams",
+            "reading schematics"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "المقاومات",
+          "title_en": "Resistors",
+          "start_page": 20,
+          "end_page": 21,
+          "summary_ar": "التعرف إلى أنواع المقاومات الثابتة والمتغيرة ورموزها ونظام ترميز الألوان لمعرفة قيمها.",
+          "summary_en": "Learning the types of fixed and variable resistors, their symbols, and the colour-code system for their values.",
+          "key_ideas_ar": [
+            "المقاومات الثابتة: الكربونية والسلكية",
+            "المقاومات المتغيرة",
+            "نظام ترميز الألوان",
+            "رسم رموز المقاومات"
+          ],
+          "key_ideas_en": [
+            "Fixed resistors: carbon and wire-wound",
+            "Variable resistors",
+            "Colour code system",
+            "Drawing resistor symbols"
+          ],
+          "keywords_ar": [
+            "المقاومات",
+            "رموز المقاومات",
+            "ترميز ألوان المقاومة",
+            "مقاومة متغيرة"
+          ],
+          "keywords_en": [
+            "resistors",
+            "resistor symbols",
+            "resistor colour code",
+            "variable resistor"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "المكثفات",
+          "title_en": "Capacitors",
+          "start_page": 22,
+          "end_page": 23,
+          "summary_ar": "التعرف إلى تركيب المكثف وأنواعه ورموزه في المخططات الإلكترونية.",
+          "summary_en": "Learning the structure of capacitors, their types, and their symbols in electronic diagrams.",
+          "key_ideas_ar": [
+            "تركيب المكثف من صفيحتين بينهما عازل",
+            "أنواع المكثفات",
+            "رموز المكثفات"
+          ],
+          "key_ideas_en": [
+            "Capacitor structure: two plates and a dielectric",
+            "Types of capacitors",
+            "Capacitor symbols"
+          ],
+          "keywords_ar": [
+            "المكثفات",
+            "رموز المكثفات",
+            "أنواع المكثفات",
+            "المكثف"
+          ],
+          "keywords_en": [
+            "capacitors",
+            "capacitor symbols",
+            "types of capacitors",
+            "capacitor"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الملفات",
+          "title_en": "Coils",
+          "start_page": 24,
+          "end_page": 25,
+          "summary_ar": "التعرف إلى الملفات وتركيبها وأنواع قلوبها ورموزها في المخططات.",
+          "summary_en": "Learning about coils (inductors), their construction, core types and symbols in diagrams.",
+          "key_ideas_ar": [
+            "تركيب الملف من لفات على قلب",
+            "الملفات ذات القلب الهوائي والحديدي والفرايت",
+            "رموز الملفات"
+          ],
+          "key_ideas_en": [
+            "Coil construction from turns on a core",
+            "Air, iron and ferrite cores",
+            "Coil symbols"
+          ],
+          "keywords_ar": [
+            "الملفات",
+            "رموز الملفات",
+            "الحث",
+            "الملف"
+          ],
+          "keywords_en": [
+            "coils",
+            "inductors",
+            "inductor symbols",
+            "inductance"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "المحولات",
+          "title_en": "Transformers",
+          "start_page": 26,
+          "end_page": 28,
+          "summary_ar": "التعرف إلى المحولات الرافعة والخافضة للجهد وتركيبها من ملف ابتدائي وثانوي ورموزها.",
+          "summary_en": "Learning about step-up and step-down transformers, their primary and secondary windings, and their symbols.",
+          "key_ideas_ar": [
+            "المحول الرافع والخافض للجهد",
+            "الملف الابتدائي والملف الثانوي",
+            "رموز المحولات"
+          ],
+          "key_ideas_en": [
+            "Step-up and step-down transformers",
+            "Primary and secondary windings",
+            "Transformer symbols"
+          ],
+          "keywords_ar": [
+            "المحولات",
+            "محول رافع",
+            "محول خافض",
+            "رموز المحولات"
+          ],
+          "keywords_en": [
+            "transformers",
+            "step-up transformer",
+            "step-down transformer",
+            "transformer symbols"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الترانزستورات",
+          "title_en": "Transistors",
+          "start_page": 29,
+          "end_page": 30,
+          "summary_ar": "التعرف إلى الترانزستور المصنوع من مواد شبه موصلة وأنواعه واستخداماته ورموزه.",
+          "summary_en": "Learning about the transistor, made from semiconductors, its types, uses and symbols.",
+          "key_ideas_ar": [
+            "المواد شبه الموصلة: السيليكون والجرمانيوم",
+            "أنواع الترانزستورات",
+            "رموز الترانزستور وأطرافه"
+          ],
+          "key_ideas_en": [
+            "Semiconductor materials: silicon and germanium",
+            "Types of transistors",
+            "Transistor symbols and terminals"
+          ],
+          "keywords_ar": [
+            "الترانزستور",
+            "رموز الترانزستور",
+            "أشباه الموصلات",
+            "ترانزستور NPN"
+          ],
+          "keywords_en": [
+            "transistor",
+            "transistor symbols",
+            "semiconductors",
+            "NPN PNP"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الإلكترونيات الضوئية",
+          "title_en": "Optoelectronic components",
+          "start_page": 31,
+          "end_page": 32,
+          "summary_ar": "التعرف إلى العناصر الإلكترونية الضوئية التي تتأثر بالضوء أو تبعثه ورموزها.",
+          "summary_en": "Learning about optoelectronic components that respond to or emit light, and their symbols.",
+          "key_ideas_ar": [
+            "العناصر الحساسة للضوء مثل المقاومة الضوئية",
+            "العناصر الباعثة للضوء مثل LED",
+            "رموز العناصر الضوئية"
+          ],
+          "key_ideas_en": [
+            "Light-sensitive components such as LDRs",
+            "Light-emitting components such as LEDs",
+            "Optoelectronic symbols"
+          ],
+          "keywords_ar": [
+            "الإلكترونيات الضوئية",
+            "المقاومة الضوئية",
+            "الثنائي الباعث للضوء",
+            "LED"
+          ],
+          "keywords_en": [
+            "optoelectronics",
+            "LDR",
+            "LED",
+            "photodiode"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "عناصر الدارات الإلكترونية",
+          "title_en": "Electronic circuit components",
+          "start_page": 33,
+          "end_page": 37,
+          "summary_ar": "استكمال رسم عناصر الدارات الإلكترونية ورموزها في لوحات الرسم.",
+          "summary_en": "Completing the drawing of electronic circuit components and their symbols on drawing sheets.",
+          "key_ideas_ar": [
+            "رموز عناصر الدارات الإلكترونية الإضافية",
+            "رسم الرموز على اللوحة بمقياس",
+            "قراءة دارة إلكترونية بسيطة"
+          ],
+          "key_ideas_en": [
+            "Further electronic component symbols",
+            "Drawing symbols on a sheet to scale",
+            "Reading a simple circuit"
+          ],
+          "keywords_ar": [
+            "عناصر الدارات الإلكترونية",
+            "رموز الدارات",
+            "رسم الدارات الإلكترونية",
+            "مخطط دارة"
+          ],
+          "keywords_en": [
+            "electronic circuit components",
+            "circuit symbols",
+            "drawing circuits",
+            "circuit diagram"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "تنظيم الجهد",
+          "title_en": "Voltage regulation",
+          "start_page": 38,
+          "end_page": 39,
+          "summary_ar": "التعرف إلى دارات تنظيم الجهد التي تحافظ على ثبات جهد الخرج في دارات التغذية ورسمها.",
+          "summary_en": "Learning voltage regulation circuits that keep the output voltage of power supplies steady, and drawing them.",
+          "key_ideas_ar": [
+            "مشكلة تغير الجهد في دارات التغذية",
+            "مبدأ تنظيم الجهد",
+            "رسم دارة منظم الجهد"
+          ],
+          "key_ideas_en": [
+            "The problem of voltage variation in power supplies",
+            "Principle of voltage regulation",
+            "Drawing a regulator circuit"
+          ],
+          "keywords_ar": [
+            "تنظيم الجهد",
+            "منظم الجهد",
+            "دارات التغذية",
+            "مزود القدرة"
+          ],
+          "keywords_en": [
+            "voltage regulation",
+            "voltage regulator",
+            "power supply circuits",
+            "regulated supply"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 39
+    },
+    {
+      "number": 2,
+      "title": "الخوارزميات ومخططات سير العمليات",
+      "title_en": "Algorithms and flowcharts",
+      "start_page": 40,
+      "lessons": [
+        {
+          "number": null,
+          "title": "الخوارزمية ومخطط سير العمليات",
+          "title_en": "Algorithms and flowchart symbols",
+          "start_page": 41,
+          "end_page": 41,
+          "summary_ar": "التعرف إلى الخوارزمية بوصفها خطوات متسلسلة لحل مسألة، ورموز مخطط سير العمليات.",
+          "summary_en": "Learning what an algorithm is, a sequence of steps to solve a problem, and the symbols used in flowcharts.",
+          "key_ideas_ar": [
+            "تعريف الخوارزمية",
+            "رموز مخطط سير العمليات",
+            "التحويل من خوارزمية إلى مخطط"
+          ],
+          "key_ideas_en": [
+            "Definition of an algorithm",
+            "Flowchart symbols",
+            "Turning an algorithm into a flowchart"
+          ],
+          "keywords_ar": [
+            "الخوارزمية",
+            "مخطط سير العمليات",
+            "رموز المخطط الانسيابي",
+            "فلوتشارت"
+          ],
+          "keywords_en": [
+            "algorithm",
+            "flowchart",
+            "flowchart symbols",
+            "flow diagram"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 1,
+          "title": "خرائط التتابع البسيط",
+          "title_en": "Simple sequential flowcharts",
+          "start_page": 42,
+          "end_page": 43,
+          "summary_ar": "رسم خرائط التتابع البسيط التي تنفذ خطواتها بالتسلسل دون تفرع أو تكرار.",
+          "summary_en": "Drawing simple sequential flowcharts whose steps run in order without branching or loops.",
+          "key_ideas_ar": [
+            "أنواع خرائط سير العمليات",
+            "خريطة التتابع البسيط",
+            "أمثلة على عمليات حسابية متسلسلة"
+          ],
+          "key_ideas_en": [
+            "Types of flowcharts",
+            "Simple sequential flowchart",
+            "Examples with sequential calculations"
+          ],
+          "keywords_ar": [
+            "خرائط التتابع البسيط",
+            "مخطط تسلسلي",
+            "مخطط سير العمليات",
+            "خوارزميات"
+          ],
+          "keywords_en": [
+            "sequential flowchart",
+            "simple flowchart",
+            "flowchart",
+            "algorithms"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "خرائط التفرع",
+          "title_en": "Branched flowcharts",
+          "start_page": 44,
+          "end_page": 47,
+          "summary_ar": "رسم خرائط التفرع التي تتضمن شروطاً وقرارات تحدد مسار التنفيذ.",
+          "summary_en": "Drawing branched flowcharts that include conditions and decisions controlling the flow.",
+          "key_ideas_ar": [
+            "رمز القرار في المخطط",
+            "مسارات التفرع حسب الشرط",
+            "أمثلة على خرائط التفرع"
+          ],
+          "key_ideas_en": [
+            "The decision symbol",
+            "Branch paths based on a condition",
+            "Examples of branched flowcharts"
+          ],
+          "keywords_ar": [
+            "خرائط التفرع",
+            "مخطط تفرعي",
+            "رمز القرار",
+            "شرط"
+          ],
+          "keywords_en": [
+            "branched flowchart",
+            "decision symbol",
+            "conditional flowchart",
+            "flowchart branching"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "خرائط الدوران",
+          "title_en": "Loop flowcharts",
+          "start_page": 48,
+          "end_page": 52,
+          "summary_ar": "رسم خرائط الدوران (التكرار) لتنفيذ مجموعة خطوات عدة مرات، مثل حساب مساحات عدة دوائر.",
+          "summary_en": "Drawing loop flowcharts to repeat a set of steps several times, such as computing the areas of many circles.",
+          "key_ideas_ar": [
+            "مفهوم الدوران (التكرار)",
+            "العداد وشرط التوقف",
+            "أمثلة على خرائط الدوران البسيط"
+          ],
+          "key_ideas_en": [
+            "Concept of looping",
+            "Counter and stopping condition",
+            "Examples of simple loop flowcharts"
+          ],
+          "keywords_ar": [
+            "خرائط الدوران",
+            "التكرار في المخطط",
+            "حلقة تكرار",
+            "مخطط سير العمليات"
+          ],
+          "keywords_en": [
+            "loop flowchart",
+            "iteration",
+            "looping in flowcharts",
+            "counter loop"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 52
+    },
+    {
+      "number": 3,
+      "title": "صيانة الحاسوب",
+      "title_en": "Computer maintenance",
+      "start_page": 53,
+      "lessons": [
+        {
+          "number": null,
+          "title": "البوابات المنطقية وتطبيقاتها",
+          "title_en": "Logic gates and applications",
+          "start_page": 54,
+          "end_page": 55,
+          "summary_ar": "رسم البوابات المنطقية وتطبيقاتها، مثل بناء بوابات OR وAND وNOR وXOR باستخدام بوابة NAND.",
+          "summary_en": "Drawing logic gates and their applications, such as building OR, AND, NOR and XOR gates from NAND gates.",
+          "key_ideas_ar": [
+            "رموز البوابات المنطقية",
+            "بناء البوابات باستخدام NAND",
+            "رسم مخططات البوابات المنطقية"
+          ],
+          "key_ideas_en": [
+            "Logic gate symbols",
+            "Building gates from NAND",
+            "Drawing logic gate diagrams"
+          ],
+          "keywords_ar": [
+            "البوابات المنطقية",
+            "بوابة NAND",
+            "بوابة XOR",
+            "إلكترونيات رقمية"
+          ],
+          "keywords_en": [
+            "logic gates",
+            "NAND gate",
+            "XOR gate",
+            "digital electronics"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "العدادات والنطاطات",
+          "title_en": "Counters and flip-flops",
+          "start_page": 56,
+          "end_page": 57,
+          "summary_ar": "رسم دارات العدادات المبنية على النطاطات، مثل عداد بأربع خانات باستخدام نطاطات JK.",
+          "summary_en": "Drawing counter circuits built from flip-flops, such as a four-bit counter using JK flip-flops.",
+          "key_ideas_ar": [
+            "النطاطات JK",
+            "العداد ذو الأربع خانات",
+            "قراءة مخطط الرقاقة وإعادة رسمه بمقياس"
+          ],
+          "key_ideas_en": [
+            "JK flip-flops",
+            "Four-bit counter",
+            "Reading a chip diagram and redrawing it to scale"
+          ],
+          "keywords_ar": [
+            "العدادات",
+            "النطاطات",
+            "نطاط JK",
+            "دارات رقمية"
+          ],
+          "keywords_en": [
+            "counters",
+            "flip-flops",
+            "JK flip-flop",
+            "digital circuits"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "دارات فك الترميز والترميز",
+          "title_en": "Decoders and encoders",
+          "start_page": 58,
+          "end_page": 59,
+          "summary_ar": "رسم دارات فك الترميز والترميز وفهم علاقة عدد المداخل بعدد المخارج.",
+          "summary_en": "Drawing decoder and encoder circuits and understanding how the number of inputs relates to outputs.",
+          "key_ideas_ar": [
+            "دارة فك الترميز: n مداخل و 2^n مخارج",
+            "دارة الترميز",
+            "رسم مخططات الدارتين"
+          ],
+          "key_ideas_en": [
+            "Decoder: n inputs and 2^n outputs",
+            "Encoder circuit",
+            "Drawing both circuits"
+          ],
+          "keywords_ar": [
+            "دارة فك الترميز",
+            "الترميز",
+            "ديكودر",
+            "إنكودر"
+          ],
+          "keywords_en": [
+            "decoder",
+            "encoder",
+            "decoder circuit",
+            "digital logic"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "دارات منتخب البيانات وفك التعدد",
+          "title_en": "Multiplexers and demultiplexers",
+          "start_page": 60,
+          "end_page": 61,
+          "summary_ar": "رسم دارات منتخب البيانات (المجمع) ودارات فك التعدد وفهم طريقة اختيار المدخل أو المخرج.",
+          "summary_en": "Drawing multiplexer and demultiplexer circuits and understanding how an input or output is selected.",
+          "key_ideas_ar": [
+            "منتخب البيانات: عدة مداخل ومخرج واحد",
+            "خطوط الاختيار",
+            "دارة فك التعدد"
+          ],
+          "key_ideas_en": [
+            "Multiplexer: many inputs, one output",
+            "Select lines",
+            "Demultiplexer circuit"
+          ],
+          "keywords_ar": [
+            "منتخب البيانات",
+            "ملتيبلكسر",
+            "فك التعدد",
+            "دارات رقمية"
+          ],
+          "keywords_en": [
+            "multiplexer",
+            "demultiplexer",
+            "MUX",
+            "select lines"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "مسجلات الإزاحة",
+          "title_en": "Shift registers",
+          "start_page": 62,
+          "end_page": 65,
+          "summary_ar": "رسم مسجلات الإزاحة وفهم طرق إدخال البيانات وإخراجها بشكل متوالٍ أو متوازٍ.",
+          "summary_en": "Drawing shift registers and understanding serial and parallel data input and output.",
+          "key_ideas_ar": [
+            "مسجل إزاحة إدخال متوالي إخراج متوالي SISO",
+            "أنواع مسجلات الإزاحة الأخرى",
+            "رسم مخطط مسجل الإزاحة"
+          ],
+          "key_ideas_en": [
+            "Serial-in serial-out (SISO) shift register",
+            "Other shift register types",
+            "Drawing a shift register diagram"
+          ],
+          "keywords_ar": [
+            "مسجلات الإزاحة",
+            "مسجل إزاحة",
+            "SISO",
+            "دارات رقمية"
+          ],
+          "keywords_en": [
+            "shift registers",
+            "shift register",
+            "SISO",
+            "serial data"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الجامع الكامل ونصف الجامع",
+          "title_en": "Full adder and half adder",
+          "start_page": 66,
+          "end_page": 66,
+          "summary_ar": "رسم رمز الجامع الكامل ونصف الجامع وطريقة تنفيذهما باستخدام البوابات المنطقية.",
+          "summary_en": "Drawing the symbols of the full adder and half adder and how to build them with logic gates.",
+          "key_ideas_ar": [
+            "نصف الجامع",
+            "الجامع الكامل",
+            "تنفيذ الجامع بالبوابات المنطقية"
+          ],
+          "key_ideas_en": [
+            "Half adder",
+            "Full adder",
+            "Building adders from logic gates"
+          ],
+          "keywords_ar": [
+            "الجامع الكامل",
+            "نصف الجامع",
+            "دارة الجمع",
+            "بوابات منطقية"
+          ],
+          "keywords_en": [
+            "full adder",
+            "half adder",
+            "adder circuit",
+            "logic gates"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "مخططات تطبيقية في الحاسوب",
+          "title_en": "Applied computer diagrams",
+          "start_page": 67,
+          "end_page": 78,
+          "summary_ar": "تمارين رسم مخططات تطبيقية لدارات وأجزاء الحاسوب.",
+          "summary_en": "Exercises drawing applied diagrams of computer circuits and parts.",
+          "key_ideas_ar": [
+            "رسم مخططات دارات الحاسوب",
+            "قراءة المخططات التطبيقية",
+            "التدرب على الرسم بمقياس"
+          ],
+          "key_ideas_en": [
+            "Drawing computer circuit diagrams",
+            "Reading applied diagrams",
+            "Practising drawing to scale"
+          ],
+          "keywords_ar": [
+            "مخططات الحاسوب",
+            "صيانة الحاسوب",
+            "مخططات تطبيقية",
+            "رسم دارات"
+          ],
+          "keywords_en": [
+            "computer diagrams",
+            "computer maintenance",
+            "applied diagrams",
+            "circuit drawing"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 78
+    },
+    {
+      "number": 4,
+      "title": "إلكترونيات صناعية",
+      "title_en": "Industrial electronics",
+      "start_page": 79,
+      "lessons": [
+        {
+          "number": null,
+          "title": "دارات التحكم والقدرة",
+          "title_en": "Control and power circuits",
+          "start_page": 80,
+          "end_page": 84,
+          "summary_ar": "التعرف إلى دارات التحكم والقدرة المستخدمة في تشغيل الآلات الصناعية ورسمها.",
+          "summary_en": "Learning the control and power circuits used to run industrial machines, and drawing them.",
+          "key_ideas_ar": [
+            "الفرق بين دارة التحكم ودارة القدرة",
+            "عناصر دارات التحكم الصناعي",
+            "رسم مخططات التحكم والقدرة"
+          ],
+          "key_ideas_en": [
+            "Control circuit vs power circuit",
+            "Elements of industrial control circuits",
+            "Drawing control and power diagrams"
+          ],
+          "keywords_ar": [
+            "دارات التحكم والقدرة",
+            "دارة التحكم",
+            "دارة القدرة",
+            "تحكم صناعي"
+          ],
+          "keywords_en": [
+            "control and power circuits",
+            "control circuit",
+            "power circuit",
+            "industrial control"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "المتحكم المنطقي المبرمج (PLC)",
+          "title_en": "Programmable logic controller (PLC)",
+          "start_page": 85,
+          "end_page": 90,
+          "summary_ar": "التعرف إلى المتحكم المنطقي المبرمج (PLC) وطرق برمجته ورسم مخططاته.",
+          "summary_en": "Learning about the programmable logic controller (PLC), how it is programmed, and drawing its diagrams.",
+          "key_ideas_ar": [
+            "مفهوم المتحكم المنطقي المبرمج PLC",
+            "طرق برمجة PLC ومنها المخطط السلمي",
+            "رسم مخططات PLC"
+          ],
+          "key_ideas_en": [
+            "What a PLC is",
+            "PLC programming methods including ladder diagrams",
+            "Drawing PLC diagrams"
+          ],
+          "keywords_ar": [
+            "المتحكم المنطقي المبرمج",
+            "PLC",
+            "المخطط السلمي",
+            "تحكم صناعي"
+          ],
+          "keywords_en": [
+            "programmable logic controller",
+            "PLC",
+            "ladder diagram",
+            "industrial automation"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 90
+    },
+    {
+      "number": 5,
+      "title": "الاتصالات",
+      "title_en": "Communications",
+      "start_page": 91,
+      "lessons": [
+        {
+          "number": null,
+          "title": "التعديل (التضمين)",
+          "title_en": "Modulation",
+          "start_page": 92,
+          "end_page": 92,
+          "summary_ar": "التعرف إلى التعديل (التضمين) وهو تحميل إشارة المعلومات على إشارة حاملة عالية التردد لإرسالها لمسافات بعيدة.",
+          "summary_en": "Learning modulation: loading an information signal onto a high-frequency carrier to transmit it over long distances.",
+          "key_ideas_ar": [
+            "تعريف التعديل",
+            "الإشارة الحاملة وإشارة المعلومات",
+            "أسباب الحاجة إلى التعديل"
+          ],
+          "key_ideas_en": [
+            "Definition of modulation",
+            "Carrier signal and information signal",
+            "Why modulation is needed"
+          ],
+          "keywords_ar": [
+            "التعديل",
+            "التضمين",
+            "الإشارة الحاملة",
+            "اتصالات"
+          ],
+          "keywords_en": [
+            "modulation",
+            "carrier signal",
+            "communications",
+            "signal transmission"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "تعديل التردد",
+          "title_en": "Frequency modulation",
+          "start_page": 93,
+          "end_page": 98,
+          "summary_ar": "رسم إشارة تعديل التردد التي يتغير فيها تردد الموجة الحاملة تبعاً لإشارة المعلومات.",
+          "summary_en": "Drawing a frequency-modulated signal, where the carrier's frequency changes with the information signal.",
+          "key_ideas_ar": [
+            "مبدأ تعديل التردد FM",
+            "خطوات رسم إشارة FM",
+            "مقارنة FM بتعديل السعة"
+          ],
+          "key_ideas_en": [
+            "Principle of frequency modulation (FM)",
+            "Steps to draw an FM signal",
+            "FM vs amplitude modulation"
+          ],
+          "keywords_ar": [
+            "تعديل التردد",
+            "FM",
+            "التضمين الترددي",
+            "رسم الإشارة"
+          ],
+          "keywords_en": [
+            "frequency modulation",
+            "FM",
+            "FM signal",
+            "modulation"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "المكبرات التماثلية",
+          "title_en": "Analog amplifiers",
+          "start_page": 99,
+          "end_page": 101,
+          "summary_ar": "رسم دارات المكبرات التماثلية التي يعمل فيها الترانزستور مكبراً للإشارة.",
+          "summary_en": "Drawing analog amplifier circuits in which a transistor amplifies a signal.",
+          "key_ideas_ar": [
+            "الترانزستور كمكبر",
+            "أشكال توصيل المكبر",
+            "رسم دارة المكبر وإشارة المخرج"
+          ],
+          "key_ideas_en": [
+            "Transistor as an amplifier",
+            "Amplifier configurations",
+            "Drawing the amplifier circuit and output signal"
+          ],
+          "keywords_ar": [
+            "المكبرات التماثلية",
+            "مكبر ترانزستوري",
+            "تكبير الإشارة",
+            "المكبر"
+          ],
+          "keywords_en": [
+            "analog amplifiers",
+            "transistor amplifier",
+            "signal amplification",
+            "amplifier circuit"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "ربط المكبرات",
+          "title_en": "Cascading amplifiers",
+          "start_page": 102,
+          "end_page": 103,
+          "summary_ar": "رسم دارات ربط مراحل التكبير لتحقيق تكبير أكبر بوصل مخرج مرحلة بمدخل التالية.",
+          "summary_en": "Drawing cascaded amplifier stages, connecting one stage's output to the next stage's input for higher gain.",
+          "key_ideas_ar": [
+            "الحاجة إلى ربط المكبرات",
+            "طرق الربط بين المراحل",
+            "رسم دارة مكبر متعدد المراحل"
+          ],
+          "key_ideas_en": [
+            "Why amplifiers are cascaded",
+            "Coupling methods between stages",
+            "Drawing a multi-stage amplifier"
+          ],
+          "keywords_ar": [
+            "ربط المكبرات",
+            "مكبر متعدد المراحل",
+            "الربط بالمكثف",
+            "التكبير"
+          ],
+          "keywords_en": [
+            "cascading amplifiers",
+            "multistage amplifier",
+            "amplifier coupling",
+            "gain"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "المكبرات الترانزستورية العملية",
+          "title_en": "Practical transistor amplifiers",
+          "start_page": 104,
+          "end_page": 108,
+          "summary_ar": "رسم دارات مكبرات ترانزستورية عملية مثل المكبر السمعي الأولي.",
+          "summary_en": "Drawing practical transistor amplifier circuits such as the audio pre-amplifier.",
+          "key_ideas_ar": [
+            "المكبر السمعي الأولي Pre-Amplifier",
+            "مكبرات القدرة",
+            "رسم دارات المكبرات العملية"
+          ],
+          "key_ideas_en": [
+            "Audio pre-amplifier",
+            "Power amplifiers",
+            "Drawing practical amplifier circuits"
+          ],
+          "keywords_ar": [
+            "المكبرات الترانزستورية",
+            "مكبر سمعي",
+            "مكبر أولي",
+            "مكبر القدرة"
+          ],
+          "keywords_en": [
+            "practical transistor amplifiers",
+            "pre-amplifier",
+            "audio amplifier",
+            "power amplifier"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "المخططات التمثيلية",
+          "title_en": "Block/representational diagrams",
+          "start_page": 109,
+          "end_page": 125,
+          "summary_ar": "رسم المخططات التمثيلية (الصندوقية) التي توضح أجزاء الأنظمة والدارات وطريقة عملها.",
+          "summary_en": "Drawing block (representational) diagrams that show the parts of systems and circuits and how they work.",
+          "key_ideas_ar": [
+            "مفهوم المخطط التمثيلي",
+            "رسم المخططات الصندوقية لأجهزة الاتصالات",
+            "قراءة المخطط لفهم عمل النظام"
+          ],
+          "key_ideas_en": [
+            "What a block diagram is",
+            "Drawing block diagrams of communication devices",
+            "Reading a diagram to understand a system"
+          ],
+          "keywords_ar": [
+            "المخططات التمثيلية",
+            "المخطط الصندوقي",
+            "مخططات الأجهزة",
+            "اتصالات"
+          ],
+          "keywords_en": [
+            "block diagrams",
+            "representational diagrams",
+            "system diagrams",
+            "communications"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 125
+    },
+    {
+      "number": 6,
+      "title": "الصوتيات",
+      "title_en": "Acoustics",
+      "start_page": 126,
+      "lessons": [
+        {
+          "number": null,
+          "title": "التداخل البناء والهدام",
+          "title_en": "Constructive and destructive interference",
+          "start_page": 127,
+          "end_page": 127,
+          "summary_ar": "التعرف إلى التداخل البناء والتداخل الهدام بين الموجات وتأثيرهما على سعة الموجة الناتجة.",
+          "summary_en": "Learning constructive and destructive interference between waves and their effect on the resulting amplitude.",
+          "key_ideas_ar": [
+            "التداخل البناء عند تساوي الطور",
+            "التداخل الهدام عند اختلاف الطور",
+            "رسم الموجة الناتجة"
+          ],
+          "key_ideas_en": [
+            "Constructive interference when waves are in phase",
+            "Destructive interference when out of phase",
+            "Drawing the resulting wave"
+          ],
+          "keywords_ar": [
+            "التداخل البناء",
+            "التداخل الهدام",
+            "تداخل الموجات",
+            "الصوتيات"
+          ],
+          "keywords_en": [
+            "constructive interference",
+            "destructive interference",
+            "wave interference",
+            "acoustics"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "حيود الصوت",
+          "title_en": "Sound diffraction",
+          "start_page": 128,
+          "end_page": 128,
+          "summary_ar": "التعرف إلى حيود الصوت وانتشار الموجات حول الحواجز ومبدأ عمل الميكروفون.",
+          "summary_en": "Learning about sound diffraction, waves spreading around obstacles, and how a microphone works.",
+          "key_ideas_ar": [
+            "تعريف حيود الصوت",
+            "نتائج الحيود في الحياة اليومية",
+            "مبدأ عمل الميكروفون"
+          ],
+          "key_ideas_en": [
+            "Definition of sound diffraction",
+            "Everyday effects of diffraction",
+            "How a microphone works"
+          ],
+          "keywords_ar": [
+            "حيود الصوت",
+            "الحيود",
+            "الميكروفون",
+            "الصوتيات"
+          ],
+          "keywords_en": [
+            "sound diffraction",
+            "diffraction",
+            "microphone",
+            "acoustics"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "المضخمات",
+          "title_en": "Amplifier classes",
+          "start_page": 129,
+          "end_page": 131,
+          "summary_ar": "التعرف إلى فئات المضخمات الصوتية مثل الفئة A وخصائص كل فئة.",
+          "summary_en": "Learning the classes of audio amplifiers, such as Class A, and the features of each.",
+          "key_ideas_ar": [
+            "مكبرات الفئة A",
+            "الفئات الأخرى للمضخمات",
+            "مقارنة الكفاءة وجودة الصوت"
+          ],
+          "key_ideas_en": [
+            "Class A amplifiers",
+            "Other amplifier classes",
+            "Comparing efficiency and sound quality"
+          ],
+          "keywords_ar": [
+            "المضخمات",
+            "مكبر الفئة A",
+            "فئات المكبرات",
+            "مكبرات الصوت"
+          ],
+          "keywords_en": [
+            "amplifier classes",
+            "Class A amplifier",
+            "audio amplifiers",
+            "amplifier efficiency"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الهوائيات والعناصر الصوتية",
+          "title_en": "Antennas and audio components",
+          "start_page": 132,
+          "end_page": 132,
+          "summary_ar": "التعرف إلى رموز الهوائيات والعناصر الصوتية مثل الميكروفون والسماعة في المخططات.",
+          "summary_en": "Learning the symbols for antennas and audio components such as microphones and speakers in diagrams.",
+          "key_ideas_ar": [
+            "الرمز العام للهوائي",
+            "هوائي الدايبول",
+            "رموز العناصر الصوتية"
+          ],
+          "key_ideas_en": [
+            "General antenna symbol",
+            "Dipole antenna",
+            "Audio component symbols"
+          ],
+          "keywords_ar": [
+            "الهوائيات",
+            "رموز الهوائي",
+            "العناصر الصوتية",
+            "السماعة"
+          ],
+          "keywords_en": [
+            "antennas",
+            "antenna symbols",
+            "audio components",
+            "loudspeaker"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "المكبرات التماثلية",
+          "title_en": "Analog amplifiers",
+          "start_page": 133,
+          "end_page": 135,
+          "summary_ar": "رسم دارات المكبرات التماثلية التي يعمل فيها الترانزستور على تكبير الإشارة الداخلة.",
+          "summary_en": "Drawing analog amplifier circuits where a transistor amplifies the input signal.",
+          "key_ideas_ar": [
+            "الترانزستور كمكبر",
+            "العوامل المؤثرة في مقدار التكبير",
+            "رسم دارة المكبر"
+          ],
+          "key_ideas_en": [
+            "Transistor as an amplifier",
+            "Factors affecting gain",
+            "Drawing the amplifier circuit"
+          ],
+          "keywords_ar": [
+            "المكبرات التماثلية",
+            "مكبر ترانزستوري",
+            "تكبير الإشارة",
+            "الصوتيات"
+          ],
+          "keywords_en": [
+            "analog amplifiers",
+            "transistor amplifier",
+            "signal gain",
+            "amplifier circuit"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "ربط المكبرات",
+          "title_en": "Cascading amplifiers",
+          "start_page": 136,
+          "end_page": 137,
+          "summary_ar": "رسم دارات ربط مرحلتين أو أكثر من مراحل التكبير للحصول على تكبير أكبر.",
+          "summary_en": "Drawing circuits that connect two or more amplifier stages to obtain higher gain.",
+          "key_ideas_ar": [
+            "الحاجة إلى ربط المكبرات",
+            "توصيل مخرج المرحلة بمدخل التالية",
+            "رسم مكبر متعدد المراحل"
+          ],
+          "key_ideas_en": [
+            "Why amplifiers are cascaded",
+            "Connecting one stage's output to the next input",
+            "Drawing a multi-stage amplifier"
+          ],
+          "keywords_ar": [
+            "ربط المكبرات",
+            "مكبر متعدد المراحل",
+            "مراحل التكبير",
+            "الصوتيات"
+          ],
+          "keywords_en": [
+            "cascading amplifiers",
+            "multistage amplifier",
+            "amplifier stages",
+            "gain"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "المكبرات الترانزستورية العملية",
+          "title_en": "Practical transistor amplifiers",
+          "start_page": 138,
+          "end_page": 142,
+          "summary_ar": "رسم دارات مكبرات ترانزستورية عملية مثل المكبر السمعي الأولي الذي يضخم إشارة الميكروفون.",
+          "summary_en": "Drawing practical transistor amplifiers such as the audio pre-amplifier that boosts a microphone signal.",
+          "key_ideas_ar": [
+            "المكبر السمعي الأولي",
+            "تكبير إشارة الميكروفون",
+            "رسم دارات المكبرات العملية"
+          ],
+          "key_ideas_en": [
+            "Audio pre-amplifier",
+            "Boosting a microphone signal",
+            "Drawing practical amplifier circuits"
+          ],
+          "keywords_ar": [
+            "المكبرات الترانزستورية العملية",
+            "مكبر سمعي أولي",
+            "مكبر الصوت",
+            "الصوتيات"
+          ],
+          "keywords_en": [
+            "practical transistor amplifiers",
+            "pre-amplifier",
+            "audio amplifier",
+            "microphone signal"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "المخططات التمثيلية",
+          "title_en": "Block/representational diagrams",
+          "start_page": 143,
+          "end_page": 160,
+          "summary_ar": "رسم المخططات التمثيلية (الصندوقية) للأنظمة الصوتية والإلكترونية لتوضيح أجزائها وطريقة عملها.",
+          "summary_en": "Drawing block diagrams of audio and electronic systems to show their parts and how they work.",
+          "key_ideas_ar": [
+            "مفهوم المخطط التمثيلي",
+            "رسم مخططات صندوقية للأجهزة الصوتية",
+            "قراءة المخطط لفهم النظام"
+          ],
+          "key_ideas_en": [
+            "What a block diagram is",
+            "Drawing block diagrams of audio devices",
+            "Reading a diagram to understand a system"
+          ],
+          "keywords_ar": [
+            "المخططات التمثيلية",
+            "المخطط الصندوقي",
+            "أنظمة الصوت",
+            "الصوتيات"
+          ],
+          "keywords_en": [
+            "block diagrams",
+            "audio system diagrams",
+            "representational diagrams",
+            "acoustics"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 160
+    },
+    {
+      "number": 7,
+      "title": "التصميم الجرافيكي: نظريات الألوان وتقنياتها",
+      "title_en": "Graphic design: colour theories and techniques",
+      "start_page": 161,
+      "lessons": [
+        {
+          "number": null,
+          "title": "اللون: مفهومه وأسسه",
+          "title_en": "Colour: concept and fundamentals",
+          "start_page": 162,
+          "end_page": 163,
+          "summary_ar": "التعرف إلى مفهوم اللون وأهميته وأسسه في التصميم الجرافيكي.",
+          "summary_en": "Learning the concept of colour, its importance and its fundamentals in graphic design.",
+          "key_ideas_ar": [
+            "مفهوم اللون",
+            "أهمية اللون في حياتنا وفي التصميم",
+            "أسس نظريات الألوان"
+          ],
+          "key_ideas_en": [
+            "Concept of colour",
+            "Importance of colour in life and design",
+            "Basics of colour theory"
+          ],
+          "keywords_ar": [
+            "اللون",
+            "نظرية الألوان",
+            "مفهوم اللون",
+            "تصميم جرافيكي"
+          ],
+          "keywords_en": [
+            "colour",
+            "colour theory",
+            "concept of colour",
+            "graphic design"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "مجموعات الألوان (الأساسية والثانوية)",
+          "title_en": "Colour groups (primary and secondary)",
+          "start_page": 164,
+          "end_page": 167,
+          "summary_ar": "التعرف إلى مجموعات الألوان الأساسية والثانوية وكيفية الحصول على الألوان الثانوية بالمزج.",
+          "summary_en": "Learning primary and secondary colour groups and how secondary colours are made by mixing.",
+          "key_ideas_ar": [
+            "الألوان الأساسية",
+            "الألوان الثانوية الناتجة من المزج",
+            "الدائرة اللونية"
+          ],
+          "key_ideas_en": [
+            "Primary colours",
+            "Secondary colours from mixing",
+            "The colour wheel"
+          ],
+          "keywords_ar": [
+            "الألوان الأساسية",
+            "الألوان الثانوية",
+            "الدائرة اللونية",
+            "مزج الألوان"
+          ],
+          "keywords_en": [
+            "primary colours",
+            "secondary colours",
+            "colour wheel",
+            "mixing colours"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الألوان الساخنة والباردة وتأثيراتها",
+          "title_en": "Warm and cool colours and their effects",
+          "start_page": 168,
+          "end_page": 169,
+          "summary_ar": "التمييز بين الألوان الساخنة والباردة وتأثيراتها النفسية والبصرية.",
+          "summary_en": "Distinguishing warm and cool colours and their psychological and visual effects.",
+          "key_ideas_ar": [
+            "الألوان الساخنة: الأحمر والأصفر والبرتقالي",
+            "الألوان الباردة",
+            "تأثير درجة حرارة اللون على المشاهد"
+          ],
+          "key_ideas_en": [
+            "Warm colours: red, yellow, orange",
+            "Cool colours",
+            "How colour temperature affects the viewer"
+          ],
+          "keywords_ar": [
+            "الألوان الساخنة",
+            "الألوان الباردة",
+            "الألوان الدافئة",
+            "تأثير الألوان"
+          ],
+          "keywords_en": [
+            "warm colours",
+            "cool colours",
+            "colour temperature",
+            "colour effects"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الألوان المحايدة",
+          "title_en": "Neutral colours",
+          "start_page": 170,
+          "end_page": 170,
+          "summary_ar": "التعرف إلى الألوان المحايدة التي لا تنتمي إلى الدائرة اللونية وتقوي الألوان المجاورة لها.",
+          "summary_en": "Learning about neutral colours, which are outside the colour wheel and strengthen nearby colours.",
+          "key_ideas_ar": [
+            "مفهوم الألوان المحايدة",
+            "الأبيض والأسود والرمادي",
+            "دور الألوان المحايدة في التصميم"
+          ],
+          "key_ideas_en": [
+            "What neutral colours are",
+            "White, black and grey",
+            "Role of neutrals in design"
+          ],
+          "keywords_ar": [
+            "الألوان المحايدة",
+            "الرمادي",
+            "الأبيض والأسود",
+            "نظرية الألوان"
+          ],
+          "keywords_en": [
+            "neutral colours",
+            "grey",
+            "black and white",
+            "colour theory"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "التشبع اللوني",
+          "title_en": "Colour saturation",
+          "start_page": 171,
+          "end_page": 171,
+          "summary_ar": "فهم التشبع اللوني وكيفية الحصول على درجات أفتح أو أغمق للون بإضافة الأبيض أو الأسود.",
+          "summary_en": "Understanding colour saturation and how to get lighter or darker shades by adding white or black.",
+          "key_ideas_ar": [
+            "إضافة الأبيض لتفتيح اللون",
+            "إضافة الأسود لتغميق اللون",
+            "تدرج درجات اللون"
+          ],
+          "key_ideas_en": [
+            "Adding white to lighten (tint)",
+            "Adding black to darken (shade)",
+            "Colour value scale"
+          ],
+          "keywords_ar": [
+            "التشبع اللوني",
+            "درجات اللون",
+            "تفتيح اللون",
+            "تغميق اللون"
+          ],
+          "keywords_en": [
+            "colour saturation",
+            "tints and shades",
+            "colour value",
+            "lightness"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الانسجام اللوني",
+          "title_en": "Colour harmony",
+          "start_page": 172,
+          "end_page": 172,
+          "summary_ar": "التعرف إلى الانسجام اللوني والجمع بين الألوان بطريقة مريحة للعين في التصميم.",
+          "summary_en": "Learning colour harmony, combining colours in a way that is pleasing to the eye.",
+          "key_ideas_ar": [
+            "مفهوم الانسجام اللوني",
+            "طرق تحقيق الانسجام بين الألوان",
+            "دور الانسجام في ربط عناصر اللوحة"
+          ],
+          "key_ideas_en": [
+            "Concept of colour harmony",
+            "Ways to achieve harmony",
+            "Harmony unifies a composition"
+          ],
+          "keywords_ar": [
+            "الانسجام اللوني",
+            "تناسق الألوان",
+            "التوافق اللوني",
+            "تصميم"
+          ],
+          "keywords_en": [
+            "colour harmony",
+            "colour schemes",
+            "matching colours",
+            "design"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الأنظمة اللونية الصبغية والضوئية",
+          "title_en": "Pigment and light colour systems",
+          "start_page": 173,
+          "end_page": 174,
+          "summary_ar": "التمييز بين الأنظمة اللونية الضوئية مثل RGB للشاشات والأنظمة الصبغية المستخدمة في الطباعة.",
+          "summary_en": "Distinguishing light-based colour systems like RGB for screens from pigment systems used in printing.",
+          "key_ideas_ar": [
+            "نظام RGB الضوئي للشاشات",
+            "النظام الصبغي CMYK للطباعة",
+            "متى يستخدم كل نظام"
+          ],
+          "key_ideas_en": [
+            "RGB light system for screens",
+            "CMYK pigment system for print",
+            "When to use each system"
+          ],
+          "keywords_ar": [
+            "الأنظمة اللونية",
+            "RGB",
+            "CMYK",
+            "ألوان الطباعة"
+          ],
+          "keywords_en": [
+            "colour systems",
+            "RGB",
+            "CMYK",
+            "print colours"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "اختيار الألوان",
+          "title_en": "Choosing colours",
+          "start_page": 175,
+          "end_page": 176,
+          "summary_ar": "أسس اختيار الألوان المناسبة حسب نوع العمل الفني أو التصميم المطلوب.",
+          "summary_en": "Principles for choosing suitable colours depending on the type of artwork or design.",
+          "key_ideas_ar": [
+            "ربط اختيار الألوان بنوع العمل",
+            "اختيار نوع الألوان والأدوات",
+            "تجربة المزج والاختيار"
+          ],
+          "key_ideas_en": [
+            "Matching colour choice to the type of work",
+            "Choosing colour media and tools",
+            "Experimenting with combinations"
+          ],
+          "keywords_ar": [
+            "اختيار الألوان",
+            "ألوان التصميم",
+            "أنواع الألوان",
+            "تصميم جرافيكي"
+          ],
+          "keywords_en": [
+            "choosing colours",
+            "colour selection",
+            "colour media",
+            "graphic design"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "دلالات الألوان السيكولوجية والفسيولوجية",
+          "title_en": "Psychological and physiological meanings of colours",
+          "start_page": 177,
+          "end_page": 180,
+          "summary_ar": "التعرف إلى الدلالات النفسية والفسيولوجية للألوان وتأثير كل لون في الإنسان.",
+          "summary_en": "Learning the psychological and physiological meanings of colours and how each colour affects people.",
+          "key_ideas_ar": [
+            "دلالات اللون الأحمر وغيره من الألوان",
+            "التأثير النفسي للألوان",
+            "استخدام دلالات الألوان في التصميم"
+          ],
+          "key_ideas_en": [
+            "Meanings of red and other colours",
+            "Psychological effects of colours",
+            "Using colour meanings in design"
+          ],
+          "keywords_ar": [
+            "دلالات الألوان",
+            "سيكولوجية الألوان",
+            "معاني الألوان",
+            "تأثير الألوان"
+          ],
+          "keywords_en": [
+            "colour meanings",
+            "colour psychology",
+            "psychological effects of colour",
+            "colour symbolism"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 180
+    }
+  ]
+}

@@ -1,0 +1,1105 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 10,
+  "track": null,
+  "section": "الصف العاشر",
+  "subject": "اللغة الإنجليزية",
+  "subject_en": "English",
+  "language": "en",
+  "book_title": "English for Palestine 10 - Pupil's Book, Learning Modules (New Edition)",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/m/4096",
+  "pdf": "gaza/الصف العاشر/03 اللغة الإنجليزية.pdf",
+  "page_count": 73,
+  "same_book_as": [],
+  "notes": "2024 learning-module (condensed) edition, units 1-10. Units are divided into untitled 'Periods' whose labels are scrambled in the text extraction, so lessons here are the main content sections of each unit (vocabulary/reading passage, grammar point, writing/listening task) with descriptive titles; printed reading-passage titles are kept where they exist. Printed page = PDF page - 2. Revision worksheets after units 3, 6, 8, 10 and model tests for Blended Learning Modules 1-4 (pp. 19-23, 39-44, 55-59, 69-73) are skipped.",
+  "units": [
+    {
+      "number": 1,
+      "title": "Making contact",
+      "title_en": "Making contact",
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": null,
+          "title": "Vocabulary and reading: making contact by email",
+          "title_en": "Vocabulary and reading: making contact by email",
+          "start_page": 4,
+          "end_page": 6,
+          "summary_ar": "مفردات جديدة عن التواصل وقراءة رسائل بريد إلكتروني بين أصدقاء ومطابقتها مع الصور، مع تكوين الكلمات.",
+          "summary_en": "New vocabulary about making contact and reading friendly emails, matching them to pictures, with word formation practice.",
+          "key_ideas_ar": [
+            "مفردات التواصل مثل attach وreply وcancel",
+            "قراءة رسائل البريد الإلكتروني وفهمها",
+            "تكوين الكلمات (اسم وعبارة)"
+          ],
+          "key_ideas_en": [
+            "Contact vocabulary such as attach, reply, cancel",
+            "Reading and understanding emails",
+            "Word formation (noun and phrase)"
+          ],
+          "keywords_ar": [
+            "رسائل بريد إلكتروني إنجليزي",
+            "مفردات الوحدة الأولى عاشر",
+            "making contact",
+            "قراءة إيميل"
+          ],
+          "keywords_en": [
+            "making contact",
+            "email reading",
+            "unit 1 vocabulary grade 10",
+            "word formation"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "Phrasal verbs with put and take",
+          "title_en": "Phrasal verbs with put and take",
+          "start_page": 7,
+          "end_page": 7,
+          "summary_ar": "الأفعال المركبة مع put وtake ومعانيها واستخدامها في جمل.",
+          "summary_en": "Phrasal verbs with put and take, their meanings and use in sentences.",
+          "key_ideas_ar": [
+            "معاني put away وput on وput down",
+            "معاني take off وtake out وtake over",
+            "استخدام الفعل المركب المناسب في السياق"
+          ],
+          "key_ideas_en": [
+            "Meanings of put away, put on, put down",
+            "Meanings of take off, take out, take over",
+            "Choosing the right phrasal verb in context"
+          ],
+          "keywords_ar": [
+            "الأفعال المركبة",
+            "phrasal verbs",
+            "put و take",
+            "put on take off"
+          ],
+          "keywords_en": [
+            "phrasal verbs",
+            "put and take",
+            "take off put on",
+            "phrasal verbs exercises"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "Future plans and predictions with going to",
+          "title_en": "Future plans and predictions with going to",
+          "start_page": 8,
+          "end_page": 8,
+          "summary_ar": "استخدام going to للتعبير عن الخطط المستقبلية والتنبؤات المبنية على دليل حاضر.",
+          "summary_en": "Using going to for future plans and for predictions based on present evidence.",
+          "key_ideas_ar": [
+            "تكوين going to مع الفعل",
+            "التعبير عن خطط ونوايا مستقبلية",
+            "التنبؤ بناء على ما نراه الآن"
+          ],
+          "key_ideas_en": [
+            "Forming going to + verb",
+            "Talking about future plans and intentions",
+            "Making predictions from present evidence"
+          ],
+          "keywords_ar": [
+            "going to",
+            "المستقبل بالإنجليزي",
+            "خطط مستقبلية",
+            "التنبؤ"
+          ],
+          "keywords_en": [
+            "going to",
+            "future plans",
+            "predictions",
+            "future tense"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 8
+    },
+    {
+      "number": 2,
+      "title": "From here to there",
+      "title_en": "From here to there",
+      "start_page": 9,
+      "lessons": [
+        {
+          "number": null,
+          "title": "Present perfect simple and continuous",
+          "title_en": "Present perfect simple and continuous",
+          "start_page": 9,
+          "end_page": 9,
+          "summary_ar": "الفرق بين المضارع التام البسيط والمضارع التام المستمر واستخدام just وstill وso far وfor.",
+          "summary_en": "The difference between present perfect simple and present perfect continuous, with just, still, so far and for.",
+          "key_ideas_ar": [
+            "تكوين المضارع التام have + past participle",
+            "تكوين المضارع التام المستمر have been + ing",
+            "التعبير عن نتيجة أو عن مدة نشاط مستمر"
+          ],
+          "key_ideas_en": [
+            "Form of present perfect: have + past participle",
+            "Form of present perfect continuous: have been + -ing",
+            "Focusing on result versus duration"
+          ],
+          "keywords_ar": [
+            "المضارع التام",
+            "المضارع التام المستمر",
+            "present perfect continuous",
+            "have been"
+          ],
+          "keywords_en": [
+            "present perfect",
+            "present perfect continuous",
+            "have been ing",
+            "for and since"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "Reading: Finding the way",
+          "title_en": "Reading: Finding the way",
+          "start_page": 10,
+          "end_page": 11,
+          "summary_ar": "قراءة نص عن تحديد الطريق والموقع باستخدام الأقمار الصناعية وأجهزة GPS، مع مفردات جديدة.",
+          "summary_en": "Reading a passage about finding the way and positioning with satellites and GPS, with new vocabulary.",
+          "key_ideas_ar": [
+            "مفردات مثل GPS وsatellite وorbit وposition",
+            "قراءة نص والإجابة عن أسئلة الفهم",
+            "تكوين الكلمات مثل near وnearly"
+          ],
+          "key_ideas_en": [
+            "Vocabulary such as GPS, satellite, orbit, position",
+            "Reading comprehension questions",
+            "Word formation such as near / nearly"
+          ],
+          "keywords_ar": [
+            "Finding the way",
+            "نظام تحديد المواقع GPS",
+            "قراءة الوحدة الثانية عاشر",
+            "satnav"
+          ],
+          "keywords_en": [
+            "finding the way",
+            "GPS reading",
+            "satellite navigation",
+            "unit 2 reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "Opposites; directions and prepositions of movement",
+          "title_en": "Opposites; directions and prepositions of movement",
+          "start_page": 12,
+          "end_page": 12,
+          "summary_ar": "الكلمات المتضادة، ووصف الاتجاهات، وحروف الجر الدالة على الحركة مثل along وacross وinto.",
+          "summary_en": "Pairs of opposites, giving directions, and prepositions of movement such as along, across and into.",
+          "key_ideas_ar": [
+            "أزواج الكلمات المتضادة",
+            "إعطاء الاتجاهات to the left وto the right",
+            "حروف الجر للحركة into وout of وalong وacross"
+          ],
+          "key_ideas_en": [
+            "Pairs of opposite words",
+            "Giving directions: to the left / right",
+            "Prepositions of movement: into, out of, along, across"
+          ],
+          "keywords_ar": [
+            "الأضداد بالإنجليزي",
+            "الاتجاهات",
+            "حروف الجر للحركة",
+            "prepositions of movement"
+          ],
+          "keywords_en": [
+            "opposites",
+            "directions",
+            "prepositions of movement",
+            "along across into"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 12
+    },
+    {
+      "number": 3,
+      "title": "Free-time activities",
+      "title_en": "Free-time activities",
+      "start_page": 13,
+      "lessons": [
+        {
+          "number": null,
+          "title": "Modals: possibility, ability, permission, requests and offers",
+          "title_en": "Modals: possibility, ability, permission, requests and offers",
+          "start_page": 13,
+          "end_page": 13,
+          "summary_ar": "الأفعال المساعدة الناقصة للتعبير عن الاحتمال والقدرة والإذن والطلب والعرض.",
+          "summary_en": "Modal verbs for possibility, ability, permission, requests and offers.",
+          "key_ideas_ar": [
+            "may وmight للاحتمال",
+            "can وcould للقدرة والإذن",
+            "Could you للطلب وShall I للعرض"
+          ],
+          "key_ideas_en": [
+            "may and might for possibility",
+            "can and could for ability and permission",
+            "Could you for requests and Shall I for offers"
+          ],
+          "keywords_ar": [
+            "الأفعال الناقصة",
+            "modals",
+            "can could may might",
+            "shall I"
+          ],
+          "keywords_en": [
+            "modal verbs",
+            "can could may might",
+            "requests and offers",
+            "permission"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "Reading: Turning a hobby into a business",
+          "title_en": "Reading: Turning a hobby into a business",
+          "start_page": 14,
+          "end_page": 15,
+          "summary_ar": "قراءة نص عن تحويل هواية إلى عمل تجاري، مع مفردات جديدة وتكوين الصفات من الأفعال والأسماء.",
+          "summary_en": "Reading a passage about turning a hobby into a business, with new vocabulary and forming adjectives.",
+          "key_ideas_ar": [
+            "مفردات مثل afford وrecycle وsupply وdecorate",
+            "فهم نص قرائي ووصف الصور",
+            "تكوين الكلمات accept/acceptable وcolour/colourful"
+          ],
+          "key_ideas_en": [
+            "Vocabulary such as afford, recycle, supply, decorate",
+            "Reading comprehension and describing pictures",
+            "Word formation: accept/acceptable, colour/colourful"
+          ],
+          "keywords_ar": [
+            "هواية إلى عمل",
+            "hobby business",
+            "قراءة الوحدة الثالثة عاشر",
+            "إعادة التدوير"
+          ],
+          "keywords_en": [
+            "hobby into a business",
+            "unit 3 reading",
+            "recycle",
+            "free-time reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "Free-time activities vocabulary; past forms of modals (had to, could); writing a paragraph",
+          "title_en": "Free-time activities vocabulary; past forms of modals (had to, could); writing a paragraph",
+          "start_page": 16,
+          "end_page": 23,
+          "summary_ar": "مفردات أنشطة وقت الفراغ مع الأفعال do وgo وplay، وصيغ الماضي had to وcould، وكتابة فقرة.",
+          "summary_en": "Free-time activity vocabulary with do, go and play, past forms had to and could, and writing a paragraph.",
+          "key_ideas_ar": [
+            "استخدام do وgo وplay مع الأنشطة",
+            "had to وcould في الماضي",
+            "كتابة فقرة عن نشاط"
+          ],
+          "key_ideas_en": [
+            "Using do, go and play with activities",
+            "Past modals had to and could",
+            "Writing a paragraph about an activity"
+          ],
+          "keywords_ar": [
+            "أنشطة وقت الفراغ",
+            "do go play",
+            "had to could",
+            "كتابة فقرة"
+          ],
+          "keywords_en": [
+            "free-time activities",
+            "do go play",
+            "had to could",
+            "paragraph writing"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 23
+    },
+    {
+      "number": 4,
+      "title": "Emergency!",
+      "title_en": "Emergency!",
+      "start_page": 24,
+      "lessons": [
+        {
+          "number": null,
+          "title": "Adjectives and adjective order",
+          "title_en": "Adjectives and adjective order",
+          "start_page": 24,
+          "end_page": 24,
+          "summary_ar": "الصفات واستخدامها قبل الاسم وبعد الأفعال، وترتيب الصفات عند استخدام أكثر من صفة.",
+          "summary_en": "Adjectives, their position before nouns and after verbs, and the order of several adjectives.",
+          "key_ideas_ar": [
+            "موقع الصفة قبل الاسم وبعد be",
+            "ترتيب الصفات المتعددة",
+            "الصفات المنتهية بـ ed وing"
+          ],
+          "key_ideas_en": [
+            "Adjective position before nouns and after be",
+            "Order of multiple adjectives",
+            "Adjectives ending in -ed and -ing"
+          ],
+          "keywords_ar": [
+            "الصفات",
+            "ترتيب الصفات",
+            "adjective order",
+            "adjectives"
+          ],
+          "keywords_en": [
+            "adjectives",
+            "adjective order",
+            "exhausted amazing",
+            "describing words"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "Vocabulary and reading: a fire rescue story",
+          "title_en": "Vocabulary and reading: a fire rescue story",
+          "start_page": 25,
+          "end_page": 26,
+          "summary_ar": "قراءة قصة إنقاذ من حريق ومفردات الطوارئ، مع تكوين الكلمات مثل explode/explosion.",
+          "summary_en": "Reading a fire rescue story with emergency vocabulary and word formation such as explode/explosion.",
+          "key_ideas_ar": [
+            "مفردات مثل ambulance وladder وrush وsmash",
+            "فهم قصة وترتيب أحداثها",
+            "تكوين الكلمات explode/explosion وhurt/unhurt"
+          ],
+          "key_ideas_en": [
+            "Vocabulary such as ambulance, ladder, rush, smash",
+            "Understanding a story and its events",
+            "Word formation explode/explosion, hurt/unhurt"
+          ],
+          "keywords_ar": [
+            "قصة حريق",
+            "Emergency",
+            "الطوارئ",
+            "قراءة الوحدة الرابعة عاشر"
+          ],
+          "keywords_en": [
+            "fire rescue story",
+            "emergency vocabulary",
+            "unit 4 reading",
+            "ambulance ladder"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "Adverbs of manner",
+          "title_en": "Adverbs of manner",
+          "start_page": 27,
+          "end_page": 27,
+          "summary_ar": "ظروف الحال (adverbs of manner) وتكوينها من الصفات وموقعها في الجملة.",
+          "summary_en": "Adverbs of manner, forming them from adjectives, and their position in the sentence.",
+          "key_ideas_ar": [
+            "تكوين الظرف بإضافة ly",
+            "ظروف شاذة مثل fast",
+            "الفرق بين الصفة والظرف"
+          ],
+          "key_ideas_en": [
+            "Forming adverbs with -ly",
+            "Irregular adverbs such as fast",
+            "Difference between adjectives and adverbs"
+          ],
+          "keywords_ar": [
+            "ظروف الحال",
+            "adverbs",
+            "ly",
+            "quickly silently"
+          ],
+          "keywords_en": [
+            "adverbs of manner",
+            "-ly adverbs",
+            "adjective vs adverb",
+            "quickly"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "Developing a story in the past simple",
+          "title_en": "Developing a story in the past simple",
+          "start_page": 28,
+          "end_page": 28,
+          "summary_ar": "تطوير قصة بترتيب الصور وكتابة جمل بالماضي البسيط وربطها بـ when.",
+          "summary_en": "Developing a story by ordering pictures and writing past simple sentences linked with when.",
+          "key_ideas_ar": [
+            "ترتيب أحداث القصة",
+            "كتابة جمل بالماضي البسيط",
+            "ربط الجمل بـ when وأدوات الربط"
+          ],
+          "key_ideas_en": [
+            "Ordering story events",
+            "Writing past simple sentences",
+            "Linking sentences with when and connectors"
+          ],
+          "keywords_ar": [
+            "كتابة قصة",
+            "الماضي البسيط",
+            "story writing",
+            "past simple"
+          ],
+          "keywords_en": [
+            "story writing",
+            "past simple",
+            "developing a story",
+            "sequencing"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 28
+    },
+    {
+      "number": 5,
+      "title": "Dangerous weather",
+      "title_en": "Dangerous weather",
+      "start_page": 29,
+      "lessons": [
+        {
+          "number": null,
+          "title": "Comparatives, superlatives and as ... as",
+          "title_en": "Comparatives, superlatives and as ... as",
+          "start_page": 29,
+          "end_page": 29,
+          "summary_ar": "صيغ المقارنة والتفضيل للصفات والظروف، واستخدام as ... as للمساواة.",
+          "summary_en": "Comparatives and superlatives of adjectives and adverbs, and as ... as for equality.",
+          "key_ideas_ar": [
+            "إضافة er وest أو more وmost",
+            "مقارنة الظروف مثل more quickly",
+            "استخدام as ... as و not as ... as"
+          ],
+          "key_ideas_en": [
+            "Adding -er/-est or more/most",
+            "Comparing adverbs such as more quickly",
+            "Using as ... as and not as ... as"
+          ],
+          "keywords_ar": [
+            "المقارنة والتفضيل",
+            "comparatives superlatives",
+            "as as",
+            "أفعل التفضيل"
+          ],
+          "keywords_en": [
+            "comparatives",
+            "superlatives",
+            "as ... as",
+            "comparison"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "Vocabulary: word formation",
+          "title_en": "Vocabulary: word formation",
+          "start_page": 30,
+          "end_page": 30,
+          "summary_ar": "تكوين الكلمات (فعل واسم وصفة وظرف) ومفردات عن الطقس الخطير والأعاصير.",
+          "summary_en": "Word formation (verb, noun, adjective, adverb) and vocabulary about dangerous weather and hurricanes.",
+          "key_ideas_ar": [
+            "destroy وdestruction وdestructive",
+            "help وhelpless وhelplessly",
+            "مفردات مثل storm surge وescape"
+          ],
+          "key_ideas_en": [
+            "destroy / destruction / destructive",
+            "help / helpless / helplessly",
+            "Vocabulary such as storm surge, escape"
+          ],
+          "keywords_ar": [
+            "تكوين الكلمات",
+            "word formation",
+            "الطقس الخطير",
+            "أعاصير"
+          ],
+          "keywords_en": [
+            "word formation",
+            "dangerous weather",
+            "hurricane vocabulary",
+            "storm surge"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "Reading: Hurricane watching: saving lives",
+          "title_en": "Reading: Hurricane watching: saving lives",
+          "start_page": 31,
+          "end_page": 31,
+          "summary_ar": "قراءة نص عن الأعاصير وأسبابها وأضرارها وكيف تنقذ مراقبتها حياة الناس.",
+          "summary_en": "Reading a passage about hurricanes, their causes and damage, and how watching them saves lives.",
+          "key_ideas_ar": [
+            "كيف تتكون الأعاصير من الحرارة والهواء والماء",
+            "آثار الأعاصير المدمرة",
+            "أهمية التنبؤ والتحذير المبكر"
+          ],
+          "key_ideas_en": [
+            "How heat, air and water form hurricanes",
+            "Destructive effects of hurricanes",
+            "Importance of forecasting and early warning"
+          ],
+          "keywords_ar": [
+            "Hurricane watching",
+            "الأعاصير",
+            "قراءة الوحدة الخامسة عاشر",
+            "saving lives"
+          ],
+          "keywords_en": [
+            "hurricane watching",
+            "hurricanes reading",
+            "unit 5 reading",
+            "saving lives"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "too / enough, so ... that, such ... that",
+          "title_en": "too / enough, so ... that, such ... that",
+          "start_page": 32,
+          "end_page": 32,
+          "summary_ar": "استخدام too وenough وso ... that وsuch ... that للتعبير عن الدرجة والنتيجة.",
+          "summary_en": "Using too, enough, so ... that and such ... that to express degree and result.",
+          "key_ideas_ar": [
+            "too + صفة + to",
+            "صفة + enough + to",
+            "so + صفة/ظرف + that",
+            "such + اسم + that"
+          ],
+          "key_ideas_en": [
+            "too + adjective + to",
+            "adjective + enough + to",
+            "so + adjective/adverb + that",
+            "such + noun + that"
+          ],
+          "keywords_ar": [
+            "too enough",
+            "so that",
+            "such that",
+            "النتيجة بالإنجليزي"
+          ],
+          "keywords_en": [
+            "too and enough",
+            "so ... that",
+            "such ... that",
+            "result clauses"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 32
+    },
+    {
+      "number": 6,
+      "title": "Working for a better world",
+      "title_en": "Working for a better world",
+      "start_page": 33,
+      "lessons": [
+        {
+          "number": null,
+          "title": "Vocabulary and reading: Marie Curie and X-rays",
+          "title_en": "Vocabulary and reading: Marie Curie and X-rays",
+          "start_page": 33,
+          "end_page": 35,
+          "summary_ar": "قراءة نص عن ماري كوري واكتشاف الأشعة السينية، مع مفردات عن العلم والعمل.",
+          "summary_en": "Reading about Marie Curie and the discovery of X-rays, with science and work vocabulary.",
+          "key_ideas_ar": [
+            "مفردات مثل laboratory وradiation وgraduate",
+            "فهم سيرة عالمة",
+            "discover وdiscovery"
+          ],
+          "key_ideas_en": [
+            "Vocabulary such as laboratory, radiation, graduate",
+            "Understanding a scientist's biography",
+            "discover / discovery"
+          ],
+          "keywords_ar": [
+            "ماري كوري",
+            "Marie Curie",
+            "الأشعة السينية",
+            "X-rays"
+          ],
+          "keywords_en": [
+            "Marie Curie",
+            "X-rays",
+            "unit 6 reading",
+            "radiation"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "Past simple and past continuous with when / while / as",
+          "title_en": "Past simple and past continuous with when / while / as",
+          "start_page": 36,
+          "end_page": 36,
+          "summary_ar": "الماضي البسيط والماضي المستمر واستخدام when وwhile وas للربط بين حدثين.",
+          "summary_en": "Past simple and past continuous linked with when, while and as.",
+          "key_ideas_ar": [
+            "الماضي المستمر للحدث الطويل",
+            "الماضي البسيط للحدث القصير المقاطع",
+            "استخدام when وwhile وas"
+          ],
+          "key_ideas_en": [
+            "Past continuous for longer actions",
+            "Past simple for short interrupting actions",
+            "Using when, while and as"
+          ],
+          "keywords_ar": [
+            "الماضي المستمر",
+            "past continuous",
+            "when while",
+            "الماضي البسيط"
+          ],
+          "keywords_en": [
+            "past continuous",
+            "past simple",
+            "when while as",
+            "interrupted actions"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "Past perfect (Mahmoud Darwish's life story)",
+          "title_en": "Past perfect (Mahmoud Darwish's life story)",
+          "start_page": 37,
+          "end_page": 37,
+          "summary_ar": "الماضي التام للتعبير عن حدث وقع قبل حدث آخر في الماضي، من خلال سيرة محمود درويش.",
+          "summary_en": "The past perfect for an event before another past event, practised through Mahmoud Darwish's life story.",
+          "key_ideas_ar": [
+            "تكوين had + past participle",
+            "ترتيب الأحداث في الماضي",
+            "استخدام by then وafter مع الماضي التام"
+          ],
+          "key_ideas_en": [
+            "Form: had + past participle",
+            "Ordering past events",
+            "Using by then and after with the past perfect"
+          ],
+          "keywords_ar": [
+            "الماضي التام",
+            "past perfect",
+            "محمود درويش",
+            "had done"
+          ],
+          "keywords_en": [
+            "past perfect",
+            "had + past participle",
+            "Mahmoud Darwish",
+            "sequence of past events"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "Writing: proper nouns and capital letters",
+          "title_en": "Writing: proper nouns and capital letters",
+          "start_page": 38,
+          "end_page": 44,
+          "summary_ar": "أسماء العلم واستخدام الحروف الكبيرة في الكتابة (أسماء الأماكن والدول والجنسيات).",
+          "summary_en": "Proper nouns and using capital letters in writing (places, countries, nationalities).",
+          "key_ideas_ar": [
+            "متى نستخدم الحرف الكبير",
+            "أسماء المدن والأماكن والدول",
+            "الجنسيات واللغات"
+          ],
+          "key_ideas_en": [
+            "When to use capital letters",
+            "Names of cities, places and countries",
+            "Nationalities and languages"
+          ],
+          "keywords_ar": [
+            "الحروف الكبيرة",
+            "capital letters",
+            "أسماء العلم",
+            "proper nouns"
+          ],
+          "keywords_en": [
+            "capital letters",
+            "proper nouns",
+            "punctuation",
+            "writing rules"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 44
+    },
+    {
+      "number": 7,
+      "title": "Good news from the doctors",
+      "title_en": "Good news from the doctors",
+      "start_page": 45,
+      "lessons": [
+        {
+          "number": null,
+          "title": "Reported speech (statements, requests, questions)",
+          "title_en": "Reported speech (statements, requests, questions)",
+          "start_page": 45,
+          "end_page": 45,
+          "summary_ar": "الكلام المنقول للجمل الخبرية والطلبات والأسئلة.",
+          "summary_en": "Reported speech for statements, requests and questions.",
+          "key_ideas_ar": [
+            "تحويل الجملة الخبرية مع tell وsay",
+            "نقل الطلب باستخدام ask + to",
+            "نقل الأسئلة مع if/whether وأدوات الاستفهام"
+          ],
+          "key_ideas_en": [
+            "Reporting statements with tell and say",
+            "Reporting requests with ask + to",
+            "Reporting questions with if/whether and wh- words"
+          ],
+          "keywords_ar": [
+            "الكلام المنقول",
+            "reported speech",
+            "indirect speech",
+            "الكلام غير المباشر"
+          ],
+          "keywords_en": [
+            "reported speech",
+            "indirect speech",
+            "reported questions",
+            "tell and ask"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "Vocabulary and reading: medical advances and bionic body parts",
+          "title_en": "Vocabulary and reading: medical advances and bionic body parts",
+          "start_page": 46,
+          "end_page": 48,
+          "summary_ar": "قراءة نص عن التقدم الطبي وأجزاء الجسم الإلكترونية (البيونية)، مع مفردات وتكوين كلمات.",
+          "summary_en": "Reading about medical advances and bionic body parts, with vocabulary and word formation.",
+          "key_ideas_ar": [
+            "مفردات مثل bionic وwheelchair وbrain",
+            "develop/development وinvent/invention",
+            "فهم نص علمي"
+          ],
+          "key_ideas_en": [
+            "Vocabulary such as bionic, wheelchair, brain",
+            "develop/development, invent/invention",
+            "Understanding a science text"
+          ],
+          "keywords_ar": [
+            "أطراف صناعية",
+            "bionic body parts",
+            "التقدم الطبي",
+            "قراءة الوحدة السابعة"
+          ],
+          "keywords_en": [
+            "bionic body parts",
+            "medical advances",
+            "unit 7 reading",
+            "inventions"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 48
+    },
+    {
+      "number": 8,
+      "title": "Which way at 16?",
+      "title_en": "Which way at 16?",
+      "start_page": 49,
+      "lessons": [
+        {
+          "number": null,
+          "title": "Vocabulary and reading: academic or vocational route?",
+          "title_en": "Vocabulary and reading: academic or vocational route?",
+          "start_page": 49,
+          "end_page": 52,
+          "summary_ar": "قراءة عن اختيار المسار الأكاديمي أو المهني بعد سن 16، مع مفردات عن الدراسة والمهن.",
+          "summary_en": "Reading about choosing an academic or vocational route at 16, with study and career vocabulary.",
+          "key_ideas_ar": [
+            "مفردات مثل academic وvocational وqualification",
+            "مقارنة المسارين الأكاديمي والمهني",
+            "تكوين الكلمات able/ability وcompete/competitive"
+          ],
+          "key_ideas_en": [
+            "Vocabulary such as academic, vocational, qualification",
+            "Comparing academic and vocational routes",
+            "Word formation able/ability, compete/competitive"
+          ],
+          "keywords_ar": [
+            "التعليم المهني",
+            "academic vocational",
+            "اختيار التخصص",
+            "Which way at 16"
+          ],
+          "keywords_en": [
+            "academic or vocational",
+            "career choice",
+            "Which way at 16",
+            "unit 8 reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "Second and third conditionals",
+          "title_en": "Second and third conditionals",
+          "start_page": 53,
+          "end_page": 53,
+          "summary_ar": "الجملة الشرطية الثانية والثالثة للتعبير عن مواقف خيالية في الحاضر والماضي.",
+          "summary_en": "Second and third conditionals for imaginary situations in the present and past.",
+          "key_ideas_ar": [
+            "الشرطية الثانية If + past, would + verb",
+            "الشرطية الثالثة If + had + p.p., would have + p.p.",
+            "التمييز بين الحالتين"
+          ],
+          "key_ideas_en": [
+            "Second conditional: If + past, would + verb",
+            "Third conditional: If + had + p.p., would have + p.p.",
+            "Distinguishing the two"
+          ],
+          "keywords_ar": [
+            "الجمل الشرطية",
+            "second conditional",
+            "third conditional",
+            "if"
+          ],
+          "keywords_en": [
+            "conditionals",
+            "second conditional",
+            "third conditional",
+            "if clauses"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "Writing a personal statement",
+          "title_en": "Writing a personal statement",
+          "start_page": 54,
+          "end_page": 59,
+          "summary_ar": "كتابة بيان شخصي (personal statement) منظم في فقرات عن الاهتمامات والمهارات والمهنة المرغوبة.",
+          "summary_en": "Writing an organised personal statement in paragraphs about interests, skills and a possible career.",
+          "key_ideas_ar": [
+            "تنظيم البيان الشخصي في فقرات",
+            "وصف الاهتمامات والمهنة المحتملة",
+            "استخدام نموذج للكتابة"
+          ],
+          "key_ideas_en": [
+            "Organising a personal statement into paragraphs",
+            "Describing interests and a possible career",
+            "Writing from a model"
+          ],
+          "keywords_ar": [
+            "بيان شخصي",
+            "personal statement",
+            "كتابة السيرة",
+            "writing"
+          ],
+          "keywords_en": [
+            "personal statement",
+            "writing about yourself",
+            "career writing",
+            "CV"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 59
+    },
+    {
+      "number": 9,
+      "title": "Healthy eating – healthy body",
+      "title_en": "Healthy eating – healthy body",
+      "start_page": 60,
+      "lessons": [
+        {
+          "number": null,
+          "title": "Vocabulary and reading: How to be healthier",
+          "title_en": "Vocabulary and reading: How to be healthier",
+          "start_page": 60,
+          "end_page": 62,
+          "summary_ar": "قراءة نص عن الأكل الصحي والنظام الغذائي المتوازن، مع مفردات عن الغذاء.",
+          "summary_en": "Reading about healthy eating and a balanced diet, with food vocabulary.",
+          "key_ideas_ar": [
+            "مفردات مثل balanced وcalorie وnutrient وportion",
+            "فهم النظام الغذائي المتوازن",
+            "تكوين الكلمات day/daily وsurprise/surprising"
+          ],
+          "key_ideas_en": [
+            "Vocabulary such as balanced, calorie, nutrient, portion",
+            "Understanding a balanced diet",
+            "Word formation day/daily, surprised/surprising"
+          ],
+          "keywords_ar": [
+            "الأكل الصحي",
+            "healthy eating",
+            "غذاء متوازن",
+            "قراءة الوحدة التاسعة"
+          ],
+          "keywords_en": [
+            "healthy eating",
+            "balanced diet",
+            "nutrients",
+            "unit 9 reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "Relative clauses (who / which / that)",
+          "title_en": "Relative clauses (who / which / that)",
+          "start_page": 63,
+          "end_page": 63,
+          "summary_ar": "جمل الصلة باستخدام who وwhich وthat لربط جملتين.",
+          "summary_en": "Relative clauses with who, which and that to join two sentences.",
+          "key_ideas_ar": [
+            "who للأشخاص",
+            "which للأشياء",
+            "that للاثنين",
+            "دمج جملتين في جملة واحدة"
+          ],
+          "key_ideas_en": [
+            "who for people",
+            "which for things",
+            "that for both",
+            "Combining two sentences into one"
+          ],
+          "keywords_ar": [
+            "ضمائر الوصل",
+            "relative clauses",
+            "who which that",
+            "جمل الصلة"
+          ],
+          "keywords_en": [
+            "relative clauses",
+            "who which that",
+            "relative pronouns",
+            "joining sentences"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 63
+    },
+    {
+      "number": 10,
+      "title": "Talking about tomorrow's world",
+      "title_en": "Talking about tomorrow's world",
+      "start_page": 64,
+      "lessons": [
+        {
+          "number": null,
+          "title": "Vocabulary and reading: Say it how you see it (future good or future terrible?)",
+          "title_en": "Vocabulary and reading: Say it how you see it (future good or future terrible?)",
+          "start_page": 64,
+          "end_page": 66,
+          "summary_ar": "قراءة نص عن مستقبل العالم بين التفاؤل والتشاؤم، مع مفردات وتكوين كلمات.",
+          "summary_en": "Reading about whether the future world will be good or terrible, with vocabulary and word formation.",
+          "key_ideas_ar": [
+            "مفردات مثل starve وsurvive وimprove",
+            "disaster/disastrous وpeace/peaceful",
+            "التعبير عن الرأي في المستقبل"
+          ],
+          "key_ideas_en": [
+            "Vocabulary such as starve, survive, improve",
+            "disaster/disastrous, peace/peaceful",
+            "Expressing opinions about the future"
+          ],
+          "keywords_ar": [
+            "مستقبل العالم",
+            "tomorrow's world",
+            "قراءة الوحدة العاشرة",
+            "Say it how you see it"
+          ],
+          "keywords_en": [
+            "tomorrow's world",
+            "future of the world",
+            "unit 10 reading",
+            "word formation"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "The passive (present, past, perfect, future)",
+          "title_en": "The passive (present, past, perfect, future)",
+          "start_page": 67,
+          "end_page": 67,
+          "summary_ar": "المبني للمجهول في المضارع والماضي والتام والمستقبل.",
+          "summary_en": "The passive voice in present, past, perfect and future tenses.",
+          "key_ideas_ar": [
+            "تكوين المبني للمجهول be + past participle",
+            "المبني للمجهول في الأزمنة المختلفة",
+            "تحويل الجملة من المعلوم للمجهول"
+          ],
+          "key_ideas_en": [
+            "Form: be + past participle",
+            "Passive in different tenses",
+            "Changing active sentences to passive"
+          ],
+          "keywords_ar": [
+            "المبني للمجهول",
+            "passive voice",
+            "active passive",
+            "المجهول"
+          ],
+          "keywords_en": [
+            "passive voice",
+            "active to passive",
+            "was set up",
+            "will be forced"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "Listening: climate change and population growth",
+          "title_en": "Listening: climate change and population growth",
+          "start_page": 68,
+          "end_page": 73,
+          "summary_ar": "الاستماع إلى نص عن التغير المناخي والنمو السكاني وترتيب المشكلات وأسبابها ونتائجها والحلول.",
+          "summary_en": "Listening to a text about climate change and population growth and ordering problems, causes, results and actions.",
+          "key_ideas_ar": [
+            "الاستماع لتحديد النقاط بالترتيب",
+            "مشكلات التغير المناخي",
+            "النمو السكاني ونتائجه"
+          ],
+          "key_ideas_en": [
+            "Listening to order points",
+            "Climate change problems",
+            "Population growth and its results"
+          ],
+          "keywords_ar": [
+            "التغير المناخي",
+            "climate change",
+            "النمو السكاني",
+            "استماع"
+          ],
+          "keywords_en": [
+            "climate change",
+            "population growth",
+            "listening",
+            "global problems"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 73
+    }
+  ]
+}

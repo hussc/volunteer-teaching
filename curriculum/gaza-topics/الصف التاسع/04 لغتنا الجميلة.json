@@ -1,0 +1,1566 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 9,
+  "track": null,
+  "section": "الصف التاسع",
+  "subject": "لغتنا الجميلة",
+  "subject_en": "Arabic Language",
+  "language": "ar",
+  "book_title": "اللغة العربية – الصف التاسع – الرزمة التعليمية",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/m/4092",
+  "pdf": "gaza/الصف التاسع/04 لغتنا الجميلة.pdf",
+  "page_count": 151,
+  "same_book_as": [],
+  "notes": "12 units numbered in the body but untitled; the reading-text title is used as unit title. Lessons are skill sections (reading, poem, morphology/grammar, rhetoric, spelling, composition). Formative tests (اختبار تقويمي) at pp. 39-41, 75-77, 116-119, 150-151 skipped. Printed page = PDF page.",
+  "units": [
+    {
+      "number": 1,
+      "title": "سفينة الرحمة",
+      "title_en": "The Ark of Mercy",
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": null,
+          "title": "القراءة: سفينة الرحمة",
+          "title_en": "Reading: The ark of mercy (Surat Nuh)",
+          "start_page": 4,
+          "end_page": 7,
+          "summary_ar": "قراءة نص \"سفينة الرحمة\" المستوحى من قصة نبي الله نوح عليه السلام، وفهم معانيه وقيمه عن الرحمة والنجاة.",
+          "summary_en": "Reading \"The Ark of Mercy\", a text inspired by the story of the Prophet Nuh (Noah), and understanding its meanings and values of mercy and salvation.",
+          "key_ideas_ar": [
+            "فهم الفكرة العامة والأفكار الرئيسة",
+            "معاني المفردات الجديدة",
+            "القيم المستفادة من القصة"
+          ],
+          "key_ideas_en": [
+            "Main idea and key points",
+            "Meaning of new vocabulary",
+            "Values drawn from the story"
+          ],
+          "keywords_ar": [
+            "سفينة الرحمة",
+            "قصة نوح",
+            "درس قراءة",
+            "عربي تاسع"
+          ],
+          "keywords_en": [
+            "the ark of mercy",
+            "story of Noah",
+            "reading lesson",
+            "Arabic grade 9"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "النص الشعري: ولد الهدى",
+          "title_en": "Poem: Guidance was born",
+          "start_page": 8,
+          "end_page": 9,
+          "summary_ar": "دراسة قصيدة \"وُلد الهدى\" في مدح النبي محمد ﷺ والاحتفاء بمولده، وفهم معانيها وصورها الجمالية.",
+          "summary_en": "Studying the poem \"Guidance was born\", praising the Prophet Muhammad ﷺ and celebrating his birth, and understanding its meanings and imagery.",
+          "key_ideas_ar": [
+            "الفكرة العامة للقصيدة",
+            "شرح الأبيات",
+            "الصور الفنية والعاطفة",
+            "المديح النبوي"
+          ],
+          "key_ideas_en": [
+            "Main idea of the poem",
+            "Explaining the verses",
+            "Imagery and emotion",
+            "Poetry praising the Prophet"
+          ],
+          "keywords_ar": [
+            "ولد الهدى",
+            "قصيدة المديح النبوي",
+            "شرح القصيدة",
+            "نص شعري"
+          ],
+          "keywords_en": [
+            "Guidance was born poem",
+            "prophetic praise poetry",
+            "poem explanation"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد: الميزان الصرفي",
+          "title_en": "Grammar/Morphology: The morphological scale",
+          "start_page": 10,
+          "end_page": 13,
+          "summary_ar": "الميزان الصرفي (فعل) ووزن الكلمات به، ومعرفة الحروف الأصلية والزائدة.",
+          "summary_en": "The morphological scale (fa'ala) and weighing words with it, and telling root letters from added letters.",
+          "key_ideas_ar": [
+            "الميزان الصرفي ف ع ل",
+            "مقابلة الحروف الأصلية بالفاء والعين واللام",
+            "وزن الكلمات المزيدة",
+            "تجريد الكلمة من حروف الزيادة"
+          ],
+          "key_ideas_en": [
+            "The scale f-'-l",
+            "Matching root letters to f, ', l",
+            "Weighing augmented words",
+            "Removing added letters"
+          ],
+          "keywords_ar": [
+            "الميزان الصرفي",
+            "وزن الكلمة",
+            "الحروف الأصلية والزائدة",
+            "الصرف"
+          ],
+          "keywords_en": [
+            "morphological scale",
+            "word pattern",
+            "root letters",
+            "Arabic morphology"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "البلاغة: الإيجاز",
+          "title_en": "Rhetoric: Concision (ijaz)",
+          "start_page": 14,
+          "end_page": 16,
+          "summary_ar": "الإيجاز في البلاغة: التعبير عن المعنى الكثير بألفاظ قليلة، وأنواعه.",
+          "summary_en": "Concision (ijaz) in rhetoric: expressing a lot of meaning in few words, and its types.",
+          "key_ideas_ar": [
+            "تعريف الإيجاز",
+            "إيجاز القصر وإيجاز الحذف",
+            "أمثلة من النصوص"
+          ],
+          "key_ideas_en": [
+            "Definition of ijaz",
+            "Concision by brevity and by omission",
+            "Examples from texts"
+          ],
+          "keywords_ar": [
+            "الإيجاز",
+            "البلاغة",
+            "إيجاز القصر",
+            "إيجاز الحذف"
+          ],
+          "keywords_en": [
+            "concision",
+            "ijaz",
+            "Arabic rhetoric",
+            "balagha"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الإملاء: حذف ألف (ما) الاستفهامية",
+          "title_en": "Spelling: Dropping the alif of interrogative 'ma'",
+          "start_page": 17,
+          "end_page": 18,
+          "summary_ar": "حذف ألف \"ما\" الاستفهامية إذا سبقها حرف جر، مثل: لِمَ، عَمَّ، فيمَ.",
+          "summary_en": "Dropping the alif of interrogative \"ma\" when a preposition comes before it, as in lima, 'amma, fima.",
+          "key_ideas_ar": [
+            "حذف ألف ما الاستفهامية بعد حرف الجر",
+            "التمييز بين ما الاستفهامية وغيرها",
+            "أمثلة مثل لِمَ وبِمَ وعَمَّ"
+          ],
+          "key_ideas_en": [
+            "Dropping the alif after a preposition",
+            "Telling interrogative ma from other ma",
+            "Examples like lima, bima, 'amma"
+          ],
+          "keywords_ar": [
+            "حذف ألف ما",
+            "ما الاستفهامية",
+            "إملاء",
+            "لم عم فيم"
+          ],
+          "keywords_en": [
+            "interrogative ma",
+            "dropping alif",
+            "Arabic spelling",
+            "imla"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "التعبير: المقالة",
+          "title_en": "Composition: The essay",
+          "start_page": 19,
+          "end_page": 19,
+          "summary_ar": "كتابة المقالة: تعريفها وخصائصها وكيفية كتابة مقالة في موضوع محدد.",
+          "summary_en": "Writing an essay: what it is, its features and how to write one on a given topic.",
+          "key_ideas_ar": [
+            "تعريف المقالة",
+            "خصائص المقالة الجيدة",
+            "اختيار الموضوع وجمع الأفكار"
+          ],
+          "key_ideas_en": [
+            "Definition of the essay",
+            "Features of a good essay",
+            "Choosing a topic and gathering ideas"
+          ],
+          "keywords_ar": [
+            "المقالة",
+            "كتابة مقالة",
+            "التعبير",
+            "تعبير كتابي"
+          ],
+          "keywords_en": [
+            "essay writing",
+            "the essay",
+            "composition",
+            "Arabic writing"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 19
+    },
+    {
+      "number": 2,
+      "title": "من ذاكرة جدي",
+      "title_en": "From My Grandfather's Memory",
+      "start_page": 20,
+      "lessons": [
+        {
+          "number": null,
+          "title": "القراءة: من ذاكرة جدي",
+          "title_en": "Reading: From my grandfather's memory",
+          "start_page": 20,
+          "end_page": 23,
+          "summary_ar": "قراءة النص القصصي \"من ذاكرة جدي\" الذي يعرض جانباً من حياة الشعب الفلسطيني ويوثق ذاكرة الوطن.",
+          "summary_en": "Reading the story \"From my grandfather's memory\", which shows part of Palestinian life and records the homeland's memory.",
+          "key_ideas_ar": [
+            "الفكرة العامة للنص",
+            "عناصر القصة",
+            "الحنين للوطن والذاكرة الفلسطينية",
+            "معاني المفردات"
+          ],
+          "key_ideas_en": [
+            "Main idea of the text",
+            "Story elements",
+            "Longing for the homeland and Palestinian memory",
+            "Vocabulary meanings"
+          ],
+          "keywords_ar": [
+            "من ذاكرة جدي",
+            "الذاكرة الفلسطينية",
+            "نص قصصي",
+            "قراءة"
+          ],
+          "keywords_en": [
+            "from my grandfather's memory",
+            "Palestinian memory",
+            "short story",
+            "reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "النص الشعري: يا أحبائي",
+          "title_en": "Poem: O my loved ones",
+          "start_page": 24,
+          "end_page": 27,
+          "summary_ar": "دراسة قصيدة \"يا أحبائي\" وفهم معانيها وعاطفتها وأساليبها اللغوية مثل التعجب والاستفهام.",
+          "summary_en": "Studying the poem \"O my loved ones\", its meanings, emotion and language styles such as exclamation and questions.",
+          "key_ideas_ar": [
+            "الفكرة العامة للقصيدة",
+            "شرح الأبيات",
+            "الأساليب: التعجب والاستفهام والنفي"
+          ],
+          "key_ideas_en": [
+            "Main idea of the poem",
+            "Explaining the verses",
+            "Styles: exclamation, question, negation"
+          ],
+          "keywords_ar": [
+            "يا أحبائي",
+            "قصيدة",
+            "نص شعري",
+            "شرح الأبيات"
+          ],
+          "keywords_en": [
+            "O my loved ones poem",
+            "poem explanation",
+            "Arabic poetry"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد: الفعل المجرد (الثلاثي والرباعي)",
+          "title_en": "Grammar/Morphology: Bare verbs (triliteral and quadriliteral)",
+          "start_page": 28,
+          "end_page": 29,
+          "summary_ar": "الفعل المجرد الثلاثي والرباعي: معرفة حروفه الأصلية وأوزانه.",
+          "summary_en": "Bare verbs (triliteral and quadriliteral): their root letters and patterns.",
+          "key_ideas_ar": [
+            "تعريف الفعل المجرد",
+            "الثلاثي المجرد وأوزانه",
+            "الرباعي المجرد ووزنه فعلل",
+            "التمييز بين المجرد والمزيد"
+          ],
+          "key_ideas_en": [
+            "What a bare verb is",
+            "Bare triliteral verbs and their patterns",
+            "Bare quadriliteral pattern fa'lala",
+            "Bare vs augmented"
+          ],
+          "keywords_ar": [
+            "الفعل المجرد",
+            "الثلاثي المجرد",
+            "الرباعي المجرد",
+            "الصرف"
+          ],
+          "keywords_en": [
+            "bare verb",
+            "triliteral verb",
+            "quadriliteral verb",
+            "Arabic morphology"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "التعبير: بنية المقالة",
+          "title_en": "Composition: Structure of the essay",
+          "start_page": 30,
+          "end_page": 30,
+          "summary_ar": "بنية المقالة: المقدمة والعرض والخاتمة وما يتضمنه كل جزء.",
+          "summary_en": "Structure of the essay: introduction, body and conclusion and what each part contains.",
+          "key_ideas_ar": [
+            "المقدمة تمهد للموضوع",
+            "العرض يتضمن الأفكار والأدلة",
+            "الخاتمة تلخص الفكرة"
+          ],
+          "key_ideas_en": [
+            "The introduction prepares the topic",
+            "The body holds ideas and evidence",
+            "The conclusion sums up"
+          ],
+          "keywords_ar": [
+            "بنية المقالة",
+            "المقدمة والعرض والخاتمة",
+            "كتابة مقالة",
+            "التعبير"
+          ],
+          "keywords_en": [
+            "essay structure",
+            "introduction body conclusion",
+            "essay writing"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 30
+    },
+    {
+      "number": 3,
+      "title": "الموت المتربص على الطرقات",
+      "title_en": "Death Lurking on the Roads",
+      "start_page": 31,
+      "lessons": [
+        {
+          "number": null,
+          "title": "القراءة: الموت المتربص على الطرقات",
+          "title_en": "Reading: Death lurking on the roads",
+          "start_page": 31,
+          "end_page": 33,
+          "summary_ar": "قراءة نص \"الموت المتربص على الطرقات\" عن حوادث السير وأسبابها وطرق الوقاية منها.",
+          "summary_en": "Reading \"Death lurking on the roads\" about traffic accidents, their causes and how to prevent them.",
+          "key_ideas_ar": [
+            "أسباب حوادث الطرق",
+            "قواعد السلامة المرورية",
+            "حق الأولوية في الطريق",
+            "دور الفرد في الوقاية"
+          ],
+          "key_ideas_en": [
+            "Causes of road accidents",
+            "Traffic safety rules",
+            "Right of way",
+            "The individual's role in prevention"
+          ],
+          "keywords_ar": [
+            "حوادث الطرق",
+            "السلامة المرورية",
+            "الموت المتربص على الطرقات",
+            "قراءة"
+          ],
+          "keywords_en": [
+            "road accidents",
+            "traffic safety",
+            "death on the roads",
+            "reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد: الفعل المزيد الثلاثي",
+          "title_en": "Grammar/Morphology: Augmented triliteral verbs",
+          "start_page": 34,
+          "end_page": 36,
+          "summary_ar": "الفعل الثلاثي المزيد بحرف أو حرفين أو ثلاثة أحرف وأوزانه.",
+          "summary_en": "Augmented triliteral verbs with one, two or three added letters, and their patterns.",
+          "key_ideas_ar": [
+            "المزيد بحرف مثل أفعل وفعّل وفاعل",
+            "المزيد بحرفين مثل انفعل وافتعل وتفاعل",
+            "المزيد بثلاثة مثل استفعل",
+            "معرفة حروف الزيادة"
+          ],
+          "key_ideas_en": [
+            "One added letter: af'ala, fa''ala, fa'ala",
+            "Two: infa'ala, ifta'ala, tafa'ala",
+            "Three: istaf'ala",
+            "Identifying added letters"
+          ],
+          "keywords_ar": [
+            "الفعل المزيد",
+            "أوزان المزيد",
+            "استفعل",
+            "الصرف"
+          ],
+          "keywords_en": [
+            "augmented verb",
+            "verb patterns",
+            "added letters",
+            "Arabic morphology"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الإملاء: مراجعة الهمزة المتوسطة",
+          "title_en": "Spelling: Review of medial hamza",
+          "start_page": 37,
+          "end_page": 41,
+          "summary_ar": "مراجعة كتابة الهمزة المتوسطة على الألف أو الواو أو الياء أو السطر حسب أقوى الحركتين.",
+          "summary_en": "Reviewing how to write the medial hamza on alif, waw, ya or the line according to the stronger vowel.",
+          "key_ideas_ar": [
+            "ترتيب قوة الحركات: الكسرة ثم الضمة ثم الفتحة ثم السكون",
+            "الهمزة المتوسطة على نبرة",
+            "الهمزة على السطر"
+          ],
+          "key_ideas_en": [
+            "Vowel strength: kasra, damma, fatha, sukun",
+            "Medial hamza on a seat",
+            "Hamza on the line"
+          ],
+          "keywords_ar": [
+            "الهمزة المتوسطة",
+            "كتابة الهمزة",
+            "إملاء",
+            "همزة على نبرة"
+          ],
+          "keywords_en": [
+            "medial hamza",
+            "writing hamza",
+            "Arabic spelling"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 41
+    },
+    {
+      "number": 4,
+      "title": "التعليم المهني رفعة وتميز",
+      "title_en": "Vocational Education: Distinction and Excellence",
+      "start_page": 42,
+      "lessons": [
+        {
+          "number": null,
+          "title": "القراءة: التعليم المهني رفعة وتميز",
+          "title_en": "Reading: Vocational education: distinction and excellence",
+          "start_page": 42,
+          "end_page": 45,
+          "summary_ar": "قراءة نص \"التعليم المهني رفعة وتميز\" عن أهمية التعليم المهني والتقني ومكانة أصحاب المهن.",
+          "summary_en": "Reading \"Vocational education: distinction and excellence\" about the importance of vocational and technical education and the status of skilled workers.",
+          "key_ideas_ar": [
+            "أهمية التعليم المهني للمجتمع",
+            "تغيير النظرة إلى المهن",
+            "حاجة سوق العمل الفلسطيني"
+          ],
+          "key_ideas_en": [
+            "Importance of vocational education",
+            "Changing attitudes to trades",
+            "Needs of the Palestinian job market"
+          ],
+          "keywords_ar": [
+            "التعليم المهني",
+            "المهن",
+            "التعليم التقني",
+            "قراءة"
+          ],
+          "keywords_en": [
+            "vocational education",
+            "trades",
+            "technical education",
+            "reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد: مصادر الفعل المجرد (الثلاثي والرباعي)",
+          "title_en": "Grammar/Morphology: Verbal nouns of bare verbs",
+          "start_page": 46,
+          "end_page": 49,
+          "summary_ar": "مصادر الفعل المجرد الثلاثي والرباعي، وكيفية صياغة مصدر الرباعي.",
+          "summary_en": "Verbal nouns (masdar) of bare triliteral and quadriliteral verbs, and how to form the quadriliteral masdar.",
+          "key_ideas_ar": [
+            "مصادر الثلاثي سماعية تُعرف بالمعجم",
+            "مصدر الرباعي على وزن فعللة وفعلال",
+            "استخراج المصدر من الجملة"
+          ],
+          "key_ideas_en": [
+            "Triliteral masdars are learned by hearing/dictionary",
+            "Quadriliteral masdar: fa'lala, fi'lal",
+            "Finding the masdar in a sentence"
+          ],
+          "keywords_ar": [
+            "المصدر",
+            "مصادر الثلاثي",
+            "مصدر الرباعي",
+            "الصرف"
+          ],
+          "keywords_en": [
+            "verbal noun",
+            "masdar",
+            "triliteral masdar",
+            "Arabic morphology"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "البلاغة: الإطناب",
+          "title_en": "Rhetoric: Elaboration (itnab)",
+          "start_page": 50,
+          "end_page": 51,
+          "summary_ar": "الإطناب في البلاغة: زيادة اللفظ على المعنى لفائدة، وصوره مثل ذكر الخاص بعد العام.",
+          "summary_en": "Elaboration (itnab) in rhetoric: using more words than needed for a purpose, and its forms such as mentioning the specific after the general.",
+          "key_ideas_ar": [
+            "تعريف الإطناب",
+            "ذكر الخاص بعد العام والعام بعد الخاص",
+            "التكرار لغرض",
+            "الفرق بين الإيجاز والإطناب"
+          ],
+          "key_ideas_en": [
+            "Definition of itnab",
+            "Specific after general and general after specific",
+            "Repetition for a purpose",
+            "Ijaz vs itnab"
+          ],
+          "keywords_ar": [
+            "الإطناب",
+            "البلاغة",
+            "ذكر الخاص بعد العام",
+            "الإيجاز والإطناب"
+          ],
+          "keywords_en": [
+            "elaboration",
+            "itnab",
+            "Arabic rhetoric",
+            "balagha"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 51
+    },
+    {
+      "number": 5,
+      "title": "هجرة النورس الخريفية",
+      "title_en": "The Seagull's Autumn Migration",
+      "start_page": 52,
+      "lessons": [
+        {
+          "number": null,
+          "title": "القراءة: هجرة النورس الخريفية",
+          "title_en": "Reading: The seagull's autumn migration",
+          "start_page": 52,
+          "end_page": 55,
+          "summary_ar": "قراءة قصة \"هجرة النورس الخريفية\" للأديب الفلسطيني عثمان أبو جحجوح وتحليل رموزها وأحداثها.",
+          "summary_en": "Reading the story \"The seagull's autumn migration\" by Palestinian writer Othman Abu Jahjouh and analysing its symbols and events.",
+          "key_ideas_ar": [
+            "التعريف بالكاتب",
+            "أحداث القصة وشخصياتها",
+            "الرمز في القصة وإشارته إلى ظلم الاحتلال"
+          ],
+          "key_ideas_en": [
+            "About the writer",
+            "Events and characters",
+            "Symbolism pointing to the injustice of occupation"
+          ],
+          "keywords_ar": [
+            "هجرة النورس الخريفية",
+            "عثمان أبو جحجوح",
+            "قصة قصيرة",
+            "الرمز"
+          ],
+          "keywords_en": [
+            "the seagull's migration",
+            "short story",
+            "symbolism",
+            "Palestinian literature"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "النص الشعري: صلاة إلى العام الجديد",
+          "title_en": "Poem: A prayer to the new year",
+          "start_page": 56,
+          "end_page": 57,
+          "summary_ar": "دراسة قصيدة \"صلاة إلى العام الجديد\" التي تعبّر عن حال الإنسان الفلسطيني وآماله مع مطلع كل عام.",
+          "summary_en": "Studying the poem \"A prayer to the new year\", which expresses the Palestinian's situation and hopes at the start of each year.",
+          "key_ideas_ar": [
+            "الفكرة العامة للقصيدة",
+            "مشاعر الأمل والألم",
+            "الصور الفنية",
+            "شرح الأبيات"
+          ],
+          "key_ideas_en": [
+            "Main idea",
+            "Feelings of hope and pain",
+            "Imagery",
+            "Explaining the verses"
+          ],
+          "keywords_ar": [
+            "صلاة إلى العام الجديد",
+            "قصيدة",
+            "نص شعري",
+            "العام الجديد"
+          ],
+          "keywords_en": [
+            "prayer to the new year poem",
+            "Arabic poetry",
+            "poem explanation"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد: مصدر المزيد",
+          "title_en": "Grammar/Morphology: Verbal nouns of augmented verbs",
+          "start_page": 58,
+          "end_page": 61,
+          "summary_ar": "صياغة مصادر الأفعال المزيدة الثلاثية والرباعية وفق أوزانها.",
+          "summary_en": "Forming the verbal nouns of augmented triliteral and quadriliteral verbs according to their patterns.",
+          "key_ideas_ar": [
+            "مصادر المزيد قياسية",
+            "أوزان مثل إفعال وتفعيل ومفاعلة وانفعال وافتعال واستفعال",
+            "استخراج المصدر وفعله"
+          ],
+          "key_ideas_en": [
+            "Augmented masdars follow rules",
+            "Patterns like if'al, taf'il, mufa'ala, infi'al, ifti'al, istif'al",
+            "Finding the masdar and its verb"
+          ],
+          "keywords_ar": [
+            "مصدر المزيد",
+            "مصادر الأفعال المزيدة",
+            "استفعال",
+            "الصرف"
+          ],
+          "keywords_en": [
+            "masdar of augmented verbs",
+            "verbal noun patterns",
+            "Arabic morphology"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الإملاء: الهمزة وفق الحركة الإعرابية",
+          "title_en": "Spelling: Hamza according to case ending",
+          "start_page": 62,
+          "end_page": 63,
+          "summary_ar": "كتابة الهمزة المتطرفة وفق الحركة الإعرابية عند تغيّر موقع الكلمة في الجملة.",
+          "summary_en": "Writing the final hamza according to the case ending when a word's position in the sentence changes.",
+          "key_ideas_ar": [
+            "تأثير الحركة الإعرابية على شكل الهمزة",
+            "كتابة الهمزة مع ضمائر الرفع والنصب والجر",
+            "أمثلة مثل أشلاؤهم وأشلائهم"
+          ],
+          "key_ideas_en": [
+            "How the case ending changes the hamza's seat",
+            "Hamza with attached pronouns in each case",
+            "Examples like ashla'uhum / ashla'ihim"
+          ],
+          "keywords_ar": [
+            "الهمزة والحركة الإعرابية",
+            "كتابة الهمزة",
+            "إملاء",
+            "الهمزة المتطرفة"
+          ],
+          "keywords_en": [
+            "hamza and case endings",
+            "writing hamza",
+            "Arabic spelling"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 63
+    },
+    {
+      "number": 6,
+      "title": "مناجاة القمر",
+      "title_en": "Communing with the Moon",
+      "start_page": 64,
+      "lessons": [
+        {
+          "number": null,
+          "title": "القراءة: مناجاة القمر",
+          "title_en": "Reading: Communing with the moon (al-Manfaluti)",
+          "start_page": 64,
+          "end_page": 69,
+          "summary_ar": "قراءة \"مناجاة القمر\" لمصطفى لطفي المنفلوطي، وهو نص وجداني يخاطب فيه الكاتب القمر ويبثه همومه.",
+          "summary_en": "Reading \"Communing with the moon\" by Mustafa Lutfi al-Manfaluti, an emotional text in which the writer addresses the moon and shares his worries.",
+          "key_ideas_ar": [
+            "التعريف بالمنفلوطي",
+            "أسلوب المناجاة",
+            "العاطفة والصور الفنية",
+            "الفكرة العامة"
+          ],
+          "key_ideas_en": [
+            "About al-Manfaluti",
+            "The style of munajat (intimate address)",
+            "Emotion and imagery",
+            "Main idea"
+          ],
+          "keywords_ar": [
+            "مناجاة القمر",
+            "المنفلوطي",
+            "نص وجداني",
+            "قراءة"
+          ],
+          "keywords_en": [
+            "communing with the moon",
+            "al-Manfaluti",
+            "Arabic prose",
+            "reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد: اسم الفاعل واسم المفعول",
+          "title_en": "Grammar/Morphology: Active and passive participles",
+          "start_page": 70,
+          "end_page": 73,
+          "summary_ar": "صياغة اسم الفاعل واسم المفعول من الفعل الثلاثي وغير الثلاثي.",
+          "summary_en": "Forming the active participle (ism al-fa'il) and passive participle (ism al-maf'ul) from triliteral and other verbs.",
+          "key_ideas_ar": [
+            "اسم الفاعل من الثلاثي على وزن فاعل",
+            "اسم المفعول من الثلاثي على وزن مفعول",
+            "من غير الثلاثي بإبدال حرف المضارعة ميماً مضمومة",
+            "كسر ما قبل الآخر للفاعل وفتحه للمفعول"
+          ],
+          "key_ideas_en": [
+            "Active participle from triliteral: fa'il",
+            "Passive participle: maf'ul",
+            "From longer verbs: replace the prefix with mu-",
+            "Kasra before the last letter for active, fatha for passive"
+          ],
+          "keywords_ar": [
+            "اسم الفاعل",
+            "اسم المفعول",
+            "صياغة اسم الفاعل",
+            "المشتقات"
+          ],
+          "keywords_en": [
+            "active participle",
+            "passive participle",
+            "ism al-fa'il",
+            "derived nouns"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "التعبير: المقالة العلمية",
+          "title_en": "Composition: The scientific essay",
+          "start_page": 74,
+          "end_page": 77,
+          "summary_ar": "كتابة المقالة العلمية: خصائصها ولغتها الدقيقة وطريقة عرض المعلومات.",
+          "summary_en": "Writing a scientific essay: its features, precise language and how to present information.",
+          "key_ideas_ar": [
+            "خصائص المقالة العلمية",
+            "الموضوعية ودقة المعلومات",
+            "تنظيم المقالة"
+          ],
+          "key_ideas_en": [
+            "Features of a scientific essay",
+            "Objectivity and accuracy",
+            "Organising the essay"
+          ],
+          "keywords_ar": [
+            "المقالة العلمية",
+            "كتابة مقالة",
+            "التعبير",
+            "تعبير كتابي"
+          ],
+          "keywords_en": [
+            "scientific essay",
+            "essay writing",
+            "composition"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 77
+    },
+    {
+      "number": 7,
+      "title": "أطيب ما تأكلون",
+      "title_en": "The Best of What You Eat",
+      "start_page": 78,
+      "lessons": [
+        {
+          "number": null,
+          "title": "القراءة: أطيب ما تأكلون",
+          "title_en": "Reading: The best of what you eat",
+          "start_page": 78,
+          "end_page": 81,
+          "summary_ar": "قراءة نص \"أطيب ما تأكلون\" عن تحري المؤمن الكسب الحلال الطيب واجتناب الحرام والشبهات.",
+          "summary_en": "Reading \"The best of what you eat\" about a believer seeking lawful, good earnings and avoiding what is forbidden or doubtful.",
+          "key_ideas_ar": [
+            "أهمية الكسب الحلال",
+            "أثر المال الحرام",
+            "القيم الأخلاقية في النص"
+          ],
+          "key_ideas_en": [
+            "Importance of lawful earning",
+            "Effects of unlawful money",
+            "Moral values in the text"
+          ],
+          "keywords_ar": [
+            "أطيب ما تأكلون",
+            "الكسب الحلال",
+            "قراءة",
+            "الحلال والحرام"
+          ],
+          "keywords_en": [
+            "the best of what you eat",
+            "lawful earnings",
+            "halal",
+            "reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد: المفعول به",
+          "title_en": "Grammar/Morphology: The direct object",
+          "start_page": 82,
+          "end_page": 85,
+          "summary_ar": "المفعول به: تعريفه وصوره (اسم ظاهر وضمير متصل ومنفصل) وحكمه الإعرابي.",
+          "summary_en": "The direct object (maf'ul bih): definition, forms (noun, attached and detached pronoun) and its case.",
+          "key_ideas_ar": [
+            "المفعول به منصوب",
+            "صور المفعول به: اسم ظاهر وضمير",
+            "تقديم المفعول به على الفاعل",
+            "علامات النصب"
+          ],
+          "key_ideas_en": [
+            "The object is accusative",
+            "Forms: noun and pronoun",
+            "Object placed before the subject",
+            "Signs of the accusative"
+          ],
+          "keywords_ar": [
+            "المفعول به",
+            "إعراب المفعول به",
+            "النحو",
+            "ضمير متصل"
+          ],
+          "keywords_en": [
+            "direct object",
+            "maf'ul bih",
+            "Arabic grammar",
+            "accusative"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "البلاغة: التقسيم",
+          "title_en": "Rhetoric: Division (taqsim)",
+          "start_page": 86,
+          "end_page": 87,
+          "summary_ar": "التقسيم في البلاغة: ذكر أمر متعدد ثم إضافة ما لكل جزء منه، وجماله.",
+          "summary_en": "Division (taqsim) in rhetoric: mentioning something with several parts and then giving what belongs to each part, and its beauty.",
+          "key_ideas_ar": [
+            "تعريف التقسيم",
+            "أمثلة من النصوص",
+            "أثر التقسيم في المعنى"
+          ],
+          "key_ideas_en": [
+            "Definition of taqsim",
+            "Examples from texts",
+            "Effect on meaning"
+          ],
+          "keywords_ar": [
+            "التقسيم",
+            "البلاغة",
+            "المحسنات البديعية",
+            "بلاغة تاسع"
+          ],
+          "keywords_en": [
+            "division",
+            "taqsim",
+            "Arabic rhetoric",
+            "balagha"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الإملاء: مواطن همزة الوصل",
+          "title_en": "Spelling: Positions of the connective hamza",
+          "start_page": 88,
+          "end_page": 89,
+          "summary_ar": "مواطن همزة الوصل في الأفعال والأسماء والحروف.",
+          "summary_en": "Where the connective hamza (hamzat al-wasl) is used in verbs, nouns and particles.",
+          "key_ideas_ar": [
+            "همزة الوصل تنطق في البدء وتسقط في الدرج",
+            "مواضعها في أمر الثلاثي والخماسي والسداسي ومصادرهما",
+            "أسماء مثل ابن واسم وامرأة",
+            "ال التعريف"
+          ],
+          "key_ideas_en": [
+            "Pronounced at the start, dropped in connected speech",
+            "In some imperatives and in 5- and 6-letter verbs and their masdars",
+            "Nouns like ibn, ism, imra'a",
+            "The definite article al-"
+          ],
+          "keywords_ar": [
+            "همزة الوصل",
+            "مواضع همزة الوصل",
+            "إملاء",
+            "همزة الوصل والقطع"
+          ],
+          "keywords_en": [
+            "connective hamza",
+            "hamzat al-wasl",
+            "Arabic spelling"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 89
+    },
+    {
+      "number": 8,
+      "title": "صفد حصن الجليل",
+      "title_en": "Safad, Fortress of Galilee",
+      "start_page": 90,
+      "lessons": [
+        {
+          "number": null,
+          "title": "القراءة: صفد حصن الجليل",
+          "title_en": "Reading: Safad, fortress of Galilee",
+          "start_page": 90,
+          "end_page": 93,
+          "summary_ar": "قراءة نص \"صفد حصن الجليل\" الذي يصف مدينة صفد وجمالها وتاريخها ومكانتها.",
+          "summary_en": "Reading \"Safad, fortress of Galilee\", describing the city of Safad, its beauty, history and importance.",
+          "key_ideas_ar": [
+            "موقع صفد وطبيعتها",
+            "تاريخ المدينة ومعالمها",
+            "الانتماء إلى المدن الفلسطينية"
+          ],
+          "key_ideas_en": [
+            "Safad's location and nature",
+            "The city's history and landmarks",
+            "Belonging to Palestinian cities"
+          ],
+          "keywords_ar": [
+            "صفد",
+            "حصن الجليل",
+            "مدن فلسطين",
+            "قراءة"
+          ],
+          "keywords_en": [
+            "Safad",
+            "Galilee",
+            "Palestinian cities",
+            "reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "النص الشعري: سنرجع يوماً",
+          "title_en": "Poem: We shall return one day",
+          "start_page": 94,
+          "end_page": 95,
+          "summary_ar": "دراسة قصيدة \"سنرجع يوماً\" التي تعبّر عن الحنين إلى الوطن والأمل بالعودة.",
+          "summary_en": "Studying the poem \"We shall return one day\", which expresses longing for the homeland and hope of return.",
+          "key_ideas_ar": [
+            "الفكرة العامة: الحنين والعودة",
+            "شرح الأبيات",
+            "الصور الفنية والعاطفة",
+            "الفرق في معاني الكلمات حسب السياق"
+          ],
+          "key_ideas_en": [
+            "Main idea: longing and return",
+            "Explaining the verses",
+            "Imagery and emotion",
+            "Word meanings in context"
+          ],
+          "keywords_ar": [
+            "سنرجع يوما",
+            "قصيدة العودة",
+            "الحنين للوطن",
+            "نص شعري"
+          ],
+          "keywords_en": [
+            "we shall return one day",
+            "poem of return",
+            "homeland",
+            "Arabic poetry"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد: المفعول فيه (الظرف)",
+          "title_en": "Grammar/Morphology: Adverb of time/place (maf'ul fih)",
+          "start_page": 96,
+          "end_page": 97,
+          "summary_ar": "المفعول فيه (ظرف الزمان وظرف المكان): تعريفه وإعرابه.",
+          "summary_en": "The adverb of time and place (maf'ul fih): definition and grammatical analysis.",
+          "key_ideas_ar": [
+            "ظرف الزمان يبين وقت الحدث",
+            "ظرف المكان يبين مكانه",
+            "الظرف منصوب",
+            "الظروف المبنية مثل الآن وحيث"
+          ],
+          "key_ideas_en": [
+            "Adverb of time shows when",
+            "Adverb of place shows where",
+            "The adverb is accusative",
+            "Indeclinable adverbs like al-ana and haythu"
+          ],
+          "keywords_ar": [
+            "المفعول فيه",
+            "ظرف الزمان",
+            "ظرف المكان",
+            "النحو"
+          ],
+          "keywords_en": [
+            "adverb of time and place",
+            "maf'ul fih",
+            "zarf",
+            "Arabic grammar"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الإملاء: مواطن همزة القطع",
+          "title_en": "Spelling: Positions of the disjunctive hamza",
+          "start_page": 98,
+          "end_page": 100,
+          "summary_ar": "مواطن همزة القطع في الأفعال والأسماء والحروف.",
+          "summary_en": "Where the disjunctive hamza (hamzat al-qat') is written, in verbs, nouns and particles.",
+          "key_ideas_ar": [
+            "همزة القطع تنطق وتكتب دائماً",
+            "مواضعها في الماضي الرباعي وأمره ومصدره",
+            "في الأسماء والحروف",
+            "التمييز بينها وبين همزة الوصل"
+          ],
+          "key_ideas_en": [
+            "Always pronounced and written",
+            "In 4-letter past verbs, their imperative and masdar",
+            "In nouns and particles",
+            "Telling it from the connective hamza"
+          ],
+          "keywords_ar": [
+            "همزة القطع",
+            "مواضع همزة القطع",
+            "إملاء",
+            "همزة الوصل والقطع"
+          ],
+          "keywords_en": [
+            "disjunctive hamza",
+            "hamzat al-qat'",
+            "Arabic spelling"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 100
+    },
+    {
+      "number": 9,
+      "title": "قناص يخطف بصره",
+      "title_en": "A Sniper Steals His Sight",
+      "start_page": 101,
+      "lessons": [
+        {
+          "number": null,
+          "title": "القراءة: قناص يخطف بصره",
+          "title_en": "Reading: A sniper steals his sight",
+          "start_page": 101,
+          "end_page": 104,
+          "summary_ar": "قراءة قصة \"قناص يخطف بصره\" للكاتب الفلسطيني زكي العيلة، عن فتى فقد بصره برصاص قناص.",
+          "summary_en": "Reading the story \"A sniper steals his sight\" by Palestinian writer Zaki al-Ela, about a boy who loses his sight to a sniper's bullet.",
+          "key_ideas_ar": [
+            "التعريف بالكاتب",
+            "أحداث القصة وشخصياتها",
+            "معاناة الفلسطيني تحت الاحتلال والصمود"
+          ],
+          "key_ideas_en": [
+            "About the writer",
+            "Events and characters",
+            "Palestinian suffering under occupation and steadfastness"
+          ],
+          "keywords_ar": [
+            "قناص يخطف بصره",
+            "زكي العيلة",
+            "قصة قصيرة",
+            "قراءة"
+          ],
+          "keywords_en": [
+            "a sniper steals his sight",
+            "Zaki al-Ela",
+            "short story",
+            "reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "النص الشعري: رسالة من الزنزانة",
+          "title_en": "Poem: A letter from the cell",
+          "start_page": 105,
+          "end_page": 108,
+          "summary_ar": "دراسة قصيدة \"رسالة من الزنزانة\" التي تصوّر مشاعر الأسير وصموده.",
+          "summary_en": "Studying the poem \"A letter from the cell\", which portrays a prisoner's feelings and resilience.",
+          "key_ideas_ar": [
+            "الفكرة العامة",
+            "مشاعر الأسير",
+            "الصور الفنية والعاطفة",
+            "شرح الأبيات"
+          ],
+          "key_ideas_en": [
+            "Main idea",
+            "The prisoner's feelings",
+            "Imagery and emotion",
+            "Explaining the verses"
+          ],
+          "keywords_ar": [
+            "رسالة من الزنزانة",
+            "الأسرى",
+            "قصيدة",
+            "نص شعري"
+          ],
+          "keywords_en": [
+            "letter from the cell",
+            "prisoners",
+            "Arabic poetry",
+            "poem"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد: المفعول المطلق",
+          "title_en": "Grammar/Morphology: The absolute object",
+          "start_page": 109,
+          "end_page": 112,
+          "summary_ar": "المفعول المطلق: تعريفه وأنواعه (المؤكد للفعل والمبين للنوع والمبين للعدد).",
+          "summary_en": "The absolute object (maf'ul mutlaq): definition and types (emphasising, showing kind, showing number).",
+          "key_ideas_ar": [
+            "المفعول المطلق مصدر منصوب من لفظ الفعل",
+            "المؤكد لفعله",
+            "المبين لنوعه",
+            "المبين لعدده"
+          ],
+          "key_ideas_en": [
+            "A masdar in the accusative from the same verb",
+            "Emphasising the verb",
+            "Showing the kind",
+            "Showing the number"
+          ],
+          "keywords_ar": [
+            "المفعول المطلق",
+            "أنواع المفعول المطلق",
+            "النحو",
+            "المصدر"
+          ],
+          "keywords_en": [
+            "absolute object",
+            "maf'ul mutlaq",
+            "Arabic grammar",
+            "cognate accusative"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "البلاغة: التورية",
+          "title_en": "Rhetoric: Double entendre (tawriya)",
+          "start_page": 113,
+          "end_page": 119,
+          "summary_ar": "التورية في البلاغة: ذكر لفظ له معنيان قريب ظاهر وبعيد مقصود.",
+          "summary_en": "Double entendre (tawriya) in rhetoric: using a word with two meanings, an obvious near one and an intended far one.",
+          "key_ideas_ar": [
+            "تعريف التورية",
+            "المعنى القريب والمعنى البعيد",
+            "أمثلة شعرية"
+          ],
+          "key_ideas_en": [
+            "Definition of tawriya",
+            "Near and far meanings",
+            "Poetic examples"
+          ],
+          "keywords_ar": [
+            "التورية",
+            "البلاغة",
+            "المحسنات البديعية",
+            "المعنى القريب والبعيد"
+          ],
+          "keywords_en": [
+            "double entendre",
+            "tawriya",
+            "Arabic rhetoric",
+            "balagha"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 119
+    },
+    {
+      "number": 10,
+      "title": "هكذا عاش أجدادنا (العونة)",
+      "title_en": "This Is How Our Ancestors Lived (al-'Awna)",
+      "start_page": 120,
+      "lessons": [
+        {
+          "number": null,
+          "title": "القراءة: هكذا عاش أجدادنا (العونة)",
+          "title_en": "Reading: This is how our ancestors lived (communal help)",
+          "start_page": 120,
+          "end_page": 125,
+          "summary_ar": "قراءة نص \"هكذا عاش أجدادنا (العونة)\" عن عادة التعاون الشعبي الفلسطيني في الأعمال كالحصاد والبناء.",
+          "summary_en": "Reading \"This is how our ancestors lived (al-'Awna)\" about the Palestinian tradition of communal help in work such as harvest and building.",
+          "key_ideas_ar": [
+            "مفهوم العونة",
+            "صور التعاون في المجتمع الفلسطيني قديماً",
+            "الحفاظ على التراث",
+            "قيم التكافل"
+          ],
+          "key_ideas_en": [
+            "What al-'Awna is",
+            "Forms of cooperation in old Palestinian society",
+            "Preserving heritage",
+            "Values of solidarity"
+          ],
+          "keywords_ar": [
+            "العونة",
+            "التراث الفلسطيني",
+            "التعاون",
+            "هكذا عاش أجدادنا"
+          ],
+          "keywords_en": [
+            "al-Awna",
+            "Palestinian heritage",
+            "cooperation",
+            "our ancestors"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "النص الشعري: الناس للناس",
+          "title_en": "Poem: People are for people",
+          "start_page": 126,
+          "end_page": 128,
+          "summary_ar": "دراسة قصيدة \"الناس للناس\" للشاعر العراقي معروف الرصافي عن التعاون والتكافل بين الناس.",
+          "summary_en": "Studying the poem \"People are for people\" by Iraqi poet Ma'ruf al-Rusafi about cooperation and mutual support.",
+          "key_ideas_ar": [
+            "التعريف بالرصافي",
+            "الفكرة العامة: التكافل الاجتماعي",
+            "شرح الأبيات والصور الفنية"
+          ],
+          "key_ideas_en": [
+            "About al-Rusafi",
+            "Main idea: social solidarity",
+            "Explaining verses and imagery"
+          ],
+          "keywords_ar": [
+            "الناس للناس",
+            "معروف الرصافي",
+            "قصيدة",
+            "نص شعري"
+          ],
+          "keywords_en": [
+            "people are for people",
+            "al-Rusafi",
+            "Arabic poetry",
+            "poem"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد: الاسم المجرور بحرف الجر",
+          "title_en": "Grammar/Morphology: Nouns governed by prepositions",
+          "start_page": 129,
+          "end_page": 131,
+          "summary_ar": "الاسم المجرور بحرف الجر: حروف الجر ومعانيها وعلامات الجر.",
+          "summary_en": "Nouns governed by prepositions: the prepositions, their meanings and the signs of the genitive.",
+          "key_ideas_ar": [
+            "حروف الجر مثل من وإلى وعن وعلى وفي",
+            "الاسم بعد حرف الجر مجرور",
+            "علامات الجر: الكسرة والياء والفتحة نيابة"
+          ],
+          "key_ideas_en": [
+            "Prepositions like min, ila, 'an, 'ala, fi",
+            "The noun after a preposition is genitive",
+            "Genitive signs: kasra, ya, fatha as substitute"
+          ],
+          "keywords_ar": [
+            "حروف الجر",
+            "الاسم المجرور",
+            "علامات الجر",
+            "النحو"
+          ],
+          "keywords_en": [
+            "prepositions",
+            "genitive noun",
+            "signs of jarr",
+            "Arabic grammar"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 131
+    },
+    {
+      "number": 11,
+      "title": "ومن يكتمها",
+      "title_en": "And Whoever Conceals It",
+      "start_page": 132,
+      "lessons": [
+        {
+          "number": null,
+          "title": "القراءة: ومن يكتمها...",
+          "title_en": "Reading: And whoever conceals it (testimony)",
+          "start_page": 132,
+          "end_page": 137,
+          "summary_ar": "قراءة قصة \"ومن يكتمها\" للأديب السوري وليد قصاب عن أهمية أداء الشهادة بالحق وعدم كتمانها.",
+          "summary_en": "Reading the story \"And whoever conceals it\" by Syrian writer Walid Qassab about the importance of giving truthful testimony and not hiding it.",
+          "key_ideas_ar": [
+            "التعريف بالكاتب",
+            "أحداث القصة",
+            "قيمة الشهادة بالحق والصدق",
+            "الصراع بين الخوف والواجب"
+          ],
+          "key_ideas_en": [
+            "About the writer",
+            "Events of the story",
+            "Value of truthful testimony",
+            "Conflict between fear and duty"
+          ],
+          "keywords_ar": [
+            "ومن يكتمها",
+            "وليد قصاب",
+            "الشهادة",
+            "قصة"
+          ],
+          "keywords_en": [
+            "and whoever conceals it",
+            "testimony",
+            "honesty",
+            "short story"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الإملاء: الأخطاء الشائعة (2)",
+          "title_en": "Spelling: Common errors (2)",
+          "start_page": 138,
+          "end_page": 138,
+          "summary_ar": "تصويب الأخطاء الإملائية الشائعة في الكتابة.",
+          "summary_en": "Correcting common spelling mistakes in writing.",
+          "key_ideas_ar": [
+            "التعرف على أخطاء إملائية شائعة",
+            "القاعدة الصحيحة لكل خطأ",
+            "التدريب على الكتابة السليمة"
+          ],
+          "key_ideas_en": [
+            "Recognising common spelling errors",
+            "The correct rule for each",
+            "Practising correct writing"
+          ],
+          "keywords_ar": [
+            "الأخطاء الإملائية الشائعة",
+            "إملاء",
+            "تصحيح الأخطاء",
+            "أخطاء شائعة"
+          ],
+          "keywords_en": [
+            "common spelling errors",
+            "Arabic spelling",
+            "correcting mistakes"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "التعبير: التعزية",
+          "title_en": "Composition: Condolence writing",
+          "start_page": 139,
+          "end_page": 139,
+          "summary_ar": "كتابة رسالة أو كلمة تعزية مناسبة في حالة الوفاة، وعباراتها المألوفة.",
+          "summary_en": "Writing a condolence message or speech for a death, and its usual expressions.",
+          "key_ideas_ar": [
+            "عناصر التعزية",
+            "عبارات المواساة المناسبة",
+            "مراعاة مشاعر أهل المتوفى"
+          ],
+          "key_ideas_en": [
+            "Parts of a condolence",
+            "Suitable expressions of comfort",
+            "Respecting the family's feelings"
+          ],
+          "keywords_ar": [
+            "التعزية",
+            "كتابة تعزية",
+            "رسالة تعزية",
+            "التعبير"
+          ],
+          "keywords_en": [
+            "condolence",
+            "writing condolences",
+            "sympathy message",
+            "composition"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 139
+    },
+    {
+      "number": 12,
+      "title": "ممتلكاتنا العامة عنوان انتمائنا",
+      "title_en": "Our Public Property Shows Our Belonging",
+      "start_page": 140,
+      "lessons": [
+        {
+          "number": null,
+          "title": "القراءة: ممتلكاتنا العامة عنوان انتمائنا",
+          "title_en": "Reading: Our public property is the sign of our belonging",
+          "start_page": 140,
+          "end_page": 144,
+          "summary_ar": "قراءة نص \"ممتلكاتنا العامة عنوان انتمائنا\" عن أهمية المحافظة على المرافق العامة بوصفها دليلاً على وعي المواطن وانتمائه.",
+          "summary_en": "Reading \"Our public property is the sign of our belonging\" about protecting public facilities as a sign of citizens' awareness and belonging.",
+          "key_ideas_ar": [
+            "مفهوم الممتلكات العامة",
+            "واجب المحافظة عليها وصيانتها",
+            "الانتماء والمواطنة"
+          ],
+          "key_ideas_en": [
+            "What public property is",
+            "The duty to protect and maintain it",
+            "Belonging and citizenship"
+          ],
+          "keywords_ar": [
+            "الممتلكات العامة",
+            "المرافق العامة",
+            "الانتماء",
+            "المواطنة"
+          ],
+          "keywords_en": [
+            "public property",
+            "public facilities",
+            "belonging",
+            "citizenship"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "النص الشعري: إرادة الحياة",
+          "title_en": "Poem: The will to live (al-Shabbi)",
+          "start_page": 145,
+          "end_page": 146,
+          "summary_ar": "دراسة قصيدة \"إرادة الحياة\" لأبي القاسم الشابي عن إرادة الشعوب في الحرية والحياة.",
+          "summary_en": "Studying the poem \"The will to live\" by Abu al-Qasim al-Shabbi about peoples' will for freedom and life.",
+          "key_ideas_ar": [
+            "التعريف بالشابي",
+            "الفكرة العامة: الإرادة تصنع الحياة",
+            "الصور الفنية والعاطفة",
+            "شرح الأبيات"
+          ],
+          "key_ideas_en": [
+            "About al-Shabbi",
+            "Main idea: will makes life",
+            "Imagery and emotion",
+            "Explaining verses"
+          ],
+          "keywords_ar": [
+            "إرادة الحياة",
+            "أبو القاسم الشابي",
+            "قصيدة",
+            "إذا الشعب يوما"
+          ],
+          "keywords_en": [
+            "the will to live",
+            "al-Shabbi",
+            "Arabic poetry",
+            "poem"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد: الجر بالإضافة",
+          "title_en": "Grammar/Morphology: The genitive construct (idafa)",
+          "start_page": 147,
+          "end_page": 151,
+          "summary_ar": "الجر بالإضافة: المضاف والمضاف إليه وأحكامهما.",
+          "summary_en": "The genitive construct (idafa): the first and second terms and their rules.",
+          "key_ideas_ar": [
+            "تعريف الإضافة",
+            "المضاف إليه مجرور دائماً",
+            "حذف التنوين ونون المثنى والجمع من المضاف",
+            "إعراب المضاف حسب موقعه"
+          ],
+          "key_ideas_en": [
+            "Definition of idafa",
+            "The second term is always genitive",
+            "Dropping tanwin and the nun of dual/plural from the first term",
+            "First term's case depends on its position"
+          ],
+          "keywords_ar": [
+            "الإضافة",
+            "المضاف والمضاف إليه",
+            "الجر بالإضافة",
+            "النحو"
+          ],
+          "keywords_en": [
+            "idafa",
+            "genitive construct",
+            "mudaf",
+            "Arabic grammar"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 151
+    }
+  ]
+}

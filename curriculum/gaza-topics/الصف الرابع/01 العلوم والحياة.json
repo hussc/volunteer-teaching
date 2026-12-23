@@ -1,0 +1,939 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 4,
+  "track": null,
+  "section": "الصف الرابع",
+  "subject": "العلوم والحياة",
+  "subject_en": "Science and Life",
+  "language": "ar",
+  "book_title": "العلوم والحياة - الصف الرابع - الرزمة التعليمية",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/storage/app/gaza/subjects/%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D9%88%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D8%A9%20%D9%A4%20%D9%88%D8%AD%D8%AF%D8%A7%D8%AA%20%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9%20%D8%BA%D8%B2%D8%A9.pdf",
+  "pdf": "gaza/الصف الرابع/01 العلوم والحياة.pdf",
+  "page_count": 99,
+  "same_book_as": [],
+  "notes": "TOC on page 2 (printed page + 2 = PDF page). Unit titles taken from the unit opener pages (the TOC gives none); unit 3 opener text is partly garbled and its title also covers the biodiversity/ecosystem lessons. Unit 4 lesson 5 is listed in the TOC as أهمية الصوت but headed سلوك الصوت in the body. Units 2 and 3 mix topics (animal/plant classification sit in unit 2).",
+  "units": [
+    {
+      "number": 1,
+      "title": "أجهزة جسم الإنسان",
+      "title_en": "Human body systems",
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "المجموعات الغذائية",
+          "title_en": "Food groups",
+          "start_page": 5,
+          "end_page": 7,
+          "summary_ar": "المجموعات الغذائية وأهميتها لجسم الإنسان: أغذية الطاقة وأغذية البناء وأغذية الوقاية.",
+          "summary_en": "Food groups and why the body needs them: energy foods, body-building foods and protective foods.",
+          "key_ideas_ar": [
+            "أغذية الطاقة تمد الجسم بالطاقة",
+            "أغذية البناء للنمو وتعويض الأنسجة التالفة",
+            "أغذية الوقاية من الأمراض"
+          ],
+          "key_ideas_en": [
+            "Energy foods give the body energy",
+            "Building foods for growth and repairing tissue",
+            "Protective foods prevent disease"
+          ],
+          "keywords_ar": [
+            "المجموعات الغذائية",
+            "أغذية الطاقة",
+            "أغذية البناء",
+            "أغذية الوقاية"
+          ],
+          "keywords_en": [
+            "food groups",
+            "energy foods",
+            "body-building foods",
+            "protective foods"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "الغذاء المتوازن",
+          "title_en": "Balanced diet",
+          "start_page": 8,
+          "end_page": 8,
+          "summary_ar": "الغذاء المتوازن والهرم الغذائي وكيف نختار كميات مناسبة من كل مجموعة غذائية.",
+          "summary_en": "A balanced diet and the food pyramid, and choosing suitable amounts from each food group.",
+          "key_ideas_ar": [
+            "الهرم الغذائي ومجموعاته",
+            "السكريات والنشويات قاعدة الهرم",
+            "الدهون والزيوت بكميات قليلة",
+            "تكوين وجبة متوازنة"
+          ],
+          "key_ideas_en": [
+            "The food pyramid and its groups",
+            "Sugars and starches at the base",
+            "Fats and oils in small amounts",
+            "Building a balanced meal"
+          ],
+          "keywords_ar": [
+            "الغذاء المتوازن",
+            "الهرم الغذائي",
+            "وجبة متوازنة",
+            "علوم رابع"
+          ],
+          "keywords_en": [
+            "balanced diet",
+            "food pyramid",
+            "balanced meal",
+            "grade 4 science"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "حفظ الأغذية",
+          "title_en": "Food preservation",
+          "start_page": 9,
+          "end_page": 10,
+          "summary_ar": "طرق حفظ الأغذية لأطول فترة ممكنة دون أن تتلف، مثل التبريد والتجفيف والتعليب.",
+          "summary_en": "Ways of preserving food for as long as possible without spoiling, such as cooling, drying and canning.",
+          "key_ideas_ar": [
+            "أسباب تلف الأغذية",
+            "طرق حفظ الأغذية",
+            "اختيار الطريقة المناسبة لكل غذاء"
+          ],
+          "key_ideas_en": [
+            "Why food spoils",
+            "Methods of preserving food",
+            "Choosing the right method for each food"
+          ],
+          "keywords_ar": [
+            "حفظ الأغذية",
+            "طرق حفظ الطعام",
+            "التجفيف والتبريد",
+            "علوم رابع"
+          ],
+          "keywords_en": [
+            "food preservation",
+            "preserving food",
+            "drying and freezing",
+            "grade 4 science"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "الهضم والجهاز الهضمي",
+          "title_en": "Digestion and the digestive system",
+          "start_page": 11,
+          "end_page": 16,
+          "summary_ar": "عملية الهضم وتحول الطعام إلى مواد يسهل امتصاصها، وأعضاء الجهاز الهضمي ووظائفها.",
+          "summary_en": "Digestion, how food is broken into substances the body can absorb, and the organs of the digestive system and their jobs.",
+          "key_ideas_ar": [
+            "تعريف الهضم",
+            "الهضم في الفم والمعدة",
+            "أعضاء الجهاز الهضمي بالترتيب",
+            "امتصاص الغذاء في الأمعاء"
+          ],
+          "key_ideas_en": [
+            "Definition of digestion",
+            "Digestion in the mouth and stomach",
+            "Digestive organs in order",
+            "Absorption in the intestines"
+          ],
+          "keywords_ar": [
+            "الجهاز الهضمي",
+            "الهضم",
+            "المعدة",
+            "أعضاء الجهاز الهضمي"
+          ],
+          "keywords_en": [
+            "digestive system",
+            "digestion",
+            "stomach",
+            "digestive organs"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "صحة الجهاز الهضمي وسلامته",
+          "title_en": "Health and safety of the digestive system",
+          "start_page": 17,
+          "end_page": 18,
+          "summary_ar": "مشكلات الجهاز الهضمي والسلوكيات الصحية التي تحافظ على سلامته.",
+          "summary_en": "Common digestive problems and healthy habits that keep the digestive system safe.",
+          "key_ideas_ar": [
+            "مشكلات الجهاز الهضمي مثل تسوس الأسنان والإمساك",
+            "عادات غذائية صحية",
+            "طرق المحافظة على الجهاز الهضمي"
+          ],
+          "key_ideas_en": [
+            "Digestive problems such as tooth decay and constipation",
+            "Healthy eating habits",
+            "Ways to protect the digestive system"
+          ],
+          "keywords_ar": [
+            "صحة الجهاز الهضمي",
+            "سلامة الجهاز الهضمي",
+            "عادات صحية",
+            "علوم رابع"
+          ],
+          "keywords_en": [
+            "digestive health",
+            "healthy habits",
+            "digestive problems",
+            "grade 4 science"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 6,
+          "title": "الجهاز التنفسي",
+          "title_en": "The respiratory system",
+          "start_page": 19,
+          "end_page": 21,
+          "summary_ar": "أجزاء الجهاز التنفسي بالترتيب ووظيفته، وكيف تحمى الرئتان.",
+          "summary_en": "The parts of the respiratory system in order, its function, and how the lungs are protected.",
+          "key_ideas_ar": [
+            "الأنف والبلعوم والحنجرة والقصبة الهوائية والرئتان",
+            "عضلة الحجاب الحاجز",
+            "أهمية الجهاز التنفسي",
+            "القفص الصدري يحمي الرئتين"
+          ],
+          "key_ideas_en": [
+            "Nose, pharynx, larynx, trachea, lungs",
+            "The diaphragm muscle",
+            "Importance of the respiratory system",
+            "The rib cage protects the lungs"
+          ],
+          "keywords_ar": [
+            "الجهاز التنفسي",
+            "أجزاء الجهاز التنفسي",
+            "الرئتان",
+            "التنفس"
+          ],
+          "keywords_en": [
+            "respiratory system",
+            "parts of the respiratory system",
+            "lungs",
+            "breathing"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 7,
+          "title": "صحة الجهاز التنفسي وسلامته",
+          "title_en": "Health and safety of the respiratory system",
+          "start_page": 22,
+          "end_page": 25,
+          "summary_ar": "صحة الجهاز التنفسي وسلامته والوقاية من تلوث الهواء وحق الإنسان في العيش في بيئة صحية.",
+          "summary_en": "Keeping the respiratory system healthy, preventing air pollution, and the right to live in a healthy environment.",
+          "key_ideas_ar": [
+            "أثر تلوث الهواء على التنفس",
+            "ارتداء الكمامة وطرق الوقاية",
+            "السلوكيات الصحية للجهاز التنفسي"
+          ],
+          "key_ideas_en": [
+            "Effect of air pollution on breathing",
+            "Wearing masks and other prevention",
+            "Healthy habits for the respiratory system"
+          ],
+          "keywords_ar": [
+            "صحة الجهاز التنفسي",
+            "تلوث الهواء",
+            "الكمامة",
+            "علوم رابع"
+          ],
+          "keywords_en": [
+            "respiratory health",
+            "air pollution",
+            "masks",
+            "grade 4 science"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 25
+    },
+    {
+      "number": 2,
+      "title": "الكهرباء والمغناطيسية",
+      "title_en": "Electricity and magnetism",
+      "start_page": 26,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "مصادر الكهرباء",
+          "title_en": "Sources of electricity",
+          "start_page": 27,
+          "end_page": 27,
+          "summary_ar": "مصادر الكهرباء المختلفة التي نستخدمها في حياتنا مثل البطاريات ومحطات توليد الكهرباء والخلايا الشمسية.",
+          "summary_en": "Different sources of electricity we use, such as batteries, power stations and solar cells.",
+          "key_ideas_ar": [
+            "التعرف إلى مصادر الكهرباء",
+            "البطارية مصدر للكهرباء",
+            "الطاقة الشمسية مصدر للكهرباء"
+          ],
+          "key_ideas_en": [
+            "Identifying sources of electricity",
+            "Batteries as a source",
+            "Solar energy as a source"
+          ],
+          "keywords_ar": [
+            "مصادر الكهرباء",
+            "الكهرباء",
+            "البطارية",
+            "الخلايا الشمسية"
+          ],
+          "keywords_en": [
+            "sources of electricity",
+            "electricity",
+            "battery",
+            "solar cells"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "الدارة الكهربائية البسيطة",
+          "title_en": "The simple electric circuit",
+          "start_page": 28,
+          "end_page": 32,
+          "summary_ar": "مكونات الدارة الكهربائية البسيطة وكيفية توصيل البطارية والمصباح بطريقة صحيحة ليضيء.",
+          "summary_en": "The parts of a simple electric circuit and how to connect a battery and bulb correctly so the bulb lights.",
+          "key_ideas_ar": [
+            "مكونات الدارة: بطارية وأسلاك ومصباح ومفتاح",
+            "الدارة المغلقة والمفتوحة",
+            "المواد الموصلة والعازلة"
+          ],
+          "key_ideas_en": [
+            "Circuit parts: battery, wires, bulb, switch",
+            "Closed and open circuits",
+            "Conductors and insulators"
+          ],
+          "keywords_ar": [
+            "الدارة الكهربائية البسيطة",
+            "الدارة المغلقة",
+            "الموصلات والعوازل",
+            "علوم رابع"
+          ],
+          "keywords_en": [
+            "simple electric circuit",
+            "closed circuit",
+            "conductors and insulators",
+            "grade 4 science"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "المغناطيس وخصائصه",
+          "title_en": "Magnets and their properties",
+          "start_page": 33,
+          "end_page": 37,
+          "summary_ar": "أنواع المغانط الطبيعية والصناعية وأشكالها وخصائصها مثل الجذب والأقطاب.",
+          "summary_en": "Natural and artificial magnets, their shapes and properties such as attraction and poles.",
+          "key_ideas_ar": [
+            "مغانط طبيعية وصناعية",
+            "أشكال المغانط",
+            "المواد التي يجذبها المغناطيس",
+            "القطب الشمالي والجنوبي والتجاذب والتنافر"
+          ],
+          "key_ideas_en": [
+            "Natural and artificial magnets",
+            "Shapes of magnets",
+            "Materials attracted by magnets",
+            "North and south poles, attraction and repulsion"
+          ],
+          "keywords_ar": [
+            "المغناطيس",
+            "خصائص المغناطيس",
+            "أقطاب المغناطيس",
+            "أنواع المغانط"
+          ],
+          "keywords_en": [
+            "magnets",
+            "properties of magnets",
+            "magnetic poles",
+            "types of magnets"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "صناعة المغناطيس وتطبيقاته العملية",
+          "title_en": "Making magnets and their practical applications",
+          "start_page": 38,
+          "end_page": 39,
+          "summary_ar": "صناعة مغناطيس بطريقة الدلك باستخدام مسمار حديدي، والتطبيقات العملية للمغناطيس في الحياة.",
+          "summary_en": "Making a magnet by stroking an iron nail with a magnet, and practical uses of magnets in daily life.",
+          "key_ideas_ar": [
+            "صنع مغناطيس بالدلك",
+            "اختبار المغناطيس ببرادة الحديد والمشابك",
+            "استخدامات المغناطيس في الحياة"
+          ],
+          "key_ideas_en": [
+            "Making a magnet by stroking",
+            "Testing with iron filings and clips",
+            "Uses of magnets in daily life"
+          ],
+          "keywords_ar": [
+            "صناعة المغناطيس",
+            "المغناطيس بالدلك",
+            "تطبيقات المغناطيس",
+            "علوم رابع"
+          ],
+          "keywords_en": [
+            "making a magnet",
+            "magnetising by stroking",
+            "uses of magnets",
+            "grade 4 science"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "تصنيف الحيوانات",
+          "title_en": "Classification of animals",
+          "start_page": 40,
+          "end_page": 41,
+          "summary_ar": "تصنيف الحيوانات إلى فقارية ولا فقارية حسب وجود العمود الفقاري، مع أمثلة.",
+          "summary_en": "Classifying animals into vertebrates and invertebrates by whether they have a backbone, with examples.",
+          "key_ideas_ar": [
+            "العمود الفقاري وموقعه ومكوناته",
+            "الحيوانات الفقارية",
+            "الحيوانات اللافقارية"
+          ],
+          "key_ideas_en": [
+            "The backbone, its location and parts",
+            "Vertebrates",
+            "Invertebrates"
+          ],
+          "keywords_ar": [
+            "تصنيف الحيوانات",
+            "الفقاريات واللافقاريات",
+            "العمود الفقاري",
+            "علوم رابع"
+          ],
+          "keywords_en": [
+            "classification of animals",
+            "vertebrates and invertebrates",
+            "backbone",
+            "grade 4 science"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 6,
+          "title": "النقل في النبات",
+          "title_en": "Transport in plants",
+          "start_page": 42,
+          "end_page": 43,
+          "summary_ar": "كيف ينتقل الماء في النبات عبر أنابيب رفيعة من الجذور إلى الأوراق، من خلال تجارب عملية.",
+          "summary_en": "How water moves up through thin tubes in a plant from roots to leaves, through hands-on experiments.",
+          "key_ideas_ar": [
+            "ارتفاع الماء في الأنابيب الرفيعة",
+            "النقل في الساق",
+            "تجربة الماء الملون مع النبات"
+          ],
+          "key_ideas_en": [
+            "Water rising in thin tubes",
+            "Transport in the stem",
+            "Coloured water experiment with a plant"
+          ],
+          "keywords_ar": [
+            "النقل في النبات",
+            "انتقال الماء في النبات",
+            "الأنابيب الشعرية",
+            "علوم رابع"
+          ],
+          "keywords_en": [
+            "transport in plants",
+            "water movement in plants",
+            "capillary tubes",
+            "grade 4 science"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 7,
+          "title": "تصنيف النبات",
+          "title_en": "Classification of plants",
+          "start_page": 44,
+          "end_page": 50,
+          "summary_ar": "تصنيف النباتات إلى وعائية تحتوي على أنابيب ولا وعائية لا تحتوي عليها، مع أمثلة.",
+          "summary_en": "Classifying plants into vascular plants with tubes and non-vascular plants without them, with examples.",
+          "key_ideas_ar": [
+            "النباتات الوعائية مثل البقدونس",
+            "النباتات اللاوعائية مثل الحزازيات",
+            "أساس التصنيف وجود الأنابيب"
+          ],
+          "key_ideas_en": [
+            "Vascular plants such as parsley",
+            "Non-vascular plants such as mosses",
+            "Classified by having tubes"
+          ],
+          "keywords_ar": [
+            "تصنيف النبات",
+            "النباتات الوعائية",
+            "النباتات اللاوعائية",
+            "الحزازيات"
+          ],
+          "keywords_en": [
+            "plant classification",
+            "vascular plants",
+            "non-vascular plants",
+            "mosses"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 50
+    },
+    {
+      "number": 3,
+      "title": "الحالة الجوية والمجموعة الشمسية",
+      "title_en": "Weather and the solar system",
+      "start_page": 51,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "مظاهر الحالة الجوية",
+          "title_en": "Weather phenomena",
+          "start_page": 52,
+          "end_page": 56,
+          "summary_ar": "مظاهر الحالة الجوية (الطقس) مثل الحرارة والرياح والغيوم والأمطار وقراءة النشرة الجوية.",
+          "summary_en": "Weather features such as temperature, wind, clouds and rain, and reading a weather forecast.",
+          "key_ideas_ar": [
+            "الحالة الجوية (الطقس)",
+            "عناصر الطقس: الحرارة والرياح والأمطار والغيوم",
+            "قراءة النشرة الجوية",
+            "أدوات قياس الطقس"
+          ],
+          "key_ideas_en": [
+            "Weather",
+            "Weather elements: temperature, wind, rain, clouds",
+            "Reading a weather report",
+            "Weather instruments"
+          ],
+          "keywords_ar": [
+            "الحالة الجوية",
+            "الطقس",
+            "النشرة الجوية",
+            "عناصر الطقس"
+          ],
+          "keywords_en": [
+            "weather",
+            "weather forecast",
+            "weather elements",
+            "grade 4 science"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "المجموعة الشمسية",
+          "title_en": "The solar system",
+          "start_page": 57,
+          "end_page": 59,
+          "summary_ar": "المجموعة الشمسية: الشمس والكواكب التي تدور حولها، والفرق بين الكواكب والنجوم.",
+          "summary_en": "The solar system: the Sun and the planets around it, and the difference between planets and stars.",
+          "key_ideas_ar": [
+            "الفرق بين النجم والكوكب",
+            "الشمس نجم",
+            "كواكب المجموعة الشمسية",
+            "المقارنة بين الأجرام السماوية"
+          ],
+          "key_ideas_en": [
+            "Difference between stars and planets",
+            "The Sun is a star",
+            "Planets of the solar system",
+            "Comparing celestial bodies"
+          ],
+          "keywords_ar": [
+            "المجموعة الشمسية",
+            "الكواكب",
+            "النجوم",
+            "الشمس"
+          ],
+          "keywords_en": [
+            "solar system",
+            "planets",
+            "stars",
+            "the Sun"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "حركة الأرض والقمر",
+          "title_en": "Motion of the Earth and Moon",
+          "start_page": 60,
+          "end_page": 63,
+          "summary_ar": "حركة الأرض حول محورها وتكون الليل والنهار، وحركتها حول الشمس، وحركة القمر حول الأرض.",
+          "summary_en": "The Earth's rotation causing day and night, its orbit around the Sun, and the Moon's motion around the Earth.",
+          "key_ideas_ar": [
+            "دوران الأرض حول محورها يسبب الليل والنهار",
+            "دوران الأرض حول الشمس",
+            "حركة القمر حول الأرض",
+            "محور الأرض خط وهمي"
+          ],
+          "key_ideas_en": [
+            "Earth's rotation causes day and night",
+            "Earth's revolution around the Sun",
+            "Moon's motion around the Earth",
+            "Earth's axis is an imaginary line"
+          ],
+          "keywords_ar": [
+            "حركة الأرض",
+            "الليل والنهار",
+            "حركة القمر",
+            "دوران الأرض"
+          ],
+          "keywords_en": [
+            "motion of the Earth",
+            "day and night",
+            "Moon's orbit",
+            "Earth's rotation"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "التنوع الحيوي",
+          "title_en": "Biodiversity",
+          "start_page": 64,
+          "end_page": 64,
+          "summary_ar": "التنوع الحيوي في بيئة فلسطين من نباتات وحيوانات متنوعة مثل شقائق النعمان والأقحوان.",
+          "summary_en": "Biodiversity in Palestine's environment, its varied plants and animals such as anemones and daisies.",
+          "key_ideas_ar": [
+            "مفهوم التنوع الحيوي",
+            "نباتات بيئة فلسطين",
+            "حيوانات بيئة فلسطين",
+            "أهمية المحافظة على التنوع الحيوي"
+          ],
+          "key_ideas_en": [
+            "Concept of biodiversity",
+            "Plants of Palestine",
+            "Animals of Palestine",
+            "Protecting biodiversity"
+          ],
+          "keywords_ar": [
+            "التنوع الحيوي",
+            "نباتات فلسطين",
+            "البيئة الفلسطينية",
+            "علوم رابع"
+          ],
+          "keywords_en": [
+            "biodiversity",
+            "plants of Palestine",
+            "Palestinian environment",
+            "grade 4 science"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "النظام البيئي",
+          "title_en": "The ecosystem",
+          "start_page": 65,
+          "end_page": 65,
+          "summary_ar": "النظام البيئي ومكوناته الحية وغير الحية (الجمادات) والعلاقة بينها.",
+          "summary_en": "The ecosystem and its living and non-living parts and how they interact.",
+          "key_ideas_ar": [
+            "المكونات الحية في النظام البيئي",
+            "المكونات غير الحية مثل الماء والتربة والهواء",
+            "التفاعل بين المكونات"
+          ],
+          "key_ideas_en": [
+            "Living parts of an ecosystem",
+            "Non-living parts such as water, soil, air",
+            "Interaction between parts"
+          ],
+          "keywords_ar": [
+            "النظام البيئي",
+            "المكونات الحية وغير الحية",
+            "البيئة",
+            "علوم رابع"
+          ],
+          "keywords_en": [
+            "ecosystem",
+            "living and non-living things",
+            "environment",
+            "grade 4 science"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 6,
+          "title": "العلاقات الحيوية",
+          "title_en": "Biological relationships",
+          "start_page": 66,
+          "end_page": 68,
+          "summary_ar": "العلاقات الحيوية بين الكائنات الحية مثل الافتراس وغيرها من العلاقات.",
+          "summary_en": "Relationships between living things such as predation and other relationships.",
+          "key_ideas_ar": [
+            "علاقة الافتراس بين المفترس والفريسة",
+            "الكائن القوي والضعيف",
+            "علاقات حيوية أخرى بين الكائنات"
+          ],
+          "key_ideas_en": [
+            "Predation between predator and prey",
+            "Stronger and weaker organisms",
+            "Other relationships between organisms"
+          ],
+          "keywords_ar": [
+            "العلاقات الحيوية",
+            "الافتراس",
+            "المفترس والفريسة",
+            "علوم رابع"
+          ],
+          "keywords_en": [
+            "biological relationships",
+            "predation",
+            "predator and prey",
+            "grade 4 science"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 7,
+          "title": "السلسلة الغذائية",
+          "title_en": "Food chains",
+          "start_page": 69,
+          "end_page": 70,
+          "summary_ar": "السلسلة الغذائية: المنتج الذي يصنع غذاءه بنفسه، والمستهلكات آكلة النبات وآكلة اللحوم.",
+          "summary_en": "Food chains: producers that make their own food, and plant-eating and meat-eating consumers.",
+          "key_ideas_ar": [
+            "المنتج يصنع غذاءه بنفسه",
+            "المستهلك آكل النبات",
+            "المستهلك آكل اللحوم",
+            "رسم سلسلة غذائية"
+          ],
+          "key_ideas_en": [
+            "Producers make their own food",
+            "Herbivore consumers",
+            "Carnivore consumers",
+            "Drawing a food chain"
+          ],
+          "keywords_ar": [
+            "السلسلة الغذائية",
+            "المنتج والمستهلك",
+            "آكلات العشب",
+            "علوم رابع"
+          ],
+          "keywords_en": [
+            "food chain",
+            "producers and consumers",
+            "herbivores",
+            "grade 4 science"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 8,
+          "title": "الإنسان والبيئة",
+          "title_en": "Humans and the environment",
+          "start_page": 71,
+          "end_page": 77,
+          "summary_ar": "أثر الإنسان على البيئة: التطور وما يرافقه من مشكلات بيئية، وطرق المحافظة على البيئة.",
+          "summary_en": "Human impact on the environment: development and the environmental problems it causes, and ways to protect the environment.",
+          "key_ideas_ar": [
+            "أثر التطور والأنشطة البشرية على البيئة",
+            "المشكلات البيئية مثل التلوث",
+            "طرق المحافظة على البيئة"
+          ],
+          "key_ideas_en": [
+            "Impact of development and human activity",
+            "Environmental problems such as pollution",
+            "Ways to protect the environment"
+          ],
+          "keywords_ar": [
+            "الإنسان والبيئة",
+            "التلوث",
+            "حماية البيئة",
+            "علوم رابع"
+          ],
+          "keywords_en": [
+            "humans and the environment",
+            "pollution",
+            "protecting the environment",
+            "grade 4 science"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 77
+    },
+    {
+      "number": 4,
+      "title": "الضوء والصوت",
+      "title_en": "Light and sound",
+      "start_page": 78,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "مصادر الضوء وأهميته",
+          "title_en": "Sources of light and its importance",
+          "start_page": 79,
+          "end_page": 81,
+          "summary_ar": "مصادر الضوء الطبيعية والصناعية مثل الشمس والنجوم والمصباح الكهربائي، وأهمية الضوء.",
+          "summary_en": "Natural and artificial light sources such as the Sun, stars and electric lamps, and why light is important.",
+          "key_ideas_ar": [
+            "مصادر ضوء طبيعية: الشمس والنجوم والبرق",
+            "مصادر ضوء صناعية: المصابيح",
+            "أهمية الضوء في حياتنا"
+          ],
+          "key_ideas_en": [
+            "Natural light sources: Sun, stars, lightning",
+            "Artificial sources: lamps",
+            "Importance of light in our lives"
+          ],
+          "keywords_ar": [
+            "مصادر الضوء",
+            "الضوء الطبيعي والصناعي",
+            "أهمية الضوء",
+            "علوم رابع"
+          ],
+          "keywords_en": [
+            "sources of light",
+            "natural and artificial light",
+            "importance of light",
+            "grade 4 science"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "سلوك الضوء وأهميته",
+          "title_en": "Behaviour of light and its importance",
+          "start_page": 82,
+          "end_page": 86,
+          "summary_ar": "سلوك الضوء: انتقاله في خطوط مستقيمة دون حاجة لوسط مادي، وتكون الظل، والانعكاس.",
+          "summary_en": "How light behaves: it travels in straight lines without needing a medium, forms shadows and reflects.",
+          "key_ideas_ar": [
+            "الضوء لا يحتاج وسطاً مادياً لينتقل",
+            "الضوء ينتشر في خطوط مستقيمة",
+            "تكون الظل",
+            "المواد الشفافة والمعتمة"
+          ],
+          "key_ideas_en": [
+            "Light needs no medium to travel",
+            "Light travels in straight lines",
+            "Formation of shadows",
+            "Transparent and opaque materials"
+          ],
+          "keywords_ar": [
+            "سلوك الضوء",
+            "انتقال الضوء",
+            "الظل",
+            "انعكاس الضوء"
+          ],
+          "keywords_en": [
+            "behaviour of light",
+            "light travels in straight lines",
+            "shadows",
+            "reflection"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "الخسوف والكسوف",
+          "title_en": "Lunar and solar eclipses",
+          "start_page": 87,
+          "end_page": 88,
+          "summary_ar": "ظاهرتا خسوف القمر وكسوف الشمس وترتيب الشمس والأرض والقمر في كل منهما.",
+          "summary_en": "Lunar and solar eclipses and how the Sun, Earth and Moon line up in each.",
+          "key_ideas_ar": [
+            "خسوف القمر: الأرض بين الشمس والقمر",
+            "كسوف الشمس: القمر بين الشمس والأرض",
+            "محاكاة الظاهرتين بنموذج"
+          ],
+          "key_ideas_en": [
+            "Lunar eclipse: Earth between Sun and Moon",
+            "Solar eclipse: Moon between Sun and Earth",
+            "Modelling both phenomena"
+          ],
+          "keywords_ar": [
+            "الخسوف والكسوف",
+            "خسوف القمر",
+            "كسوف الشمس",
+            "علوم رابع"
+          ],
+          "keywords_en": [
+            "lunar and solar eclipses",
+            "lunar eclipse",
+            "solar eclipse",
+            "grade 4 science"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "الصوت",
+          "title_en": "Sound",
+          "start_page": 89,
+          "end_page": 91,
+          "summary_ar": "الصوت وكيف يصدر عن اهتزاز الأجسام، والأصوات المريحة والمزعجة.",
+          "summary_en": "Sound, how it is produced by vibrating objects, and pleasant versus annoying sounds.",
+          "key_ideas_ar": [
+            "الصوت ينتج عن اهتزاز الأجسام",
+            "مصادر الصوت",
+            "الأصوات المريحة والضوضاء"
+          ],
+          "key_ideas_en": [
+            "Sound comes from vibrating objects",
+            "Sources of sound",
+            "Pleasant sounds and noise"
+          ],
+          "keywords_ar": [
+            "الصوت",
+            "مصادر الصوت",
+            "الضوضاء",
+            "علوم رابع"
+          ],
+          "keywords_en": [
+            "sound",
+            "sources of sound",
+            "noise",
+            "grade 4 science"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "سلوك الصوت",
+          "title_en": "Behaviour of sound",
+          "start_page": 92,
+          "end_page": 99,
+          "summary_ar": "سلوك الصوت: حاجته إلى وسط مادي لينتقل وعدم انتقاله في الفراغ، وانتقاله في المواد المختلفة.",
+          "summary_en": "How sound behaves: it needs a medium and cannot travel in a vacuum, and how it travels through different materials.",
+          "key_ideas_ar": [
+            "الصوت لا ينتقل في الفراغ",
+            "انتقال الصوت في الغازات والسوائل والمواد الصلبة",
+            "تجربة الجرس في مفرغة الهواء"
+          ],
+          "key_ideas_en": [
+            "Sound cannot travel in a vacuum",
+            "Sound travels through gases, liquids and solids",
+            "Bell in a vacuum pump experiment"
+          ],
+          "keywords_ar": [
+            "سلوك الصوت",
+            "انتقال الصوت",
+            "الصوت في الفراغ",
+            "علوم رابع"
+          ],
+          "keywords_en": [
+            "behaviour of sound",
+            "how sound travels",
+            "sound in a vacuum",
+            "grade 4 science"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 99
+    }
+  ]
+}

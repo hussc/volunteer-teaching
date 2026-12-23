@@ -1,0 +1,1541 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 1,
+  "track": null,
+  "section": "الصف الأول",
+  "subject": "الرياضيات",
+  "subject_en": "Mathematics",
+  "language": "ar",
+  "book_title": "الرياضيات - الرزمة التعليمية (الصف الأول)",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/storage/app/gaza/subjects/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA%D9%A1%D9%83%D9%84%20%D8%A7%D9%84%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9%20%D8%BA%D8%B2%D8%A9.pdf",
+  "pdf": "gaza/الصف الأول/03 الرياضيات.pdf",
+  "page_count": 93,
+  "same_book_as": [],
+  "notes": "2024 condensed learning package. Units are only numbered (no unit titles printed), so unit titles are null. Lesson numbering restarts in each unit. TOC page order is scrambled in the text extraction; order rebuilt from lesson numbers and verified against body headings. Printed page = PDF page - 2. Includes worksheets (ورقة عمل) and home learning tasks (مهمة تعليمية) for parents, skipped here.",
+  "units": [
+    {
+      "number": 1,
+      "title": null,
+      "title_en": null,
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "العدد واحد 1",
+          "title_en": "The number one (1)",
+          "start_page": 5,
+          "end_page": 5,
+          "summary_ar": "يتعرف الطالب على العدد 1 فيقرؤه ويكتبه ويربطه بمجموعة فيها عنصر واحد.",
+          "summary_en": "Students recognise the number 1, read and write it, and match it to a group with one object.",
+          "key_ideas_ar": [
+            "قراءة العدد 1 وكتابته",
+            "ربط العدد بصورة فيها عنصر واحد",
+            "عد الأشياء"
+          ],
+          "key_ideas_en": [
+            "Reading and writing the number 1",
+            "Matching the number to a picture with one object",
+            "Counting objects"
+          ],
+          "keywords_ar": [
+            "العدد واحد",
+            "كتابة رقم 1",
+            "العد",
+            "أعداد الصف الأول"
+          ],
+          "keywords_en": [
+            "number one",
+            "writing 1",
+            "counting",
+            "grade 1 numbers"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "العدد اثنان 2",
+          "title_en": "The number two (2)",
+          "start_page": 6,
+          "end_page": 6,
+          "summary_ar": "يتعرف الطالب على العدد 2 فيعد مجموعة من عنصرين ويقرأ العدد ويكتبه.",
+          "summary_en": "Students learn the number 2: counting a group of two objects, reading and writing the number.",
+          "key_ideas_ar": [
+            "قراءة العدد 2 وكتابته",
+            "عد مجموعة من عنصرين",
+            "الوصل بين العدد والمجموعة المناسبة"
+          ],
+          "key_ideas_en": [
+            "Reading and writing the number 2",
+            "Counting a group of two",
+            "Matching the number to the right group"
+          ],
+          "keywords_ar": [
+            "العدد اثنان",
+            "كتابة رقم 2",
+            "العد",
+            "مجموعة"
+          ],
+          "keywords_en": [
+            "number two",
+            "writing 2",
+            "counting",
+            "groups"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "العدد ثلاثة 3",
+          "title_en": "The number three (3)",
+          "start_page": 7,
+          "end_page": 7,
+          "summary_ar": "يتعرف الطالب على العدد 3 فيعد ثلاثة أشياء ويكتب العدد المناسب.",
+          "summary_en": "Students learn the number 3 by counting three objects and writing the matching number.",
+          "key_ideas_ar": [
+            "قراءة العدد 3 وكتابته",
+            "عد ثلاثة عناصر",
+            "كتابة العدد المناسب لمجموعة"
+          ],
+          "key_ideas_en": [
+            "Reading and writing the number 3",
+            "Counting three objects",
+            "Writing the number for a group"
+          ],
+          "keywords_ar": [
+            "العدد ثلاثة",
+            "كتابة رقم 3",
+            "العد",
+            "أعداد"
+          ],
+          "keywords_en": [
+            "number three",
+            "writing 3",
+            "counting",
+            "numbers"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "العدد أربعة 4",
+          "title_en": "The number four (4)",
+          "start_page": 8,
+          "end_page": 8,
+          "summary_ar": "يتعرف الطالب على العدد 4 فيلاحظ الصور ويعد عناصرها ويقرأ العدد ويكتبه.",
+          "summary_en": "Students learn the number 4 by counting objects in pictures, then reading and writing it.",
+          "key_ideas_ar": [
+            "قراءة العدد 4 وكتابته",
+            "عد عناصر الصورة",
+            "اختيار العدد المناسب"
+          ],
+          "key_ideas_en": [
+            "Reading and writing the number 4",
+            "Counting objects in a picture",
+            "Choosing the matching number"
+          ],
+          "keywords_ar": [
+            "العدد أربعة",
+            "كتابة رقم 4",
+            "العد",
+            "أعداد"
+          ],
+          "keywords_en": [
+            "number four",
+            "writing 4",
+            "counting",
+            "numbers"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "العدد خمسة 5",
+          "title_en": "The number five (5)",
+          "start_page": 9,
+          "end_page": 10,
+          "summary_ar": "يتعرف الطالب على العدد 5 فيعد المجموعات ويصل بين العدد والمجموعة المناسبة ويكتبه.",
+          "summary_en": "Students learn the number 5: counting groups, matching the number to a group and writing it.",
+          "key_ideas_ar": [
+            "قراءة العدد 5 وكتابته",
+            "الوصل بين العدد والمجموعة",
+            "عد حتى 5"
+          ],
+          "key_ideas_en": [
+            "Reading and writing the number 5",
+            "Matching numbers to groups",
+            "Counting up to 5"
+          ],
+          "keywords_ar": [
+            "العدد خمسة",
+            "كتابة رقم 5",
+            "العد حتى 5",
+            "مجموعات"
+          ],
+          "keywords_en": [
+            "number five",
+            "writing 5",
+            "counting to 5",
+            "groups"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 6,
+          "title": "العدد ستة 6",
+          "title_en": "The number six (6)",
+          "start_page": 11,
+          "end_page": 11,
+          "summary_ar": "يتعرف الطالب على العدد 6 فيعد العناصر ويعبر عن الصورة بلغته ويكتب العدد.",
+          "summary_en": "Students learn the number 6 by counting objects, describing pictures in their own words and writing the number.",
+          "key_ideas_ar": [
+            "قراءة العدد 6 وكتابته",
+            "عد ستة عناصر",
+            "التعبير عن الصورة بالعدد"
+          ],
+          "key_ideas_en": [
+            "Reading and writing the number 6",
+            "Counting six objects",
+            "Describing a picture with a number"
+          ],
+          "keywords_ar": [
+            "العدد ستة",
+            "كتابة رقم 6",
+            "العد",
+            "أعداد"
+          ],
+          "keywords_en": [
+            "number six",
+            "writing 6",
+            "counting",
+            "numbers"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 7,
+          "title": "العدد سبعة 7",
+          "title_en": "The number seven (7)",
+          "start_page": 12,
+          "end_page": 12,
+          "summary_ar": "يتعرف الطالب على العدد 7 ويكتبه، ويقسم مجموعة من سبعة عناصر إلى مجموعتين حسب العددين.",
+          "summary_en": "Students learn to read and write the number 7 and split a group of seven into two smaller groups.",
+          "key_ideas_ar": [
+            "قراءة العدد 7 وكتابته",
+            "عد سبعة عناصر",
+            "تقسيم مجموعة إلى مجموعتين"
+          ],
+          "key_ideas_en": [
+            "Reading and writing the number 7",
+            "Counting seven objects",
+            "Splitting a group into two parts"
+          ],
+          "keywords_ar": [
+            "العدد سبعة",
+            "كتابة رقم 7",
+            "العد",
+            "تقسيم مجموعة"
+          ],
+          "keywords_en": [
+            "number seven",
+            "writing 7",
+            "counting",
+            "splitting groups"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 8,
+          "title": "العدد ثمانية 8",
+          "title_en": "The number eight (8)",
+          "start_page": 13,
+          "end_page": 13,
+          "summary_ar": "يتعرف الطالب على العدد 8 فيعد ثمانية أشياء ويعبر عن الصورة ويكتب العدد.",
+          "summary_en": "Students learn the number 8 by counting eight objects, describing pictures and writing the number.",
+          "key_ideas_ar": [
+            "قراءة العدد 8 وكتابته",
+            "عد ثمانية عناصر",
+            "التعبير عن الصورة بالعدد"
+          ],
+          "key_ideas_en": [
+            "Reading and writing the number 8",
+            "Counting eight objects",
+            "Describing a picture with a number"
+          ],
+          "keywords_ar": [
+            "العدد ثمانية",
+            "كتابة رقم 8",
+            "العد",
+            "أعداد"
+          ],
+          "keywords_en": [
+            "number eight",
+            "writing 8",
+            "counting",
+            "numbers"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 9,
+          "title": "العدد تسعة 9",
+          "title_en": "The number nine (9)",
+          "start_page": 14,
+          "end_page": 14,
+          "summary_ar": "يتعرف الطالب على العدد 9 فيعد المجموعات ويكتب العدد المناسب لكل منها.",
+          "summary_en": "Students learn the number 9 by counting groups and writing the matching number for each.",
+          "key_ideas_ar": [
+            "قراءة العدد 9 وكتابته",
+            "عد تسعة عناصر",
+            "كتابة العدد المناسب لمجموعة"
+          ],
+          "key_ideas_en": [
+            "Reading and writing the number 9",
+            "Counting nine objects",
+            "Writing the number for a group"
+          ],
+          "keywords_ar": [
+            "العدد تسعة",
+            "كتابة رقم 9",
+            "العد",
+            "أعداد من 1 إلى 9"
+          ],
+          "keywords_en": [
+            "number nine",
+            "writing 9",
+            "counting",
+            "numbers 1 to 9"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 10,
+          "title": "مقارنة عددين",
+          "title_en": "Comparing two numbers",
+          "start_page": 15,
+          "end_page": 19,
+          "summary_ar": "يقارن الطالب بين عددين أو مجموعتين ليعرف الأكبر والأصغر ويستخدم إشارات المقارنة.",
+          "summary_en": "Students compare two numbers or groups to find which is bigger or smaller, using comparison signs.",
+          "key_ideas_ar": [
+            "مقارنة عدد عناصر مجموعتين",
+            "معرفة العدد الأكبر والأصغر",
+            "استخدام إشارات أكبر من وأصغر من ويساوي"
+          ],
+          "key_ideas_en": [
+            "Comparing the size of two groups",
+            "Finding the bigger and smaller number",
+            "Using greater than, less than and equal signs"
+          ],
+          "keywords_ar": [
+            "مقارنة الأعداد",
+            "أكبر من",
+            "أصغر من",
+            "يساوي",
+            "إشارات المقارنة"
+          ],
+          "keywords_en": [
+            "comparing numbers",
+            "greater than",
+            "less than",
+            "equal",
+            "comparison signs"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 11,
+          "title": "الترتيب التصاعدي",
+          "title_en": "Ascending order",
+          "start_page": 20,
+          "end_page": 20,
+          "summary_ar": "يرتب الطالب الأعداد من 1 إلى 9 تصاعديًا، أي من الأصغر إلى الأكبر.",
+          "summary_en": "Students order the numbers 1 to 9 in ascending order, from smallest to largest.",
+          "key_ideas_ar": [
+            "معنى الترتيب التصاعدي",
+            "ترتيب الأعداد من الأصغر إلى الأكبر",
+            "إكمال سلسلة أعداد"
+          ],
+          "key_ideas_en": [
+            "Meaning of ascending order",
+            "Ordering numbers from smallest to largest",
+            "Completing a number sequence"
+          ],
+          "keywords_ar": [
+            "الترتيب التصاعدي",
+            "ترتيب الأعداد",
+            "من الأصغر إلى الأكبر",
+            "تصاعدي"
+          ],
+          "keywords_en": [
+            "ascending order",
+            "ordering numbers",
+            "smallest to largest",
+            "sequence"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 12,
+          "title": "الترتيب التنازلي",
+          "title_en": "Descending order",
+          "start_page": 21,
+          "end_page": 22,
+          "summary_ar": "يرتب الطالب الأعداد من 9 إلى 1 تنازليًا، أي من الأكبر إلى الأصغر.",
+          "summary_en": "Students order the numbers from 9 down to 1 in descending order, from largest to smallest.",
+          "key_ideas_ar": [
+            "معنى الترتيب التنازلي",
+            "ترتيب الأعداد من الأكبر إلى الأصغر",
+            "العد التنازلي"
+          ],
+          "key_ideas_en": [
+            "Meaning of descending order",
+            "Ordering numbers from largest to smallest",
+            "Counting backwards"
+          ],
+          "keywords_ar": [
+            "الترتيب التنازلي",
+            "ترتيب الأعداد",
+            "من الأكبر إلى الأصغر",
+            "تنازلي"
+          ],
+          "keywords_en": [
+            "descending order",
+            "ordering numbers",
+            "largest to smallest",
+            "counting down"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 13,
+          "title": "العدد التالي",
+          "title_en": "The next number",
+          "start_page": 23,
+          "end_page": 23,
+          "summary_ar": "يتعرف الطالب على العدد التالي، وهو العدد الأكبر من العدد المعطى بواحد.",
+          "summary_en": "Students find the next number, which is one more than a given number.",
+          "key_ideas_ar": [
+            "العدد التالي أكبر بواحد",
+            "كتابة العدد التالي لعدد معطى",
+            "العد بالنقاط"
+          ],
+          "key_ideas_en": [
+            "The next number is one more",
+            "Writing the number that comes after",
+            "Counting dots"
+          ],
+          "keywords_ar": [
+            "العدد التالي",
+            "بعد العدد",
+            "أكبر بواحد",
+            "العد"
+          ],
+          "keywords_en": [
+            "next number",
+            "one more",
+            "number after",
+            "counting"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 14,
+          "title": "العدد السابق",
+          "title_en": "The previous number",
+          "start_page": 24,
+          "end_page": 24,
+          "summary_ar": "يتعرف الطالب على العدد السابق، وهو العدد الأصغر من العدد المعطى بواحد، ويرتب الأعداد بشكل متتالٍ.",
+          "summary_en": "Students find the previous number, which is one less than a given number, and arrange numbers in sequence.",
+          "key_ideas_ar": [
+            "العدد السابق أصغر بواحد",
+            "كتابة العدد الذي يسبق عددًا معطى",
+            "ترتيب الأعداد المتتالية"
+          ],
+          "key_ideas_en": [
+            "The previous number is one less",
+            "Writing the number that comes before",
+            "Arranging consecutive numbers"
+          ],
+          "keywords_ar": [
+            "العدد السابق",
+            "قبل العدد",
+            "أصغر بواحد",
+            "أعداد متتالية"
+          ],
+          "keywords_en": [
+            "previous number",
+            "one less",
+            "number before",
+            "consecutive numbers"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 15,
+          "title": "العدد الترتيبي",
+          "title_en": "Ordinal numbers",
+          "start_page": 25,
+          "end_page": 27,
+          "summary_ar": "يتعرف الطالب على الأعداد الترتيبية مثل الأول والثاني والثالث حتى التاسع، ويحدد ترتيب الأشياء.",
+          "summary_en": "Students learn ordinal numbers such as first, second and third up to ninth, and identify the position of things.",
+          "key_ideas_ar": [
+            "الأعداد الترتيبية من الأول إلى التاسع",
+            "تحديد موقع عنصر في صف",
+            "الفرق بين العدد والترتيب"
+          ],
+          "key_ideas_en": [
+            "Ordinal numbers from first to ninth",
+            "Finding an item's position in a line",
+            "Difference between counting and position"
+          ],
+          "keywords_ar": [
+            "العدد الترتيبي",
+            "الأول الثاني الثالث",
+            "الترتيب",
+            "أعداد ترتيبية"
+          ],
+          "keywords_en": [
+            "ordinal numbers",
+            "first second third",
+            "position",
+            "order"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 27
+    },
+    {
+      "number": 2,
+      "title": null,
+      "title_en": null,
+      "start_page": 28,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "العدد صفر 0",
+          "title_en": "The number zero (0)",
+          "start_page": 29,
+          "end_page": 29,
+          "summary_ar": "يتعرف الطالب على العدد صفر، وهو عدد عناصر المجموعة الفارغة، ويكتبه بالرموز.",
+          "summary_en": "Students learn the number zero as the number of objects in an empty group, and write it.",
+          "key_ideas_ar": [
+            "الصفر يعني لا شيء",
+            "المجموعة الفارغة",
+            "كتابة العدد 0"
+          ],
+          "key_ideas_en": [
+            "Zero means nothing",
+            "The empty group",
+            "Writing the number 0"
+          ],
+          "keywords_ar": [
+            "العدد صفر",
+            "المجموعة الفارغة",
+            "كتابة 0",
+            "لا شيء"
+          ],
+          "keywords_en": [
+            "number zero",
+            "empty group",
+            "writing 0",
+            "nothing"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "مكونات الأعداد (أولاً)",
+          "title_en": "Number composition (part 1)",
+          "start_page": 30,
+          "end_page": 30,
+          "summary_ar": "يتعرف الطالب على مكونات الأعداد الصغيرة مثل 3 و4، أي تجزئة العدد إلى عددين يكونانه.",
+          "summary_en": "Students learn number composition for small numbers like 3 and 4, splitting each number into two parts.",
+          "key_ideas_ar": [
+            "تجزئة العدد إلى جزأين",
+            "مكونات العددين 3 و4",
+            "استخدام المحسوسات في العد"
+          ],
+          "key_ideas_en": [
+            "Splitting a number into two parts",
+            "Parts of the numbers 3 and 4",
+            "Using objects to count"
+          ],
+          "keywords_ar": [
+            "مكونات الأعداد",
+            "تحليل العدد",
+            "أجزاء العدد",
+            "تكوين العدد"
+          ],
+          "keywords_en": [
+            "number composition",
+            "number bonds",
+            "parts of a number",
+            "splitting numbers"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "مكونات الأعداد (ثانياً)",
+          "title_en": "Number composition (part 2)",
+          "start_page": 31,
+          "end_page": 32,
+          "summary_ar": "يكمل الطالب مكونات الأعداد الأكبر مثل 6 و7 فيجد كل الطرق لتجزئة العدد إلى جزأين.",
+          "summary_en": "Students continue number composition with larger numbers like 6 and 7, finding all ways to split them into two parts.",
+          "key_ideas_ar": [
+            "كتابة جميع مكونات العدد 6",
+            "تقسيم العدد 7 إلى جزأين",
+            "التمثيل بالمكعبات والكرات الملونة"
+          ],
+          "key_ideas_en": [
+            "Writing all the parts of 6",
+            "Splitting 7 into two parts",
+            "Showing parts with cubes and coloured balls"
+          ],
+          "keywords_ar": [
+            "مكونات الأعداد",
+            "تحليل العدد 6",
+            "تحليل العدد 7",
+            "أجزاء العدد"
+          ],
+          "keywords_en": [
+            "number composition",
+            "parts of 6",
+            "parts of 7",
+            "number bonds"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "الجمع ضمن العدد 9",
+          "title_en": "Addition within 9",
+          "start_page": 33,
+          "end_page": 35,
+          "summary_ar": "يتعلم الطالب جمع عددين ناتجهما لا يزيد عن 9، ويكتب جملة الجمع بالرموز ويقرؤها.",
+          "summary_en": "Students learn to add two numbers with a total up to 9, writing and reading the addition sentence with symbols.",
+          "key_ideas_ar": [
+            "معنى الجمع",
+            "كتابة جملة الجمع باستخدام + و =",
+            "إيجاد ناتج الجمع ضمن 9"
+          ],
+          "key_ideas_en": [
+            "Meaning of addition",
+            "Writing an addition sentence with + and =",
+            "Finding sums up to 9"
+          ],
+          "keywords_ar": [
+            "الجمع",
+            "جمع الأعداد",
+            "زائد",
+            "ناتج الجمع",
+            "جملة الجمع"
+          ],
+          "keywords_en": [
+            "addition",
+            "adding numbers",
+            "plus",
+            "sum",
+            "addition sentence"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "الطرح ضمن العدد 9",
+          "title_en": "Subtraction within 9",
+          "start_page": 36,
+          "end_page": 37,
+          "summary_ar": "يتعلم الطالب الطرح ضمن العدد 9 من خلال مواقف من الحياة، ويكتب جملة الطرح ويجد الباقي.",
+          "summary_en": "Students learn subtraction within 9 through everyday situations, writing the subtraction sentence and finding what is left.",
+          "key_ideas_ar": [
+            "معنى الطرح أخذ جزء من المجموعة",
+            "كتابة جملة الطرح",
+            "إيجاد ناتج الطرح ضمن 9"
+          ],
+          "key_ideas_en": [
+            "Subtraction as taking away",
+            "Writing a subtraction sentence",
+            "Finding differences within 9"
+          ],
+          "keywords_ar": [
+            "الطرح",
+            "ناقص",
+            "ناتج الطرح",
+            "جملة الطرح",
+            "الباقي"
+          ],
+          "keywords_en": [
+            "subtraction",
+            "minus",
+            "take away",
+            "subtraction sentence",
+            "difference"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 6,
+          "title": "العلاقة بين الجمع والطرح",
+          "title_en": "The relationship between addition and subtraction",
+          "start_page": 38,
+          "end_page": 39,
+          "summary_ar": "يتعرف الطالب على أن الجمع والطرح عمليتان عكسيتان، فيكتب جملتي طرح من كل جملة جمع.",
+          "summary_en": "Students learn that addition and subtraction are inverse operations and write two subtraction sentences from each addition sentence.",
+          "key_ideas_ar": [
+            "الجمع والطرح عمليتان عكسيتان",
+            "كتابة جملتي طرح من جملة جمع",
+            "عائلة الحقائق"
+          ],
+          "key_ideas_en": [
+            "Addition and subtraction are inverse operations",
+            "Writing two subtraction sentences from one addition",
+            "Fact families"
+          ],
+          "keywords_ar": [
+            "العلاقة بين الجمع والطرح",
+            "عمليات عكسية",
+            "جملة جمع وطرح",
+            "حقائق الجمع"
+          ],
+          "keywords_en": [
+            "addition and subtraction relationship",
+            "inverse operations",
+            "fact family",
+            "number sentences"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 7,
+          "title": "العدد 10 ومكوناته",
+          "title_en": "The number 10 and its composition",
+          "start_page": 40,
+          "end_page": 41,
+          "summary_ar": "يتعرف الطالب على العدد 10 ويمثله بالآحاد والعشرات على المعداد ولوحة المنازل، ويجد مكوناته.",
+          "summary_en": "Students learn the number 10, show it with ones and tens on an abacus and place-value chart, and find its parts.",
+          "key_ideas_ar": [
+            "العدد 10 يساوي عشرة واحدة",
+            "التمثيل على المعداد ولوحة المنازل",
+            "مكونات العدد 10"
+          ],
+          "key_ideas_en": [
+            "10 equals one ten",
+            "Showing numbers on an abacus and place-value chart",
+            "Parts of the number 10"
+          ],
+          "keywords_ar": [
+            "العدد 10",
+            "عشرة",
+            "آحاد وعشرات",
+            "المعداد",
+            "لوحة المنازل"
+          ],
+          "keywords_en": [
+            "number 10",
+            "ten",
+            "ones and tens",
+            "abacus",
+            "place value chart"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 8,
+          "title": "الأعداد من 11-19",
+          "title_en": "Numbers 11-19",
+          "start_page": 42,
+          "end_page": 44,
+          "summary_ar": "يتعرف الطالب على الأعداد من 11 إلى 19، فيعد الآحاد والعشرات ويقرأ العدد ويكتبه.",
+          "summary_en": "Students learn the numbers 11 to 19 by counting tens and ones, then reading and writing each number.",
+          "key_ideas_ar": [
+            "تكوين الأعداد من عشرة وآحاد",
+            "قراءة الأعداد من 11 إلى 19 وكتابتها",
+            "استخدام لوحة المنازل"
+          ],
+          "key_ideas_en": [
+            "Building numbers from a ten and ones",
+            "Reading and writing 11 to 19",
+            "Using a place-value chart"
+          ],
+          "keywords_ar": [
+            "الأعداد من 11 إلى 19",
+            "أحد عشر",
+            "آحاد وعشرات",
+            "قراءة الأعداد"
+          ],
+          "keywords_en": [
+            "numbers 11 to 19",
+            "teen numbers",
+            "tens and ones",
+            "reading numbers"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 9,
+          "title": "العدد 20 ومكوناته",
+          "title_en": "The number 20 and its composition",
+          "start_page": 45,
+          "end_page": 46,
+          "summary_ar": "يتعرف الطالب على العدد 20 بأنه عشرتان، ويمثله على المعداد ولوحة المنازل.",
+          "summary_en": "Students learn the number 20 as two tens and show it on an abacus and place-value chart.",
+          "key_ideas_ar": [
+            "العدد 20 يساوي عشرتين",
+            "إضافة واحد إلى 19",
+            "تمثيل 20 على لوحة المنازل"
+          ],
+          "key_ideas_en": [
+            "20 equals two tens",
+            "Adding one to 19 makes 20",
+            "Showing 20 on a place-value chart"
+          ],
+          "keywords_ar": [
+            "العدد 20",
+            "عشرون",
+            "عشرتان",
+            "لوحة المنازل"
+          ],
+          "keywords_en": [
+            "number 20",
+            "twenty",
+            "two tens",
+            "place value"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 46
+    },
+    {
+      "number": 3,
+      "title": null,
+      "title_en": null,
+      "start_page": 47,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "العدد التالي",
+          "title_en": "The next number",
+          "start_page": 48,
+          "end_page": 48,
+          "summary_ar": "يعد الطالب تصاعديًا من 1 إلى 20 ويستخدم خط الأعداد لإيجاد العدد التالي لأي عدد.",
+          "summary_en": "Students count up from 1 to 20 and use a number line to find the next number after any number.",
+          "key_ideas_ar": [
+            "العد التصاعدي حتى 20",
+            "استخدام خط الأعداد",
+            "العدد التالي أكبر بواحد"
+          ],
+          "key_ideas_en": [
+            "Counting up to 20",
+            "Using a number line",
+            "The next number is one more"
+          ],
+          "keywords_ar": [
+            "العدد التالي",
+            "خط الأعداد",
+            "العد حتى 20",
+            "أكبر بواحد"
+          ],
+          "keywords_en": [
+            "next number",
+            "number line",
+            "counting to 20",
+            "one more"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "العدد السابق",
+          "title_en": "The previous number",
+          "start_page": 49,
+          "end_page": 50,
+          "summary_ar": "يعد الطالب تنازليًا من 20 ويجد العدد السابق لأي عدد، وهو الأقل منه بواحد.",
+          "summary_en": "Students count down from 20 and find the previous number, which is one less than a given number.",
+          "key_ideas_ar": [
+            "العد التنازلي من 20",
+            "العدد السابق أقل بواحد",
+            "إكمال سلاسل أعداد تنازلية"
+          ],
+          "key_ideas_en": [
+            "Counting down from 20",
+            "The previous number is one less",
+            "Completing descending number patterns"
+          ],
+          "keywords_ar": [
+            "العدد السابق",
+            "العد التنازلي",
+            "أقل بواحد",
+            "أعداد حتى 20"
+          ],
+          "keywords_en": [
+            "previous number",
+            "counting down",
+            "one less",
+            "numbers to 20"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "المقارنة بين عددين",
+          "title_en": "Comparing two numbers",
+          "start_page": 51,
+          "end_page": 51,
+          "summary_ar": "يقارن الطالب بين عددين حتى 20 أو بين نواتج عمليات باستخدام إشارات > و< و=.",
+          "summary_en": "Students compare two numbers up to 20, or results of simple sums, using the signs >, < and =.",
+          "key_ideas_ar": [
+            "استخدام إشارات > و< و=",
+            "مقارنة عددين",
+            "مقارنة نواتج الجمع والطرح"
+          ],
+          "key_ideas_en": [
+            "Using the signs >, < and =",
+            "Comparing two numbers",
+            "Comparing results of addition and subtraction"
+          ],
+          "keywords_ar": [
+            "المقارنة بين عددين",
+            "أكبر من",
+            "أصغر من",
+            "إشارة المقارنة"
+          ],
+          "keywords_en": [
+            "comparing numbers",
+            "greater than",
+            "less than",
+            "comparison symbols"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "الترتيب التصاعدي",
+          "title_en": "Ascending order",
+          "start_page": 52,
+          "end_page": 52,
+          "summary_ar": "يرتب الطالب الأعداد حتى 20 ترتيبًا تصاعديًا من الأصغر إلى الأكبر، ويرتب أطوالًا من الأقصر إلى الأطول.",
+          "summary_en": "Students order numbers up to 20 from smallest to largest, and order lengths from shortest to longest.",
+          "key_ideas_ar": [
+            "ترتيب الأعداد تصاعديًا",
+            "ترتيب الأطوال من الأقصر إلى الأطول",
+            "المقارنة قبل الترتيب"
+          ],
+          "key_ideas_en": [
+            "Ordering numbers in ascending order",
+            "Ordering lengths from shortest to longest",
+            "Comparing before ordering"
+          ],
+          "keywords_ar": [
+            "الترتيب التصاعدي",
+            "ترتيب الأعداد",
+            "من الأصغر إلى الأكبر",
+            "أعداد حتى 20"
+          ],
+          "keywords_en": [
+            "ascending order",
+            "ordering numbers",
+            "smallest to largest",
+            "numbers to 20"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "الترتيب التنازلي",
+          "title_en": "Descending order",
+          "start_page": 53,
+          "end_page": 54,
+          "summary_ar": "يرتب الطالب الأعداد حتى 20 ترتيبًا تنازليًا من الأكبر إلى الأصغر من خلال لعبة ونشاط جماعي.",
+          "summary_en": "Students order numbers up to 20 from largest to smallest through a group game.",
+          "key_ideas_ar": [
+            "الترتيب التنازلي",
+            "ترتيب نتائج اللعب من الأكبر إلى الأصغر",
+            "تسجيل الأعداد ومقارنتها"
+          ],
+          "key_ideas_en": [
+            "Descending order",
+            "Ordering game scores from largest to smallest",
+            "Recording and comparing numbers"
+          ],
+          "keywords_ar": [
+            "الترتيب التنازلي",
+            "من الأكبر إلى الأصغر",
+            "ترتيب الأعداد",
+            "تنازلي"
+          ],
+          "keywords_en": [
+            "descending order",
+            "largest to smallest",
+            "ordering numbers",
+            "counting down"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 6,
+          "title": "القيمة المنزلية",
+          "title_en": "Place value",
+          "start_page": 55,
+          "end_page": 56,
+          "summary_ar": "يتعرف الطالب على القيمة المنزلية للأرقام، فيحدد عدد الآحاد والعشرات في العدد ويمثله على لوحة المنازل.",
+          "summary_en": "Students learn place value by finding the tens and ones in a number and showing it on a place-value chart.",
+          "key_ideas_ar": [
+            "منزلة الآحاد ومنزلة العشرات",
+            "تمثيل العدد على لوحة المنازل",
+            "كتابة العدد من الآحاد والعشرات"
+          ],
+          "key_ideas_en": [
+            "The ones place and tens place",
+            "Showing a number on a place-value chart",
+            "Writing a number from tens and ones"
+          ],
+          "keywords_ar": [
+            "القيمة المنزلية",
+            "آحاد وعشرات",
+            "لوحة المنازل",
+            "منزلة الرقم"
+          ],
+          "keywords_en": [
+            "place value",
+            "tens and ones",
+            "place value chart",
+            "digit value"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 7,
+          "title": "الصورة الموسعة",
+          "title_en": "Expanded form",
+          "start_page": 57,
+          "end_page": 58,
+          "summary_ar": "يكتب الطالب العدد بالصورة الموسعة، أي مجموع عشراته وآحاده، من خلال مثال شراء ملابس العيد.",
+          "summary_en": "Students write numbers in expanded form, as tens plus ones, using a shopping example.",
+          "key_ideas_ar": [
+            "الصورة الموسعة للعدد",
+            "تحليل العدد إلى عشرات وآحاد",
+            "الربط بمواقف حياتية كالشراء"
+          ],
+          "key_ideas_en": [
+            "Expanded form of a number",
+            "Breaking a number into tens and ones",
+            "Linking to real-life buying"
+          ],
+          "keywords_ar": [
+            "الصورة الموسعة",
+            "تحليل العدد",
+            "عشرات وآحاد",
+            "كتابة العدد"
+          ],
+          "keywords_en": [
+            "expanded form",
+            "breaking up numbers",
+            "tens and ones",
+            "writing numbers"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 8,
+          "title": "الجمع ضمن العدد (10)",
+          "title_en": "Addition within 10",
+          "start_page": 59,
+          "end_page": 60,
+          "summary_ar": "يجد الطالب ناتج جمع عددين ضمن العدد 10، ويكمل جمل الجمع بالعدد المناسب.",
+          "summary_en": "Students find sums within 10 and complete addition sentences with the missing number.",
+          "key_ideas_ar": [
+            "الجمع ضمن 10",
+            "إيجاد العدد الناقص في جملة الجمع",
+            "أزواج الأعداد التي مجموعها 10"
+          ],
+          "key_ideas_en": [
+            "Adding within 10",
+            "Finding the missing number in an addition sentence",
+            "Number pairs that make 10"
+          ],
+          "keywords_ar": [
+            "الجمع ضمن 10",
+            "ناتج الجمع",
+            "العدد الناقص",
+            "جمع الأعداد"
+          ],
+          "keywords_en": [
+            "addition within 10",
+            "sums",
+            "missing number",
+            "making 10"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 9,
+          "title": "الجمع ضمن العدد (18) أولاً",
+          "title_en": "Addition within 18 (part 1)",
+          "start_page": 61,
+          "end_page": 62,
+          "summary_ar": "يجمع الطالب أعدادًا ناتجها حتى 18 باستخدام الأعداد المتماثلة (الضعف) مثل 6+6 و7+7.",
+          "summary_en": "Students add numbers with totals up to 18, using doubles such as 6+6 and 7+7.",
+          "key_ideas_ar": [
+            "جمع العددين المتماثلين (الضعف)",
+            "الجمع ضمن 18",
+            "استخدام الضعف زائد واحد"
+          ],
+          "key_ideas_en": [
+            "Adding doubles",
+            "Addition within 18",
+            "Using doubles plus one"
+          ],
+          "keywords_ar": [
+            "الجمع ضمن 18",
+            "جمع الأعداد المتماثلة",
+            "الضعف",
+            "ناتج الجمع"
+          ],
+          "keywords_en": [
+            "addition within 18",
+            "doubles",
+            "doubles plus one",
+            "sums"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 10,
+          "title": "الجمع ضمن العدد (18) ثانياً",
+          "title_en": "Addition within 18 (part 2)",
+          "start_page": 63,
+          "end_page": 66,
+          "summary_ar": "يجمع الطالب عددين ناتجهما حتى 18 بطريقة تكوين العشرة، أي إكمال العدد الأكبر إلى عشرة ثم إضافة الباقي.",
+          "summary_en": "Students add two numbers with totals up to 18 by making ten: completing the bigger number to 10 and then adding the rest.",
+          "key_ideas_ar": [
+            "استراتيجية تكوين العشرة",
+            "الجمع على 10",
+            "الجمع ضمن 18"
+          ],
+          "key_ideas_en": [
+            "Making-ten strategy",
+            "Adding to 10",
+            "Addition within 18"
+          ],
+          "keywords_ar": [
+            "الجمع ضمن 18",
+            "تكوين العشرة",
+            "الجمع على 10",
+            "استراتيجيات الجمع"
+          ],
+          "keywords_en": [
+            "addition within 18",
+            "make ten",
+            "adding to ten",
+            "addition strategies"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 66
+    },
+    {
+      "number": 4,
+      "title": null,
+      "title_en": null,
+      "start_page": 67,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "الطرح ضمن العدد (10)",
+          "title_en": "Subtraction within 10",
+          "start_page": 68,
+          "end_page": 68,
+          "summary_ar": "يجد الطالب ناتج الطرح ضمن العدد 10 ويستخدم خط الأعداد للعد إلى الخلف.",
+          "summary_en": "Students subtract within 10 and use a number line to count backwards.",
+          "key_ideas_ar": [
+            "الطرح ضمن 10",
+            "الطرح على خط الأعداد",
+            "إيجاد العدد الناقص في جملة الطرح"
+          ],
+          "key_ideas_en": [
+            "Subtraction within 10",
+            "Subtracting on a number line",
+            "Finding the missing number in a subtraction sentence"
+          ],
+          "keywords_ar": [
+            "الطرح ضمن 10",
+            "خط الأعداد",
+            "ناتج الطرح",
+            "ناقص"
+          ],
+          "keywords_en": [
+            "subtraction within 10",
+            "number line",
+            "difference",
+            "minus"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "الطرح ضمن العدد (18) أولاً",
+          "title_en": "Subtraction within 18 (part 1)",
+          "start_page": 69,
+          "end_page": 70,
+          "summary_ar": "يطرح الطالب أعدادًا ضمن 18 من خلال مسائل حياتية، بشطب العدد المطروح وعد الباقي.",
+          "summary_en": "Students subtract within 18 using word problems, crossing out the number taken away and counting what remains.",
+          "key_ideas_ar": [
+            "الطرح ضمن 18",
+            "حل مسائل طرح من الحياة",
+            "شطب العناصر لإيجاد الباقي"
+          ],
+          "key_ideas_en": [
+            "Subtraction within 18",
+            "Solving everyday subtraction problems",
+            "Crossing out to find what is left"
+          ],
+          "keywords_ar": [
+            "الطرح ضمن 18",
+            "مسائل الطرح",
+            "الباقي",
+            "ناتج الطرح"
+          ],
+          "keywords_en": [
+            "subtraction within 18",
+            "subtraction word problems",
+            "take away",
+            "remainder left"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "الطرح ضمن العدد (18) ثانياً",
+          "title_en": "Subtraction within 18 (part 2)",
+          "start_page": 71,
+          "end_page": 72,
+          "summary_ar": "يطرح الطالب من الأعداد حتى 18 بتفكيك العدد إلى عشرة وآحاد باستخدام المكعبات.",
+          "summary_en": "Students subtract from numbers up to 18 by breaking them into a ten and ones using cubes.",
+          "key_ideas_ar": [
+            "الطرح بتفكيك العدد",
+            "الطرح من العشرة",
+            "الطرح ضمن 18 باستخدام المكعبات"
+          ],
+          "key_ideas_en": [
+            "Subtracting by breaking numbers apart",
+            "Subtracting from ten",
+            "Subtraction within 18 with cubes"
+          ],
+          "keywords_ar": [
+            "الطرح ضمن 18",
+            "تفكيك العدد",
+            "الطرح من 10",
+            "ناتج الطرح"
+          ],
+          "keywords_en": [
+            "subtraction within 18",
+            "decomposing numbers",
+            "subtract from ten",
+            "difference"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "الطرح ضمن العدد (18) ثالثاً",
+          "title_en": "Subtraction within 18 (part 3)",
+          "start_page": 73,
+          "end_page": 74,
+          "summary_ar": "يربط الطالب بين جمل الجمع والطرح ضمن 18، ويتحقق من صحة ناتج الطرح باستخدام الجمع.",
+          "summary_en": "Students link addition and subtraction sentences within 18 and check subtraction answers using addition.",
+          "key_ideas_ar": [
+            "كتابة جملتي طرح من جملة جمع",
+            "إيجاد العدد الناقص",
+            "التحقق من الطرح بالجمع"
+          ],
+          "key_ideas_en": [
+            "Writing two subtraction sentences from an addition",
+            "Finding missing numbers",
+            "Checking subtraction with addition"
+          ],
+          "keywords_ar": [
+            "الطرح ضمن 18",
+            "التحقق بالجمع",
+            "جملة الجمع والطرح",
+            "العدد الناقص"
+          ],
+          "keywords_en": [
+            "subtraction within 18",
+            "check with addition",
+            "fact family",
+            "missing number"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "الأعداد من 21-29",
+          "title_en": "Numbers 21-29",
+          "start_page": 75,
+          "end_page": 76,
+          "summary_ar": "يتعرف الطالب على الأعداد من 21 إلى 29 فيمثلها بالعشرات والآحاد ويقرؤها ويكتبها.",
+          "summary_en": "Students learn the numbers 21 to 29, showing them as tens and ones and reading and writing them.",
+          "key_ideas_ar": [
+            "قراءة الأعداد من 21 إلى 29 وكتابتها",
+            "تمثيل العدد بالعشرات والآحاد",
+            "العد بالأجسام الحسابية"
+          ],
+          "key_ideas_en": [
+            "Reading and writing 21 to 29",
+            "Showing numbers as tens and ones",
+            "Counting with base-ten blocks"
+          ],
+          "keywords_ar": [
+            "الأعداد من 21 إلى 29",
+            "عشرون",
+            "آحاد وعشرات",
+            "قراءة الأعداد"
+          ],
+          "keywords_en": [
+            "numbers 21 to 29",
+            "twenties",
+            "tens and ones",
+            "reading numbers"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 6,
+          "title": "تمثيل الأعداد",
+          "title_en": "Representing numbers",
+          "start_page": 77,
+          "end_page": 78,
+          "summary_ar": "يمثل الطالب الأعداد حتى 29 بطرق مختلفة ويقرأ العدد الممثل ويصل بين الصورة والعدد المناسب.",
+          "summary_en": "Students represent numbers up to 29 in different ways, read represented numbers and match pictures to numbers.",
+          "key_ideas_ar": [
+            "كتابة العدد الممثل بالصور أو المكعبات",
+            "إكمال الأعداد المتتالية",
+            "الوصل بين الصورة والعدد"
+          ],
+          "key_ideas_en": [
+            "Writing a number shown with pictures or blocks",
+            "Completing consecutive numbers",
+            "Matching pictures to numbers"
+          ],
+          "keywords_ar": [
+            "تمثيل الأعداد",
+            "قراءة العدد",
+            "أعداد متتالية",
+            "آحاد وعشرات"
+          ],
+          "keywords_en": [
+            "representing numbers",
+            "reading numbers",
+            "consecutive numbers",
+            "tens and ones"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 7,
+          "title": "الأعداد من 30-99",
+          "title_en": "Numbers 30-99",
+          "start_page": 79,
+          "end_page": 81,
+          "summary_ar": "يتعرف الطالب على الأعداد من 30 إلى 99 فيمثلها على المعداد ويقرأ عشراتها وآحادها ويكتبها.",
+          "summary_en": "Students learn the numbers 30 to 99, showing them on an abacus and reading and writing their tens and ones.",
+          "key_ideas_ar": [
+            "قراءة الأعداد حتى 99 وكتابتها",
+            "تمثيل الأعداد على المعداد",
+            "الانتقال من 29 إلى 30"
+          ],
+          "key_ideas_en": [
+            "Reading and writing numbers up to 99",
+            "Showing numbers on an abacus",
+            "Moving from 29 to 30"
+          ],
+          "keywords_ar": [
+            "الأعداد من 30 إلى 99",
+            "الأعداد حتى 100",
+            "المعداد",
+            "آحاد وعشرات"
+          ],
+          "keywords_en": [
+            "numbers 30 to 99",
+            "two-digit numbers",
+            "abacus",
+            "tens and ones"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 8,
+          "title": "مضاعفات العشرة",
+          "title_en": "Multiples of ten",
+          "start_page": 82,
+          "end_page": 83,
+          "summary_ar": "يتعرف الطالب على مضاعفات العشرة مثل 10 و20 و30 حتى 90 ويمثلها على خط الأعداد.",
+          "summary_en": "Students learn the multiples of ten (10, 20, 30 up to 90) and show them on a number line.",
+          "key_ideas_ar": [
+            "العد بالعشرات",
+            "مضاعفات العشرة حتى 90",
+            "تمثيل العشرات على خط الأعداد"
+          ],
+          "key_ideas_en": [
+            "Counting in tens",
+            "Multiples of ten up to 90",
+            "Showing tens on a number line"
+          ],
+          "keywords_ar": [
+            "مضاعفات العشرة",
+            "العد بالعشرات",
+            "عشرات",
+            "خط الأعداد"
+          ],
+          "keywords_en": [
+            "multiples of ten",
+            "counting by tens",
+            "tens",
+            "number line"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 9,
+          "title": "الاستقامة والانحناء",
+          "title_en": "Straight and curved lines",
+          "start_page": 84,
+          "end_page": 84,
+          "summary_ar": "يميز الطالب بين الخط المستقيم والخط المنحني من خلال صور من البيئة ورسم القطع المستقيمة والمنحنيات.",
+          "summary_en": "Students tell straight lines from curved lines using pictures from their surroundings and drawing segments and curves.",
+          "key_ideas_ar": [
+            "القطعة المستقيمة",
+            "الخط المنحني",
+            "تمييز الخطوط في الأشكال من البيئة"
+          ],
+          "key_ideas_en": [
+            "Straight line segment",
+            "Curved line",
+            "Spotting lines in real-world shapes"
+          ],
+          "keywords_ar": [
+            "الاستقامة والانحناء",
+            "خط مستقيم",
+            "خط منحني",
+            "قطعة مستقيمة"
+          ],
+          "keywords_en": [
+            "straight and curved lines",
+            "straight line",
+            "curve",
+            "line segment"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 10,
+          "title": "المربع - المستطيل - المثلث - الدائرة",
+          "title_en": "Square, rectangle, triangle, circle",
+          "start_page": 85,
+          "end_page": 86,
+          "summary_ar": "يتعرف الطالب على الأشكال المستوية: المربع والمستطيل والمثلث والدائرة، ويسميها في الصور كالمطرزات الفلسطينية.",
+          "summary_en": "Students identify flat shapes - square, rectangle, triangle and circle - and name them in pictures such as Palestinian embroidery.",
+          "key_ideas_ar": [
+            "تسمية المربع والمستطيل والمثلث والدائرة",
+            "تمييز الأشكال في البيئة",
+            "الوصل بين الشكل واسمه"
+          ],
+          "key_ideas_en": [
+            "Naming square, rectangle, triangle and circle",
+            "Spotting shapes in the environment",
+            "Matching shapes to names"
+          ],
+          "keywords_ar": [
+            "المربع",
+            "المستطيل",
+            "المثلث",
+            "الدائرة",
+            "الأشكال الهندسية"
+          ],
+          "keywords_en": [
+            "square",
+            "rectangle",
+            "triangle",
+            "circle",
+            "2D shapes"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 11,
+          "title": "متوازي المستطيلات - المكعب - الكرة",
+          "title_en": "Cuboid, cube, sphere",
+          "start_page": 87,
+          "end_page": 87,
+          "summary_ar": "يتعرف الطالب على المجسمات: متوازي المستطيلات والمكعب والكرة، ويجد أشياء تشبهها في البيئة.",
+          "summary_en": "Students identify solid shapes - cuboid, cube and sphere - and find everyday objects that look like them.",
+          "key_ideas_ar": [
+            "تسمية متوازي المستطيلات والمكعب والكرة",
+            "ربط المجسمات بأشياء من الحياة",
+            "التمييز بين المجسمات"
+          ],
+          "key_ideas_en": [
+            "Naming cuboid, cube and sphere",
+            "Linking solids to everyday objects",
+            "Telling solids apart"
+          ],
+          "keywords_ar": [
+            "المجسمات",
+            "المكعب",
+            "الكرة",
+            "متوازي المستطيلات",
+            "أشكال ثلاثية الأبعاد"
+          ],
+          "keywords_en": [
+            "solid shapes",
+            "cube",
+            "sphere",
+            "cuboid",
+            "3D shapes"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 12,
+          "title": "أجزاء الشكل",
+          "title_en": "Parts of a shape (fractions: half, quarter)",
+          "start_page": 88,
+          "end_page": 93,
+          "summary_ar": "يتعرف الطالب على أجزاء الشكل مثل النصف والربع بتقسيم الشكل إلى أجزاء متساوية.",
+          "summary_en": "Students learn parts of a shape such as a half and a quarter by dividing shapes into equal parts.",
+          "key_ideas_ar": [
+            "النصف جزء من جزأين متساويين",
+            "الربع جزء من أربعة أجزاء متساوية",
+            "تقسيم الشكل إلى أجزاء متساوية"
+          ],
+          "key_ideas_en": [
+            "A half is one of two equal parts",
+            "A quarter is one of four equal parts",
+            "Dividing shapes into equal parts"
+          ],
+          "keywords_ar": [
+            "النصف",
+            "الربع",
+            "الكسور",
+            "أجزاء الشكل",
+            "أجزاء متساوية"
+          ],
+          "keywords_en": [
+            "half",
+            "quarter",
+            "fractions",
+            "parts of a shape",
+            "equal parts"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 93
+    }
+  ]
+}

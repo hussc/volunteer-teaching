@@ -1,0 +1,622 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 8,
+  "track": null,
+  "section": "الصف الثامن",
+  "subject": "العلوم والحياة",
+  "subject_en": "Science and Life",
+  "language": "ar",
+  "book_title": "العلوم والحياة - الصف الثامن (الرزمة التعليمية)",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/m/4083",
+  "pdf": "gaza/الصف الثامن/01 العلوم والحياة.pdf",
+  "page_count": 82,
+  "same_book_as": [],
+  "notes": "Lessons only (19), no units. PDF page = printed page + 2. Outcomes page mentions weather/air-mass topics that have no lesson in this package.",
+  "units": [
+    {
+      "number": null,
+      "title": null,
+      "title_en": null,
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "المجاهر",
+          "title_en": "Microscopes",
+          "start_page": 4,
+          "end_page": 4,
+          "summary_ar": "يتعرف الطالب على المجهر المركب وأجزائه الأساسية كالعدسات العينية والشيئية والمنضدة ومصدر الإضاءة، وقوة التكبير وطريقة استخدامه.",
+          "summary_en": "Students learn the compound microscope and its main parts (eyepiece and objective lenses, stage, light source), magnification and how to use it.",
+          "key_ideas_ar": [
+            "أجزاء المجهر المركب",
+            "قوة التكبير (×10، ×40)",
+            "طريقة تثبيت الشريحة واستخدام المجهر"
+          ],
+          "key_ideas_en": [
+            "Parts of the compound microscope",
+            "Magnification (×10, ×40)",
+            "Mounting a slide and using the microscope"
+          ],
+          "keywords_ar": [
+            "المجهر",
+            "المجهر المركب",
+            "قوة التكبير",
+            "علوم ثامن"
+          ],
+          "keywords_en": [
+            "microscope",
+            "compound microscope",
+            "magnification",
+            "grade 8 science"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "عالم الخلية",
+          "title_en": "The world of the cell",
+          "start_page": 5,
+          "end_page": 9,
+          "summary_ar": "يتعرف الطالب على تخصص الخلايا وكيف يتناسب شكل الخلية وتركيبها مع وظيفتها، مع أمثلة من خلايا جسم الإنسان.",
+          "summary_en": "Students learn how cells specialise and how a cell's shape and structure suit its function, with examples from human body cells.",
+          "key_ideas_ar": [
+            "تخصص الخلايا",
+            "العلاقة بين شكل الخلية ووظيفتها",
+            "أمثلة على خلايا متخصصة"
+          ],
+          "key_ideas_en": [
+            "Cell specialisation",
+            "Link between cell shape and function",
+            "Examples of specialised cells"
+          ],
+          "keywords_ar": [
+            "الخلية",
+            "تخصص الخلايا",
+            "أنواع الخلايا",
+            "عالم الخلية"
+          ],
+          "keywords_en": [
+            "cell",
+            "cell specialisation",
+            "types of cells",
+            "cell biology"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "انقسام الخلايا",
+          "title_en": "Cell division",
+          "start_page": 10,
+          "end_page": 12,
+          "summary_ar": "يتعرف الطالب على الكروموسومات وعددها في الكائنات المختلفة، وعلى انقسام الخلايا المتساوي (الميتوزي) والمنصف (الميوزي) وأهميتهما.",
+          "summary_en": "Students learn about chromosomes and their number in different organisms, and about mitosis and meiosis and their importance.",
+          "key_ideas_ar": [
+            "الكروموسومات وعددها",
+            "الانقسام المتساوي (الميتوزي)",
+            "الانقسام المنصف (الميوزي)",
+            "أهمية انقسام الخلايا"
+          ],
+          "key_ideas_en": [
+            "Chromosomes and their number",
+            "Mitosis",
+            "Meiosis",
+            "Why cells divide"
+          ],
+          "keywords_ar": [
+            "انقسام الخلايا",
+            "الانقسام المتساوي",
+            "الانقسام المنصف",
+            "الكروموسومات"
+          ],
+          "keywords_en": [
+            "cell division",
+            "mitosis",
+            "meiosis",
+            "chromosomes"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "التكاثر",
+          "title_en": "Reproduction",
+          "start_page": 13,
+          "end_page": 18,
+          "summary_ar": "يتعرف الطالب على نوعي التكاثر: الجنسي الذي ينتج أبناء يشبهون الآباء جزئيًا، واللاجنسي الذي ينتج نسخًا مطابقة، مع أمثلة في النبات والحيوان.",
+          "summary_en": "Students learn the two types of reproduction: sexual, producing offspring partly like the parents, and asexual, producing identical copies, with plant and animal examples.",
+          "key_ideas_ar": [
+            "التكاثر الجنسي والأمشاج",
+            "التكاثر اللاجنسي وطرقه",
+            "مقارنة بين نوعي التكاثر"
+          ],
+          "key_ideas_en": [
+            "Sexual reproduction and gametes",
+            "Asexual reproduction and its methods",
+            "Comparing the two types"
+          ],
+          "keywords_ar": [
+            "التكاثر",
+            "التكاثر الجنسي",
+            "التكاثر اللاجنسي"
+          ],
+          "keywords_en": [
+            "reproduction",
+            "sexual reproduction",
+            "asexual reproduction"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "طاقة الحركة",
+          "title_en": "Kinetic energy",
+          "start_page": 19,
+          "end_page": 20,
+          "summary_ar": "يتعرف الطالب على الطاقة الحركية التي يمتلكها الجسم المتحرك، وأثر كتلته وسرعته في مقدارها.",
+          "summary_en": "Students learn about the kinetic energy of a moving object and how its mass and speed affect it.",
+          "key_ideas_ar": [
+            "مفهوم الطاقة الحركية",
+            "أثر الكتلة في الطاقة الحركية",
+            "أثر السرعة في الطاقة الحركية"
+          ],
+          "key_ideas_en": [
+            "What kinetic energy is",
+            "Effect of mass",
+            "Effect of speed"
+          ],
+          "keywords_ar": [
+            "طاقة الحركة",
+            "الطاقة الحركية",
+            "الكتلة والسرعة"
+          ],
+          "keywords_en": [
+            "kinetic energy",
+            "energy of motion",
+            "mass and speed"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 6,
+          "title": "طاقة الوضع",
+          "title_en": "Potential energy",
+          "start_page": 21,
+          "end_page": 23,
+          "summary_ar": "يتعرف الطالب على طاقة الوضع في مجال الجاذبية الأرضية وعلاقتها بالكتلة والارتفاع، من خلال مثال سقوط التفاحة ونيوتن.",
+          "summary_en": "Students learn gravitational potential energy and its relation to mass and height, starting from Newton's falling apple.",
+          "key_ideas_ar": [
+            "مفهوم طاقة الوضع",
+            "العوامل المؤثرة في طاقة الوضع: الكتلة والارتفاع",
+            "الجاذبية الأرضية"
+          ],
+          "key_ideas_en": [
+            "What potential energy is",
+            "Factors: mass and height",
+            "Earth's gravity"
+          ],
+          "keywords_ar": [
+            "طاقة الوضع",
+            "الجاذبية",
+            "الارتفاع والكتلة"
+          ],
+          "keywords_en": [
+            "potential energy",
+            "gravity",
+            "height and mass"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 7,
+          "title": "قانون حفظ الطاقة",
+          "title_en": "Law of conservation of energy",
+          "start_page": 24,
+          "end_page": 28,
+          "summary_ar": "يتعلم الطالب قانون حفظ الطاقة وتحولات الطاقة بين الوضع والحركة، وأن الطاقة الميكانيكية الكلية تبقى ثابتة.",
+          "summary_en": "Students learn the law of conservation of energy and how energy changes between potential and kinetic, with total mechanical energy staying constant.",
+          "key_ideas_ar": [
+            "تحول طاقة الوضع إلى طاقة حركة",
+            "الطاقة الميكانيكية",
+            "قانون حفظ الطاقة"
+          ],
+          "key_ideas_en": [
+            "Potential to kinetic energy",
+            "Mechanical energy",
+            "Law of conservation of energy"
+          ],
+          "keywords_ar": [
+            "قانون حفظ الطاقة",
+            "تحولات الطاقة",
+            "الطاقة الميكانيكية"
+          ],
+          "keywords_en": [
+            "conservation of energy",
+            "energy transformations",
+            "mechanical energy"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 8,
+          "title": "التوزيع الإلكتروني للذرة",
+          "title_en": "Electron configuration of the atom",
+          "start_page": 29,
+          "end_page": 31,
+          "summary_ar": "يتعلم الطالب مكونات الذرة (البروتونات والنيوترونات والإلكترونات) والعدد الذري والكتلي، وتوزيع الإلكترونات على مستويات الطاقة.",
+          "summary_en": "Students learn the parts of the atom (protons, neutrons, electrons), atomic and mass numbers, and arranging electrons in energy levels.",
+          "key_ideas_ar": [
+            "مكونات الذرة وشحناتها",
+            "العدد الذري والعدد الكتلي",
+            "التوزيع الإلكتروني على مستويات الطاقة"
+          ],
+          "key_ideas_en": [
+            "Parts of the atom and their charges",
+            "Atomic and mass numbers",
+            "Electron configuration in energy levels"
+          ],
+          "keywords_ar": [
+            "التوزيع الإلكتروني",
+            "الذرة",
+            "العدد الذري",
+            "مستويات الطاقة"
+          ],
+          "keywords_en": [
+            "electron configuration",
+            "atom",
+            "atomic number",
+            "energy levels"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 9,
+          "title": "العناصر والجدول الدوري",
+          "title_en": "Elements and the periodic table",
+          "start_page": 32,
+          "end_page": 35,
+          "summary_ar": "يتعرف الطالب على الجدول الدوري الحديث وترتيب العناصر فيه في دورات ومجموعات، والعلاقة بين التوزيع الإلكتروني وموقع العنصر.",
+          "summary_en": "Students learn the modern periodic table, how elements are arranged in periods and groups, and how electron configuration relates to position.",
+          "key_ideas_ar": [
+            "ترتيب العناصر في الجدول الدوري",
+            "الدورات والمجموعات",
+            "تحديد موقع العنصر من توزيعه الإلكتروني",
+            "الفلزات واللافلزات"
+          ],
+          "key_ideas_en": [
+            "Arrangement of the periodic table",
+            "Periods and groups",
+            "Locating an element from its configuration",
+            "Metals and non-metals"
+          ],
+          "keywords_ar": [
+            "الجدول الدوري",
+            "العناصر",
+            "الدورات والمجموعات"
+          ],
+          "keywords_en": [
+            "periodic table",
+            "elements",
+            "periods and groups"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 10,
+          "title": "الصيغة الكيميائية",
+          "title_en": "Chemical formulas",
+          "start_page": 36,
+          "end_page": 41,
+          "summary_ar": "يتعلم الطالب كتابة الصيغ الكيميائية للمركبات باستخدام رموز العناصر وعدد الذرات، مثل CO2 وNaCl وH2O.",
+          "summary_en": "Students learn to write chemical formulas using element symbols and atom counts, e.g. CO2, NaCl and H2O.",
+          "key_ideas_ar": [
+            "الرموز الكيميائية للعناصر",
+            "دلالة الصيغة الكيميائية",
+            "كتابة صيغ المركبات"
+          ],
+          "key_ideas_en": [
+            "Chemical symbols",
+            "Meaning of a chemical formula",
+            "Writing formulas of compounds"
+          ],
+          "keywords_ar": [
+            "الصيغة الكيميائية",
+            "المركبات",
+            "الرموز الكيميائية"
+          ],
+          "keywords_en": [
+            "chemical formula",
+            "compounds",
+            "chemical symbols"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 11,
+          "title": "الروابط الكيميائية",
+          "title_en": "Chemical bonds",
+          "start_page": 42,
+          "end_page": 43,
+          "summary_ar": "يتعرف الطالب على الروابط الكيميائية: الرابطة الأيونية بانتقال الإلكترونات، والرابطة التساهمية بالمشاركة بها، مع أمثلة.",
+          "summary_en": "Students learn chemical bonds: ionic bonds by transferring electrons and covalent bonds by sharing them, with examples.",
+          "key_ideas_ar": [
+            "الوصول إلى حالة الاستقرار",
+            "الرابطة الأيونية",
+            "الرابطة التساهمية"
+          ],
+          "key_ideas_en": [
+            "Reaching stability",
+            "Ionic bond",
+            "Covalent bond"
+          ],
+          "keywords_ar": [
+            "الروابط الكيميائية",
+            "الرابطة الأيونية",
+            "الرابطة التساهمية"
+          ],
+          "keywords_en": [
+            "chemical bonds",
+            "ionic bond",
+            "covalent bond"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 12,
+          "title": "التفاعل الكيميائي ودلالاته",
+          "title_en": "Chemical reactions and their indicators",
+          "start_page": 44,
+          "end_page": 48,
+          "summary_ar": "يتعرف الطالب على التفاعل الكيميائي ودلالات حدوثه مثل تغير اللون وتصاعد غاز وتكون راسب وتغير الحرارة، وكتابة معادلات التفاعل.",
+          "summary_en": "Students learn about chemical reactions and signs that they occur, such as colour change, gas, precipitate and temperature change, and writing equations.",
+          "key_ideas_ar": [
+            "مفهوم التفاعل الكيميائي",
+            "دلالات حدوث التفاعل",
+            "المتفاعلات والنواتج والمعادلة الكيميائية"
+          ],
+          "key_ideas_en": [
+            "What a chemical reaction is",
+            "Signs of a reaction",
+            "Reactants, products and equations"
+          ],
+          "keywords_ar": [
+            "التفاعل الكيميائي",
+            "دلائل التفاعل",
+            "المعادلة الكيميائية"
+          ],
+          "keywords_en": [
+            "chemical reaction",
+            "signs of reaction",
+            "chemical equation"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 13,
+          "title": "أنواع المركبات الكيميائية",
+          "title_en": "Types of chemical compounds",
+          "start_page": 49,
+          "end_page": 55,
+          "summary_ar": "يتعرف الطالب على أنواع المركبات الكيميائية: الحموض والقواعد والأملاح، وخصائصها وأثرها على ورق دوار الشمس.",
+          "summary_en": "Students learn the types of compounds: acids, bases and salts, their properties and effect on litmus paper.",
+          "key_ideas_ar": [
+            "خصائص الحموض",
+            "خصائص القواعد",
+            "الأملاح والتعادل",
+            "الكشف بورق دوار الشمس"
+          ],
+          "key_ideas_en": [
+            "Properties of acids",
+            "Properties of bases",
+            "Salts and neutralisation",
+            "Testing with litmus paper"
+          ],
+          "keywords_ar": [
+            "الحموض والقواعد",
+            "الأملاح",
+            "ورق دوار الشمس",
+            "المركبات الكيميائية"
+          ],
+          "keywords_en": [
+            "acids and bases",
+            "salts",
+            "litmus paper",
+            "chemical compounds"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 14,
+          "title": "خصائص الأمواج",
+          "title_en": "Properties of waves",
+          "start_page": 56,
+          "end_page": 58,
+          "summary_ar": "يتعرف الطالب على الأمواج المستعرضة والطولية وخصائصها مثل الطول الموجي والتردد والزمن الدوري وسرعة الموجة.",
+          "summary_en": "Students learn transverse and longitudinal waves and their properties: wavelength, frequency, period and wave speed.",
+          "key_ideas_ar": [
+            "الأمواج المستعرضة والطولية",
+            "الطول الموجي والتردد والزمن الدوري",
+            "حساب سرعة الموجة"
+          ],
+          "key_ideas_en": [
+            "Transverse and longitudinal waves",
+            "Wavelength, frequency and period",
+            "Calculating wave speed"
+          ],
+          "keywords_ar": [
+            "خصائص الأمواج",
+            "الطول الموجي",
+            "التردد",
+            "سرعة الموجة"
+          ],
+          "keywords_en": [
+            "wave properties",
+            "wavelength",
+            "frequency",
+            "wave speed"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 15,
+          "title": "أمواج الصوت",
+          "title_en": "Sound waves",
+          "start_page": 59,
+          "end_page": 66,
+          "summary_ar": "يتعرف الطالب على أمواج الصوت بوصفها أمواجًا طولية تنتقل بالتضاغطات والتخلخلات في وسط مادي، وخصائص الصوت وانتقاله.",
+          "summary_en": "Students learn that sound waves are longitudinal, travelling by compressions and rarefactions through a medium, and the properties of sound.",
+          "key_ideas_ar": [
+            "الصوت موجة طولية",
+            "التضاغط والتخلخل",
+            "انتقال الصوت في الأوساط المختلفة",
+            "خصائص الصوت"
+          ],
+          "key_ideas_en": [
+            "Sound as a longitudinal wave",
+            "Compressions and rarefactions",
+            "Sound in different media",
+            "Properties of sound"
+          ],
+          "keywords_ar": [
+            "أمواج الصوت",
+            "الصوت",
+            "التضاغط والتخلخل"
+          ],
+          "keywords_en": [
+            "sound waves",
+            "sound",
+            "compression and rarefaction"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 16,
+          "title": "تصنيف الكائنات الحية",
+          "title_en": "Classification of living things",
+          "start_page": 67,
+          "end_page": 68,
+          "summary_ar": "يتعرف الطالب على علم تصنيف الكائنات الحية وأسسه، ومفهومي النوع والجنس، والتسمية العلمية.",
+          "summary_en": "Students learn about the classification of living things, its basis, the concepts of species and genus, and scientific naming.",
+          "key_ideas_ar": [
+            "مفهوم التصنيف وأهميته",
+            "النوع والجنس",
+            "مستويات التصنيف والتسمية الثنائية"
+          ],
+          "key_ideas_en": [
+            "What classification is and why",
+            "Species and genus",
+            "Classification levels and binomial naming"
+          ],
+          "keywords_ar": [
+            "تصنيف الكائنات الحية",
+            "التصنيف",
+            "النوع والجنس"
+          ],
+          "keywords_en": [
+            "classification of living things",
+            "taxonomy",
+            "species and genus"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 17,
+          "title": "ممالك البدائيات والطلائعيات والفطريات",
+          "title_en": "Kingdoms of monera, protists and fungi",
+          "start_page": 69,
+          "end_page": 72,
+          "summary_ar": "يتعرف الطالب على ممالك البدائيات (البكتيريا) والطلائعيات والفطريات وخصائصها وفوائدها وأضرارها.",
+          "summary_en": "Students learn about the kingdoms of monera (bacteria), protists and fungi, their features, benefits and harms.",
+          "key_ideas_ar": [
+            "البكتيريا: نافعة وضارة",
+            "الطلائعيات وخصائصها",
+            "الفطريات وخصائصها"
+          ],
+          "key_ideas_en": [
+            "Bacteria: useful and harmful",
+            "Protists and their features",
+            "Fungi and their features"
+          ],
+          "keywords_ar": [
+            "البكتيريا",
+            "الطلائعيات",
+            "الفطريات",
+            "الممالك"
+          ],
+          "keywords_en": [
+            "bacteria",
+            "protists",
+            "fungi",
+            "kingdoms"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 18,
+          "title": "المملكة النباتية",
+          "title_en": "The plant kingdom",
+          "start_page": 73,
+          "end_page": 74,
+          "summary_ar": "يتعرف الطالب على المملكة النباتية وتقسيمها إلى نباتات لاوعائية ووعائية، ونباتات بذرية ولابذرية، مع أمثلة.",
+          "summary_en": "Students learn about the plant kingdom and its division into non-vascular and vascular plants, and seed and seedless plants, with examples.",
+          "key_ideas_ar": [
+            "النباتات اللاوعائية",
+            "النباتات الوعائية اللابذرية",
+            "النباتات البذرية"
+          ],
+          "key_ideas_en": [
+            "Non-vascular plants",
+            "Seedless vascular plants",
+            "Seed plants"
+          ],
+          "keywords_ar": [
+            "المملكة النباتية",
+            "النباتات الوعائية",
+            "النباتات اللاوعائية"
+          ],
+          "keywords_en": [
+            "plant kingdom",
+            "vascular plants",
+            "non-vascular plants"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 19,
+          "title": "المملكة الحيوانية",
+          "title_en": "The animal kingdom",
+          "start_page": 75,
+          "end_page": 82,
+          "summary_ar": "يتعرف الطالب على المملكة الحيوانية وتصنيفها إلى فقاريات ولا فقاريات، وقبائل اللافقاريات مثل الإسفنجيات واللاسعات والديدان والرخويات والمفصليات.",
+          "summary_en": "Students learn about the animal kingdom, vertebrates and invertebrates, and invertebrate phyla such as sponges, cnidarians, worms, molluscs and arthropods.",
+          "key_ideas_ar": [
+            "الفقاريات واللافقاريات",
+            "قبائل اللافقاريات",
+            "خصائص كل قبيلة وأمثلة عليها"
+          ],
+          "key_ideas_en": [
+            "Vertebrates and invertebrates",
+            "Invertebrate phyla",
+            "Features and examples of each phylum"
+          ],
+          "keywords_ar": [
+            "المملكة الحيوانية",
+            "الفقاريات",
+            "اللافقاريات",
+            "المفصليات"
+          ],
+          "keywords_en": [
+            "animal kingdom",
+            "vertebrates",
+            "invertebrates",
+            "arthropods"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 82
+    }
+  ]
+}

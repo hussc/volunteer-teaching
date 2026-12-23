@@ -1,0 +1,1122 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 1,
+  "track": null,
+  "section": "الصف الأول",
+  "subject": "لغتنا الجميلة",
+  "subject_en": "Arabic Language (Our Beautiful Language)",
+  "language": "ar",
+  "book_title": "لغتنا الجميلة - الرزمة التعليمية",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/storage/app/gaza/subjects/%D9%84%D8%BA%D8%AA%D9%86%D8%A7%20%D8%A7%D9%84%D8%AC%D9%85%D9%8A%D9%84%D8%A9%20%D9%A1%20%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9%20%D8%BA%D8%B2%D8%A9.pdf",
+  "pdf": "gaza/الصف الأول/04 لغتنا الجميلة.pdf",
+  "page_count": 106,
+  "same_book_as": [],
+  "notes": "Grade 1, 2024 learning package. Lessons only (no units). Lessons 1-28 each teach one letter (listen/speak, read, write, analyse/compose); lessons 29-30 are short reading texts. Printed page numbers equal PDF pages. TOC spells lesson 30 'الفراشة والنخلة' but the body heading is 'الفراشة والنحلة' (used here). Self-assessment on p106.",
+  "units": [
+    {
+      "number": null,
+      "title": null,
+      "title_en": null,
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "حرف الراء",
+          "title_en": "The letter Ra (ر)",
+          "start_page": 4,
+          "end_page": 5,
+          "summary_ar": "يتعرف الطالب على حرف الراء (ر) وصوته مع الحركات والمدود، ويقرأ ويكتب كلمات تحتوي عليه في أول الكلمة ووسطها وآخرها.",
+          "summary_en": "Students learn the letter Ra (ر) and its sounds with short and long vowels, then read and write words containing it at the start, middle and end.",
+          "key_ideas_ar": [
+            "نطق حرف الراء مع الحركات والمدود",
+            "أشكال حرف الراء في أول الكلمة ووسطها وآخرها",
+            "تحليل الكلمات إلى حروف وتركيبها",
+            "الكتابة بخط جميل"
+          ],
+          "key_ideas_en": [
+            "Pronouncing Ra with short and long vowels",
+            "Shapes of Ra at the start, middle and end of a word",
+            "Breaking words into letters and building words",
+            "Neat handwriting"
+          ],
+          "keywords_ar": [
+            "حرف الراء",
+            "حرف ر",
+            "قراءة وكتابة",
+            "الحروف العربية",
+            "الصف الأول"
+          ],
+          "keywords_en": [
+            "letter Ra",
+            "Arabic letter ر",
+            "reading and writing",
+            "Arabic alphabet",
+            "grade 1 Arabic"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "حرف الدال",
+          "title_en": "The letter Dal (د)",
+          "start_page": 6,
+          "end_page": 7,
+          "summary_ar": "يتعرف الطالب على حرف الدال (د) وصوته مع الحركات والمدود، ويقرأ ويكتب كلمات تحتوي عليه في أول الكلمة ووسطها وآخرها.",
+          "summary_en": "Students learn the letter Dal (د) and its sounds with short and long vowels, then read and write words containing it at the start, middle and end.",
+          "key_ideas_ar": [
+            "نطق حرف الدال مع الحركات والمدود",
+            "أشكال حرف الدال في أول الكلمة ووسطها وآخرها",
+            "تحليل الكلمات إلى حروف وتركيبها",
+            "الكتابة بخط جميل"
+          ],
+          "key_ideas_en": [
+            "Pronouncing Dal with short and long vowels",
+            "Shapes of Dal at the start, middle and end of a word",
+            "Breaking words into letters and building words",
+            "Neat handwriting"
+          ],
+          "keywords_ar": [
+            "حرف الدال",
+            "حرف د",
+            "قراءة وكتابة",
+            "الحروف العربية",
+            "الصف الأول"
+          ],
+          "keywords_en": [
+            "letter Dal",
+            "Arabic letter د",
+            "reading and writing",
+            "Arabic alphabet",
+            "grade 1 Arabic"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "حرف الباء",
+          "title_en": "The letter Ba (ب)",
+          "start_page": 8,
+          "end_page": 9,
+          "summary_ar": "يتعرف الطالب على حرف الباء (ب) وصوته مع الحركات والمدود، ويقرأ ويكتب كلمات تحتوي عليه في أول الكلمة ووسطها وآخرها.",
+          "summary_en": "Students learn the letter Ba (ب) and its sounds with short and long vowels, then read and write words containing it at the start, middle and end.",
+          "key_ideas_ar": [
+            "نطق حرف الباء مع الحركات والمدود",
+            "أشكال حرف الباء في أول الكلمة ووسطها وآخرها",
+            "تحليل الكلمات إلى حروف وتركيبها",
+            "الكتابة بخط جميل"
+          ],
+          "key_ideas_en": [
+            "Pronouncing Ba with short and long vowels",
+            "Shapes of Ba at the start, middle and end of a word",
+            "Breaking words into letters and building words",
+            "Neat handwriting"
+          ],
+          "keywords_ar": [
+            "حرف الباء",
+            "حرف ب",
+            "قراءة وكتابة",
+            "الحروف العربية",
+            "الصف الأول"
+          ],
+          "keywords_en": [
+            "letter Ba",
+            "Arabic letter ب",
+            "reading and writing",
+            "Arabic alphabet",
+            "grade 1 Arabic"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "حرف الميم",
+          "title_en": "The letter Mim (م)",
+          "start_page": 10,
+          "end_page": 11,
+          "summary_ar": "يتعرف الطالب على حرف الميم (م) وصوته مع الحركات والمدود، ويقرأ ويكتب كلمات تحتوي عليه في أول الكلمة ووسطها وآخرها.",
+          "summary_en": "Students learn the letter Mim (م) and its sounds with short and long vowels, then read and write words containing it at the start, middle and end.",
+          "key_ideas_ar": [
+            "نطق حرف الميم مع الحركات والمدود",
+            "أشكال حرف الميم في أول الكلمة ووسطها وآخرها",
+            "تحليل الكلمات إلى حروف وتركيبها",
+            "الكتابة بخط جميل"
+          ],
+          "key_ideas_en": [
+            "Pronouncing Mim with short and long vowels",
+            "Shapes of Mim at the start, middle and end of a word",
+            "Breaking words into letters and building words",
+            "Neat handwriting"
+          ],
+          "keywords_ar": [
+            "حرف الميم",
+            "حرف م",
+            "قراءة وكتابة",
+            "الحروف العربية",
+            "الصف الأول"
+          ],
+          "keywords_en": [
+            "letter Mim",
+            "Arabic letter م",
+            "reading and writing",
+            "Arabic alphabet",
+            "grade 1 Arabic"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "حرف النون",
+          "title_en": "The letter Nun (ن)",
+          "start_page": 12,
+          "end_page": 14,
+          "summary_ar": "يتعرف الطالب على حرف النون (ن) وصوته مع الحركات والمدود، ويقرأ ويكتب كلمات تحتوي عليه في أول الكلمة ووسطها وآخرها.",
+          "summary_en": "Students learn the letter Nun (ن) and its sounds with short and long vowels, then read and write words containing it at the start, middle and end.",
+          "key_ideas_ar": [
+            "نطق حرف النون مع الحركات والمدود",
+            "أشكال حرف النون في أول الكلمة ووسطها وآخرها",
+            "تحليل الكلمات إلى حروف وتركيبها",
+            "الكتابة بخط جميل"
+          ],
+          "key_ideas_en": [
+            "Pronouncing Nun with short and long vowels",
+            "Shapes of Nun at the start, middle and end of a word",
+            "Breaking words into letters and building words",
+            "Neat handwriting"
+          ],
+          "keywords_ar": [
+            "حرف النون",
+            "حرف ن",
+            "قراءة وكتابة",
+            "الحروف العربية",
+            "الصف الأول"
+          ],
+          "keywords_en": [
+            "letter Nun",
+            "Arabic letter ن",
+            "reading and writing",
+            "Arabic alphabet",
+            "grade 1 Arabic"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 6,
+          "title": "حرف السين",
+          "title_en": "The letter Sin (س)",
+          "start_page": 15,
+          "end_page": 17,
+          "summary_ar": "يتعرف الطالب على حرف السين (س) وصوته مع الحركات والمدود، ويقرأ ويكتب كلمات تحتوي عليه في أول الكلمة ووسطها وآخرها.",
+          "summary_en": "Students learn the letter Sin (س) and its sounds with short and long vowels, then read and write words containing it at the start, middle and end.",
+          "key_ideas_ar": [
+            "نطق حرف السين مع الحركات والمدود",
+            "أشكال حرف السين في أول الكلمة ووسطها وآخرها",
+            "تحليل الكلمات إلى حروف وتركيبها",
+            "الكتابة بخط جميل"
+          ],
+          "key_ideas_en": [
+            "Pronouncing Sin with short and long vowels",
+            "Shapes of Sin at the start, middle and end of a word",
+            "Breaking words into letters and building words",
+            "Neat handwriting"
+          ],
+          "keywords_ar": [
+            "حرف السين",
+            "حرف س",
+            "قراءة وكتابة",
+            "الحروف العربية",
+            "الصف الأول"
+          ],
+          "keywords_en": [
+            "letter Sin",
+            "Arabic letter س",
+            "reading and writing",
+            "Arabic alphabet",
+            "grade 1 Arabic"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 7,
+          "title": "حرف الزاي",
+          "title_en": "The letter Zay (ز)",
+          "start_page": 18,
+          "end_page": 20,
+          "summary_ar": "يتعرف الطالب على حرف الزاي (ز) وصوته مع الحركات والمدود، ويقرأ ويكتب كلمات تحتوي عليه في أول الكلمة ووسطها وآخرها.",
+          "summary_en": "Students learn the letter Zay (ز) and its sounds with short and long vowels, then read and write words containing it at the start, middle and end.",
+          "key_ideas_ar": [
+            "نطق حرف الزاي مع الحركات والمدود",
+            "أشكال حرف الزاي في أول الكلمة ووسطها وآخرها",
+            "تحليل الكلمات إلى حروف وتركيبها",
+            "الكتابة بخط جميل"
+          ],
+          "key_ideas_en": [
+            "Pronouncing Zay with short and long vowels",
+            "Shapes of Zay at the start, middle and end of a word",
+            "Breaking words into letters and building words",
+            "Neat handwriting"
+          ],
+          "keywords_ar": [
+            "حرف الزاي",
+            "حرف ز",
+            "قراءة وكتابة",
+            "الحروف العربية",
+            "الصف الأول"
+          ],
+          "keywords_en": [
+            "letter Zay",
+            "Arabic letter ز",
+            "reading and writing",
+            "Arabic alphabet",
+            "grade 1 Arabic"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 8,
+          "title": "حرف الحاء",
+          "title_en": "The letter Ha (ح)",
+          "start_page": 21,
+          "end_page": 23,
+          "summary_ar": "يتعرف الطالب على حرف الحاء (ح) وصوته مع الحركات والمدود، ويقرأ ويكتب كلمات تحتوي عليه في أول الكلمة ووسطها وآخرها.",
+          "summary_en": "Students learn the letter Ha (ح) and its sounds with short and long vowels, then read and write words containing it at the start, middle and end.",
+          "key_ideas_ar": [
+            "نطق حرف الحاء مع الحركات والمدود",
+            "أشكال حرف الحاء في أول الكلمة ووسطها وآخرها",
+            "تحليل الكلمات إلى حروف وتركيبها",
+            "الكتابة بخط جميل"
+          ],
+          "key_ideas_en": [
+            "Pronouncing Ha with short and long vowels",
+            "Shapes of Ha at the start, middle and end of a word",
+            "Breaking words into letters and building words",
+            "Neat handwriting"
+          ],
+          "keywords_ar": [
+            "حرف الحاء",
+            "حرف ح",
+            "قراءة وكتابة",
+            "الحروف العربية",
+            "الصف الأول"
+          ],
+          "keywords_en": [
+            "letter Ha",
+            "Arabic letter ح",
+            "reading and writing",
+            "Arabic alphabet",
+            "grade 1 Arabic"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 9,
+          "title": "حرف اللام",
+          "title_en": "The letter Lam (ل)",
+          "start_page": 24,
+          "end_page": 27,
+          "summary_ar": "يتعرف الطالب على حرف اللام (ل) وصوته مع الحركات والمدود، ويقرأ ويكتب كلمات تحتوي عليه في أول الكلمة ووسطها وآخرها.",
+          "summary_en": "Students learn the letter Lam (ل) and its sounds with short and long vowels, then read and write words containing it at the start, middle and end.",
+          "key_ideas_ar": [
+            "نطق حرف اللام مع الحركات والمدود",
+            "أشكال حرف اللام في أول الكلمة ووسطها وآخرها",
+            "تحليل الكلمات إلى حروف وتركيبها",
+            "الكتابة بخط جميل"
+          ],
+          "key_ideas_en": [
+            "Pronouncing Lam with short and long vowels",
+            "Shapes of Lam at the start, middle and end of a word",
+            "Breaking words into letters and building words",
+            "Neat handwriting"
+          ],
+          "keywords_ar": [
+            "حرف اللام",
+            "حرف ل",
+            "قراءة وكتابة",
+            "الحروف العربية",
+            "الصف الأول"
+          ],
+          "keywords_en": [
+            "letter Lam",
+            "Arabic letter ل",
+            "reading and writing",
+            "Arabic alphabet",
+            "grade 1 Arabic"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 10,
+          "title": "حرف التاء",
+          "title_en": "The letter Ta (ت)",
+          "start_page": 28,
+          "end_page": 30,
+          "summary_ar": "يتعرف الطالب على حرف التاء (ت) وصوته مع الحركات والمدود، ويقرأ ويكتب كلمات تحتوي عليه في أول الكلمة ووسطها وآخرها.",
+          "summary_en": "Students learn the letter Ta (ت) and its sounds with short and long vowels, then read and write words containing it at the start, middle and end.",
+          "key_ideas_ar": [
+            "نطق حرف التاء مع الحركات والمدود",
+            "أشكال حرف التاء في أول الكلمة ووسطها وآخرها",
+            "تحليل الكلمات إلى حروف وتركيبها",
+            "الكتابة بخط جميل"
+          ],
+          "key_ideas_en": [
+            "Pronouncing Ta with short and long vowels",
+            "Shapes of Ta at the start, middle and end of a word",
+            "Breaking words into letters and building words",
+            "Neat handwriting"
+          ],
+          "keywords_ar": [
+            "حرف التاء",
+            "حرف ت",
+            "قراءة وكتابة",
+            "الحروف العربية",
+            "الصف الأول"
+          ],
+          "keywords_en": [
+            "letter Ta",
+            "Arabic letter ت",
+            "reading and writing",
+            "Arabic alphabet",
+            "grade 1 Arabic"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 11,
+          "title": "حرف الجيم",
+          "title_en": "The letter Jim (ج)",
+          "start_page": 31,
+          "end_page": 33,
+          "summary_ar": "يتعرف الطالب على حرف الجيم (ج) وصوته مع الحركات والمدود، ويقرأ ويكتب كلمات تحتوي عليه في أول الكلمة ووسطها وآخرها.",
+          "summary_en": "Students learn the letter Jim (ج) and its sounds with short and long vowels, then read and write words containing it at the start, middle and end.",
+          "key_ideas_ar": [
+            "نطق حرف الجيم مع الحركات والمدود",
+            "أشكال حرف الجيم في أول الكلمة ووسطها وآخرها",
+            "تحليل الكلمات إلى حروف وتركيبها",
+            "الكتابة بخط جميل"
+          ],
+          "key_ideas_en": [
+            "Pronouncing Jim with short and long vowels",
+            "Shapes of Jim at the start, middle and end of a word",
+            "Breaking words into letters and building words",
+            "Neat handwriting"
+          ],
+          "keywords_ar": [
+            "حرف الجيم",
+            "حرف ج",
+            "قراءة وكتابة",
+            "الحروف العربية",
+            "الصف الأول"
+          ],
+          "keywords_en": [
+            "letter Jim",
+            "Arabic letter ج",
+            "reading and writing",
+            "Arabic alphabet",
+            "grade 1 Arabic"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 12,
+          "title": "حرف الفاء",
+          "title_en": "The letter Fa (ف)",
+          "start_page": 34,
+          "end_page": 36,
+          "summary_ar": "يتعرف الطالب على حرف الفاء (ف) وصوته مع الحركات والمدود، ويقرأ ويكتب كلمات تحتوي عليه في أول الكلمة ووسطها وآخرها.",
+          "summary_en": "Students learn the letter Fa (ف) and its sounds with short and long vowels, then read and write words containing it at the start, middle and end.",
+          "key_ideas_ar": [
+            "نطق حرف الفاء مع الحركات والمدود",
+            "أشكال حرف الفاء في أول الكلمة ووسطها وآخرها",
+            "تحليل الكلمات إلى حروف وتركيبها",
+            "الكتابة بخط جميل"
+          ],
+          "key_ideas_en": [
+            "Pronouncing Fa with short and long vowels",
+            "Shapes of Fa at the start, middle and end of a word",
+            "Breaking words into letters and building words",
+            "Neat handwriting"
+          ],
+          "keywords_ar": [
+            "حرف الفاء",
+            "حرف ف",
+            "قراءة وكتابة",
+            "الحروف العربية",
+            "الصف الأول"
+          ],
+          "keywords_en": [
+            "letter Fa",
+            "Arabic letter ف",
+            "reading and writing",
+            "Arabic alphabet",
+            "grade 1 Arabic"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 13,
+          "title": "حرف العين",
+          "title_en": "The letter Ayn (ع)",
+          "start_page": 37,
+          "end_page": 39,
+          "summary_ar": "يتعرف الطالب على حرف العين (ع) وصوته مع الحركات والمدود، ويقرأ ويكتب كلمات تحتوي عليه في أول الكلمة ووسطها وآخرها.",
+          "summary_en": "Students learn the letter Ayn (ع) and its sounds with short and long vowels, then read and write words containing it at the start, middle and end.",
+          "key_ideas_ar": [
+            "نطق حرف العين مع الحركات والمدود",
+            "أشكال حرف العين في أول الكلمة ووسطها وآخرها",
+            "تحليل الكلمات إلى حروف وتركيبها",
+            "الكتابة بخط جميل"
+          ],
+          "key_ideas_en": [
+            "Pronouncing Ayn with short and long vowels",
+            "Shapes of Ayn at the start, middle and end of a word",
+            "Breaking words into letters and building words",
+            "Neat handwriting"
+          ],
+          "keywords_ar": [
+            "حرف العين",
+            "حرف ع",
+            "قراءة وكتابة",
+            "الحروف العربية",
+            "الصف الأول"
+          ],
+          "keywords_en": [
+            "letter Ayn",
+            "Arabic letter ع",
+            "reading and writing",
+            "Arabic alphabet",
+            "grade 1 Arabic"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 14,
+          "title": "حرف الشين",
+          "title_en": "The letter Shin (ش)",
+          "start_page": 40,
+          "end_page": 42,
+          "summary_ar": "يتعرف الطالب على حرف الشين (ش) وصوته مع الحركات والمدود، ويقرأ ويكتب كلمات تحتوي عليه في أول الكلمة ووسطها وآخرها.",
+          "summary_en": "Students learn the letter Shin (ش) and its sounds with short and long vowels, then read and write words containing it at the start, middle and end.",
+          "key_ideas_ar": [
+            "نطق حرف الشين مع الحركات والمدود",
+            "أشكال حرف الشين في أول الكلمة ووسطها وآخرها",
+            "تحليل الكلمات إلى حروف وتركيبها",
+            "الكتابة بخط جميل"
+          ],
+          "key_ideas_en": [
+            "Pronouncing Shin with short and long vowels",
+            "Shapes of Shin at the start, middle and end of a word",
+            "Breaking words into letters and building words",
+            "Neat handwriting"
+          ],
+          "keywords_ar": [
+            "حرف الشين",
+            "حرف ش",
+            "قراءة وكتابة",
+            "الحروف العربية",
+            "الصف الأول"
+          ],
+          "keywords_en": [
+            "letter Shin",
+            "Arabic letter ش",
+            "reading and writing",
+            "Arabic alphabet",
+            "grade 1 Arabic"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 15,
+          "title": "حرف الصاد",
+          "title_en": "The letter Sad (ص)",
+          "start_page": 43,
+          "end_page": 45,
+          "summary_ar": "يتعرف الطالب على حرف الصاد (ص) وصوته مع الحركات والمدود، ويقرأ ويكتب كلمات تحتوي عليه في أول الكلمة ووسطها وآخرها.",
+          "summary_en": "Students learn the letter Sad (ص) and its sounds with short and long vowels, then read and write words containing it at the start, middle and end.",
+          "key_ideas_ar": [
+            "نطق حرف الصاد مع الحركات والمدود",
+            "أشكال حرف الصاد في أول الكلمة ووسطها وآخرها",
+            "تحليل الكلمات إلى حروف وتركيبها",
+            "الكتابة بخط جميل"
+          ],
+          "key_ideas_en": [
+            "Pronouncing Sad with short and long vowels",
+            "Shapes of Sad at the start, middle and end of a word",
+            "Breaking words into letters and building words",
+            "Neat handwriting"
+          ],
+          "keywords_ar": [
+            "حرف الصاد",
+            "حرف ص",
+            "قراءة وكتابة",
+            "الحروف العربية",
+            "الصف الأول"
+          ],
+          "keywords_en": [
+            "letter Sad",
+            "Arabic letter ص",
+            "reading and writing",
+            "Arabic alphabet",
+            "grade 1 Arabic"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 16,
+          "title": "حرف القاف",
+          "title_en": "The letter Qaf (ق)",
+          "start_page": 46,
+          "end_page": 48,
+          "summary_ar": "يتعرف الطالب على حرف القاف (ق) وصوته مع الحركات والمدود، ويقرأ ويكتب كلمات تحتوي عليه في أول الكلمة ووسطها وآخرها.",
+          "summary_en": "Students learn the letter Qaf (ق) and its sounds with short and long vowels, then read and write words containing it at the start, middle and end.",
+          "key_ideas_ar": [
+            "نطق حرف القاف مع الحركات والمدود",
+            "أشكال حرف القاف في أول الكلمة ووسطها وآخرها",
+            "تحليل الكلمات إلى حروف وتركيبها",
+            "الكتابة بخط جميل"
+          ],
+          "key_ideas_en": [
+            "Pronouncing Qaf with short and long vowels",
+            "Shapes of Qaf at the start, middle and end of a word",
+            "Breaking words into letters and building words",
+            "Neat handwriting"
+          ],
+          "keywords_ar": [
+            "حرف القاف",
+            "حرف ق",
+            "قراءة وكتابة",
+            "الحروف العربية",
+            "الصف الأول"
+          ],
+          "keywords_en": [
+            "letter Qaf",
+            "Arabic letter ق",
+            "reading and writing",
+            "Arabic alphabet",
+            "grade 1 Arabic"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 17,
+          "title": "حرف الثاء",
+          "title_en": "The letter Tha (ث)",
+          "start_page": 49,
+          "end_page": 51,
+          "summary_ar": "يتعرف الطالب على حرف الثاء (ث) وصوته مع الحركات والمدود، ويقرأ ويكتب كلمات تحتوي عليه في أول الكلمة ووسطها وآخرها.",
+          "summary_en": "Students learn the letter Tha (ث) and its sounds with short and long vowels, then read and write words containing it at the start, middle and end.",
+          "key_ideas_ar": [
+            "نطق حرف الثاء مع الحركات والمدود",
+            "أشكال حرف الثاء في أول الكلمة ووسطها وآخرها",
+            "تحليل الكلمات إلى حروف وتركيبها",
+            "الكتابة بخط جميل"
+          ],
+          "key_ideas_en": [
+            "Pronouncing Tha with short and long vowels",
+            "Shapes of Tha at the start, middle and end of a word",
+            "Breaking words into letters and building words",
+            "Neat handwriting"
+          ],
+          "keywords_ar": [
+            "حرف الثاء",
+            "حرف ث",
+            "قراءة وكتابة",
+            "الحروف العربية",
+            "الصف الأول"
+          ],
+          "keywords_en": [
+            "letter Tha",
+            "Arabic letter ث",
+            "reading and writing",
+            "Arabic alphabet",
+            "grade 1 Arabic"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 18,
+          "title": "حرف الخاء",
+          "title_en": "The letter Kha (خ)",
+          "start_page": 52,
+          "end_page": 55,
+          "summary_ar": "يتعرف الطالب على حرف الخاء (خ) وصوته مع الحركات والمدود، ويقرأ ويكتب كلمات تحتوي عليه في أول الكلمة ووسطها وآخرها.",
+          "summary_en": "Students learn the letter Kha (خ) and its sounds with short and long vowels, then read and write words containing it at the start, middle and end.",
+          "key_ideas_ar": [
+            "نطق حرف الخاء مع الحركات والمدود",
+            "أشكال حرف الخاء في أول الكلمة ووسطها وآخرها",
+            "تحليل الكلمات إلى حروف وتركيبها",
+            "الكتابة بخط جميل"
+          ],
+          "key_ideas_en": [
+            "Pronouncing Kha with short and long vowels",
+            "Shapes of Kha at the start, middle and end of a word",
+            "Breaking words into letters and building words",
+            "Neat handwriting"
+          ],
+          "keywords_ar": [
+            "حرف الخاء",
+            "حرف خ",
+            "قراءة وكتابة",
+            "الحروف العربية",
+            "الصف الأول"
+          ],
+          "keywords_en": [
+            "letter Kha",
+            "Arabic letter خ",
+            "reading and writing",
+            "Arabic alphabet",
+            "grade 1 Arabic"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 19,
+          "title": "حرف الذال",
+          "title_en": "The letter Dhal (ذ)",
+          "start_page": 56,
+          "end_page": 59,
+          "summary_ar": "يتعرف الطالب على حرف الذال (ذ) وصوته مع الحركات والمدود، ويقرأ ويكتب كلمات تحتوي عليه في أول الكلمة ووسطها وآخرها. ويتدرب أيضًا على: التمييز بين التاء المربوطة (ة) والتاء المفتوحة.",
+          "summary_en": "Students learn the letter Dhal (ذ) and its sounds with short and long vowels, then read and write words containing it at the start, middle and end. Also practises: telling taa marbuta (ة) from open taa (ت).",
+          "key_ideas_ar": [
+            "نطق حرف الذال مع الحركات والمدود",
+            "أشكال حرف الذال في أول الكلمة ووسطها وآخرها",
+            "تحليل الكلمات إلى حروف وتركيبها",
+            "التمييز بين التاء المربوطة (ة) والتاء المفتوحة"
+          ],
+          "key_ideas_en": [
+            "Pronouncing Dhal with short and long vowels",
+            "Shapes of Dhal at the start, middle and end of a word",
+            "Breaking words into letters and building words",
+            "Telling taa marbuta (ة) from open taa (ت)"
+          ],
+          "keywords_ar": [
+            "حرف الذال",
+            "حرف ذ",
+            "التاء المربوطة",
+            "قراءة وكتابة",
+            "الحروف العربية",
+            "الصف الأول"
+          ],
+          "keywords_en": [
+            "letter Dhal",
+            "Arabic letter ذ",
+            "taa marbuta",
+            "reading and writing",
+            "Arabic alphabet",
+            "grade 1 Arabic"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 20,
+          "title": "حرف الغين",
+          "title_en": "The letter Ghayn (غ)",
+          "start_page": 60,
+          "end_page": 63,
+          "summary_ar": "يتعرف الطالب على حرف الغين (غ) وصوته مع الحركات والمدود، ويقرأ ويكتب كلمات تحتوي عليه في أول الكلمة ووسطها وآخرها. ويتدرب أيضًا على: قراءة تنوين الضم.",
+          "summary_en": "Students learn the letter Ghayn (غ) and its sounds with short and long vowels, then read and write words containing it at the start, middle and end. Also practises: reading tanween with damma (-un).",
+          "key_ideas_ar": [
+            "نطق حرف الغين مع الحركات والمدود",
+            "أشكال حرف الغين في أول الكلمة ووسطها وآخرها",
+            "تحليل الكلمات إلى حروف وتركيبها",
+            "قراءة تنوين الضم"
+          ],
+          "key_ideas_en": [
+            "Pronouncing Ghayn with short and long vowels",
+            "Shapes of Ghayn at the start, middle and end of a word",
+            "Breaking words into letters and building words",
+            "Reading tanween with damma (-un)"
+          ],
+          "keywords_ar": [
+            "حرف الغين",
+            "حرف غ",
+            "تنوين الضم",
+            "قراءة وكتابة",
+            "الحروف العربية",
+            "الصف الأول"
+          ],
+          "keywords_en": [
+            "letter Ghayn",
+            "Arabic letter غ",
+            "tanween damma",
+            "reading and writing",
+            "Arabic alphabet",
+            "grade 1 Arabic"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 21,
+          "title": "حرف الطاء",
+          "title_en": "The letter Ta (ط)",
+          "start_page": 64,
+          "end_page": 67,
+          "summary_ar": "يتعرف الطالب على حرف الطاء (ط) وصوته مع الحركات والمدود، ويقرأ ويكتب كلمات تحتوي عليه في أول الكلمة ووسطها وآخرها. ويتدرب أيضًا على: قراءة تنوين الفتح.",
+          "summary_en": "Students learn the letter Ta (emphatic) (ط) and its sounds with short and long vowels, then read and write words containing it at the start, middle and end. Also practises: reading tanween with fatha (-an).",
+          "key_ideas_ar": [
+            "نطق حرف الطاء مع الحركات والمدود",
+            "أشكال حرف الطاء في أول الكلمة ووسطها وآخرها",
+            "تحليل الكلمات إلى حروف وتركيبها",
+            "قراءة تنوين الفتح"
+          ],
+          "key_ideas_en": [
+            "Pronouncing Ta (emphatic) with short and long vowels",
+            "Shapes of Ta (emphatic) at the start, middle and end of a word",
+            "Breaking words into letters and building words",
+            "Reading tanween with fatha (-an)"
+          ],
+          "keywords_ar": [
+            "حرف الطاء",
+            "حرف ط",
+            "تنوين الفتح",
+            "قراءة وكتابة",
+            "الحروف العربية",
+            "الصف الأول"
+          ],
+          "keywords_en": [
+            "letter Ta (emphatic)",
+            "Arabic letter ط",
+            "tanween fatha",
+            "reading and writing",
+            "Arabic alphabet",
+            "grade 1 Arabic"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 22,
+          "title": "حرف الكاف",
+          "title_en": "The letter Kaf (ك)",
+          "start_page": 68,
+          "end_page": 71,
+          "summary_ar": "يتعرف الطالب على حرف الكاف (ك) وصوته مع الحركات والمدود، ويقرأ ويكتب كلمات تحتوي عليه في أول الكلمة ووسطها وآخرها. ويتدرب أيضًا على: قراءة تنوين الكسر والتمييز بين أنواع التنوين.",
+          "summary_en": "Students learn the letter Kaf (ك) and its sounds with short and long vowels, then read and write words containing it at the start, middle and end. Also practises: reading tanween with kasra (-in) and comparing tanween types.",
+          "key_ideas_ar": [
+            "نطق حرف الكاف مع الحركات والمدود",
+            "أشكال حرف الكاف في أول الكلمة ووسطها وآخرها",
+            "تحليل الكلمات إلى حروف وتركيبها",
+            "قراءة تنوين الكسر والتمييز بين أنواع التنوين"
+          ],
+          "key_ideas_en": [
+            "Pronouncing Kaf with short and long vowels",
+            "Shapes of Kaf at the start, middle and end of a word",
+            "Breaking words into letters and building words",
+            "Reading tanween with kasra (-in) and comparing tanween types"
+          ],
+          "keywords_ar": [
+            "حرف الكاف",
+            "حرف ك",
+            "تنوين الكسر",
+            "قراءة وكتابة",
+            "الحروف العربية",
+            "الصف الأول"
+          ],
+          "keywords_en": [
+            "letter Kaf",
+            "Arabic letter ك",
+            "tanween kasra",
+            "reading and writing",
+            "Arabic alphabet",
+            "grade 1 Arabic"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 23,
+          "title": "حرف الضاد",
+          "title_en": "The letter Dad (ض)",
+          "start_page": 72,
+          "end_page": 74,
+          "summary_ar": "يتعرف الطالب على حرف الضاد (ض) وصوته مع الحركات والمدود، ويقرأ ويكتب كلمات تحتوي عليه في أول الكلمة ووسطها وآخرها. ويتدرب أيضًا على: التمييز بين الحروف المتشابهة في الصوت: ض و د، ص و س، ط و ت.",
+          "summary_en": "Students learn the letter Dad (ض) and its sounds with short and long vowels, then read and write words containing it at the start, middle and end. Also practises: distinguishing similar sounds: ض/د, ص/س, ط/ت.",
+          "key_ideas_ar": [
+            "نطق حرف الضاد مع الحركات والمدود",
+            "أشكال حرف الضاد في أول الكلمة ووسطها وآخرها",
+            "تحليل الكلمات إلى حروف وتركيبها",
+            "التمييز بين الحروف المتشابهة في الصوت: ض و د، ص و س، ط و ت"
+          ],
+          "key_ideas_en": [
+            "Pronouncing Dad with short and long vowels",
+            "Shapes of Dad at the start, middle and end of a word",
+            "Breaking words into letters and building words",
+            "Distinguishing similar sounds: ض/د, ص/س, ط/ت"
+          ],
+          "keywords_ar": [
+            "حرف الضاد",
+            "حرف ض",
+            "الحروف المتشابهة",
+            "قراءة وكتابة",
+            "الحروف العربية",
+            "الصف الأول"
+          ],
+          "keywords_en": [
+            "letter Dad",
+            "Arabic letter ض",
+            "similar letters",
+            "reading and writing",
+            "Arabic alphabet",
+            "grade 1 Arabic"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 24,
+          "title": "حرف الهاء",
+          "title_en": "The letter Ha (هـ)",
+          "start_page": 75,
+          "end_page": 77,
+          "summary_ar": "يتعرف الطالب على حرف الهاء (هـ) وصوته مع الحركات والمدود، ويقرأ ويكتب كلمات تحتوي عليه في أول الكلمة ووسطها وآخرها.",
+          "summary_en": "Students learn the letter Ha (soft) (هـ) and its sounds with short and long vowels, then read and write words containing it at the start, middle and end.",
+          "key_ideas_ar": [
+            "نطق حرف الهاء مع الحركات والمدود",
+            "أشكال حرف الهاء في أول الكلمة ووسطها وآخرها",
+            "تحليل الكلمات إلى حروف وتركيبها",
+            "الكتابة بخط جميل"
+          ],
+          "key_ideas_en": [
+            "Pronouncing Ha (soft) with short and long vowels",
+            "Shapes of Ha (soft) at the start, middle and end of a word",
+            "Breaking words into letters and building words",
+            "Neat handwriting"
+          ],
+          "keywords_ar": [
+            "حرف الهاء",
+            "حرف هـ",
+            "قراءة وكتابة",
+            "الحروف العربية",
+            "الصف الأول"
+          ],
+          "keywords_en": [
+            "letter Ha (soft)",
+            "Arabic letter هـ",
+            "reading and writing",
+            "Arabic alphabet",
+            "grade 1 Arabic"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 25,
+          "title": "حرف الواو",
+          "title_en": "The letter Waw (و)",
+          "start_page": 78,
+          "end_page": 81,
+          "summary_ar": "يتعرف الطالب على حرف الواو (و) وصوته مع الحركات والمدود، ويقرأ ويكتب كلمات تحتوي عليه في أول الكلمة ووسطها وآخرها. ويتدرب أيضًا على: قراءة الحرف المشدد (الشدة).",
+          "summary_en": "Students learn the letter Waw (و) and its sounds with short and long vowels, then read and write words containing it at the start, middle and end. Also practises: reading letters with shadda (doubled letters).",
+          "key_ideas_ar": [
+            "نطق حرف الواو مع الحركات والمدود",
+            "أشكال حرف الواو في أول الكلمة ووسطها وآخرها",
+            "تحليل الكلمات إلى حروف وتركيبها",
+            "قراءة الحرف المشدد (الشدة)"
+          ],
+          "key_ideas_en": [
+            "Pronouncing Waw with short and long vowels",
+            "Shapes of Waw at the start, middle and end of a word",
+            "Breaking words into letters and building words",
+            "Reading letters with shadda (doubled letters)"
+          ],
+          "keywords_ar": [
+            "حرف الواو",
+            "حرف و",
+            "الشدة",
+            "قراءة وكتابة",
+            "الحروف العربية",
+            "الصف الأول"
+          ],
+          "keywords_en": [
+            "letter Waw",
+            "Arabic letter و",
+            "shadda",
+            "reading and writing",
+            "Arabic alphabet",
+            "grade 1 Arabic"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 26,
+          "title": "حرف الهمزة",
+          "title_en": "The letter Hamza (ء)",
+          "start_page": 82,
+          "end_page": 85,
+          "summary_ar": "يتعرف الطالب على حرف الهمزة (ء) وصوته مع الحركات والمدود، ويقرأ ويكتب كلمات تحتوي عليه في أول الكلمة ووسطها وآخرها. ويتدرب أيضًا على: التمييز بين الهمزة على الألف (أ، إ) والمدة (آ).",
+          "summary_en": "Students learn the letter Hamza (ء) and its sounds with short and long vowels, then read and write words containing it at the start, middle and end. Also practises: hamza on alef (أ, إ) and alef madda (آ).",
+          "key_ideas_ar": [
+            "نطق حرف الهمزة مع الحركات والمدود",
+            "أشكال حرف الهمزة في أول الكلمة ووسطها وآخرها",
+            "تحليل الكلمات إلى حروف وتركيبها",
+            "التمييز بين الهمزة على الألف (أ، إ) والمدة (آ)"
+          ],
+          "key_ideas_en": [
+            "Pronouncing Hamza with short and long vowels",
+            "Shapes of Hamza at the start, middle and end of a word",
+            "Breaking words into letters and building words",
+            "Hamza on alef (أ, إ) and alef madda (آ)"
+          ],
+          "keywords_ar": [
+            "حرف الهمزة",
+            "حرف ء",
+            "المدة",
+            "قراءة وكتابة",
+            "الحروف العربية",
+            "الصف الأول"
+          ],
+          "keywords_en": [
+            "letter Hamza",
+            "Arabic letter ء",
+            "alef madda",
+            "reading and writing",
+            "Arabic alphabet",
+            "grade 1 Arabic"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 27,
+          "title": "حرف الظاء",
+          "title_en": "The letter Za (ظ)",
+          "start_page": 86,
+          "end_page": 89,
+          "summary_ar": "يتعرف الطالب على حرف الظاء (ظ) وصوته مع الحركات والمدود، ويقرأ ويكتب كلمات تحتوي عليه في أول الكلمة ووسطها وآخرها. ويتدرب أيضًا على: قراءة أل التعريف مع الكلمات.",
+          "summary_en": "Students learn the letter Za (emphatic) (ظ) and its sounds with short and long vowels, then read and write words containing it at the start, middle and end. Also practises: reading the definite article \"al\" (ال) with words.",
+          "key_ideas_ar": [
+            "نطق حرف الظاء مع الحركات والمدود",
+            "أشكال حرف الظاء في أول الكلمة ووسطها وآخرها",
+            "تحليل الكلمات إلى حروف وتركيبها",
+            "قراءة أل التعريف مع الكلمات"
+          ],
+          "key_ideas_en": [
+            "Pronouncing Za (emphatic) with short and long vowels",
+            "Shapes of Za (emphatic) at the start, middle and end of a word",
+            "Breaking words into letters and building words",
+            "Reading the definite article \"al\" (ال) with words"
+          ],
+          "keywords_ar": [
+            "حرف الظاء",
+            "حرف ظ",
+            "أل التعريف",
+            "قراءة وكتابة",
+            "الحروف العربية",
+            "الصف الأول"
+          ],
+          "keywords_en": [
+            "letter Za (emphatic)",
+            "Arabic letter ظ",
+            "definite article al",
+            "reading and writing",
+            "Arabic alphabet",
+            "grade 1 Arabic"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 28,
+          "title": "حرف الياء",
+          "title_en": "The letter Ya (ي)",
+          "start_page": 90,
+          "end_page": 94,
+          "summary_ar": "يتعرف الطالب على حرف الياء (ي) وصوته مع الحركات والمدود، ويقرأ ويكتب كلمات تحتوي عليه في أول الكلمة ووسطها وآخرها. ويتدرب أيضًا على: التمييز بين الياء والألف المقصورة (ى).",
+          "summary_en": "Students learn the letter Ya (ي) and its sounds with short and long vowels, then read and write words containing it at the start, middle and end. Also practises: telling ya (ي) from alef maqsura (ى).",
+          "key_ideas_ar": [
+            "نطق حرف الياء مع الحركات والمدود",
+            "أشكال حرف الياء في أول الكلمة ووسطها وآخرها",
+            "تحليل الكلمات إلى حروف وتركيبها",
+            "التمييز بين الياء والألف المقصورة (ى)"
+          ],
+          "key_ideas_en": [
+            "Pronouncing Ya with short and long vowels",
+            "Shapes of Ya at the start, middle and end of a word",
+            "Breaking words into letters and building words",
+            "Telling ya (ي) from alef maqsura (ى)"
+          ],
+          "keywords_ar": [
+            "حرف الياء",
+            "حرف ي",
+            "الألف المقصورة",
+            "قراءة وكتابة",
+            "الحروف العربية",
+            "الصف الأول"
+          ],
+          "keywords_en": [
+            "letter Ya",
+            "Arabic letter ي",
+            "alef maqsura",
+            "reading and writing",
+            "Arabic alphabet",
+            "grade 1 Arabic"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 29,
+          "title": "وطني أجمل",
+          "title_en": "My homeland is the most beautiful",
+          "start_page": 95,
+          "end_page": 99,
+          "summary_ar": "نص قراءة عن عصفور صغير يعيش على شجرة زيتون في الوطن، يتدرب فيه الطالب على القراءة والفهم والتعبير عن حب الوطن.",
+          "summary_en": "A reading text about a little sparrow living on an olive tree in the homeland; students practise reading, comprehension and expressing love of homeland.",
+          "key_ideas_ar": [
+            "قراءة نص قصصي قصير بطلاقة",
+            "فهم أحداث القصة والإجابة عن الأسئلة",
+            "قيمة حب الوطن والانتماء إليه"
+          ],
+          "key_ideas_en": [
+            "Reading a short story fluently",
+            "Understanding the story and answering questions",
+            "Valuing love of and belonging to the homeland"
+          ],
+          "keywords_ar": [
+            "وطني أجمل",
+            "العصفور",
+            "شجرة الزيتون",
+            "قراءة",
+            "حب الوطن"
+          ],
+          "keywords_en": [
+            "my homeland is the most beautiful",
+            "sparrow story",
+            "olive tree",
+            "reading comprehension",
+            "love of homeland"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 30,
+          "title": "الفراشة والنحلة",
+          "title_en": "The butterfly and the bee",
+          "start_page": 100,
+          "end_page": 106,
+          "summary_ar": "نص قراءة عن فراشة ونحلة في الحقول، يتدرب فيه الطالب على القراءة والفهم واستخلاص العبرة من القصة.",
+          "summary_en": "A reading text about a butterfly and a bee in the fields; students practise reading, comprehension and drawing the lesson from the story.",
+          "key_ideas_ar": [
+            "قراءة نص قصصي بطلاقة",
+            "فهم الأحداث والشخصيات",
+            "استخلاص القيمة أو العبرة من القصة"
+          ],
+          "key_ideas_en": [
+            "Reading a story text fluently",
+            "Understanding events and characters",
+            "Drawing the moral of the story"
+          ],
+          "keywords_ar": [
+            "الفراشة والنحلة",
+            "قصة",
+            "قراءة",
+            "فهم المقروء",
+            "النحل"
+          ],
+          "keywords_en": [
+            "the butterfly and the bee",
+            "story",
+            "reading",
+            "reading comprehension",
+            "bee"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 106
+    }
+  ]
+}

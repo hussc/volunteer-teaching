@@ -1,0 +1,482 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 4,
+  "track": null,
+  "section": "الصف الرابع",
+  "subject": "اللغة الانجليزية",
+  "subject_en": "English",
+  "language": "en",
+  "book_title": "English for Palestine 4 - Pupil's Book - Learning Modules (New Edition)",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/storage/app/gaza/subjects/%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%20%D9%A4%20%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9%20%D8%BA%D8%B2%D8%A9.pdf",
+  "pdf": "gaza/الصف الرابع/02 اللغة الانجليزية.pdf",
+  "page_count": 72,
+  "same_book_as": [],
+  "notes": "Grade 4. Units are 3-5 pages of activities with no named lessons, so lessons are empty. Unit 7 starts on page 32 (TOC says 33). Unit topics (book p.3): U1 talking about yourself and others; U2 your house, present continuous (doing/not doing); U3 items in a house, possession (whose); U4 quantities, buying things in a shop; U5 school subjects, weekly routine (do/don't); U6 ordering food and drinks in a restaurant; U7 seasons, likes/dislikes; U8 places in Palestine, 'going to'; U9 kitchen items, instructions; U10 telling the time, start/finish times; U11 daily habits, 'how often'; U12 can/can't (abilities); U13 shops in the street, past simple; U14 farm animals, past simple. Revision/worksheet pages: 20-23 (units 1-4), 37-39 (units 5-7), 51-53 (units 8-10), 69-72 (units 11-14); some worksheet text is garbled in extraction.",
+  "units": [
+    {
+      "number": 1,
+      "title": "A new friend",
+      "title_en": "A new friend",
+      "start_page": 4,
+      "lessons": [],
+      "end_page": 6,
+      "summary_ar": "التعارف مع صديق جديد: قول الاسم والعمر والبلد، والسؤال عن عدد الإخوة والأخوات.",
+      "summary_en": "Meeting a new friend: saying your name, age and where you're from, and asking about brothers and sisters.",
+      "key_ideas_ar": [
+        "أسئلة What's your name وWhere are you from",
+        "السؤال How many brothers/sisters do you have",
+        "قول العمر How old is"
+      ],
+      "key_ideas_en": [
+        "\"What's your name?\" and \"Where are you from?\"",
+        "\"How many brothers/sisters do you have?\"",
+        "Saying age with \"How old is...?\""
+      ],
+      "keywords_ar": [
+        "صديق جديد",
+        "التعارف بالانجليزي",
+        "كم أخ لديك",
+        "من أين أنت"
+      ],
+      "keywords_en": [
+        "new friend",
+        "introduce yourself",
+        "how many brothers",
+        "where are you from",
+        "how old"
+      ],
+      "summary_low_confidence": false
+    },
+    {
+      "number": 2,
+      "title": "Our house",
+      "title_en": "Our house",
+      "start_page": 7,
+      "lessons": [],
+      "end_page": 10,
+      "summary_ar": "غرف البيت وأفعال تحدث الآن باستخدام المضارع المستمر: أين أمي؟ ماذا تفعل؟",
+      "summary_en": "Rooms in the house and what people are doing now using the present continuous: Where's Mum? What's she doing?",
+      "key_ideas_ar": [
+        "أسماء غرف البيت",
+        "السؤال Where's...? والجواب She's in the...",
+        "المضارع المستمر What's she doing"
+      ],
+      "key_ideas_en": [
+        "Rooms of the house",
+        "\"Where's...?\" – \"She's in the...\"",
+        "Present continuous \"What's she doing?\""
+      ],
+      "keywords_ar": [
+        "غرف البيت",
+        "المطبخ غرفة النوم",
+        "المضارع المستمر",
+        "ماذا تفعل"
+      ],
+      "keywords_en": [
+        "rooms in the house",
+        "kitchen bedroom",
+        "present continuous",
+        "what's she doing"
+      ],
+      "summary_low_confidence": false
+    },
+    {
+      "number": 3,
+      "title": "Lost",
+      "title_en": "Lost",
+      "start_page": 11,
+      "lessons": [],
+      "end_page": 15,
+      "summary_ar": "البحث عن أشياء مفقودة ووصف مكانها بحروف الجر in وon وunder وnext to.",
+      "summary_en": "Looking for lost things and describing where they are with in, on, under and next to.",
+      "key_ideas_ar": [
+        "أثاث مثل cupboard وshelf وdrawer وbin",
+        "جملة I can't find my...",
+        "حروف الجر in وon وunder وnext to"
+      ],
+      "key_ideas_en": [
+        "Furniture: cupboard, shelf, drawer, bin",
+        "\"I can't find my...\"",
+        "Prepositions in, on, under, next to"
+      ],
+      "keywords_ar": [
+        "لا أجد",
+        "حروف الجر",
+        "خزانة رف درج",
+        "أين الحقيبة"
+      ],
+      "keywords_en": [
+        "I can't find",
+        "prepositions",
+        "cupboard shelf drawer",
+        "lost"
+      ],
+      "summary_low_confidence": false
+    },
+    {
+      "number": 4,
+      "title": "Shopping list",
+      "title_en": "Shopping list",
+      "start_page": 16,
+      "lessons": [],
+      "end_page": 23,
+      "summary_ar": "قائمة التسوق: كميات الطعام مثل a carton of milk وa bag of pasta، والأعداد حتى 20.",
+      "summary_en": "A shopping list: food quantities like a carton of milk and a bag of pasta, and numbers to 20.",
+      "key_ideas_ar": [
+        "عبارات الكمية carton وbag وcan وpacket وbottle وkilo",
+        "جملة We need...",
+        "الأعداد من 1 إلى 20"
+      ],
+      "key_ideas_en": [
+        "Quantity words carton, bag, can, packet, bottle, kilo",
+        "\"We need...\"",
+        "Numbers 1 to 20"
+      ],
+      "keywords_ar": [
+        "قائمة التسوق",
+        "علبة كيس زجاجة",
+        "نحتاج",
+        "كيلو"
+      ],
+      "keywords_en": [
+        "shopping list",
+        "carton bag bottle",
+        "we need",
+        "a kilo of"
+      ],
+      "summary_low_confidence": false
+    },
+    {
+      "number": 5,
+      "title": "On Sundays I …",
+      "title_en": "On Sundays I …",
+      "start_page": 24,
+      "lessons": [],
+      "end_page": 27,
+      "summary_ar": "المواد الدراسية وأيام الأسبوع: ماذا نتعلم في كل مادة وما الحصص في كل يوم.",
+      "summary_en": "School subjects and days of the week: what we learn in each subject and which lessons are on each day.",
+      "key_ideas_ar": [
+        "أسماء المواد English وmaths وscience وArabic وPE وreligion",
+        "أيام الأسبوع",
+        "السؤال What subjects do we have today"
+      ],
+      "key_ideas_en": [
+        "Subjects English, maths, science, Arabic, PE, religion",
+        "Days of the week",
+        "\"What subjects do we have today?\""
+      ],
+      "keywords_ar": [
+        "المواد الدراسية",
+        "أيام الأسبوع",
+        "جدول الحصص",
+        "رياضيات علوم"
+      ],
+      "keywords_en": [
+        "school subjects",
+        "days of the week",
+        "timetable",
+        "on Sundays"
+      ],
+      "summary_low_confidence": false
+    },
+    {
+      "number": 6,
+      "title": "At the restaurant",
+      "title_en": "At the restaurant",
+      "start_page": 28,
+      "lessons": [],
+      "end_page": 31,
+      "summary_ar": "في المطعم: أدوات المائدة وطلب الطعام بأدب باستخدام Could I have وI'd like.",
+      "summary_en": "At the restaurant: cutlery and politely ordering food with \"Could I have...?\" and \"I'd like...\".",
+      "key_ideas_ar": [
+        "أدوات المائدة fork وspoon وknife وglass وnapkin",
+        "طلب بأدب Could I have...please",
+        "السؤال What would you like to eat"
+      ],
+      "key_ideas_en": [
+        "Cutlery: fork, spoon, knife, glass, napkin",
+        "Polite request \"Could I have..., please?\"",
+        "\"What would you like to eat?\""
+      ],
+      "keywords_ar": [
+        "المطعم",
+        "شوكة ملعقة سكين",
+        "أريد",
+        "قائمة الطعام"
+      ],
+      "keywords_en": [
+        "restaurant",
+        "fork spoon knife",
+        "could I have",
+        "I'd like",
+        "menu"
+      ],
+      "summary_low_confidence": false
+    },
+    {
+      "number": 7,
+      "title": "My favourite season",
+      "title_en": "My favourite season",
+      "start_page": 32,
+      "lessons": [],
+      "end_page": 39,
+      "summary_ar": "الفصول الأربعة والطقس والأنشطة المحبوبة في كل فصل باستخدام I like to وI don't like to.",
+      "summary_en": "The four seasons, weather, and favourite activities in each season using \"I like to\" and \"I don't like to\".",
+      "key_ideas_ar": [
+        "الفصول spring وsummer وautumn وwinter",
+        "صفات الطقس sunny وrainy وcold وhot",
+        "جملة I like to / I don't like to"
+      ],
+      "key_ideas_en": [
+        "Seasons spring, summer, autumn, winter",
+        "Weather words sunny, rainy, cold, hot",
+        "\"I like to / I don't like to\""
+      ],
+      "keywords_ar": [
+        "فصول السنة",
+        "الطقس بالانجليزي",
+        "فصلي المفضل",
+        "شتاء صيف"
+      ],
+      "keywords_en": [
+        "seasons",
+        "weather",
+        "favourite season",
+        "winter summer"
+      ],
+      "summary_low_confidence": false
+    },
+    {
+      "number": 8,
+      "title": "Visiting Palestine",
+      "title_en": "Visiting Palestine",
+      "start_page": 40,
+      "lessons": [],
+      "end_page": 43,
+      "summary_ar": "زيارة فلسطين: الحديث عن خطط العطلة باستخدام going to ومعالم مدن مثل الخليل وعكا وحيفا وبيت لحم.",
+      "summary_en": "Visiting Palestine: talking about holiday plans with \"going to\" and landmarks in Hebron, Akka, Haifa and Bethlehem.",
+      "key_ideas_ar": [
+        "المستقبل باستخدام be going to",
+        "معالم فلسطينية",
+        "السؤال What are you going to do on holiday"
+      ],
+      "key_ideas_en": [
+        "Future with \"be going to\"",
+        "Palestinian landmarks",
+        "\"What are you going to do on holiday?\""
+      ],
+      "keywords_ar": [
+        "going to",
+        "زيارة فلسطين",
+        "معالم فلسطين",
+        "العطلة"
+      ],
+      "keywords_en": [
+        "going to",
+        "visiting Palestine",
+        "landmarks",
+        "holiday plans"
+      ],
+      "summary_low_confidence": false
+    },
+    {
+      "number": 9,
+      "title": "Let’s make a cake",
+      "title_en": "Let’s make a cake",
+      "start_page": 44,
+      "lessons": [],
+      "end_page": 47,
+      "summary_ar": "صنع كعكة: المكونات والكميات باستخدام How much وHow many، وخطوات الوصفة.",
+      "summary_en": "Making a cake: ingredients and amounts with \"How much?\" and \"How many?\", and recipe steps.",
+      "key_ideas_ar": [
+        "المكونات flour وsugar وeggs وbutter وmilk",
+        "الفرق بين How much وHow many",
+        "خطوات صنع الكعكة"
+      ],
+      "key_ideas_en": [
+        "Ingredients flour, sugar, eggs, butter, milk",
+        "How much vs How many",
+        "Steps to make a cake"
+      ],
+      "keywords_ar": [
+        "كم",
+        "how much how many",
+        "وصفة كعكة",
+        "طحين سكر بيض"
+      ],
+      "keywords_en": [
+        "how much how many",
+        "cake recipe",
+        "ingredients",
+        "flour sugar eggs"
+      ],
+      "summary_low_confidence": false
+    },
+    {
+      "number": 10,
+      "title": "It’s 7:30",
+      "title_en": "It’s 7:30",
+      "start_page": 48,
+      "lessons": [],
+      "end_page": 53,
+      "summary_ar": "قراءة الساعة والسؤال What's the time? والجواب بصيغ مثل o'clock وfifteen وthirty وforty-five.",
+      "summary_en": "Telling the time: asking \"What's the time?\" and answering with o'clock, fifteen, thirty and forty-five.",
+      "key_ideas_ar": [
+        "السؤال What's the time",
+        "قراءة الساعة بالساعات والدقائق",
+        "o'clock والربع والنصف"
+      ],
+      "key_ideas_en": [
+        "\"What's the time?\"",
+        "Reading hours and minutes",
+        "o'clock, quarter and half past"
+      ],
+      "keywords_ar": [
+        "الساعة بالانجليزي",
+        "كم الساعة",
+        "الوقت"
+      ],
+      "keywords_en": [
+        "what's the time",
+        "telling the time",
+        "o'clock",
+        "clock"
+      ],
+      "summary_low_confidence": false
+    },
+    {
+      "number": 11,
+      "title": "Good habits",
+      "title_en": "Good habits",
+      "start_page": 54,
+      "lessons": [],
+      "end_page": 56,
+      "summary_ar": "العادات الجيدة والروتين اليومي، واستخدام always وsometimes وnever للتعبير عن تكرار الأفعال.",
+      "summary_en": "Good habits and daily routine, using always, sometimes and never to say how often.",
+      "key_ideas_ar": [
+        "أفعال الروتين اليومي مثل get up وbrush my teeth",
+        "السؤال How often do you...",
+        "ظروف التكرار always وsometimes وnever"
+      ],
+      "key_ideas_en": [
+        "Daily routine verbs like get up, brush my teeth",
+        "\"How often do you...?\"",
+        "Frequency words always, sometimes, never"
+      ],
+      "keywords_ar": [
+        "العادات الجيدة",
+        "الروتين اليومي",
+        "دائما أحيانا أبدا",
+        "أنظف أسناني"
+      ],
+      "keywords_en": [
+        "good habits",
+        "daily routine",
+        "always sometimes never",
+        "how often"
+      ],
+      "summary_low_confidence": false
+    },
+    {
+      "number": 12,
+      "title": "I can do it!",
+      "title_en": "I can do it!",
+      "start_page": 57,
+      "lessons": [],
+      "end_page": 61,
+      "summary_ar": "التعبير عن القدرة باستخدام can وcan't، مثل I can ride a bike وShe can't play volleyball.",
+      "summary_en": "Talking about ability with can and can't, e.g. I can ride a bike, She can't play volleyball.",
+      "key_ideas_ar": [
+        "الفعل can وcan't",
+        "أفعال مثل ride وdrive وplay وspeak وmake",
+        "السؤال What can you do"
+      ],
+      "key_ideas_en": [
+        "can and can't",
+        "Verbs ride, drive, play, speak, make",
+        "\"What can you do?\""
+      ],
+      "keywords_ar": [
+        "أستطيع",
+        "can can't",
+        "ماذا تستطيع",
+        "ركوب الدراجة"
+      ],
+      "keywords_en": [
+        "can can't",
+        "what can you do",
+        "ability",
+        "ride a bike"
+      ],
+      "summary_low_confidence": false
+    },
+    {
+      "number": 13,
+      "title": "In my street",
+      "title_en": "In my street",
+      "start_page": 62,
+      "lessons": [],
+      "end_page": 65,
+      "summary_ar": "محلات الشارع ووصف أماكنها، والحديث عن الماضي باستخدام went وbought.",
+      "summary_en": "Shops in my street and where they are, and talking about the past with went and bought.",
+      "key_ideas_ar": [
+        "أسماء المحلات baker's وbutcher's وgreengrocer's وbook shop",
+        "حروف المكان opposite وbetween وon the left",
+        "الماضي went وbought"
+      ],
+      "key_ideas_en": [
+        "Shops: baker's, butcher's, greengrocer's, book shop",
+        "Place words opposite, between, on the left/right",
+        "Past tense went and bought"
+      ],
+      "keywords_ar": [
+        "المحلات",
+        "شارعي",
+        "مقابل بين",
+        "ذهبت اشتريت"
+      ],
+      "keywords_en": [
+        "shops in my street",
+        "baker's butcher's",
+        "opposite between",
+        "went bought"
+      ],
+      "summary_low_confidence": false
+    },
+    {
+      "number": 14,
+      "title": "On the farm",
+      "title_en": "On the farm",
+      "start_page": 66,
+      "lessons": [],
+      "end_page": 72,
+      "summary_ar": "حيوانات المزرعة واستخدام There are وThere aren't، والحديث عن زيارة المزرعة بالماضي البسيط.",
+      "summary_en": "Farm animals, using there are / there aren't, and talking about a farm visit in the past simple.",
+      "key_ideas_ar": [
+        "أسماء حيوانات المزرعة",
+        "There are وThere aren't",
+        "أفعال ماضية مثل helped وcollected وwatched"
+      ],
+      "key_ideas_en": [
+        "Farm animal words",
+        "There are / There aren't",
+        "Past verbs helped, collected, watched"
+      ],
+      "keywords_ar": [
+        "حيوانات المزرعة",
+        "يوجد",
+        "الماضي البسيط",
+        "المزرعة"
+      ],
+      "keywords_en": [
+        "farm animals",
+        "there are",
+        "past simple",
+        "on the farm"
+      ],
+      "summary_low_confidence": false
+    }
+  ]
+}

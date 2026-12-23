@@ -1,0 +1,1201 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 5,
+  "track": null,
+  "section": "الصف الخامس",
+  "subject": "اللغة الانجليزية",
+  "subject_en": "English",
+  "language": "en",
+  "book_title": "English for Palestine – Grade 5 – Pupil's Book (Educational Packages, New Edition)",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/m/4071",
+  "pdf": "gaza/الصف الخامس/02 اللغة الانجليزية.pdf",
+  "page_count": 58,
+  "same_book_as": [],
+  "notes": "Condensed package: 14 units of 2-4 one-page periods each, followed by revision worksheets and sample tests (pp. 7, 11, 19-20, 23, 27, 30-32, 35, 38, 42, 45-47, 50, 53, 56-59). Period labels in the source are sometimes misprinted (e.g. 'Unit 0 Period 2' on unit-opening pages 21 and 33). Module objectives (p. 3): greetings, present simple/continuous, ordinal numbers, months/seasons/weather; comparatives and superlatives; past events, holidays/weddings, Qalqilya, blogs; future with 'going to'/'will', asking permission. Printed page = PDF page - 2.",
+  "units": [
+    {
+      "number": 1,
+      "title": "New friends",
+      "title_en": "New friends",
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 4,
+          "end_page": 4,
+          "summary_ar": "التعرف على أصدقاء جدد في الصف ومفردات مثل class وparent وtwin، والاستماع لحوار تعارف.",
+          "summary_en": "Meeting new classmates, vocabulary like class, parent and twin, and listening to an introduction dialogue.",
+          "key_ideas_ar": [
+            "مفردات الوحدة: class, parent, twin, race, art",
+            "الترحيب بتلميذ جديد",
+            "الإجابة عن أسئلة الاستماع"
+          ],
+          "key_ideas_en": [
+            "Unit words: class, parent, twin, race, art",
+            "Welcoming a new pupil",
+            "Answering listening questions"
+          ],
+          "keywords_ar": [
+            "أصدقاء جدد",
+            "التعارف بالإنجليزي",
+            "مفردات الوحدة الأولى"
+          ],
+          "keywords_en": [
+            "new friends",
+            "introductions",
+            "new pupil",
+            "vocabulary"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 5,
+          "end_page": 5,
+          "summary_ar": "إكمال جمل بمفردات الوحدة وقراءة نص عن الأصدقاء الجدد وتحديد الصواب والخطأ.",
+          "summary_en": "Completing sentences with unit words and reading about new friends, marking true or false.",
+          "key_ideas_ar": [
+            "استخدام twin وcinema وrace في جمل",
+            "القراءة والفهم",
+            "صح أو خطأ"
+          ],
+          "key_ideas_en": [
+            "Using twin, cinema and race in sentences",
+            "Reading comprehension",
+            "True or false"
+          ],
+          "keywords_ar": [
+            "أصدقاء جدد",
+            "قراءة",
+            "إكمال الجمل"
+          ],
+          "keywords_en": [
+            "new friends",
+            "reading",
+            "complete sentences"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 6,
+          "end_page": 7,
+          "summary_ar": "المضارع البسيط مع الضمائر (I live / He lives)، والسؤال عن السكن والمادة المفضلة، مع ورقة مراجعة.",
+          "summary_en": "Present simple with pronouns (I live / He lives), asking about home and favourite subject, plus a revision sheet.",
+          "key_ideas_ar": [
+            "إضافة s للفعل مع he/she",
+            "Where do you live? I live in...",
+            "What's your favourite subject?"
+          ],
+          "key_ideas_en": [
+            "Adding s with he/she",
+            "Where do you live? I live in...",
+            "What's your favourite subject?"
+          ],
+          "keywords_ar": [
+            "المضارع البسيط",
+            "lives live",
+            "المادة المفضلة"
+          ],
+          "keywords_en": [
+            "present simple",
+            "live lives",
+            "favourite subject",
+            "where do you live"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 7
+    },
+    {
+      "number": 2,
+      "title": "Our country",
+      "title_en": "Our country",
+      "start_page": 8,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 8,
+          "end_page": 8,
+          "summary_ar": "أماكن مشهورة في فلسطين مثل قبة الصخرة ومفردات مثل stadium وvalley وcable car.",
+          "summary_en": "Famous places in Palestine such as the Dome of the Rock, and words like stadium, valley and cable car.",
+          "key_ideas_ar": [
+            "مفردات: photo, stadium, building, valley, hiking, boat",
+            "أماكن مشهورة في فلسطين",
+            "It's famous. It's in Jerusalem"
+          ],
+          "key_ideas_en": [
+            "Words: photo, stadium, building, valley, hiking, boat",
+            "Famous places in Palestine",
+            "It's famous. It's in Jerusalem"
+          ],
+          "keywords_ar": [
+            "بلدنا",
+            "أماكن في فلسطين",
+            "قبة الصخرة",
+            "مفردات"
+          ],
+          "keywords_en": [
+            "our country",
+            "places in Palestine",
+            "Dome of the Rock",
+            "famous places"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 9,
+          "end_page": 9,
+          "summary_ar": "قراءة نص عن رحلات مثل المشي في وادي القلط وإكمال الجمل بالمفردات الصحيحة.",
+          "summary_en": "Reading about trips like hiking in Wadi al-Qilt and completing sentences with the right words.",
+          "key_ideas_ar": [
+            "القراءة والفهم",
+            "استخدام cable car وhiking في جمل"
+          ],
+          "key_ideas_en": [
+            "Reading comprehension",
+            "Using cable car and hiking in sentences"
+          ],
+          "keywords_ar": [
+            "وادي القلط",
+            "رحلات",
+            "قراءة"
+          ],
+          "keywords_en": [
+            "Wadi al-Qilt",
+            "hiking",
+            "reading",
+            "trips"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 10,
+          "end_page": 11,
+          "summary_ar": "المضارع المستمر لوصف ما يحدث الآن مثل Ben is drinking lemonade، وصياغة الأسئلة.",
+          "summary_en": "Present continuous for actions happening now, e.g. Ben is drinking lemonade, and forming questions.",
+          "key_ideas_ar": [
+            "am/is/are + فعل + ing",
+            "What are they doing?",
+            "تكوين أسئلة صحيحة"
+          ],
+          "key_ideas_en": [
+            "am/is/are + verb + ing",
+            "What are they doing?",
+            "Forming correct questions"
+          ],
+          "keywords_ar": [
+            "المضارع المستمر",
+            "ing",
+            "ماذا يفعلون"
+          ],
+          "keywords_en": [
+            "present continuous",
+            "ing",
+            "what are they doing"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 11
+    },
+    {
+      "number": 3,
+      "title": "Mini-Olympics",
+      "title_en": "Mini-Olympics",
+      "start_page": 12,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 12,
+          "end_page": 12,
+          "summary_ar": "الأعداد الترتيبية من first إلى twelfth ومفردات السباقات مثل metre وminute.",
+          "summary_en": "Ordinal numbers from first to twelfth and race words like metre and minute.",
+          "key_ideas_ar": [
+            "الأعداد الترتيبية",
+            "metre و minute",
+            "الحديث عن السباق"
+          ],
+          "key_ideas_en": [
+            "Ordinal numbers",
+            "metre and minute",
+            "Talking about a race"
+          ],
+          "keywords_ar": [
+            "الأعداد الترتيبية",
+            "الأول الثاني الثالث",
+            "الأولمبياد",
+            "سباق"
+          ],
+          "keywords_en": [
+            "ordinal numbers",
+            "first second third",
+            "mini-Olympics",
+            "race"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 13,
+          "end_page": 13,
+          "summary_ar": "مطابقة الأعداد الترتيبية بالأرقام واستخدام minute وminutes في جمل.",
+          "summary_en": "Matching ordinal numbers to digits and using minute/minutes in sentences.",
+          "key_ideas_ar": [
+            "مطابقة الأعداد الترتيبية",
+            "المفرد والجمع: minute/minutes"
+          ],
+          "key_ideas_en": [
+            "Matching ordinals",
+            "Singular and plural: minute/minutes"
+          ],
+          "keywords_ar": [
+            "الأعداد الترتيبية",
+            "دقيقة",
+            "مطابقة"
+          ],
+          "keywords_en": [
+            "ordinal numbers",
+            "minutes",
+            "matching"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 14,
+          "end_page": 14,
+          "summary_ar": "المضارع المستمر لوصف المتسابقين وكتابة جمل صحيحة بحرف كبير ونقطة.",
+          "summary_en": "Present continuous to describe racers, and writing correct sentences with capital letters and full stops.",
+          "key_ideas_ar": [
+            "is/are + فعل + ing",
+            "الحرف الكبير في بداية الجملة",
+            "النقطة في نهاية الجملة"
+          ],
+          "key_ideas_en": [
+            "is/are + verb + ing",
+            "Capital letter at the start",
+            "Full stop at the end"
+          ],
+          "keywords_ar": [
+            "المضارع المستمر",
+            "علامات الترقيم",
+            "الحرف الكبير"
+          ],
+          "keywords_en": [
+            "present continuous",
+            "punctuation",
+            "capital letters"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "Period 4",
+          "title_en": "Period 4",
+          "start_page": 15,
+          "end_page": 15,
+          "summary_ar": "ورقة مراجعة للوحدة الثالثة: قراءة نص عن السباقات والإجابة عن الأسئلة.",
+          "summary_en": "Unit 3 revision sheet: reading a passage about races and answering questions.",
+          "key_ideas_ar": [
+            "قراءة وفهم نص",
+            "مراجعة الأعداد الترتيبية والمضارع المستمر"
+          ],
+          "key_ideas_en": [
+            "Reading a passage",
+            "Reviewing ordinals and present continuous"
+          ],
+          "keywords_ar": [
+            "مراجعة",
+            "ورقة عمل",
+            "الأولمبياد"
+          ],
+          "keywords_en": [
+            "revision",
+            "worksheet",
+            "mini-Olympics"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 15
+    },
+    {
+      "number": 4,
+      "title": "Holidays in Palestine",
+      "title_en": "Holidays in Palestine",
+      "start_page": 16,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 16,
+          "end_page": 16,
+          "summary_ar": "أشهر السنة بالإنجليزية والفصول والعطلات في فلسطين.",
+          "summary_en": "Months of the year in English, the seasons and holidays in Palestine.",
+          "key_ideas_ar": [
+            "أشهر السنة الاثنا عشر",
+            "الفصول الأربعة",
+            "الحديث عن العطلات"
+          ],
+          "key_ideas_en": [
+            "The twelve months",
+            "The four seasons",
+            "Talking about holidays"
+          ],
+          "keywords_ar": [
+            "أشهر السنة",
+            "الشهور بالإنجليزي",
+            "الفصول",
+            "العطلات"
+          ],
+          "keywords_en": [
+            "months of the year",
+            "seasons",
+            "holidays",
+            "January February"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 17,
+          "end_page": 17,
+          "summary_ar": "ربط الأشهر بالفصول والأنشطة مثل قطف الزيتون في تشرين الأول، والفرق بين المضارع البسيط والمستمر.",
+          "summary_en": "Linking months to seasons and activities like picking olives in October, and present simple vs continuous.",
+          "key_ideas_ar": [
+            "الأشهر والفصول",
+            "أنشطة كل فصل",
+            "go / are going"
+          ],
+          "key_ideas_en": [
+            "Months and seasons",
+            "Activities in each season",
+            "go vs are going"
+          ],
+          "keywords_ar": [
+            "الفصول والأشهر",
+            "قطف الزيتون",
+            "المضارع البسيط والمستمر"
+          ],
+          "keywords_en": [
+            "months and seasons",
+            "olive picking",
+            "present simple vs continuous"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 18,
+          "end_page": 20,
+          "summary_ar": "ورقة مراجعة للوحدة الرابعة: قراءة عن الفصول والأشهر والإجابة عن الأسئلة.",
+          "summary_en": "Unit 4 revision sheet: reading about seasons and months and answering questions.",
+          "key_ideas_ar": [
+            "قراءة وفهم",
+            "مراجعة الأشهر والفصول"
+          ],
+          "key_ideas_en": [
+            "Reading comprehension",
+            "Reviewing months and seasons"
+          ],
+          "keywords_ar": [
+            "مراجعة",
+            "الفصول",
+            "ورقة عمل"
+          ],
+          "keywords_en": [
+            "revision",
+            "seasons",
+            "worksheet"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 20
+    },
+    {
+      "number": 5,
+      "title": "Basketball",
+      "title_en": "Basketball",
+      "start_page": 21,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 21,
+          "end_page": 21,
+          "summary_ar": "وصف الأشخاص بصفات مثل tall وstrong وheavy، وصيغة المقارنة (taller, stronger) من خلال نص عن كرة السلة.",
+          "summary_en": "Describing people with adjectives like tall, strong and heavy, and comparatives (taller, stronger) through a basketball text.",
+          "key_ideas_ar": [
+            "صفات وصف الأشخاص",
+            "صيغة المقارنة er + than",
+            "قراءة عن كرة السلة"
+          ],
+          "key_ideas_en": [
+            "Adjectives to describe people",
+            "Comparatives: -er + than",
+            "Reading about basketball"
+          ],
+          "keywords_ar": [
+            "كرة السلة",
+            "صيغة المقارنة",
+            "الصفات",
+            "أطول من"
+          ],
+          "keywords_en": [
+            "basketball",
+            "comparatives",
+            "adjectives",
+            "taller than"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 22,
+          "end_page": 23,
+          "summary_ar": "المقارنة بين الأشخاص باستخدام shorter/taller/heavier وكتابة أسئلة صحيحة، مع ورقة مراجعة.",
+          "summary_en": "Comparing people with shorter/taller/heavier, writing correct questions, and a revision sheet.",
+          "key_ideas_ar": [
+            "صيغة المقارنة",
+            "كتابة الأسئلة بعلامة الاستفهام",
+            "How heavy is...?"
+          ],
+          "key_ideas_en": [
+            "Comparatives",
+            "Writing questions with a question mark",
+            "How heavy is...?"
+          ],
+          "keywords_ar": [
+            "المقارنة",
+            "صفات",
+            "كرة السلة"
+          ],
+          "keywords_en": [
+            "comparatives",
+            "adjectives",
+            "basketball"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 23
+    },
+    {
+      "number": 6,
+      "title": "Things around us",
+      "title_en": "Things around us",
+      "start_page": 24,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 24,
+          "end_page": 24,
+          "summary_ar": "صفات لوصف الأشياء من حولنا مثل expensive وcheap وbeautiful وclean وdirty.",
+          "summary_en": "Adjectives for things around us like expensive, cheap, beautiful, clean and dirty.",
+          "key_ideas_ar": [
+            "مفردات الصفات",
+            "more و most",
+            "which للسؤال"
+          ],
+          "key_ideas_en": [
+            "Adjective vocabulary",
+            "more and most",
+            "which in questions"
+          ],
+          "keywords_ar": [
+            "الصفات",
+            "غالي رخيص",
+            "الأشياء من حولنا"
+          ],
+          "keywords_en": [
+            "adjectives",
+            "expensive cheap",
+            "things around us"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 25,
+          "end_page": 25,
+          "summary_ar": "الاستماع للصفات ومطابقتها بالصور وقراءة وصف لطائر الوروار.",
+          "summary_en": "Listening for adjectives, matching them to pictures, and reading about the bee-eater bird.",
+          "key_ideas_ar": [
+            "تمييز الصفات بالاستماع",
+            "القراءة واختيار الكلمة الصحيحة"
+          ],
+          "key_ideas_en": [
+            "Recognising adjectives by listening",
+            "Reading and choosing the right word"
+          ],
+          "keywords_ar": [
+            "الصفات",
+            "استماع",
+            "الوروار"
+          ],
+          "keywords_en": [
+            "adjectives",
+            "listening",
+            "bee-eater"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 26,
+          "end_page": 27,
+          "summary_ar": "صيغة التفضيل (the biggest, the most expensive) للمقارنة بين أكثر من شيئين.",
+          "summary_en": "Superlatives (the biggest, the most expensive) to compare more than two things.",
+          "key_ideas_ar": [
+            "the + صفة + est",
+            "the most + صفة طويلة",
+            "مقارنة أسعار السيارات"
+          ],
+          "key_ideas_en": [
+            "the + adjective + est",
+            "the most + long adjective",
+            "Comparing car prices"
+          ],
+          "keywords_ar": [
+            "صيغة التفضيل",
+            "الأكبر",
+            "the most"
+          ],
+          "keywords_en": [
+            "superlatives",
+            "the biggest",
+            "the most expensive"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 27
+    },
+    {
+      "number": 7,
+      "title": "What I like doing and why",
+      "title_en": "What I like doing and why",
+      "start_page": 28,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 28,
+          "end_page": 28,
+          "summary_ar": "التعبير عن الآراء والتفضيلات وأسبابها باستخدام interesting وexciting وbetter وbest وworse وworst.",
+          "summary_en": "Giving opinions and reasons with interesting, exciting, better, best, worse and worst.",
+          "key_ideas_ar": [
+            "more interesting than",
+            "good-better-best",
+            "bad-worse-worst"
+          ],
+          "key_ideas_en": [
+            "more interesting than",
+            "good-better-best",
+            "bad-worse-worst"
+          ],
+          "keywords_ar": [
+            "المقارنة",
+            "أفضل وأسوأ",
+            "التعبير عن الرأي"
+          ],
+          "keywords_en": [
+            "better best",
+            "worse worst",
+            "opinions",
+            "more interesting"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 29,
+          "end_page": 32,
+          "summary_ar": "قراءة نصوص عن التفضيلات وإكمال جمل باستخدام the most وask وanswer، مع ورقة مراجعة.",
+          "summary_en": "Reading about preferences and completing sentences with the most, ask and answer, plus a revision sheet.",
+          "key_ideas_ar": [
+            "the most + صفة",
+            "ask و answer",
+            "الأسباب باستخدام because"
+          ],
+          "key_ideas_en": [
+            "the most + adjective",
+            "ask and answer",
+            "Giving reasons with because"
+          ],
+          "keywords_ar": [
+            "ما أحب فعله",
+            "التفضيل",
+            "مراجعة"
+          ],
+          "keywords_en": [
+            "what I like doing",
+            "preferences",
+            "revision"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 32
+    },
+    {
+      "number": 8,
+      "title": "Ben and Amy's holiday",
+      "title_en": "Ben and Amy's holiday",
+      "start_page": 33,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 33,
+          "end_page": 33,
+          "summary_ar": "الماضي البسيط من خلال قصة عطلة بن وإيمي وحفل زفاف في اسكتلندا.",
+          "summary_en": "The past simple through Ben and Amy's holiday story and a wedding in Scotland.",
+          "key_ideas_ar": [
+            "مفردات: wedding, marry, hour, princess",
+            "أفعال ماضية: went, wore, took",
+            "الاستماع لقصة"
+          ],
+          "key_ideas_en": [
+            "Words: wedding, marry, hour, princess",
+            "Past verbs: went, wore, took",
+            "Listening to a story"
+          ],
+          "keywords_ar": [
+            "الماضي البسيط",
+            "العطلة",
+            "زفاف"
+          ],
+          "keywords_en": [
+            "past simple",
+            "holiday",
+            "wedding",
+            "went wore took"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 34,
+          "end_page": 35,
+          "summary_ar": "الماضي البسيط للأفعال المنتظمة والشاذة (was/were, wore, took) والسؤال What did they do?، مع ورقة مراجعة.",
+          "summary_en": "Past simple of regular and irregular verbs (was/were, wore, took) and What did they do?, with a revision sheet.",
+          "key_ideas_ar": [
+            "was و were",
+            "أفعال شاذة في الماضي",
+            "What did they do yesterday?"
+          ],
+          "key_ideas_en": [
+            "was and were",
+            "Irregular past verbs",
+            "What did they do yesterday?"
+          ],
+          "keywords_ar": [
+            "الماضي البسيط",
+            "was were",
+            "الأفعال الشاذة"
+          ],
+          "keywords_en": [
+            "past simple",
+            "was were",
+            "irregular verbs",
+            "what did they do"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 35
+    },
+    {
+      "number": 9,
+      "title": "The wolf's shoes",
+      "title_en": "The wolf's shoes",
+      "start_page": 36,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 36,
+          "end_page": 36,
+          "summary_ar": "قصة حذاء الذئب ومفردات مثل wolf وgreedy وhide وlaugh.",
+          "summary_en": "The story of the wolf's shoes and words like wolf, greedy, hide and laugh.",
+          "key_ideas_ar": [
+            "مفردات القصة",
+            "الاستماع للقصة والإجابة",
+            "شخصيات القصة"
+          ],
+          "key_ideas_en": [
+            "Story vocabulary",
+            "Listening and answering",
+            "Story characters"
+          ],
+          "keywords_ar": [
+            "قصة الذئب",
+            "حذاء الذئب",
+            "قصة"
+          ],
+          "keywords_en": [
+            "wolf story",
+            "the wolf's shoes",
+            "story"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 37,
+          "end_page": 38,
+          "summary_ar": "فهم أحداث قصة حذاء الذئب وتحديد الجمل الصحيحة باستخدام الماضي البسيط.",
+          "summary_en": "Understanding events in the wolf's shoes story and identifying true sentences using the past simple.",
+          "key_ideas_ar": [
+            "one و both و nothing",
+            "أحداث القصة بالماضي",
+            "صح أو خطأ"
+          ],
+          "key_ideas_en": [
+            "one, both and nothing",
+            "Story events in the past",
+            "True or false"
+          ],
+          "keywords_ar": [
+            "قصة الذئب",
+            "الماضي",
+            "فهم القصة"
+          ],
+          "keywords_en": [
+            "wolf story",
+            "past tense",
+            "story comprehension"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 38
+    },
+    {
+      "number": 10,
+      "title": "Omar and Rania's visit to Qalqilya",
+      "title_en": "Omar and Rania's visit to Qalqilya",
+      "start_page": 39,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 39,
+          "end_page": 39,
+          "summary_ar": "زيارة عمر ورانيا لقلقيلية ومفردات مثل fruit وvegetable وsome وany.",
+          "summary_en": "Omar and Rania's visit to Qalqilya and words like fruit, vegetable, some and any.",
+          "key_ideas_ar": [
+            "مفردات: some, any, last, move, plant",
+            "الاستماع لقصة الرحلة"
+          ],
+          "key_ideas_en": [
+            "Words: some, any, last, move, plant",
+            "Listening to the trip story"
+          ],
+          "keywords_ar": [
+            "قلقيلية",
+            "حديقة الحيوان",
+            "some any"
+          ],
+          "keywords_en": [
+            "Qalqilya",
+            "zoo visit",
+            "some any"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 40,
+          "end_page": 40,
+          "summary_ar": "قراءة عن رحلة العائلة إلى قلقيلية وتحديد الجمل الصحيحة وإكمالها.",
+          "summary_en": "Reading about the family trip to Qalqilya, identifying true sentences and completing them.",
+          "key_ideas_ar": [
+            "القراءة والفهم",
+            "صح أو خطأ",
+            "إكمال الجمل"
+          ],
+          "key_ideas_en": [
+            "Reading comprehension",
+            "True or false",
+            "Completing sentences"
+          ],
+          "keywords_ar": [
+            "قلقيلية",
+            "قراءة",
+            "رحلة"
+          ],
+          "keywords_en": [
+            "Qalqilya",
+            "reading",
+            "trip"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 41,
+          "end_page": 42,
+          "summary_ar": "استخدام some في الإثبات وany في النفي والسؤال، وكتابة جمل صحيحة.",
+          "summary_en": "Using some in positive sentences and any in negatives and questions, and writing correct sentences.",
+          "key_ideas_ar": [
+            "some في الجمل المثبتة",
+            "any في النفي والسؤال",
+            "التهجئة الصحيحة"
+          ],
+          "key_ideas_en": [
+            "some in positive sentences",
+            "any in negatives and questions",
+            "Correct spelling"
+          ],
+          "keywords_ar": [
+            "some و any",
+            "قواعد",
+            "كتابة جمل"
+          ],
+          "keywords_en": [
+            "some and any",
+            "grammar",
+            "writing sentences"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 42
+    },
+    {
+      "number": 11,
+      "title": "Ben's blog",
+      "title_en": "Ben's blog",
+      "start_page": 43,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 43,
+          "end_page": 43,
+          "summary_ar": "مدونة بن ومفردات مثل blog وhospital وmirror وbusy.",
+          "summary_en": "Ben's blog and words like blog, hospital, mirror and busy.",
+          "key_ideas_ar": [
+            "مفردات: blog, break, hospital, mirror, busy, moon",
+            "الاستماع لحوار عن المدونة"
+          ],
+          "key_ideas_en": [
+            "Words: blog, break, hospital, mirror, busy, moon",
+            "Listening to a dialogue about the blog"
+          ],
+          "keywords_ar": [
+            "مدونة بن",
+            "مدونة",
+            "مفردات"
+          ],
+          "keywords_en": [
+            "Ben's blog",
+            "blog",
+            "vocabulary"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 44,
+          "end_page": 47,
+          "summary_ar": "الماضي البسيط (told, broke, went) والضمائر مثل him وher، وكتابة جمل صحيحة، مع ورقة مراجعة.",
+          "summary_en": "Past simple (told, broke, went), object pronouns like him and her, writing correct sentences, plus revision.",
+          "key_ideas_ar": [
+            "أفعال ماضية شاذة",
+            "ضمائر المفعول him/her",
+            "الحرف الكبير والنقطة"
+          ],
+          "key_ideas_en": [
+            "Irregular past verbs",
+            "Object pronouns him/her",
+            "Capital letters and full stops"
+          ],
+          "keywords_ar": [
+            "الماضي البسيط",
+            "الضمائر",
+            "مدونة"
+          ],
+          "keywords_en": [
+            "past simple",
+            "pronouns",
+            "blog"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 47
+    },
+    {
+      "number": 12,
+      "title": "The 'Best of Palestine' tour",
+      "title_en": "The 'Best of Palestine' tour",
+      "start_page": 48,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 48,
+          "end_page": 48,
+          "summary_ar": "التخطيط لجولة في فلسطين باستخدام going to للمستقبل، ومدن مثل القدس وأريحا ونابلس.",
+          "summary_en": "Planning a tour of Palestine with going to for the future, visiting cities like Jerusalem, Jericho and Nablus.",
+          "key_ideas_ar": [
+            "be going to للخطط المستقبلية",
+            "مفردات: tour, arrive, leave, travel, ruin",
+            "قراءة برنامج رحلة"
+          ],
+          "key_ideas_en": [
+            "be going to for future plans",
+            "Words: tour, arrive, leave, travel, ruin",
+            "Reading a tour plan"
+          ],
+          "keywords_ar": [
+            "going to",
+            "المستقبل",
+            "جولة في فلسطين",
+            "المدن الفلسطينية"
+          ],
+          "keywords_en": [
+            "going to",
+            "future plans",
+            "tour of Palestine",
+            "Palestinian cities"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 49,
+          "end_page": 50,
+          "summary_ar": "قراءة برنامج جولة \"أفضل ما في فلسطين\" وتحديد الجمل الصحيحة وإكمالها.",
+          "summary_en": "Reading the 'Best of Palestine' tour plan, identifying true sentences and completing them.",
+          "key_ideas_ar": [
+            "القراءة والفهم",
+            "before و next و tomorrow",
+            "صح أو خطأ"
+          ],
+          "key_ideas_en": [
+            "Reading comprehension",
+            "before, next and tomorrow",
+            "True or false"
+          ],
+          "keywords_ar": [
+            "جولة فلسطين",
+            "قراءة",
+            "going to"
+          ],
+          "keywords_en": [
+            "Palestine tour",
+            "reading",
+            "going to"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 50
+    },
+    {
+      "number": 13,
+      "title": "Can I use it?",
+      "title_en": "Can I use it?",
+      "start_page": 51,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 51,
+          "end_page": 51,
+          "summary_ar": "مفردات الأجهزة مثل laptop وscreen وbutton وremote control، وأفعال مثل turn on وclick وpress.",
+          "summary_en": "Device words like laptop, screen, button and remote control, and verbs like turn on, click and press.",
+          "key_ideas_ar": [
+            "مفردات الأجهزة",
+            "أفعال الاستخدام",
+            "شرح كيفية استخدام جهاز"
+          ],
+          "key_ideas_en": [
+            "Device vocabulary",
+            "Usage verbs",
+            "Explaining how to use a device"
+          ],
+          "keywords_ar": [
+            "الحاسوب",
+            "الأجهزة",
+            "تشغيل",
+            "زر"
+          ],
+          "keywords_en": [
+            "laptop",
+            "devices",
+            "turn on",
+            "remote control"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 52,
+          "end_page": 53,
+          "summary_ar": "طلب الإذن بأدب باستخدام Can I...? وإعطاء تعليمات لاستخدام الأجهزة، مع ورقة مراجعة.",
+          "summary_en": "Asking permission politely with Can I...? and giving instructions for using devices, plus revision.",
+          "key_ideas_ar": [
+            "Can I borrow your bike, please?",
+            "تعليمات: press, click, turn on",
+            "حوار عن الحاسوب"
+          ],
+          "key_ideas_en": [
+            "Can I borrow your bike, please?",
+            "Instructions: press, click, turn on",
+            "Dialogue about the computer"
+          ],
+          "keywords_ar": [
+            "طلب الإذن",
+            "Can I",
+            "التعليمات"
+          ],
+          "keywords_en": [
+            "asking permission",
+            "can I",
+            "instructions"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 53
+    },
+    {
+      "number": 14,
+      "title": "What will happen?",
+      "title_en": "What will happen?",
+      "start_page": 54,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 54,
+          "end_page": 54,
+          "summary_ar": "الحديث عن المستقبل باستخدام will ومفردات مثل robot وspaceship وscientist وplanet.",
+          "summary_en": "Talking about the future with will, and words like robot, spaceship, scientist and planet.",
+          "key_ideas_ar": [
+            "will للمستقبل",
+            "There will be...",
+            "مفردات الفضاء والعلوم"
+          ],
+          "key_ideas_en": [
+            "will for the future",
+            "There will be...",
+            "Space and science words"
+          ],
+          "keywords_ar": [
+            "المستقبل",
+            "will",
+            "الفضاء",
+            "الروبوت"
+          ],
+          "keywords_en": [
+            "future",
+            "will",
+            "space",
+            "robot"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 55,
+          "end_page": 58,
+          "summary_ar": "مطابقة مفردات الفضاء بالصور وقراءة نص عن المستقبل والإجابة عن الأسئلة، مع مراجعة.",
+          "summary_en": "Matching space words to pictures, reading about the future and answering questions, with review.",
+          "key_ideas_ar": [
+            "مطابقة المفردات بالصور",
+            "القراءة والفهم",
+            "الإجابة باستخدام will"
+          ],
+          "key_ideas_en": [
+            "Matching words to pictures",
+            "Reading comprehension",
+            "Answering with will"
+          ],
+          "keywords_ar": [
+            "ماذا سيحدث",
+            "المستقبل",
+            "الفضاء"
+          ],
+          "keywords_en": [
+            "what will happen",
+            "future",
+            "space"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 58
+    }
+  ]
+}

@@ -1,0 +1,653 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 6,
+  "track": null,
+  "section": "الصف السادس",
+  "subject": "العلوم والحياة",
+  "subject_en": "Science and Life",
+  "language": "ar",
+  "book_title": "العلوم والحياة - الرزمة التعليمية (الصف السادس)",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/m/4074",
+  "pdf": "gaza/الصف السادس/01 العلوم والحياة.pdf",
+  "page_count": 99,
+  "same_book_as": [],
+  "notes": "2024 condensed learning package. Units are 'integrated units' (الوحدة المتمازجة) with numbers only, no printed titles, so unit titles are null. Printed page = PDF page - 2. Each unit ends with unit questions.",
+  "units": [
+    {
+      "number": 1,
+      "title": null,
+      "title_en": null,
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "المجهر الضوئي (المركب) وأجزاؤه",
+          "title_en": "The compound light microscope and its parts",
+          "start_page": 4,
+          "end_page": 6,
+          "summary_ar": "المجهر الضوئي المركب: أجزاؤه ووظيفة كل جزء وطريقة استخدامه لفحص العينات.",
+          "summary_en": "The compound light microscope: its parts, what each does, and how to use it to examine samples.",
+          "key_ideas_ar": [
+            "أجزاء المجهر مثل العدسة العينية والشيئية والمنضدة",
+            "وظيفة كل جزء",
+            "خطوات استخدام المجهر والعناية به"
+          ],
+          "key_ideas_en": [
+            "Parts such as eyepiece, objective lens and stage",
+            "Function of each part",
+            "Steps to use and care for a microscope"
+          ],
+          "keywords_ar": [
+            "المجهر الضوئي",
+            "أجزاء المجهر",
+            "المجهر المركب",
+            "علوم سادس"
+          ],
+          "keywords_en": [
+            "light microscope",
+            "parts of the microscope",
+            "compound microscope",
+            "grade 6 science"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "تصنيف الكائنات الحية الدقيقة",
+          "title_en": "Classifying microorganisms",
+          "start_page": 7,
+          "end_page": 11,
+          "summary_ar": "الكائنات الحية الدقيقة التي لا ترى بالعين المجردة، والعوامل اللازمة لنموها، وتصنيفها إلى مجموعات.",
+          "summary_en": "Microorganisms invisible to the naked eye, the conditions they need to grow, and their classification into groups.",
+          "key_ideas_ar": [
+            "تعريف الكائنات الحية الدقيقة",
+            "عوامل نموها: الوسط الغذائي ودرجة الحرارة والرطوبة",
+            "تصنيفها مثل البكتيريا والفطريات والطلائعيات والفيروسات"
+          ],
+          "key_ideas_en": [
+            "Definition of microorganisms",
+            "Growth factors: nutrients, temperature, moisture",
+            "Groups such as bacteria, fungi, protists, viruses"
+          ],
+          "keywords_ar": [
+            "الكائنات الحية الدقيقة",
+            "البكتيريا",
+            "الفطريات",
+            "تصنيف الكائنات الدقيقة"
+          ],
+          "keywords_en": [
+            "microorganisms",
+            "bacteria",
+            "fungi",
+            "classifying microbes"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "أثر الكائنات الحية الدقيقة في الحياة",
+          "title_en": "The impact of microorganisms on life",
+          "start_page": 12,
+          "end_page": 17,
+          "summary_ar": "أثر الكائنات الحية الدقيقة النافع والضار في حياة الإنسان، ومقاومة الجسم للأمراض والتطعيم.",
+          "summary_en": "The helpful and harmful effects of microorganisms on human life, the body's resistance to disease, and vaccination.",
+          "key_ideas_ar": [
+            "فوائد الكائنات الدقيقة في الغذاء والصناعة والبيئة",
+            "أمراض تسببها الكائنات الدقيقة",
+            "مناعة الجسم الطبيعية",
+            "التطعيم وبطاقة التطعيم"
+          ],
+          "key_ideas_en": [
+            "Uses of microbes in food, industry and environment",
+            "Diseases caused by microbes",
+            "Natural immunity",
+            "Vaccination and vaccination card"
+          ],
+          "keywords_ar": [
+            "أثر الكائنات الدقيقة",
+            "التطعيم",
+            "المناعة",
+            "الأمراض المعدية"
+          ],
+          "keywords_en": [
+            "effects of microorganisms",
+            "vaccination",
+            "immunity",
+            "infectious diseases"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "تركيب المادة",
+          "title_en": "The structure of matter",
+          "start_page": 18,
+          "end_page": 30,
+          "summary_ar": "تركيب المادة من ذرات، والفرق بين العنصر والمركب والمخلوط، مع أمثلة مثل النحاس والماء.",
+          "summary_en": "How matter is made of atoms, and the difference between elements, compounds and mixtures, with examples such as copper and water.",
+          "key_ideas_ar": [
+            "الذرة أصغر وحدة في العنصر",
+            "العنصر يتكون من نوع واحد من الذرات",
+            "المركب يتكون من عنصرين أو أكثر مثل الماء",
+            "الرموز الكيميائية"
+          ],
+          "key_ideas_en": [
+            "The atom as the smallest unit of an element",
+            "An element has one type of atom",
+            "A compound combines elements, e.g. water",
+            "Chemical symbols"
+          ],
+          "keywords_ar": [
+            "تركيب المادة",
+            "الذرة والعنصر والمركب",
+            "العناصر والمركبات",
+            "علوم سادس"
+          ],
+          "keywords_en": [
+            "structure of matter",
+            "atom element compound",
+            "elements and compounds",
+            "grade 6 science"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 30
+    },
+    {
+      "number": 2,
+      "title": null,
+      "title_en": null,
+      "start_page": 31,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "بعض الخصائص الفيزيائية والكيميائية للعناصر",
+          "title_en": "Some physical and chemical properties of elements",
+          "start_page": 31,
+          "end_page": 37,
+          "summary_ar": "بعض الخصائص الفيزيائية للعناصر مثل الحالة واللون واللمعان والتوصيل، وبعض خصائصها الكيميائية.",
+          "summary_en": "Some physical properties of elements such as state, colour, lustre and conductivity, and some chemical properties.",
+          "key_ideas_ar": [
+            "حالة العنصر في الظروف الطبيعية",
+            "اللون واللمعان والتوصيل",
+            "الخصائص الكيميائية مثل التفاعل مع الأكسجين",
+            "التمييز بين الخاصية الفيزيائية والكيميائية"
+          ],
+          "key_ideas_en": [
+            "State of an element in normal conditions",
+            "Colour, lustre, conductivity",
+            "Chemical properties such as reacting with oxygen",
+            "Physical vs chemical properties"
+          ],
+          "keywords_ar": [
+            "خصائص العناصر",
+            "الخصائص الفيزيائية والكيميائية",
+            "العناصر",
+            "علوم سادس"
+          ],
+          "keywords_en": [
+            "properties of elements",
+            "physical and chemical properties",
+            "elements",
+            "grade 6 science"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "الفلزات واللافلزات",
+          "title_en": "Metals and non-metals",
+          "start_page": 38,
+          "end_page": 39,
+          "summary_ar": "تصنيف العناصر إلى فلزات ولا فلزات حسب خصائصها الفيزيائية، مع أمثلة كالحديد والنحاس والكبريت والكربون.",
+          "summary_en": "Classifying elements into metals and non-metals by physical properties, with examples such as iron, copper, sulfur and carbon.",
+          "key_ideas_ar": [
+            "خصائص الفلزات: اللمعان والتوصيل والطرق",
+            "خصائص اللافلزات",
+            "أمثلة على كل منهما"
+          ],
+          "key_ideas_en": [
+            "Metal properties: lustre, conductivity, malleability",
+            "Non-metal properties",
+            "Examples of each"
+          ],
+          "keywords_ar": [
+            "الفلزات واللافلزات",
+            "الفلزات",
+            "خصائص الفلزات",
+            "علوم سادس"
+          ],
+          "keywords_en": [
+            "metals and non-metals",
+            "metals",
+            "properties of metals",
+            "grade 6 science"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "الحركة",
+          "title_en": "Motion",
+          "start_page": 40,
+          "end_page": 43,
+          "summary_ar": "وصف حركة الأجسام بتحديد الموقع والمسافة والاتجاه ونقطة الإسناد، من خلال مثال رحلة في القدس.",
+          "summary_en": "Describing motion using position, distance, direction and a reference point, through a trip in Jerusalem.",
+          "key_ideas_ar": [
+            "مفهوم الحركة",
+            "نقطة الإسناد",
+            "المسافة والاتجاه",
+            "تحديد الموقع"
+          ],
+          "key_ideas_en": [
+            "Concept of motion",
+            "Reference point",
+            "Distance and direction",
+            "Describing position"
+          ],
+          "keywords_ar": [
+            "الحركة",
+            "وصف الحركة",
+            "نقطة الإسناد",
+            "علوم سادس"
+          ],
+          "keywords_en": [
+            "motion",
+            "describing motion",
+            "reference point",
+            "grade 6 science"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "متوسط السرعة",
+          "title_en": "Average speed",
+          "start_page": 44,
+          "end_page": 48,
+          "summary_ar": "متوسط السرعة وحسابه بقسمة المسافة على الزمن، ومقارنة سرعات الأجسام بتجربة سباق.",
+          "summary_en": "Average speed and calculating it by dividing distance by time, comparing speeds through a race activity.",
+          "key_ideas_ar": [
+            "متوسط السرعة = المسافة ÷ الزمن",
+            "وحدة السرعة م/ث",
+            "مقارنة السرعات بمسافة ثابتة أو زمن ثابت"
+          ],
+          "key_ideas_en": [
+            "Average speed = distance ÷ time",
+            "Unit of speed m/s",
+            "Comparing speeds with fixed distance or fixed time"
+          ],
+          "keywords_ar": [
+            "متوسط السرعة",
+            "قانون السرعة",
+            "حساب السرعة",
+            "علوم سادس"
+          ],
+          "keywords_en": [
+            "average speed",
+            "speed formula",
+            "calculating speed",
+            "grade 6 science"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "القوة وأثرها في الحركة",
+          "title_en": "Force and its effect on motion",
+          "start_page": 49,
+          "end_page": 56,
+          "summary_ar": "القوة وعناصرها وأثرها في تحريك الأجسام أو إيقافها أو تغيير شكلها، كقوى الدفع والسحب.",
+          "summary_en": "Force, its elements, and its effect on moving or stopping objects or changing their shape, such as pushes and pulls.",
+          "key_ideas_ar": [
+            "تعريف القوة كمؤثر خارجي",
+            "قوة دفع وقوة سحب",
+            "عناصر القوة: المقدار والاتجاه ونقطة التأثير",
+            "أثر القوة في الحركة والشكل"
+          ],
+          "key_ideas_en": [
+            "Force as an external influence",
+            "Push and pull",
+            "Elements of force: size, direction, point of action",
+            "Effect on motion and shape"
+          ],
+          "keywords_ar": [
+            "القوة",
+            "القوة والحركة",
+            "عناصر القوة",
+            "الدفع والسحب"
+          ],
+          "keywords_en": [
+            "force",
+            "force and motion",
+            "push and pull",
+            "grade 6 science"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 56
+    },
+    {
+      "number": 3,
+      "title": null,
+      "title_en": null,
+      "start_page": 57,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "جهاز الدوران",
+          "title_en": "The circulatory system",
+          "start_page": 57,
+          "end_page": 61,
+          "summary_ar": "جهاز الدوران في جسم الإنسان وأجزاؤه: القلب والأوعية الدموية والدم ووظيفة كل منها.",
+          "summary_en": "The human circulatory system and its parts: the heart, blood vessels and blood, and what each does.",
+          "key_ideas_ar": [
+            "القلب",
+            "الأوعية الدموية: الشرايين والأوردة والشعيرات",
+            "مكونات الدم",
+            "وظيفة جهاز الدوران"
+          ],
+          "key_ideas_en": [
+            "The heart",
+            "Blood vessels: arteries, veins, capillaries",
+            "Components of blood",
+            "Function of the circulatory system"
+          ],
+          "keywords_ar": [
+            "جهاز الدوران",
+            "القلب",
+            "الأوعية الدموية",
+            "الدم"
+          ],
+          "keywords_en": [
+            "circulatory system",
+            "heart",
+            "blood vessels",
+            "blood"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "الدورة الدموية في جسم الإنسان",
+          "title_en": "Blood circulation in the human body",
+          "start_page": 62,
+          "end_page": 65,
+          "summary_ar": "الدورة الدموية الصغرى والكبرى وعمل القلب كمضخة، مع نموذج يحاكي مضخة القلب.",
+          "summary_en": "The pulmonary and systemic circulation and the heart's pumping action, with a model of the heart pump.",
+          "key_ideas_ar": [
+            "القلب مضخة عجيبة",
+            "الدورة الدموية الصغرى بين القلب والرئتين",
+            "الدورة الدموية الكبرى إلى أنحاء الجسم",
+            "المحافظة على صحة القلب"
+          ],
+          "key_ideas_en": [
+            "The heart as a pump",
+            "Pulmonary circulation between heart and lungs",
+            "Systemic circulation around the body",
+            "Keeping the heart healthy"
+          ],
+          "keywords_ar": [
+            "الدورة الدموية",
+            "الدورة الدموية الصغرى والكبرى",
+            "مضخة القلب",
+            "علوم سادس"
+          ],
+          "keywords_en": [
+            "blood circulation",
+            "pulmonary and systemic circulation",
+            "heart pump",
+            "grade 6 science"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "الجهاز البولي",
+          "title_en": "The urinary system",
+          "start_page": 66,
+          "end_page": 67,
+          "summary_ar": "الجهاز البولي وأجزاؤه: الكليتان لتصفية الفضلات، والحالبان لنقلها، والمثانة لتجميعها والتخلص منها.",
+          "summary_en": "The urinary system and its parts: kidneys filter waste, ureters carry it, and the bladder stores and removes it.",
+          "key_ideas_ar": [
+            "الكليتان وتصفية الدم من الفضلات",
+            "الحالبان",
+            "المثانة",
+            "المحافظة على صحة الجهاز البولي"
+          ],
+          "key_ideas_en": [
+            "Kidneys filter waste from blood",
+            "Ureters",
+            "Bladder",
+            "Keeping the urinary system healthy"
+          ],
+          "keywords_ar": [
+            "الجهاز البولي",
+            "الكلية",
+            "المثانة",
+            "الإخراج"
+          ],
+          "keywords_en": [
+            "urinary system",
+            "kidneys",
+            "bladder",
+            "excretion"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "عملية البناء الضوئي",
+          "title_en": "Photosynthesis",
+          "start_page": 68,
+          "end_page": 72,
+          "summary_ar": "عملية البناء الضوئي التي يصنع بها النبات غذاءه من الماء وثاني أكسيد الكربون بوجود الضوء والكلوروفيل.",
+          "summary_en": "Photosynthesis, the process by which plants make food from water and carbon dioxide using light and chlorophyll.",
+          "key_ideas_ar": [
+            "النبات منتج يصنع غذاءه",
+            "مدخلات البناء الضوئي: الماء وثاني أكسيد الكربون والضوء",
+            "نواتج البناء الضوئي: الغذاء والأكسجين",
+            "دور الكلوروفيل"
+          ],
+          "key_ideas_en": [
+            "Plants are producers",
+            "Inputs: water, carbon dioxide, light",
+            "Products: food (sugar) and oxygen",
+            "Role of chlorophyll"
+          ],
+          "keywords_ar": [
+            "البناء الضوئي",
+            "التمثيل الضوئي",
+            "الكلوروفيل",
+            "غذاء النبات"
+          ],
+          "keywords_en": [
+            "photosynthesis",
+            "chlorophyll",
+            "how plants make food",
+            "grade 6 science"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "التنفس في النبات",
+          "title_en": "Respiration in plants",
+          "start_page": 73,
+          "end_page": 83,
+          "summary_ar": "عملية التنفس في النبات واستهلاكه للأكسجين وإطلاق ثاني أكسيد الكربون، ومقارنتها بالبناء الضوئي.",
+          "summary_en": "Respiration in plants, using oxygen and releasing carbon dioxide, compared with photosynthesis.",
+          "key_ideas_ar": [
+            "أهمية التنفس للحصول على الطاقة",
+            "النبات يتنفس ليلاً ونهاراً",
+            "المقارنة بين التنفس والبناء الضوئي"
+          ],
+          "key_ideas_en": [
+            "Respiration releases energy",
+            "Plants respire day and night",
+            "Comparing respiration and photosynthesis"
+          ],
+          "keywords_ar": [
+            "التنفس في النبات",
+            "تنفس النبات",
+            "التنفس والبناء الضوئي",
+            "علوم سادس"
+          ],
+          "keywords_en": [
+            "respiration in plants",
+            "plant respiration",
+            "respiration vs photosynthesis",
+            "grade 6 science"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 83
+    },
+    {
+      "number": 4,
+      "title": null,
+      "title_en": null,
+      "start_page": 84,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "التيار الكهربائي",
+          "title_en": "Electric current",
+          "start_page": 84,
+          "end_page": 84,
+          "summary_ar": "التيار الكهربائي كحركة للشحنات الكهربائية في الموصلات، من خلال تجربة الكشاف الكهربائي.",
+          "summary_en": "Electric current as the movement of electric charges in conductors, shown with an electroscope experiment.",
+          "key_ideas_ar": [
+            "انتقال الشحنات بين جسم مشحون وغير مشحون",
+            "الكشاف الكهربائي",
+            "تعريف التيار الكهربائي"
+          ],
+          "key_ideas_en": [
+            "Charge transfer between charged and uncharged objects",
+            "The electroscope",
+            "Definition of electric current"
+          ],
+          "keywords_ar": [
+            "التيار الكهربائي",
+            "الشحنات الكهربائية",
+            "الكشاف الكهربائي",
+            "علوم سادس"
+          ],
+          "keywords_en": [
+            "electric current",
+            "electric charges",
+            "electroscope",
+            "grade 6 science"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "طرق التوصيل في الدارات الكهربائية",
+          "title_en": "Connecting electric circuits (series and parallel)",
+          "start_page": 85,
+          "end_page": 90,
+          "summary_ar": "توصيل المصابيح في الدارات الكهربائية على التوالي وعلى التوازي والمقارنة بينهما.",
+          "summary_en": "Connecting bulbs in electric circuits in series and in parallel, and comparing the two.",
+          "key_ideas_ar": [
+            "مكونات الدارة الكهربائية البسيطة",
+            "التوصيل على التوالي",
+            "التوصيل على التوازي",
+            "أثر طريقة التوصيل على إضاءة المصابيح"
+          ],
+          "key_ideas_en": [
+            "Parts of a simple circuit",
+            "Series connection",
+            "Parallel connection",
+            "Effect on bulb brightness"
+          ],
+          "keywords_ar": [
+            "التوصيل على التوالي والتوازي",
+            "الدارة الكهربائية",
+            "التوالي",
+            "التوازي"
+          ],
+          "keywords_en": [
+            "series and parallel circuits",
+            "electric circuit",
+            "series connection",
+            "parallel connection"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "الكهرباء الآمنة في المنزل",
+          "title_en": "Electrical safety at home",
+          "start_page": 91,
+          "end_page": 91,
+          "summary_ar": "الكهرباء الآمنة في المنزل وخطر التماس الكهربائي وطرق الوقاية من الحوادث الكهربائية.",
+          "summary_en": "Electrical safety at home, the danger of short circuits, and ways to prevent electrical accidents.",
+          "key_ideas_ar": [
+            "التماس الكهربائي وأسبابه",
+            "مخاطر الكهرباء مثل الحرائق والصعق",
+            "إرشادات الاستخدام الآمن للكهرباء"
+          ],
+          "key_ideas_en": [
+            "Short circuits and their causes",
+            "Electrical hazards such as fire and shock",
+            "Safe use guidelines"
+          ],
+          "keywords_ar": [
+            "الكهرباء الآمنة",
+            "التماس الكهربائي",
+            "السلامة الكهربائية",
+            "علوم سادس"
+          ],
+          "keywords_en": [
+            "electrical safety",
+            "short circuit",
+            "safety at home",
+            "grade 6 science"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "التمغنط",
+          "title_en": "Magnetisation",
+          "start_page": 92,
+          "end_page": 99,
+          "summary_ar": "طرق التمغنط مثل الدلك والحث والتيار الكهربائي، وصناعة مغناطيس من مسمار.",
+          "summary_en": "Ways to magnetise objects such as stroking, induction and electric current, and making a magnet from a nail.",
+          "key_ideas_ar": [
+            "التمغنط بالدلك",
+            "التمغنط بالحث",
+            "التمغنط بالتيار الكهربائي (المغناطيس الكهربائي)",
+            "فقدان المغناطيسية"
+          ],
+          "key_ideas_en": [
+            "Magnetising by stroking",
+            "By induction",
+            "By electric current (electromagnet)",
+            "Losing magnetism"
+          ],
+          "keywords_ar": [
+            "التمغنط",
+            "طرق التمغنط",
+            "المغناطيس الكهربائي",
+            "علوم سادس"
+          ],
+          "keywords_en": [
+            "magnetisation",
+            "ways to magnetise",
+            "electromagnet",
+            "grade 6 science"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 99
+    }
+  ]
+}

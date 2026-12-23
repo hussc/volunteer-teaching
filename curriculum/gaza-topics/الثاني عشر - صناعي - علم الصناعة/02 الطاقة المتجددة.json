@@ -1,0 +1,784 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 12,
+  "track": "صناعي - علم الصناعة",
+  "section": "الثاني عشر - صناعي - علم الصناعة",
+  "subject": "الطاقة المتجددة",
+  "subject_en": "Vocational Industrial: Industrial Science (Renewable Energy)",
+  "language": "ar",
+  "book_title": "علم الصناعة - الطاقة المتجددة - الصف الثاني عشر - المسار المهني - الفرع الصناعي",
+  "year": 2022,
+  "source_url": "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Industrial/Industrial_science/%D8%A7%D9%84%D8%B7%D8%A7%D9%82%D8%A9%20%D8%A7%D9%84%D9%85%D8%AA%D8%AC%D8%AF%D8%AF%D8%A9.pdf",
+  "pdf": "gaza/الثاني عشر - صناعي - علم الصناعة/02 الطاقة المتجددة.pdf",
+  "page_count": 181,
+  "same_book_as": [],
+  "notes": "Full vocational textbook (trial edition 2022) (modular units of \"learning situations\", الموقف التعليمي التعلمي). The PDF is INCOMPLETE: printed pages 95-96, 104-108, 110-134, 139-145, 178-180 and 210-222 are missing, plus everything after printed 231. Situations whose first page is missing have start_page null (2-6, 2-7, 3-1, 3-2, 5-2, 5-3, 5-5); unit 3 title page is also missing. Printed->PDF offset varies (+4 at start, -51 near the end).",
+  "units": [
+    {
+      "number": 1,
+      "title": "مقدمة في الطاقة الشمسية",
+      "title_en": "Introduction to solar energy",
+      "start_page": 6,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "أدوات الحماية والأمان في أنظمة الطاقة الشمسية",
+          "title_en": "Protection and safety equipment in solar energy systems",
+          "start_page": 9,
+          "end_page": 14,
+          "summary_ar": "أدوات الحماية الشخصية وإجراءات السلامة عند تركيب وصيانة أنظمة الطاقة الشمسية.",
+          "summary_en": "Personal protective equipment and safety procedures when installing and maintaining solar systems.",
+          "key_ideas_ar": [
+            "أدوات الحماية الشخصية",
+            "مخاطر العمل على الأسطح والكهرباء",
+            "إجراءات السلامة في التركيب والصيانة"
+          ],
+          "key_ideas_en": [
+            "Personal protective equipment",
+            "Risks of rooftop and electrical work",
+            "Safety procedures for installation and maintenance"
+          ],
+          "keywords_ar": [
+            "السلامة المهنية",
+            "أدوات الحماية",
+            "الطاقة الشمسية",
+            "الأمان الكهربائي"
+          ],
+          "keywords_en": [
+            "occupational safety",
+            "PPE",
+            "solar energy",
+            "electrical safety"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "ألواح الطاقة الشمسية (PV Panels)",
+          "title_en": "Solar PV panels",
+          "start_page": 15,
+          "end_page": 28,
+          "summary_ar": "الألواح الشمسية الكهروضوئية وأنواعها ومواصفاتها الفنية واختيار اللوح المناسب لمشروع.",
+          "summary_en": "Photovoltaic solar panels, their types and technical specifications, and choosing the right panel for a project.",
+          "key_ideas_ar": [
+            "أنواع الألواح الشمسية",
+            "قراءة المواصفات الفنية للوح",
+            "اختيار الألواح المناسبة للمشروع"
+          ],
+          "key_ideas_en": [
+            "Types of solar panels",
+            "Reading panel datasheets",
+            "Choosing panels for a project"
+          ],
+          "keywords_ar": [
+            "الألواح الشمسية",
+            "الخلايا الكهروضوئية",
+            "مواصفات اللوح الشمسي",
+            "PV"
+          ],
+          "keywords_en": [
+            "solar panels",
+            "photovoltaic cells",
+            "panel specifications",
+            "PV"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "تحديد كمية الطاقة التي يمكن لسطح إنتاجها من الألواح الشمسية",
+          "title_en": "Estimating the energy a roof can produce from solar panels",
+          "start_page": 29,
+          "end_page": 36,
+          "summary_ar": "تقدير كمية الطاقة التي يمكن إنتاجها من الألواح الشمسية على سطح معين حسب مساحته واتجاهه.",
+          "summary_en": "Estimating how much energy a roof can produce with solar panels based on its area and orientation.",
+          "key_ideas_ar": [
+            "حساب مساحة السطح المتاحة",
+            "عدد الألواح الممكن تركيبها",
+            "تقدير الطاقة المنتجة"
+          ],
+          "key_ideas_en": [
+            "Calculating available roof area",
+            "Number of panels that fit",
+            "Estimating energy output"
+          ],
+          "keywords_ar": [
+            "إنتاج الطاقة الشمسية",
+            "مساحة السطح",
+            "عدد الألواح",
+            "حساب الطاقة"
+          ],
+          "keywords_en": [
+            "solar energy production",
+            "roof area",
+            "number of panels",
+            "energy estimate"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "المفاضلة بين أنواع الأنظمة الشمسية",
+          "title_en": "Comparing types of solar systems",
+          "start_page": 37,
+          "end_page": 43,
+          "summary_ar": "المقارنة بين أنواع الأنظمة الشمسية المنفصلة والمتصلة بالشبكة والهجينة واختيار الأنسب.",
+          "summary_en": "Comparing off-grid, grid-tied and hybrid solar systems and choosing the best fit.",
+          "key_ideas_ar": [
+            "النظام المنفصل عن الشبكة",
+            "النظام المتصل بالشبكة",
+            "النظام الهجين",
+            "معايير المفاضلة"
+          ],
+          "key_ideas_en": [
+            "Off-grid system",
+            "Grid-tied system",
+            "Hybrid system",
+            "Selection criteria"
+          ],
+          "keywords_ar": [
+            "أنواع الأنظمة الشمسية",
+            "نظام منفصل",
+            "نظام متصل بالشبكة",
+            "نظام هجين"
+          ],
+          "keywords_en": [
+            "types of solar systems",
+            "off-grid",
+            "on-grid",
+            "hybrid system"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 43
+    },
+    {
+      "number": 2,
+      "title": "المحطات الشمسية المنفصلة عن شبكة الكهرباء المحلية",
+      "title_en": "Off-grid photovoltaic systems",
+      "start_page": 44,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "حساب الأحمال الكهربائية، واختيار شهر التصميم",
+          "title_en": "Calculating electrical loads and choosing the design month",
+          "start_page": 47,
+          "end_page": 54,
+          "summary_ar": "حساب الأحمال الكهربائية اليومية واختيار شهر التصميم لمحطة شمسية منفصلة عن الشبكة.",
+          "summary_en": "Calculating daily electrical loads and choosing the design month for an off-grid solar plant.",
+          "key_ideas_ar": [
+            "جدول الأحمال واستهلاك الطاقة اليومي",
+            "ساعات الإشعاع الشمسي",
+            "اختيار شهر التصميم"
+          ],
+          "key_ideas_en": [
+            "Load table and daily energy use",
+            "Peak sun hours",
+            "Choosing the design month"
+          ],
+          "keywords_ar": [
+            "حساب الأحمال",
+            "شهر التصميم",
+            "الاستهلاك اليومي",
+            "المحطة المنفصلة"
+          ],
+          "keywords_en": [
+            "load calculation",
+            "design month",
+            "daily consumption",
+            "off-grid plant"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "تصميم البطاريات والألواح الشمسية، وحساب حجميهما",
+          "title_en": "Designing and sizing batteries and solar panels",
+          "start_page": 55,
+          "end_page": 64,
+          "summary_ar": "حساب عدد الألواح الشمسية وسعة البطاريات اللازمة لتلبية الأحمال في نظام منفصل عن الشبكة.",
+          "summary_en": "Sizing the number of solar panels and battery capacity needed for loads in an off-grid system.",
+          "key_ideas_ar": [
+            "حساب سعة البطاريات",
+            "أيام الاستقلالية وعمق التفريغ",
+            "حساب عدد الألواح",
+            "توصيل البطاريات والألواح"
+          ],
+          "key_ideas_en": [
+            "Calculating battery capacity",
+            "Days of autonomy and depth of discharge",
+            "Calculating number of panels",
+            "Connecting batteries and panels"
+          ],
+          "keywords_ar": [
+            "حساب البطاريات",
+            "عدد الألواح الشمسية",
+            "سعة البطارية",
+            "تصميم النظام الشمسي"
+          ],
+          "keywords_en": [
+            "battery sizing",
+            "number of solar panels",
+            "battery capacity",
+            "solar system design"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "مواصفات الإنفيرتر ومنظم الشحن في المحطات المنفصلة عن الشبكة",
+          "title_en": "Inverter and charge controller specifications in off-grid systems",
+          "start_page": 65,
+          "end_page": 74,
+          "summary_ar": "مواصفات الإنفيرتر ومنظم الشحن في المحطات المنفصلة عن الشبكة وقراءة بياناتهما.",
+          "summary_en": "Specifications of inverters and charge controllers in off-grid systems and reading their datasheets.",
+          "key_ideas_ar": [
+            "وظيفة الإنفيرتر",
+            "وظيفة منظم الشحن",
+            "قراءة لوحة المواصفات"
+          ],
+          "key_ideas_en": [
+            "Role of the inverter",
+            "Role of the charge controller",
+            "Reading the specification label"
+          ],
+          "keywords_ar": [
+            "الإنفيرتر",
+            "منظم الشحن",
+            "العاكس",
+            "مواصفات الإنفيرتر"
+          ],
+          "keywords_en": [
+            "inverter",
+            "charge controller",
+            "inverter specifications",
+            "solar inverter"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "اعتبارات تصميم الإنفيرترات ومنظمات الشحن في النظام الشمسي المنفصل عن الشبكة",
+          "title_en": "Design considerations for inverters and charge controllers in off-grid systems",
+          "start_page": 75,
+          "end_page": 88,
+          "summary_ar": "اعتبارات اختيار الإنفيرتر ومنظم الشحن المناسبين لقدرة وجهد النظام الشمسي المنفصل.",
+          "summary_en": "How to choose an inverter and charge controller that match the power and voltage of an off-grid system.",
+          "key_ideas_ar": [
+            "حساب قدرة الإنفيرتر",
+            "اختيار تيار وجهد منظم الشحن",
+            "التوافق مع الألواح والبطاريات"
+          ],
+          "key_ideas_en": [
+            "Sizing inverter power",
+            "Choosing charge controller current and voltage",
+            "Matching panels and batteries"
+          ],
+          "keywords_ar": [
+            "اختيار الإنفيرتر",
+            "حجم منظم الشحن",
+            "تصميم النظام المنفصل",
+            "قدرة الإنفيرتر"
+          ],
+          "keywords_en": [
+            "inverter sizing",
+            "charge controller sizing",
+            "off-grid design",
+            "inverter power"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "تركيب محطة شمسية منفصلة عن الشبكة بجهد معياري 12 فولت",
+          "title_en": "Installing a 12 V off-grid solar system",
+          "start_page": 89,
+          "end_page": 106,
+          "summary_ar": "تركيب محطة شمسية منفصلة عن الشبكة بجهد 12 فولت وتوصيل مكوناتها.",
+          "summary_en": "Installing a 12 V off-grid solar plant and wiring its components.",
+          "key_ideas_ar": [
+            "خطوات التركيب",
+            "توصيل الألواح ومنظم الشحن والبطارية",
+            "توصيل الإنفيرتر والأحمال",
+            "الفحص والتشغيل"
+          ],
+          "key_ideas_en": [
+            "Installation steps",
+            "Connecting panels, controller and battery",
+            "Connecting inverter and loads",
+            "Testing and commissioning"
+          ],
+          "keywords_ar": [
+            "تركيب محطة شمسية",
+            "نظام 12 فولت",
+            "التوصيل الكهربائي",
+            "المحطة المنفصلة"
+          ],
+          "keywords_en": [
+            "solar installation",
+            "12V system",
+            "wiring",
+            "off-grid plant"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 6,
+          "title": "تركيب محطة منفصلة عن الشبكة بجهد معياري 24 فولت، والمفاضلة بين منظمات الشحن (MPPT) و(PWM)",
+          "title_en": "Installing a 24 V off-grid system; comparing MPPT and PWM charge controllers",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "تركيب محطة منفصلة عن الشبكة بجهد 24 فولت، والمقارنة بين منظمي الشحن MPPT وPWM.",
+          "summary_en": "Installing a 24 V off-grid plant and comparing MPPT and PWM charge controllers.",
+          "key_ideas_ar": [
+            "تركيب نظام 24 فولت",
+            "منظم الشحن MPPT",
+            "منظم الشحن PWM"
+          ],
+          "key_ideas_en": [
+            "Installing a 24 V system",
+            "MPPT controller",
+            "PWM controller"
+          ],
+          "keywords_ar": [
+            "نظام 24 فولت",
+            "MPPT",
+            "PWM",
+            "منظم الشحن"
+          ],
+          "keywords_en": [
+            "24V system",
+            "MPPT",
+            "PWM",
+            "charge controller"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": 7,
+          "title": "تركيب محطة منفصلة عن الشبكة بجهد معياري 48 فولت",
+          "title_en": "Installing a 48 V off-grid system",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "تركيب محطة شمسية منفصلة عن الشبكة بجهد 48 فولت.",
+          "summary_en": "Installing a 48 V off-grid solar plant.",
+          "key_ideas_ar": [
+            "تركيب نظام 48 فولت",
+            "توصيل البطاريات للجهد المطلوب"
+          ],
+          "key_ideas_en": [
+            "Installing a 48 V system",
+            "Connecting batteries for the required voltage"
+          ],
+          "keywords_ar": [
+            "نظام 48 فولت",
+            "تركيب محطة شمسية",
+            "المحطة المنفصلة"
+          ],
+          "keywords_en": [
+            "48V system",
+            "solar installation",
+            "off-grid plant"
+          ],
+          "summary_low_confidence": true
+        }
+      ],
+      "end_page": 106
+    },
+    {
+      "number": 3,
+      "title": "تصميم الألواح الشمسية وهياكلها وتركيبها",
+      "title_en": "Solar panel and mounting structure design and installation",
+      "start_page": null,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "المواصفات الفنية للهياكل المعدنية في الأنظمة الشمسية",
+          "title_en": "Technical specifications of metal mounting structures",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "المواصفات الفنية للهياكل المعدنية التي تُثبت عليها الألواح الشمسية.",
+          "summary_en": "Technical specifications of the metal structures that hold solar panels.",
+          "key_ideas_ar": [
+            "مواد الهياكل المعدنية",
+            "متطلبات تحمل الأحمال والرياح"
+          ],
+          "key_ideas_en": [
+            "Materials for mounting structures",
+            "Load and wind requirements"
+          ],
+          "keywords_ar": [
+            "الهياكل المعدنية",
+            "حوامل الألواح الشمسية",
+            "تثبيت الألواح"
+          ],
+          "keywords_en": [
+            "mounting structures",
+            "solar panel racks",
+            "panel mounting"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": 2,
+          "title": "تصميم الهياكل المعدنية وتصنيعها",
+          "title_en": "Designing and fabricating metal structures",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "تصميم الهياكل المعدنية للألواح الشمسية وتصنيعها بزاوية الميل المناسبة.",
+          "summary_en": "Designing and fabricating metal structures for solar panels at a suitable tilt.",
+          "key_ideas_ar": [
+            "تصميم الهيكل",
+            "زاوية ميل الألواح",
+            "خطوات التصنيع"
+          ],
+          "key_ideas_en": [
+            "Structure design",
+            "Panel tilt angle",
+            "Fabrication steps"
+          ],
+          "keywords_ar": [
+            "تصميم الهياكل",
+            "زاوية الميل",
+            "تصنيع الحوامل"
+          ],
+          "keywords_en": [
+            "structure design",
+            "tilt angle",
+            "fabricating racks"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": 3,
+          "title": "تأثير الظل على الألواح الشمسية",
+          "title_en": "Effect of shading on solar panels",
+          "start_page": 107,
+          "end_page": 112,
+          "summary_ar": "تأثير الظل من الأشجار والمباني على أداء الألواح الشمسية وكيفية تقييمه وتجنبه.",
+          "summary_en": "How shading from trees and buildings affects solar panel output, and how to assess and avoid it.",
+          "key_ideas_ar": [
+            "أثر الظل على إنتاج اللوح",
+            "تقييم الظل في الموقع",
+            "المسافات بين صفوف الألواح"
+          ],
+          "key_ideas_en": [
+            "Effect of shade on output",
+            "Assessing shade on site",
+            "Spacing between panel rows"
+          ],
+          "keywords_ar": [
+            "تأثير الظل",
+            "الألواح الشمسية",
+            "الظلال",
+            "أداء الألواح"
+          ],
+          "keywords_en": [
+            "shading effect",
+            "solar panels",
+            "shadows",
+            "panel performance"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": null
+    },
+    {
+      "number": 4,
+      "title": "تصميم المحطات الشمسية المتصلة بشبكة الكهرباء المحلية",
+      "title_en": "Design of on-grid photovoltaic systems",
+      "start_page": 113,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "الأنظمة المرتبطة بالشبكة",
+          "title_en": "Grid-tied systems",
+          "start_page": 116,
+          "end_page": 125,
+          "summary_ar": "الأنظمة الشمسية المرتبطة بالشبكة وخصائص الإنفيرتر المرتبط بالشبكة.",
+          "summary_en": "Grid-tied solar systems and the features of grid-tied inverters.",
+          "key_ideas_ar": [
+            "مكونات النظام المرتبط بالشبكة",
+            "خصائص الإنفيرتر المرتبط بالشبكة",
+            "مزايا الربط بالشبكة"
+          ],
+          "key_ideas_en": [
+            "Components of a grid-tied system",
+            "Grid-tied inverter features",
+            "Advantages of grid connection"
+          ],
+          "keywords_ar": [
+            "الأنظمة المرتبطة بالشبكة",
+            "إنفيرتر الشبكة",
+            "on-grid",
+            "الطاقة الشمسية"
+          ],
+          "keywords_en": [
+            "grid-tied systems",
+            "grid inverter",
+            "on-grid",
+            "solar energy"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "تحديد القدرة الاسمية لنظام شمسي مرتبط بالشبكة الكهربائية",
+          "title_en": "Determining the rated capacity of a grid-tied solar system",
+          "start_page": 126,
+          "end_page": 135,
+          "summary_ar": "حساب القدرة الاسمية لمحطة شمسية مرتبطة بالشبكة لتقليل فاتورة الكهرباء.",
+          "summary_en": "Calculating the rated capacity of a grid-tied solar plant to reduce the electricity bill.",
+          "key_ideas_ar": [
+            "تحليل فاتورة الاستهلاك",
+            "حساب القدرة المطلوبة",
+            "عدد الألواح اللازمة"
+          ],
+          "key_ideas_en": [
+            "Analysing the electricity bill",
+            "Calculating required capacity",
+            "Number of panels needed"
+          ],
+          "keywords_ar": [
+            "القدرة الاسمية",
+            "حساب محطة شمسية",
+            "فاتورة الكهرباء",
+            "كيلوواط"
+          ],
+          "keywords_en": [
+            "rated capacity",
+            "solar plant sizing",
+            "electricity bill",
+            "kilowatt peak"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "تحديد مكونات النظام الشمسي المتصل بالشبكة",
+          "title_en": "Determining the components of a grid-tied solar system",
+          "start_page": 136,
+          "end_page": 142,
+          "summary_ar": "تحديد مكونات النظام الشمسي المتصل بالشبكة ومواصفاتها لشراء المعدات اللازمة.",
+          "summary_en": "Identifying the components of a grid-tied system and their specs to buy the right equipment.",
+          "key_ideas_ar": [
+            "الألواح والإنفيرتر",
+            "الكوابل وأدوات الحماية",
+            "العداد ولوحة التوزيع"
+          ],
+          "key_ideas_en": [
+            "Panels and inverter",
+            "Cables and protection devices",
+            "Meter and distribution board"
+          ],
+          "keywords_ar": [
+            "مكونات النظام الشمسي",
+            "معدات الطاقة الشمسية",
+            "الكوابل",
+            "أدوات الحماية"
+          ],
+          "keywords_en": [
+            "solar system components",
+            "solar equipment",
+            "cables",
+            "protection devices"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "أنواع الأنظمة الشمسية المتصلة بالشبكة وآليات الاحتساب",
+          "title_en": "Types of grid-tied systems and billing schemes",
+          "start_page": 143,
+          "end_page": 155,
+          "summary_ar": "أنواع الأنظمة المتصلة بالشبكة وآليات احتساب الطاقة مثل البيع المباشر وصافي القياس.",
+          "summary_en": "Types of grid-tied systems and billing schemes such as direct sale and net metering.",
+          "key_ideas_ar": [
+            "نظام البيع المباشر",
+            "نظام صافي القياس",
+            "اختيار آلية الربط المناسبة"
+          ],
+          "key_ideas_en": [
+            "Direct sale scheme",
+            "Net metering scheme",
+            "Choosing the right scheme"
+          ],
+          "keywords_ar": [
+            "صافي القياس",
+            "البيع المباشر",
+            "آليات الاحتساب",
+            "الربط بالشبكة"
+          ],
+          "keywords_en": [
+            "net metering",
+            "direct sale",
+            "billing schemes",
+            "grid connection"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 155
+    },
+    {
+      "number": 5,
+      "title": "تركيب المحطات الشمسية المتصلة بشبكة الكهرباء المحلية",
+      "title_en": "Installing on-grid photovoltaic systems",
+      "start_page": 156,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "تركيب محطة شمسية أحادية الطور مرتبطة بالشبكة بنظام البيع المباشر",
+          "title_en": "Installing a single-phase grid-tied plant (direct sale scheme)",
+          "start_page": 159,
+          "end_page": 171,
+          "summary_ar": "تركيب محطة شمسية أحادية الطور مرتبطة بالشبكة بنظام البيع المباشر.",
+          "summary_en": "Installing a single-phase grid-tied solar plant under the direct sale scheme.",
+          "key_ideas_ar": [
+            "خطوات تركيب النظام أحادي الطور",
+            "توصيل الإنفيرتر بالشبكة",
+            "عداد البيع المباشر"
+          ],
+          "key_ideas_en": [
+            "Steps to install a single-phase system",
+            "Connecting the inverter to the grid",
+            "Direct sale meter"
+          ],
+          "keywords_ar": [
+            "محطة أحادية الطور",
+            "البيع المباشر",
+            "تركيب محطة شمسية",
+            "الربط بالشبكة"
+          ],
+          "keywords_en": [
+            "single-phase plant",
+            "direct sale",
+            "solar installation",
+            "grid connection"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "تركيب محطة شمسية أحادية الطور مرتبطة بالشبكة من خلال نظام احتساب صافي القياس",
+          "title_en": "Installing a single-phase grid-tied plant (net metering)",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "تركيب محطة شمسية أحادية الطور مرتبطة بالشبكة بنظام صافي القياس.",
+          "summary_en": "Installing a single-phase grid-tied plant under net metering.",
+          "key_ideas_ar": [
+            "تركيب نظام صافي القياس",
+            "العداد ثنائي الاتجاه"
+          ],
+          "key_ideas_en": [
+            "Installing a net-metering system",
+            "Bidirectional meter"
+          ],
+          "keywords_ar": [
+            "صافي القياس",
+            "محطة أحادية الطور",
+            "العداد"
+          ],
+          "keywords_en": [
+            "net metering",
+            "single-phase plant",
+            "bidirectional meter"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": 3,
+          "title": "تركيب محطة شمسية ثلاثية الطور مرتبطة بالشبكة",
+          "title_en": "Installing a three-phase grid-tied plant",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "تركيب محطة شمسية ثلاثية الطور مرتبطة بالشبكة.",
+          "summary_en": "Installing a three-phase grid-tied solar plant.",
+          "key_ideas_ar": [
+            "النظام ثلاثي الطور",
+            "توصيل الإنفيرتر ثلاثي الطور"
+          ],
+          "key_ideas_en": [
+            "Three-phase system",
+            "Connecting a three-phase inverter"
+          ],
+          "keywords_ar": [
+            "محطة ثلاثية الطور",
+            "ثلاثي الطور",
+            "تركيب محطة شمسية"
+          ],
+          "keywords_en": [
+            "three-phase plant",
+            "three phase",
+            "solar installation"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": 4,
+          "title": "تجهيز نظام تأريض المحطات الشمسية",
+          "title_en": "Preparing the earthing system for solar plants",
+          "start_page": 172,
+          "end_page": 181,
+          "summary_ar": "بناء نظام تأريض للمحطات الشمسية مطابق لمتطلبات شركة الكهرباء وفحصه.",
+          "summary_en": "Building and testing an earthing system for solar plants that meets utility requirements.",
+          "key_ideas_ar": [
+            "أهمية التأريض",
+            "مكونات نظام التأريض",
+            "قياس مقاومة الأرضي"
+          ],
+          "key_ideas_en": [
+            "Why earthing matters",
+            "Earthing system components",
+            "Measuring earth resistance"
+          ],
+          "keywords_ar": [
+            "التأريض",
+            "نظام الأرضي",
+            "مقاومة الأرضي",
+            "حماية المحطة"
+          ],
+          "keywords_en": [
+            "earthing",
+            "grounding system",
+            "earth resistance",
+            "plant protection"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "ترشيد استهلاك الطاقة الكهربائية في المنازل والمنشآت",
+          "title_en": "Rationalising electricity consumption in homes and facilities",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "ترشيد استهلاك الطاقة الكهربائية في المنازل والمنشآت.",
+          "summary_en": "Reducing and rationalising electricity use in homes and facilities.",
+          "key_ideas_ar": [
+            "أهمية ترشيد الكهرباء",
+            "طرق تقليل الاستهلاك"
+          ],
+          "key_ideas_en": [
+            "Why save electricity",
+            "Ways to reduce consumption"
+          ],
+          "keywords_ar": [
+            "ترشيد الكهرباء",
+            "توفير الطاقة",
+            "الاستهلاك الكهربائي"
+          ],
+          "keywords_en": [
+            "saving electricity",
+            "energy efficiency",
+            "electricity consumption"
+          ],
+          "summary_low_confidence": true
+        }
+      ],
+      "end_page": 181
+    }
+  ]
+}

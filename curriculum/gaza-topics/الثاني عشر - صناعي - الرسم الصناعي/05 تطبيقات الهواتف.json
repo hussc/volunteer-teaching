@@ -1,0 +1,497 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 12,
+  "track": "صناعي - الرسم الصناعي",
+  "section": "الثاني عشر - صناعي - الرسم الصناعي",
+  "subject": "تطبيقات الهواتف",
+  "subject_en": "Industrial Drawing (Electronics family) – Mobile Applications track",
+  "language": "ar",
+  "book_title": "الرسم الصناعي - عائلة الإلكترونيات",
+  "year": 2020,
+  "source_url": "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Industrial/Industrial_drawing/Mobile_Apps.pdf",
+  "pdf": "gaza/الثاني عشر - صناعي - الرسم الصناعي/05 تطبيقات الهواتف.pdf",
+  "page_count": 42,
+  "same_book_as": [],
+  "notes": "Excerpt of the Grade 12 industrial drawing book (2020 trial edition) for the Mobile Applications specialization: only units 1-2 of the book's 7 units are included (TOC on p5 lists all 7). Units have no formal lessons; lessons here are the topic headings inside each unit. Unit 2 note: only drawing flowcharts is required; writing algorithms is supportive.",
+  "units": [
+    {
+      "number": 1,
+      "title": "وحدة مجموعة الإلكترونيات",
+      "title_en": "Electronics Group Unit",
+      "start_page": 6,
+      "lessons": [
+        {
+          "number": null,
+          "title": "رسم الإشارات الكهربائية (مقدمة نظرية وإشارة التيار المستمر)",
+          "title_en": "Drawing electrical signals (theory and DC signal)",
+          "start_page": 7,
+          "end_page": 8,
+          "summary_ar": "مقدمة في رسم الإشارات الكهربائية بيانياً والعوامل المؤثرة في دقة الرسم، ورسم إشارة التيار المستمر.",
+          "summary_en": "Introduction to drawing electrical signals as graphs, what affects drawing accuracy, and drawing a DC signal.",
+          "key_ideas_ar": [
+            "تمثيل الإشارة رياضياً أو بالرسم",
+            "عوامل دقة الرسم: مقياس الرسم وتدريج المحاور والوحدات",
+            "رسم إشارة التيار المستمر"
+          ],
+          "key_ideas_en": [
+            "Representing a signal as a formula or a graph",
+            "Accuracy factors: scale, axis graduation, units",
+            "Drawing a DC signal"
+          ],
+          "keywords_ar": [
+            "رسم الإشارات الكهربائية",
+            "التيار المستمر",
+            "الرسم الصناعي",
+            "إلكترونيات"
+          ],
+          "keywords_en": [
+            "drawing electrical signals",
+            "DC signal",
+            "industrial drawing",
+            "electronics"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الموجة المربعة والمستطيلة",
+          "title_en": "Square and rectangular waves",
+          "start_page": 9,
+          "end_page": 12,
+          "summary_ar": "رسم الموجة المربعة والمستطيلة التي تتغير بين مستويين ثابتين، وتحديد قيمها العليا والدنيا وزمنها الدوري.",
+          "summary_en": "Drawing square and rectangular waves that switch between two fixed levels, and finding their high and low values and period.",
+          "key_ideas_ar": [
+            "تعريف الموجة المربعة",
+            "القيمتان V1 وV2 وموقعهما من الصفر",
+            "الفرق بين الموجة المربعة والمستطيلة",
+            "الزمن الدوري"
+          ],
+          "key_ideas_en": [
+            "Definition of a square wave",
+            "Levels V1 and V2 relative to zero",
+            "Square vs rectangular wave",
+            "Period"
+          ],
+          "keywords_ar": [
+            "الموجة المربعة",
+            "الموجة المستطيلة",
+            "رسم الإشارات",
+            "الزمن الدوري"
+          ],
+          "keywords_en": [
+            "square wave",
+            "rectangular wave",
+            "signal drawing",
+            "period"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "رسم الموجة المثلثة وموجة سن المنشار والموجة الجيبية",
+          "title_en": "Drawing triangular, sawtooth and sine waves",
+          "start_page": 13,
+          "end_page": 18,
+          "summary_ar": "رسم الموجة المثلثة وموجة سن المنشار والموجة الجيبية بتحديد زمن الصعود والهبوط والزمن الدوري والقيمة العظمى.",
+          "summary_en": "Drawing triangular, sawtooth and sine waves by setting rise time, fall time, period and peak value.",
+          "key_ideas_ar": [
+            "زمن الصعود وزمن الهبوط",
+            "الفرق بين المثلثة وسن المنشار",
+            "رسم الموجة الجيبية",
+            "القيمة العظمى والزمن الدوري"
+          ],
+          "key_ideas_en": [
+            "Rise and fall times",
+            "Triangular vs sawtooth",
+            "Drawing a sine wave",
+            "Peak value and period"
+          ],
+          "keywords_ar": [
+            "الموجة المثلثة",
+            "سن المنشار",
+            "الموجة الجيبية",
+            "رسم الإشارات"
+          ],
+          "keywords_en": [
+            "triangular wave",
+            "sawtooth wave",
+            "sine wave",
+            "waveform drawing"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الدارات التماثلية: رموز العناصر الإلكترونية",
+          "title_en": "Analog circuits: electronic component symbols",
+          "start_page": 19,
+          "end_page": 19,
+          "summary_ar": "رموز العناصر الإلكترونية في الدارات التماثلية حسب الأنظمة العالمية مثل DIN وANSI، لقراءة المخططات ومخططات الصيانة.",
+          "summary_en": "Electronic component symbols in analog circuits according to standards like DIN and ANSI, for reading schematics and service manuals.",
+          "key_ideas_ar": [
+            "أهمية قراءة المخططات الإلكترونية",
+            "أنظمة الرموز العالمية DIN وANSI",
+            "الرموز الأساسية للعناصر"
+          ],
+          "key_ideas_en": [
+            "Why reading schematics matters",
+            "International symbol standards DIN and ANSI",
+            "Basic component symbols"
+          ],
+          "keywords_ar": [
+            "رموز العناصر الإلكترونية",
+            "الدارات التماثلية",
+            "المخططات الإلكترونية",
+            "DIN ANSI"
+          ],
+          "keywords_en": [
+            "electronic symbols",
+            "analog circuits",
+            "schematics",
+            "DIN ANSI"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "المقاومات",
+          "title_en": "Resistors",
+          "start_page": 20,
+          "end_page": 21,
+          "summary_ar": "أنواع المقاومات الثابتة والمتغيرة ورموزها ونظام ترميز الألوان لمعرفة قيمها.",
+          "summary_en": "Types of fixed and variable resistors, their symbols and the colour code for reading their values.",
+          "key_ideas_ar": [
+            "المقاومات الثابتة الكربونية والسلكية",
+            "المقاومات المتغيرة الخطية واللوغاريتمية",
+            "ترميز الألوان",
+            "رموز المقاومات ومقاساتها"
+          ],
+          "key_ideas_en": [
+            "Fixed carbon and wire-wound resistors",
+            "Linear and logarithmic variable resistors",
+            "Colour code",
+            "Resistor symbols and sizes"
+          ],
+          "keywords_ar": [
+            "المقاومات",
+            "ألوان المقاومة",
+            "مقاومة متغيرة",
+            "رموز المقاومات"
+          ],
+          "keywords_en": [
+            "resistors",
+            "resistor colour code",
+            "variable resistor",
+            "resistor symbols"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "المكثفات",
+          "title_en": "Capacitors",
+          "start_page": 22,
+          "end_page": 23,
+          "summary_ar": "تركيب المكثفات وأنواعها الثابتة والمتغيرة حسب المادة العازلة، ورموزها.",
+          "summary_en": "How capacitors are built, their fixed and variable types by dielectric, and their symbols.",
+          "key_ideas_ar": [
+            "المكثف صفيحتان بينهما عازل",
+            "أنواع حسب العازل مثل السيراميك والمايكا",
+            "المكثفات القطبية كالإلكتروليتية",
+            "المكثفات المتغيرة ومكثفات الضبط"
+          ],
+          "key_ideas_en": [
+            "Two plates with an insulator",
+            "Types by dielectric like ceramic and mica",
+            "Polarised capacitors such as electrolytic",
+            "Variable and trimmer capacitors"
+          ],
+          "keywords_ar": [
+            "المكثفات",
+            "المكثف الإلكتروليتي",
+            "رموز المكثفات",
+            "أنواع المكثفات"
+          ],
+          "keywords_en": [
+            "capacitors",
+            "electrolytic capacitor",
+            "capacitor symbols",
+            "types of capacitors"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الملفات",
+          "title_en": "Coils",
+          "start_page": 24,
+          "end_page": 24,
+          "summary_ar": "الملفات: تركيبها وأنواع قلوبها (حديد وفرايت وهواء) واستخداماتها ووحدة قياس الحثية ورموزها.",
+          "summary_en": "Coils: how they are built, core types (iron, ferrite, air), uses, the unit of inductance and their symbols.",
+          "key_ideas_ar": [
+            "تركيب الملف",
+            "أنواع القلوب حسب التردد",
+            "الملفات الثابتة والمتغيرة",
+            "الحثية بوحدة الهنري"
+          ],
+          "key_ideas_en": [
+            "Coil structure",
+            "Core types by frequency",
+            "Fixed and variable coils",
+            "Inductance in henry"
+          ],
+          "keywords_ar": [
+            "الملفات",
+            "الحثية",
+            "الهنري",
+            "قلب الفرايت"
+          ],
+          "keywords_en": [
+            "coils",
+            "inductors",
+            "inductance henry",
+            "ferrite core"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الثنائيات",
+          "title_en": "Diodes",
+          "start_page": 25,
+          "end_page": 26,
+          "summary_ar": "الثنائيات المصنوعة من أشباه الموصلات وطرفاها وأنواعها مثل ثنائي زينر والثنائي النفقي ورموزها.",
+          "summary_en": "Diodes made from semiconductors, their two terminals and types such as Zener and tunnel diodes, and their symbols.",
+          "key_ideas_ar": [
+            "المصعد والمهبط",
+            "مواد أشباه الموصلات: السيليكون والجرمانيوم",
+            "ثنائي زينر لتثبيت الجهد",
+            "رموز أنواع الثنائيات"
+          ],
+          "key_ideas_en": [
+            "Anode and cathode",
+            "Semiconductors: silicon and germanium",
+            "Zener diode for voltage regulation",
+            "Symbols of diode types"
+          ],
+          "keywords_ar": [
+            "الثنائيات",
+            "الدايود",
+            "ثنائي زينر",
+            "أشباه الموصلات"
+          ],
+          "keywords_en": [
+            "diodes",
+            "Zener diode",
+            "semiconductors",
+            "diode symbols"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "رموز البوابات المنطقية القياسية والمشتقة",
+          "title_en": "Standard and derived logic gate symbols",
+          "start_page": 27,
+          "end_page": 28,
+          "summary_ar": "رسم رموز البوابات المنطقية القياسية والمشتقة حسب المواصفات البريطانية والأمريكية.",
+          "summary_en": "Drawing symbols of standard and derived logic gates according to British (BS) and American (ANSI/MIL) standards.",
+          "key_ideas_ar": [
+            "البوابات القياسية AND وOR وNOT",
+            "البوابات المشتقة مثل NAND وNOR وXOR",
+            "الفرق بين رموز BS وANSI"
+          ],
+          "key_ideas_en": [
+            "Standard gates AND, OR, NOT",
+            "Derived gates like NAND, NOR, XOR",
+            "BS vs ANSI symbols"
+          ],
+          "keywords_ar": [
+            "البوابات المنطقية",
+            "رموز البوابات",
+            "NAND NOR",
+            "إلكترونيات رقمية"
+          ],
+          "keywords_en": [
+            "logic gates",
+            "gate symbols",
+            "NAND NOR XOR",
+            "digital electronics"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 28
+    },
+    {
+      "number": 2,
+      "title": "الخوارزميات ومخططات سير العمليات",
+      "title_en": "Algorithms and flowcharts",
+      "start_page": 29,
+      "lessons": [
+        {
+          "number": null,
+          "title": "الخوارزمية ورموز مخططات سير العمليات",
+          "title_en": "Algorithms and flowchart symbols",
+          "start_page": 30,
+          "end_page": 30,
+          "summary_ar": "تعريف الخوارزمية ومخطط سير العمليات ورموزه الاصطلاحية وفوائد استخدامه في البرمجة.",
+          "summary_en": "What an algorithm and a flowchart are, the standard flowchart symbols, and why they help in programming.",
+          "key_ideas_ar": [
+            "الخوارزمية خطوات متسلسلة لحل مسألة",
+            "رموز مخطط سير العمليات",
+            "فوائد المخططات للمبرمج"
+          ],
+          "key_ideas_en": [
+            "An algorithm is ordered steps to solve a problem",
+            "Flowchart symbols",
+            "Benefits of flowcharts for programmers"
+          ],
+          "keywords_ar": [
+            "الخوارزمية",
+            "مخطط سير العمليات",
+            "رموز المخطط",
+            "فلوتشارت"
+          ],
+          "keywords_en": [
+            "algorithm",
+            "flowchart",
+            "flowchart symbols",
+            "programming"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 1,
+          "title": "خرائط التتابع البسيط",
+          "title_en": "Simple sequential flowcharts",
+          "start_page": 31,
+          "end_page": 32,
+          "summary_ar": "أنواع مخططات سير العمليات، ورسم خرائط التتابع البسيط التي لا تحتوي تفرعات ولا تكرار.",
+          "summary_en": "Types of flowcharts, and drawing simple sequential flowcharts with no branches or loops.",
+          "key_ideas_ar": [
+            "أنواع المخططات: تتابع وتفرع ودوران ومتداخلة",
+            "خرائط التتابع البسيط",
+            "أمثلة على حساب قيم من معادلات"
+          ],
+          "key_ideas_en": [
+            "Types: sequential, branched, loop, nested",
+            "Simple sequential flowcharts",
+            "Examples calculating values from formulas"
+          ],
+          "keywords_ar": [
+            "خرائط التتابع البسيط",
+            "مخطط سير العمليات",
+            "خوارزمية",
+            "تتابع"
+          ],
+          "keywords_en": [
+            "sequential flowchart",
+            "flowchart types",
+            "algorithm",
+            "sequence"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "خرائط التفرع",
+          "title_en": "Branched flowcharts",
+          "start_page": 33,
+          "end_page": 35,
+          "summary_ar": "خرائط التفرع لاتخاذ قرار أو المفاضلة بين خيارين أو أكثر، مثل إيجاد أكبر عدد أو حساب دالة متعددة القواعد.",
+          "summary_en": "Branched flowcharts for making decisions or choosing between two or more options, such as finding the largest number or a piecewise function.",
+          "key_ideas_ar": [
+            "رمز القرار والشرط",
+            "التفرع بخيارين أو أكثر",
+            "أمثلة: أكبر عدد بين ثلاثة"
+          ],
+          "key_ideas_en": [
+            "The decision symbol and condition",
+            "Branching into two or more paths",
+            "Examples: largest of three numbers"
+          ],
+          "keywords_ar": [
+            "خرائط التفرع",
+            "القرار",
+            "الشرط",
+            "مخطط سير العمليات"
+          ],
+          "keywords_en": [
+            "branched flowchart",
+            "decision",
+            "condition",
+            "if else"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "خرائط حلقات الدوران (التكرار) البسيط",
+          "title_en": "Simple loop flowcharts",
+          "start_page": 36,
+          "end_page": 37,
+          "summary_ar": "خرائط حلقات الدوران (التكرار) البسيط لإعادة عملية عدداً محدداً أو غير محدد من المرات حتى يتحقق شرط.",
+          "summary_en": "Simple loop flowcharts for repeating an operation a set or unknown number of times until a condition is met.",
+          "key_ideas_ar": [
+            "الشكل العام لحلقة التكرار",
+            "شرط التوقف",
+            "التكرار المحدد وغير المحدد"
+          ],
+          "key_ideas_en": [
+            "General form of a loop",
+            "Stopping condition",
+            "Fixed and open-ended repetition"
+          ],
+          "keywords_ar": [
+            "حلقات التكرار",
+            "الدوران",
+            "loop",
+            "مخطط سير العمليات"
+          ],
+          "keywords_en": [
+            "loop flowchart",
+            "repetition",
+            "loop",
+            "iteration"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "العداد",
+          "title_en": "Counter",
+          "start_page": 38,
+          "end_page": 42,
+          "summary_ar": "استخدام العداد في مخططات سير العمليات لعدّ العناصر والتحكم بعدد مرات التكرار.",
+          "summary_en": "Using a counter in flowcharts to count items and control how many times a loop repeats.",
+          "key_ideas_ar": [
+            "خطوات خوارزمية العد: التهيئة والزيادة والفحص",
+            "ربط العداد بحلقة التكرار",
+            "أمثلة تطبيقية"
+          ],
+          "key_ideas_en": [
+            "Counting steps: initialise, increment, test",
+            "Linking the counter to a loop",
+            "Applied examples"
+          ],
+          "keywords_ar": [
+            "العداد",
+            "خوارزمية العد",
+            "counter",
+            "التكرار"
+          ],
+          "keywords_en": [
+            "counter",
+            "counting algorithm",
+            "loop counter",
+            "flowchart"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 42
+    }
+  ]
+}

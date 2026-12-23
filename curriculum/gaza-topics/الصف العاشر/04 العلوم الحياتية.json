@@ -1,0 +1,855 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 10,
+  "track": null,
+  "section": "الصف العاشر",
+  "subject": "العلوم الحياتية",
+  "subject_en": "Biology (Life Sciences)",
+  "language": "ar",
+  "book_title": "العلوم الحياتية - الرزمة التعليمية",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/m/4093",
+  "pdf": "gaza/الصف العاشر/04 العلوم الحياتية.pdf",
+  "page_count": 46,
+  "same_book_as": [],
+  "notes": "Grade 10, 2024 learning package. Top level is chapters (الفصل), lessons numbered chapter-wise (e.g. 2-5). Printed page = PDF page - 2. Lesson 4-8 is listed in the TOC but has no section in the body (null). Worksheets and quizzes (pp14-16, 26-27, 39-40, 45-46) and chapter questions are not listed.",
+  "units": [
+    {
+      "number": 1,
+      "title": "المجاهر وأنواعها",
+      "title_en": "Microscopes and their types",
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": "1-1",
+          "title": "المجاهر",
+          "title_en": "Microscopes",
+          "start_page": 4,
+          "end_page": 5,
+          "summary_ar": "المجهر أداة لتكبير الأجسام الدقيقة، وأنواعه وأجزاء المجهر المركب وحساب قوة تكبيره.",
+          "summary_en": "The microscope as a tool for magnifying tiny objects, its types, parts of the compound microscope and calculating its magnification.",
+          "key_ideas_ar": [
+            "أنواع المجاهر",
+            "أجزاء المجهر المركب",
+            "التكبير = تكبير العينية × تكبير الشيئية"
+          ],
+          "key_ideas_en": [
+            "Types of microscopes",
+            "Parts of a compound microscope",
+            "Magnification = eyepiece × objective"
+          ],
+          "keywords_ar": [
+            "المجهر",
+            "قوة التكبير",
+            "المجهر الضوئي",
+            "المجهر الإلكتروني"
+          ],
+          "keywords_en": [
+            "microscope",
+            "magnification",
+            "compound microscope",
+            "electron microscope"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 5
+    },
+    {
+      "number": 2,
+      "title": "الخلية - تركيب ووظائف الأجزاء",
+      "title_en": "The cell: structure and function of its parts",
+      "start_page": 6,
+      "lessons": [
+        {
+          "number": "1-2",
+          "title": "الخلايا بدائية النوى والخلايا حقيقية النوى",
+          "title_en": "Prokaryotic and eukaryotic cells",
+          "start_page": 6,
+          "end_page": 6,
+          "summary_ar": "المقارنة بين الخلايا بدائية النوى وحقيقية النوى من حيث التركيب والعضيات.",
+          "summary_en": "Comparing prokaryotic and eukaryotic cells in structure and organelles.",
+          "key_ideas_ar": [
+            "الخلية بدائية النواة",
+            "الخلية حقيقية النواة",
+            "الفروق بينهما"
+          ],
+          "key_ideas_en": [
+            "Prokaryotic cell",
+            "Eukaryotic cell",
+            "Differences between them"
+          ],
+          "keywords_ar": [
+            "بدائية النوى",
+            "حقيقية النوى",
+            "الخلية",
+            "عضيات"
+          ],
+          "keywords_en": [
+            "prokaryotic",
+            "eukaryotic",
+            "cell structure"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": "2-2",
+          "title": "الخلايا حقيقية النوى",
+          "title_en": "Eukaryotic cells",
+          "start_page": 7,
+          "end_page": 10,
+          "summary_ar": "مكونات الخلية حقيقية النواة: الغشاء الخلوي والسيتوبلازم والنواة، وتركيب العضيات ووظائفها.",
+          "summary_en": "Components of the eukaryotic cell: cell membrane, cytoplasm and nucleus, and the structure and function of organelles.",
+          "key_ideas_ar": [
+            "الغشاء الخلوي (البلازمي)",
+            "السيتوبلازم والعضيات",
+            "النواة"
+          ],
+          "key_ideas_en": [
+            "Cell (plasma) membrane",
+            "Cytoplasm and organelles",
+            "Nucleus"
+          ],
+          "keywords_ar": [
+            "الغشاء البلازمي",
+            "عضيات الخلية",
+            "الميتوكوندريا",
+            "النواة"
+          ],
+          "keywords_en": [
+            "cell membrane",
+            "organelles",
+            "mitochondria",
+            "nucleus"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 10
+    },
+    {
+      "number": 3,
+      "title": "المادة الوراثية",
+      "title_en": "Genetic material",
+      "start_page": 11,
+      "lessons": [
+        {
+          "number": "1-3",
+          "title": "تركيب المادة الوراثية",
+          "title_en": "Structure of genetic material",
+          "start_page": 11,
+          "end_page": 11,
+          "summary_ar": "تركيب الكروموسوم من DNA وبروتينات الهستون، وتكوين النيوكليوسوم.",
+          "summary_en": "Structure of the chromosome from DNA and histone proteins, and how nucleosomes form.",
+          "key_ideas_ar": [
+            "مكونات الكروموسوم",
+            "بروتين الهستون",
+            "النيوكليوسوم"
+          ],
+          "key_ideas_en": [
+            "Chromosome components",
+            "Histone proteins",
+            "Nucleosome"
+          ],
+          "keywords_ar": [
+            "الكروموسوم",
+            "الهستون",
+            "النيوكليوسوم",
+            "المادة الوراثية"
+          ],
+          "keywords_en": [
+            "chromosome",
+            "histone",
+            "nucleosome",
+            "genetic material"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": "2-3",
+          "title": "الحموض النووية",
+          "title_en": "Nucleic acids",
+          "start_page": 12,
+          "end_page": 16,
+          "summary_ar": "الحموض النووية DNA وRNA، وتركيب النيوكليوتيدات والفرق بينهما.",
+          "summary_en": "Nucleic acids DNA and RNA, the structure of nucleotides and the differences between them.",
+          "key_ideas_ar": [
+            "تركيب النيوكليوتيد",
+            "الفرق بين DNA وRNA",
+            "القواعد النيتروجينية"
+          ],
+          "key_ideas_en": [
+            "Nucleotide structure",
+            "DNA vs RNA",
+            "Nitrogenous bases"
+          ],
+          "keywords_ar": [
+            "الحموض النووية",
+            "DNA",
+            "RNA",
+            "النيوكليوتيدات"
+          ],
+          "keywords_en": [
+            "nucleic acids",
+            "DNA",
+            "RNA",
+            "nucleotides"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 16
+    },
+    {
+      "number": 4,
+      "title": "دورة الخلية",
+      "title_en": "The cell cycle",
+      "start_page": 17,
+      "lessons": [
+        {
+          "number": "1-4",
+          "title": "مفهوم دورة الخلية",
+          "title_en": "The concept of the cell cycle",
+          "start_page": 17,
+          "end_page": 18,
+          "summary_ar": "دورة الخلية ومرحلتاها: الطور البيني بمراحله وطور الانقسام.",
+          "summary_en": "The cell cycle and its two phases: interphase with its stages, and the mitotic phase.",
+          "key_ideas_ar": [
+            "الطور البيني (G1, S, G2)",
+            "طور الانقسام",
+            "نسبة كل مرحلة"
+          ],
+          "key_ideas_en": [
+            "Interphase (G1, S, G2)",
+            "Mitotic phase",
+            "Share of each phase"
+          ],
+          "keywords_ar": [
+            "دورة الخلية",
+            "الطور البيني",
+            "انقسام الخلية"
+          ],
+          "keywords_en": [
+            "cell cycle",
+            "interphase",
+            "mitotic phase"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": "2-4",
+          "title": "انقسام الخلية",
+          "title_en": "Cell division",
+          "start_page": 17,
+          "end_page": 18,
+          "summary_ar": "الانقسام المتساوي وأدواره وانقسام السيتوبلازم.",
+          "summary_en": "Mitosis, its stages, and cytokinesis.",
+          "key_ideas_ar": [
+            "أدوار الانقسام المتساوي",
+            "انقسام السيتوبلازم",
+            "أهمية الانقسام المتساوي"
+          ],
+          "key_ideas_en": [
+            "Stages of mitosis",
+            "Cytokinesis",
+            "Importance of mitosis"
+          ],
+          "keywords_ar": [
+            "الانقسام المتساوي",
+            "أدوار الانقسام",
+            "انقسام السيتوبلازم"
+          ],
+          "keywords_en": [
+            "mitosis",
+            "cytokinesis",
+            "prophase metaphase"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": "3-4",
+          "title": "الأورام",
+          "title_en": "Tumours",
+          "start_page": 19,
+          "end_page": 19,
+          "summary_ar": "الأورام الناتجة عن فقدان الخلية التحكم في انقسامها، والفرق بين الورم الخبيث (السرطان) والحميد.",
+          "summary_en": "Tumours caused by cells losing control over division, and the difference between malignant (cancer) and benign tumours.",
+          "key_ideas_ar": [
+            "سبب تكوّن الأورام",
+            "الورم الخبيث والحميد"
+          ],
+          "key_ideas_en": [
+            "Why tumours form",
+            "Malignant vs benign"
+          ],
+          "keywords_ar": [
+            "الأورام",
+            "السرطان",
+            "ورم خبيث",
+            "ورم حميد"
+          ],
+          "keywords_en": [
+            "tumour",
+            "cancer",
+            "malignant",
+            "benign"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 19
+    },
+    {
+      "number": 5,
+      "title": "الانقسام المنصف وتكوين الغاميتات",
+      "title_en": "Meiosis and gametogenesis",
+      "start_page": 20,
+      "lessons": [
+        {
+          "number": "1-5",
+          "title": "الانقسام المنصف",
+          "title_en": "Meiosis",
+          "start_page": 20,
+          "end_page": 21,
+          "summary_ar": "الانقسام المنصف: حدوثه في الخلايا الجنسية وسبب تسميته وعدد الخلايا الناتجة وأهميته.",
+          "summary_en": "Meiosis: where it happens in sex cells, why it is called reduction division, the cells it produces and its importance.",
+          "key_ideas_ar": [
+            "مفهوم الانقسام المنصف",
+            "عدد الخلايا الناتجة",
+            "أهميته للكائن الحي"
+          ],
+          "key_ideas_en": [
+            "What meiosis is",
+            "Number of resulting cells",
+            "Its importance"
+          ],
+          "keywords_ar": [
+            "الانقسام المنصف",
+            "الانقسام الاختزالي",
+            "الخلايا الجنسية"
+          ],
+          "keywords_en": [
+            "meiosis",
+            "reduction division",
+            "sex cells"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": "2-5",
+          "title": "مراحل الانقسام المنصف",
+          "title_en": "Stages of meiosis",
+          "start_page": 20,
+          "end_page": 21,
+          "summary_ar": "مراحل الانقسام المنصف الأولى والثانية وأهم التغيرات في كل دور.",
+          "summary_en": "The first and second stages of meiosis and the key changes in each phase.",
+          "key_ideas_ar": [
+            "المرحلة الأولى",
+            "المرحلة الثانية",
+            "مقارنة بالانقسام المتساوي"
+          ],
+          "key_ideas_en": [
+            "Meiosis I",
+            "Meiosis II",
+            "Comparison with mitosis"
+          ],
+          "keywords_ar": [
+            "مراحل الانقسام المنصف",
+            "الدور التمهيدي",
+            "الانقسام المنصف الثاني"
+          ],
+          "keywords_en": [
+            "meiosis stages",
+            "meiosis I",
+            "meiosis II"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": "3-5",
+          "title": "ظاهرة العبور",
+          "title_en": "Crossing over",
+          "start_page": 22,
+          "end_page": 22,
+          "summary_ar": "ظاهرة العبور وتبادل القطع بين الكروموسومات المتناظرة ودورها في تنوع الصفات.",
+          "summary_en": "Crossing over: exchange of segments between homologous chromosomes and its role in variation.",
+          "key_ideas_ar": [
+            "الكروموسومات المتناظرة",
+            "تبادل القطع",
+            "التنوع الوراثي"
+          ],
+          "key_ideas_en": [
+            "Homologous chromosomes",
+            "Exchange of segments",
+            "Genetic variation"
+          ],
+          "keywords_ar": [
+            "العبور",
+            "الكروموسومات المتناظرة",
+            "التنوع الوراثي"
+          ],
+          "keywords_en": [
+            "crossing over",
+            "homologous chromosomes",
+            "genetic variation"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": "4-5",
+          "title": "تكوين الغاميتات عند الإنسان",
+          "title_en": "Gametogenesis in humans",
+          "start_page": 23,
+          "end_page": 27,
+          "summary_ar": "تكوين الغاميتات عند الإنسان: تكوين الحيوانات المنوية وتكوين البويضات.",
+          "summary_en": "Gametogenesis in humans: formation of sperm and egg cells.",
+          "key_ideas_ar": [
+            "تكوين الحيوانات المنوية",
+            "تكوين البويضات",
+            "مقارنة بينهما"
+          ],
+          "key_ideas_en": [
+            "Spermatogenesis",
+            "Oogenesis",
+            "Comparing them"
+          ],
+          "keywords_ar": [
+            "تكوين الغاميتات",
+            "الحيوانات المنوية",
+            "البويضة",
+            "الأمشاج"
+          ],
+          "keywords_en": [
+            "gametogenesis",
+            "spermatogenesis",
+            "oogenesis",
+            "gametes"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 27
+    },
+    {
+      "number": 6,
+      "title": "أنسجة جسم الإنسان",
+      "title_en": "Human body tissues",
+      "start_page": 28,
+      "lessons": [
+        {
+          "number": "1-6",
+          "title": "الأنسجة الطلائية",
+          "title_en": "Epithelial tissues",
+          "start_page": 28,
+          "end_page": 28,
+          "summary_ar": "الأنسجة الطلائية: أماكن وجودها وخصائصها وأنواعها.",
+          "summary_en": "Epithelial tissues: where they are found, their features and types.",
+          "key_ideas_ar": [
+            "خصائص الأنسجة الطلائية",
+            "أنواعها"
+          ],
+          "key_ideas_en": [
+            "Features of epithelial tissue",
+            "Types"
+          ],
+          "keywords_ar": [
+            "الأنسجة الطلائية",
+            "النسيج الطلائي",
+            "أنسجة الجسم"
+          ],
+          "keywords_en": [
+            "epithelial tissue",
+            "body tissues",
+            "histology"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": "2-6",
+          "title": "الأنسجة الضامة",
+          "title_en": "Connective tissues",
+          "start_page": 28,
+          "end_page": 28,
+          "summary_ar": "الأنسجة الضامة: خصائصها وأنواعها ووظائفها في الجسم.",
+          "summary_en": "Connective tissues: their features, types and functions in the body.",
+          "key_ideas_ar": [
+            "خصائص الأنسجة الضامة",
+            "أنواعها كالعظم والغضروف والدم",
+            "وظائفها"
+          ],
+          "key_ideas_en": [
+            "Features of connective tissue",
+            "Types such as bone, cartilage, blood",
+            "Functions"
+          ],
+          "keywords_ar": [
+            "الأنسجة الضامة",
+            "النسيج الضام",
+            "الغضروف",
+            "العظم"
+          ],
+          "keywords_en": [
+            "connective tissue",
+            "cartilage",
+            "bone"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": "3-6",
+          "title": "الأنسجة العضلية",
+          "title_en": "Muscular tissues",
+          "start_page": 29,
+          "end_page": 29,
+          "summary_ar": "الأنسجة العضلية: نسبتها في الجسم وأنواعها الهيكلية والملساء والقلبية.",
+          "summary_en": "Muscular tissues: their share of body mass and the skeletal, smooth and cardiac types.",
+          "key_ideas_ar": [
+            "نسبة الأنسجة العضلية",
+            "العضلات الهيكلية والملساء والقلبية"
+          ],
+          "key_ideas_en": [
+            "Share of muscle tissue",
+            "Skeletal, smooth and cardiac muscle"
+          ],
+          "keywords_ar": [
+            "الأنسجة العضلية",
+            "العضلات",
+            "عضلة القلب"
+          ],
+          "keywords_en": [
+            "muscle tissue",
+            "skeletal muscle",
+            "cardiac muscle"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": "4-6",
+          "title": "الأنسجة العصبية",
+          "title_en": "Nervous tissues",
+          "start_page": 29,
+          "end_page": 29,
+          "summary_ar": "الأنسجة العصبية: الخلايا العصبية وتركيبها ووظيفتها في نقل السيالات.",
+          "summary_en": "Nervous tissues: neurons, their structure and their role in carrying impulses.",
+          "key_ideas_ar": [
+            "تركيب الخلية العصبية",
+            "وظيفة النسيج العصبي"
+          ],
+          "key_ideas_en": [
+            "Structure of the neuron",
+            "Function of nervous tissue"
+          ],
+          "keywords_ar": [
+            "الأنسجة العصبية",
+            "الخلية العصبية",
+            "العصبون"
+          ],
+          "keywords_en": [
+            "nervous tissue",
+            "neuron",
+            "nerve cell"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 29
+    },
+    {
+      "number": 7,
+      "title": "الجهازان التناسليان والتكاثر",
+      "title_en": "The reproductive systems and reproduction",
+      "start_page": 30,
+      "lessons": [
+        {
+          "number": "1-7",
+          "title": "الجهاز التناسلي الذكري",
+          "title_en": "The male reproductive system",
+          "start_page": 30,
+          "end_page": 30,
+          "summary_ar": "أجزاء الجهاز التناسلي الذكري ووظائفها: الخصيتان والأنابيب الناقلة والغدد الملحقة.",
+          "summary_en": "Parts of the male reproductive system and their functions: testes, ducts and accessory glands.",
+          "key_ideas_ar": [
+            "التكاثر واستمرار النوع",
+            "أجزاء الجهاز التناسلي الذكري",
+            "الغدد الملحقة"
+          ],
+          "key_ideas_en": [
+            "Reproduction and continuity of species",
+            "Male reproductive organs",
+            "Accessory glands"
+          ],
+          "keywords_ar": [
+            "الجهاز التناسلي الذكري",
+            "التكاثر",
+            "الخصيتان"
+          ],
+          "keywords_en": [
+            "male reproductive system",
+            "reproduction",
+            "testes"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": "2-7",
+          "title": "الجهاز التناسلي الأنثوي",
+          "title_en": "The female reproductive system",
+          "start_page": 30,
+          "end_page": 30,
+          "summary_ar": "أجزاء الجهاز التناسلي الأنثوي ووظائفها: المبيضان وقناتا البيض والرحم.",
+          "summary_en": "Parts of the female reproductive system and their functions: ovaries, oviducts and uterus.",
+          "key_ideas_ar": [
+            "المبيضان",
+            "قناتا البيض",
+            "الرحم"
+          ],
+          "key_ideas_en": [
+            "Ovaries",
+            "Oviducts",
+            "Uterus"
+          ],
+          "keywords_ar": [
+            "الجهاز التناسلي الأنثوي",
+            "المبيض",
+            "الرحم"
+          ],
+          "keywords_en": [
+            "female reproductive system",
+            "ovary",
+            "uterus"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": "3-7",
+          "title": "الإخصاب ومراحل تطور الجنين",
+          "title_en": "Fertilisation and stages of embryo development",
+          "start_page": 31,
+          "end_page": 33,
+          "summary_ar": "الإخصاب واتحاد الغاميتات ومراحل تطور الجنين.",
+          "summary_en": "Fertilisation, the joining of gametes, and stages of embryo development.",
+          "key_ideas_ar": [
+            "الإخصاب",
+            "تكوين الزيجوت",
+            "مراحل تطور الجنين"
+          ],
+          "key_ideas_en": [
+            "Fertilisation",
+            "Zygote formation",
+            "Embryo development stages"
+          ],
+          "keywords_ar": [
+            "الإخصاب",
+            "تطور الجنين",
+            "الزيجوت"
+          ],
+          "keywords_en": [
+            "fertilization",
+            "embryo development",
+            "zygote"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 33
+    },
+    {
+      "number": 8,
+      "title": "الجهاز البولي",
+      "title_en": "The urinary system",
+      "start_page": 34,
+      "lessons": [
+        {
+          "number": "1-8",
+          "title": "تركيب الجهاز البولي",
+          "title_en": "Structure of the urinary system",
+          "start_page": 34,
+          "end_page": 34,
+          "summary_ar": "أجزاء الجهاز البولي: الكليتان والحالبان والمثانة والإحليل، ومسار تكوين البول وخروجه.",
+          "summary_en": "Parts of the urinary system: kidneys, ureters, bladder and urethra, and the path of urine out of the body.",
+          "key_ideas_ar": [
+            "أجزاء الجهاز البولي",
+            "موقع الكليتين",
+            "مسار البول"
+          ],
+          "key_ideas_en": [
+            "Urinary system parts",
+            "Location of kidneys",
+            "Path of urine"
+          ],
+          "keywords_ar": [
+            "الجهاز البولي",
+            "الكلية",
+            "المثانة",
+            "الحالب"
+          ],
+          "keywords_en": [
+            "urinary system",
+            "kidney",
+            "bladder"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": "2-8",
+          "title": "تركيب الوحدة الأنبوبية الكلوية",
+          "title_en": "Structure of the nephron",
+          "start_page": 35,
+          "end_page": 35,
+          "summary_ar": "تركيب الوحدة الأنبوبية الكلوية (النفرون) وأجزاؤها.",
+          "summary_en": "Structure of the nephron, the functional unit of the kidney, and its parts.",
+          "key_ideas_ar": [
+            "النفرون وحدة التركيب والوظيفة",
+            "محفظة بومان والكبة",
+            "الأنابيب الملتوية والتواء هنلي"
+          ],
+          "key_ideas_en": [
+            "Nephron as structural unit",
+            "Bowman's capsule and glomerulus",
+            "Convoluted tubules and loop of Henle"
+          ],
+          "keywords_ar": [
+            "النفرون",
+            "الوحدة الكلوية",
+            "محفظة بومان"
+          ],
+          "keywords_en": [
+            "nephron",
+            "Bowman's capsule",
+            "glomerulus"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": "3-8",
+          "title": "خطوات تكوين البول",
+          "title_en": "Steps of urine formation",
+          "start_page": 36,
+          "end_page": 40,
+          "summary_ar": "خطوات تكوين البول: الترشيح وإعادة الامتصاص والإفراز.",
+          "summary_en": "Steps of urine formation: filtration, reabsorption and secretion.",
+          "key_ideas_ar": [
+            "الترشيح",
+            "إعادة الامتصاص",
+            "الإفراز"
+          ],
+          "key_ideas_en": [
+            "Filtration",
+            "Reabsorption",
+            "Secretion"
+          ],
+          "keywords_ar": [
+            "تكوين البول",
+            "الترشيح",
+            "إعادة الامتصاص"
+          ],
+          "keywords_en": [
+            "urine formation",
+            "filtration",
+            "reabsorption"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": "4-8",
+          "title": "مشكلات صحية للجهاز البولي",
+          "title_en": "Health problems of the urinary system",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "مشكلات صحية تصيب الجهاز البولي وطرق الوقاية منها.",
+          "summary_en": "Health problems of the urinary system and how to prevent them.",
+          "key_ideas_ar": [
+            "أمراض الجهاز البولي",
+            "الوقاية"
+          ],
+          "key_ideas_en": [
+            "Urinary system diseases",
+            "Prevention"
+          ],
+          "keywords_ar": [
+            "أمراض الكلى",
+            "حصى الكلى",
+            "الجهاز البولي"
+          ],
+          "keywords_en": [
+            "kidney disease",
+            "kidney stones",
+            "urinary health"
+          ],
+          "summary_low_confidence": true
+        }
+      ],
+      "end_page": 40
+    },
+    {
+      "number": 9,
+      "title": "الكائنات الحية وتصنيفها",
+      "title_en": "Living organisms and their classification",
+      "start_page": 41,
+      "lessons": [
+        {
+          "number": "1-9",
+          "title": "تسمية الكائنات الحية",
+          "title_en": "Naming living organisms",
+          "start_page": 41,
+          "end_page": 46,
+          "summary_ar": "التسمية العلمية للكائنات الحية وقواعد كتابة الاسم العلمي.",
+          "summary_en": "Scientific naming of living organisms and the rules for writing a scientific name.",
+          "key_ideas_ar": [
+            "الاسم الشائع والعلمي",
+            "التسمية الثنائية",
+            "قواعد كتابة الاسم العلمي"
+          ],
+          "key_ideas_en": [
+            "Common vs scientific name",
+            "Binomial naming",
+            "Rules for writing scientific names"
+          ],
+          "keywords_ar": [
+            "الاسم العلمي",
+            "التسمية الثنائية",
+            "تسمية الكائنات"
+          ],
+          "keywords_en": [
+            "scientific name",
+            "binomial nomenclature",
+            "naming organisms"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": "2-9",
+          "title": "تصنيف الكائنات الحية الحديث",
+          "title_en": "Modern classification of living organisms",
+          "start_page": 41,
+          "end_page": 46,
+          "summary_ar": "التصنيف الحديث للكائنات الحية ومستوياته وممالكه.",
+          "summary_en": "Modern classification of living organisms, its levels and kingdoms.",
+          "key_ideas_ar": [
+            "مستويات التصنيف",
+            "الممالك",
+            "أسس التصنيف"
+          ],
+          "key_ideas_en": [
+            "Classification levels",
+            "Kingdoms",
+            "Basis of classification"
+          ],
+          "keywords_ar": [
+            "تصنيف الكائنات الحية",
+            "الممالك",
+            "مستويات التصنيف"
+          ],
+          "keywords_en": [
+            "classification",
+            "taxonomy",
+            "kingdoms"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 46
+    }
+  ]
+}

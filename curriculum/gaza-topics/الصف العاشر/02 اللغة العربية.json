@@ -1,0 +1,1396 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 10,
+  "track": null,
+  "section": "الصف العاشر",
+  "subject": "اللغة العربية",
+  "subject_en": "Arabic Language",
+  "language": "ar",
+  "book_title": "اللغة العربية ١٠ - الرزمة التعليمية",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/m/4095",
+  "pdf": "gaza/الصف العاشر/02 اللغة العربية.pdf",
+  "page_count": 131,
+  "same_book_as": [],
+  "notes": "Grade 10. Units have no titles; unit title = its first text. TOC columns are scrambled in extraction; structure taken from the TOC (printed page + 2 = PDF page) and verified against body headings. Lessons are branches (reading, poem, grammar, rhetoric, prosody, composition), unnumbered. Unit 2 has no unit title page in the package. End-of-unit tests at pages 34-37, 62-64, 91-95, 127-131.",
+  "units": [
+    {
+      "number": 1,
+      "title": "الكلمة مفتاح القلوب",
+      "title_en": "The Word Is the Key to Hearts",
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": null,
+          "title": "المطالعة: الكلمة مفتاح القلوب",
+          "title_en": "Reading: The Word Is the Key to Hearts",
+          "start_page": 4,
+          "end_page": 6,
+          "summary_ar": "نص مطالعة عن أثر الكلمة الطيبة في نجاح العلاقات بين الناس وتقوية العزائم وتأليف القلوب.",
+          "summary_en": "A reading passage on how kind words build good relationships between people, lift spirits and win hearts.",
+          "key_ideas_ar": [
+            "أثر الكلمة الطيبة في العلاقات الإنسانية",
+            "الآثار الإيجابية للكلام الحسن",
+            "فهم النص وتحليله"
+          ],
+          "key_ideas_en": [
+            "Effect of kind words on relationships",
+            "Positive effects of good speech",
+            "Reading comprehension and analysis"
+          ],
+          "keywords_ar": [
+            "الكلمة مفتاح القلوب",
+            "الكلمة الطيبة",
+            "مطالعة الصف العاشر",
+            "فهم المقروء"
+          ],
+          "keywords_en": [
+            "the word is the key to hearts",
+            "kind words",
+            "grade 10 reading",
+            "comprehension"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد اللغوية: الحال (1)",
+          "title_en": "Grammar: The Circumstantial Accusative (Hal) 1",
+          "start_page": 7,
+          "end_page": 10,
+          "summary_ar": "يتعرف الطالب على الحال: اسم منصوب يبين هيئة صاحبه عند وقوع الفعل، ويستخرجها من أمثلة ويعربها.",
+          "summary_en": "Students learn the hal (circumstantial accusative): an accusative noun that describes the state of its subject when the action happens, and practise finding and parsing it.",
+          "key_ideas_ar": [
+            "تعريف الحال وصاحب الحال",
+            "الحال اسم منصوب يبين الهيئة",
+            "إعراب الحال"
+          ],
+          "key_ideas_en": [
+            "Definition of hal and its subject",
+            "Hal is an accusative describing a state",
+            "Parsing the hal"
+          ],
+          "keywords_ar": [
+            "الحال",
+            "صاحب الحال",
+            "إعراب الحال",
+            "قواعد الصف العاشر",
+            "نحو"
+          ],
+          "keywords_en": [
+            "hal",
+            "circumstantial accusative",
+            "Arabic grammar",
+            "parsing",
+            "grade 10 grammar"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "البلاغة: التشبيه",
+          "title_en": "Rhetoric: Simile",
+          "start_page": 11,
+          "end_page": 12,
+          "summary_ar": "يتعرف الطالب على التشبيه وأركانه: المشبه والمشبه به وأداة التشبيه ووجه الشبه، ويحددها في أمثلة.",
+          "summary_en": "Students learn simile and its four parts: the thing compared, what it is compared to, the comparison word and the shared quality.",
+          "key_ideas_ar": [
+            "أركان التشبيه الأربعة",
+            "أدوات التشبيه حروف وأسماء وأفعال",
+            "وجه الشبه أقوى في المشبه به"
+          ],
+          "key_ideas_en": [
+            "The four parts of a simile",
+            "Simile particles: letters, nouns and verbs",
+            "The shared quality is stronger in the compared-to"
+          ],
+          "keywords_ar": [
+            "التشبيه",
+            "أركان التشبيه",
+            "المشبه والمشبه به",
+            "أداة التشبيه",
+            "وجه الشبه",
+            "بلاغة"
+          ],
+          "keywords_en": [
+            "simile",
+            "parts of a simile",
+            "Arabic rhetoric",
+            "balagha",
+            "comparison"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 12
+    },
+    {
+      "number": 2,
+      "title": "مرثية بيت المقدس",
+      "title_en": "Elegy for Jerusalem",
+      "start_page": 13,
+      "lessons": [
+        {
+          "number": null,
+          "title": "النص الشعري: مرثية بيت المقدس",
+          "title_en": "Poem: Elegy for Jerusalem",
+          "start_page": 13,
+          "end_page": 14,
+          "summary_ar": "قصيدة في رثاء بيت المقدس يستنجد فيها الشاعر بالمسلمين ويستنكر تقاعسهم ويستثير هممهم.",
+          "summary_en": "A poem lamenting Jerusalem in which the poet calls on Muslims for help, criticises their inaction and tries to rouse them.",
+          "key_ideas_ar": [
+            "أساليب الاستنجاد في القصيدة",
+            "استنكار التقاعس واستثارة الهمم",
+            "جمال التصوير في الأبيات"
+          ],
+          "key_ideas_en": [
+            "Ways the poet calls for help",
+            "Criticising inaction and rousing people",
+            "Imagery in the verses"
+          ],
+          "keywords_ar": [
+            "مرثية بيت المقدس",
+            "القدس",
+            "شعر رثاء",
+            "نص شعري",
+            "تحليل قصيدة"
+          ],
+          "keywords_en": [
+            "elegy for Jerusalem",
+            "Jerusalem poem",
+            "elegy",
+            "Arabic poetry",
+            "poem analysis"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد اللغوية: الحال (2)",
+          "title_en": "Grammar: The Circumstantial Accusative (Hal) 2",
+          "start_page": 15,
+          "end_page": 17,
+          "summary_ar": "يكمل الطالب دراسة الحال فيتعرف على أنواعها (مفردة وجملة وشبه جملة) ويتدرب على إعرابها.",
+          "summary_en": "Students continue studying the hal, learning its forms (single word, sentence, prepositional phrase) and practising parsing.",
+          "key_ideas_ar": [
+            "أنواع الحال: مفردة وجملة وشبه جملة",
+            "الرابط في جملة الحال",
+            "إعراب الحال في جمل وآيات"
+          ],
+          "key_ideas_en": [
+            "Forms of hal: word, clause, phrase",
+            "The link in a hal clause",
+            "Parsing hal in sentences"
+          ],
+          "keywords_ar": [
+            "الحال الجملة",
+            "الحال شبه الجملة",
+            "أنواع الحال",
+            "إعراب الحال",
+            "نحو"
+          ],
+          "keywords_en": [
+            "hal clause",
+            "types of hal",
+            "circumstantial accusative",
+            "Arabic grammar"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "العروض: الكتابة العروضية",
+          "title_en": "Prosody: Prosodic Writing",
+          "start_page": 18,
+          "end_page": 20,
+          "summary_ar": "يتعرف الطالب على الكتابة العروضية، أي كتابة البيت الشعري كما يُنطق تمهيدًا لتقطيعه ووزنه.",
+          "summary_en": "Students learn prosodic writing: writing a verse as it is pronounced, as a first step to scanning its meter.",
+          "key_ideas_ar": [
+            "يكتب ما ينطق ويحذف ما لا ينطق",
+            "قواعد الكتابة العروضية",
+            "تمهيد لتقطيع البيت"
+          ],
+          "key_ideas_en": [
+            "Write what is pronounced, drop what is not",
+            "Rules of prosodic writing",
+            "Preparing to scan a verse"
+          ],
+          "keywords_ar": [
+            "الكتابة العروضية",
+            "العروض",
+            "تقطيع الشعر",
+            "علم العروض"
+          ],
+          "keywords_en": [
+            "prosodic writing",
+            "Arabic prosody",
+            "arud",
+            "scansion"
+          ],
+          "summary_low_confidence": true
+        }
+      ],
+      "end_page": 20
+    },
+    {
+      "number": 3,
+      "title": "السلامة المهنية",
+      "title_en": "Occupational Safety",
+      "start_page": 21,
+      "lessons": [
+        {
+          "number": null,
+          "title": "المطالعة: السلامة المهنية",
+          "title_en": "Reading: Occupational Safety",
+          "start_page": 21,
+          "end_page": 23,
+          "summary_ar": "مقال عن السلامة المهنية وأهميتها في حماية صحة العاملين وسلامتهم في بيئة العمل، ودور القوانين في ذلك.",
+          "summary_en": "An article on occupational safety and why it matters for protecting workers' health and safety, and the role of laws and regulations.",
+          "key_ideas_ar": [
+            "مفهوم السلامة المهنية",
+            "حماية العاملين من الأمراض والحوادث",
+            "دور القوانين والأنظمة"
+          ],
+          "key_ideas_en": [
+            "Meaning of occupational safety",
+            "Protecting workers from illness and accidents",
+            "Role of laws and regulations"
+          ],
+          "keywords_ar": [
+            "السلامة المهنية",
+            "الأمن والسلامة",
+            "بيئة العمل",
+            "مطالعة"
+          ],
+          "keywords_en": [
+            "occupational safety",
+            "workplace safety",
+            "health and safety",
+            "reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد اللغوية: النداء",
+          "title_en": "Grammar: The Vocative",
+          "start_page": 24,
+          "end_page": 26,
+          "summary_ar": "يتعرف الطالب على أسلوب النداء وأدواته وأنواع المنادى وحكم إعراب كل نوع.",
+          "summary_en": "Students learn the vocative: its particles, the types of addressed noun and how each is parsed.",
+          "key_ideas_ar": [
+            "أدوات النداء",
+            "أنواع المنادى",
+            "إعراب المنادى مبنيًا ومنصوبًا"
+          ],
+          "key_ideas_en": [
+            "Vocative particles",
+            "Types of addressed noun",
+            "Parsing the vocative (fixed or accusative)"
+          ],
+          "keywords_ar": [
+            "النداء",
+            "المنادى",
+            "أدوات النداء",
+            "يا",
+            "إعراب المنادى"
+          ],
+          "keywords_en": [
+            "vocative",
+            "nida",
+            "addressed noun",
+            "Arabic grammar"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 26
+    },
+    {
+      "number": 4,
+      "title": "ساحة الحناطير",
+      "title_en": "Carriage Square",
+      "start_page": 27,
+      "lessons": [
+        {
+          "number": null,
+          "title": "المطالعة: ساحة الحناطير",
+          "title_en": "Reading: Carriage Square",
+          "start_page": 27,
+          "end_page": 29,
+          "summary_ar": "قصة قصيرة للكاتب أنور أبو مغلي من مجموعته القصصية، تدور أحداثها في ساحة الحناطير.",
+          "summary_en": "A short story by Anwar Abu Mughli from his story collection, set in Carriage Square.",
+          "key_ideas_ar": [
+            "التعرف على الكاتب ونصه",
+            "أحداث القصة وشخصياتها",
+            "تحليل عناصر القصة"
+          ],
+          "key_ideas_en": [
+            "About the author and the text",
+            "Events and characters of the story",
+            "Analysing story elements"
+          ],
+          "keywords_ar": [
+            "ساحة الحناطير",
+            "قصة قصيرة",
+            "أنور أبو مغلي",
+            "مطالعة"
+          ],
+          "keywords_en": [
+            "Carriage Square",
+            "short story",
+            "Anwar Abu Mughli",
+            "reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "العروض: المقاطع الصوتية",
+          "title_en": "Prosody: Syllables",
+          "start_page": 30,
+          "end_page": 31,
+          "summary_ar": "يتعرف الطالب على المقاطع الصوتية في الشعر، فيقسم كلمات البيت إلى وحدات صوتية قصيرة وطويلة.",
+          "summary_en": "Students learn syllables in poetry, dividing the words of a verse into short and long sound units.",
+          "key_ideas_ar": [
+            "المقطع القصير والمقطع الطويل",
+            "تقسيم البيت إلى مقاطع",
+            "الربط بين المقاطع والتفعيلات"
+          ],
+          "key_ideas_en": [
+            "Short and long syllables",
+            "Dividing a verse into syllables",
+            "Linking syllables to metrical feet"
+          ],
+          "keywords_ar": [
+            "المقاطع الصوتية",
+            "العروض",
+            "تقطيع البيت",
+            "مقطع قصير وطويل"
+          ],
+          "keywords_en": [
+            "syllables",
+            "Arabic prosody",
+            "scansion",
+            "short and long syllables"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد اللغوية: اسما الزمان والمكان",
+          "title_en": "Grammar: Nouns of Time and Place",
+          "start_page": 32,
+          "end_page": 37,
+          "summary_ar": "يتعرف الطالب على اسمي الزمان والمكان وطريقة صياغتهما من الفعل الثلاثي وغير الثلاثي.",
+          "summary_en": "Students learn nouns of time and place and how to form them from three-letter and longer verbs.",
+          "key_ideas_ar": [
+            "تعريف اسمي الزمان والمكان",
+            "أوزان مَفعَل ومَفعِل",
+            "الصياغة من غير الثلاثي على وزن اسم المفعول"
+          ],
+          "key_ideas_en": [
+            "Definition of nouns of time and place",
+            "The patterns maf'al and maf'il",
+            "Forming them from longer verbs like the passive participle"
+          ],
+          "keywords_ar": [
+            "اسم الزمان",
+            "اسم المكان",
+            "اسما الزمان والمكان",
+            "صرف",
+            "مفعل"
+          ],
+          "keywords_en": [
+            "noun of time",
+            "noun of place",
+            "Arabic morphology",
+            "sarf"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 37
+    },
+    {
+      "number": 5,
+      "title": "صلاح الدين الأيوبي",
+      "title_en": "Salah al-Din al-Ayyubi",
+      "start_page": 38,
+      "lessons": [
+        {
+          "number": null,
+          "title": "المطالعة: صلاح الدين الأيوبي",
+          "title_en": "Reading: Salah al-Din al-Ayyubi",
+          "start_page": 38,
+          "end_page": 42,
+          "summary_ar": "نص عن صلاح الدين الأيوبي يبرز شجاعته وحنكته في القيادة إلى جانب أخلاقه وقيمه الإنسانية الرفيعة.",
+          "summary_en": "A text about Salah al-Din al-Ayyubi highlighting his courage and leadership along with his high moral and humane values.",
+          "key_ideas_ar": [
+            "شجاعة صلاح الدين وحنكته العسكرية",
+            "أخلاقه وقيمه الإنسانية",
+            "فهم النص وتحليله"
+          ],
+          "key_ideas_en": [
+            "Salah al-Din's courage and military skill",
+            "His morals and humane values",
+            "Comprehension and analysis"
+          ],
+          "keywords_ar": [
+            "صلاح الدين الأيوبي",
+            "القائد صلاح الدين",
+            "مطالعة",
+            "شخصيات تاريخية"
+          ],
+          "keywords_en": [
+            "Salah al-Din",
+            "Saladin",
+            "reading",
+            "historical figures"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "النص الشعري: بكائية إلى أبي فراس الحمداني",
+          "title_en": "Poem: Lament to Abu Firas al-Hamdani",
+          "start_page": 43,
+          "end_page": 45,
+          "summary_ar": "قصيدة للشاعر المصري محمد إبراهيم أبو سنة يرمز فيها بشخصية أبي فراس الحمداني ويعبر عن الحزن والتاريخ.",
+          "summary_en": "A poem by Egyptian poet Muhammad Ibrahim Abu Sinna that uses the figure of Abu Firas al-Hamdani as a symbol to express grief about history.",
+          "key_ideas_ar": [
+            "رمزية شخصية أبي فراس الحمداني",
+            "الصور الفنية في القصيدة",
+            "التعريف بالشاعر"
+          ],
+          "key_ideas_en": [
+            "Abu Firas al-Hamdani as a symbol",
+            "Imagery in the poem",
+            "About the poet"
+          ],
+          "keywords_ar": [
+            "بكائية إلى أبي فراس الحمداني",
+            "محمد إبراهيم أبو سنة",
+            "نص شعري",
+            "أبو فراس"
+          ],
+          "keywords_en": [
+            "lament to Abu Firas",
+            "Abu Sinna",
+            "Arabic poetry",
+            "poem analysis"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "التعبير: كتابة سيرة ذاتية",
+          "title_en": "Composition: Writing a CV",
+          "start_page": 46,
+          "end_page": 46,
+          "summary_ar": "يتعلم الطالب كتابة سيرة ذاتية تعرض بياناته ومؤهلاته وخبراته بشكل منظم.",
+          "summary_en": "Students learn to write a CV that presents personal details, qualifications and experience in an organised way.",
+          "key_ideas_ar": [
+            "عناصر السيرة الذاتية",
+            "ترتيب المعلومات بوضوح",
+            "لغة مختصرة ودقيقة"
+          ],
+          "key_ideas_en": [
+            "Parts of a CV",
+            "Ordering information clearly",
+            "Short, precise language"
+          ],
+          "keywords_ar": [
+            "السيرة الذاتية",
+            "كتابة سيرة ذاتية",
+            "تعبير كتابي",
+            "CV"
+          ],
+          "keywords_en": [
+            "CV",
+            "resume",
+            "writing a CV",
+            "composition"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 46
+    },
+    {
+      "number": 6,
+      "title": "مستودع الذخائر",
+      "title_en": "The Ammunition Depot",
+      "start_page": 47,
+      "lessons": [
+        {
+          "number": null,
+          "title": "المطالعة: مستودع الذخائر",
+          "title_en": "Reading: The Ammunition Depot",
+          "start_page": 47,
+          "end_page": 50,
+          "summary_ar": "مقالة للأديب المصري أحمد أمين بعنوان مستودع الذخائر، مع التعريف بالكاتب وتحليل أفكار النص.",
+          "summary_en": "An essay by Egyptian writer Ahmad Amin titled The Ammunition Depot, with an introduction to the author and analysis of its ideas.",
+          "key_ideas_ar": [
+            "التعريف بأحمد أمين",
+            "الأفكار الرئيسة في المقالة",
+            "شرح أقوال الكاتب واستدلالاته"
+          ],
+          "key_ideas_en": [
+            "About Ahmad Amin",
+            "Main ideas of the essay",
+            "Explaining the author's statements and reasoning"
+          ],
+          "keywords_ar": [
+            "مستودع الذخائر",
+            "أحمد أمين",
+            "مقالة",
+            "مطالعة"
+          ],
+          "keywords_en": [
+            "The Ammunition Depot",
+            "Ahmad Amin",
+            "essay",
+            "reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد اللغوية: اسم الآلة",
+          "title_en": "Grammar: Noun of Instrument",
+          "start_page": 51,
+          "end_page": 53,
+          "summary_ar": "يتعرف الطالب على اسم الآلة، وهو اسم مشتق يدل على أداة الفعل، وأوزانه القياسية.",
+          "summary_en": "Students learn the noun of instrument, a derived noun naming the tool used for an action, and its standard patterns.",
+          "key_ideas_ar": [
+            "تعريف اسم الآلة",
+            "أوزان اسم الآلة مثل مِفعال ومِفعَل ومِفعَلة",
+            "أسماء آلة جامدة"
+          ],
+          "key_ideas_en": [
+            "Definition of the noun of instrument",
+            "Patterns like mif'al, mif'aal, mif'ala",
+            "Non-derived instrument nouns"
+          ],
+          "keywords_ar": [
+            "اسم الآلة",
+            "أوزان اسم الآلة",
+            "صرف",
+            "مشتقات"
+          ],
+          "keywords_en": [
+            "noun of instrument",
+            "ism al-ala",
+            "Arabic morphology",
+            "derived nouns"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "النص الشعري: هنا باقون",
+          "title_en": "Poem: Here We Remain",
+          "start_page": 54,
+          "end_page": 58,
+          "summary_ar": "قصيدة هنا باقون للشاعر الفلسطيني توفيق زياد تعبر عن التمسك بالأرض والبقاء فيها.",
+          "summary_en": "The poem Here We Remain by Palestinian poet Tawfiq Zayyad, expressing attachment to the land and staying on it.",
+          "key_ideas_ar": [
+            "التعريف بالشاعر توفيق زياد",
+            "فكرة الصمود والبقاء في الأرض",
+            "الصور الفنية في القصيدة"
+          ],
+          "key_ideas_en": [
+            "About poet Tawfiq Zayyad",
+            "Theme of steadfastness and staying on the land",
+            "Imagery in the poem"
+          ],
+          "keywords_ar": [
+            "هنا باقون",
+            "توفيق زياد",
+            "شعر فلسطيني",
+            "نص شعري"
+          ],
+          "keywords_en": [
+            "Here We Remain",
+            "Tawfiq Zayyad",
+            "Palestinian poetry",
+            "poem analysis"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد اللغوية: معاني زيادات الأفعال (المزيد بحرف)",
+          "title_en": "Grammar: Meanings of Augmented Verbs (One-Letter Augment)",
+          "start_page": 59,
+          "end_page": 64,
+          "summary_ar": "يتعرف الطالب على معاني زيادة حرف واحد على الفعل الثلاثي مثل التعدية والمشاركة والتكثير.",
+          "summary_en": "Students learn what adding one letter to a three-letter verb changes in meaning, such as making it transitive, showing participation or intensity.",
+          "key_ideas_ar": [
+            "الفعل المجرد والفعل المزيد",
+            "أوزان المزيد بحرف: أفعل وفاعل وفعّل",
+            "معاني الزيادة"
+          ],
+          "key_ideas_en": [
+            "Bare and augmented verbs",
+            "One-letter patterns: af'ala, faa'ala, fa''ala",
+            "Meanings added by the extra letter"
+          ],
+          "keywords_ar": [
+            "معاني زيادات الأفعال",
+            "المزيد بحرف",
+            "الفعل المجرد والمزيد",
+            "صرف"
+          ],
+          "keywords_en": [
+            "augmented verbs",
+            "verb forms",
+            "Arabic morphology",
+            "verb patterns"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 64
+    },
+    {
+      "number": 7,
+      "title": "آداب اجتماعية",
+      "title_en": "Social Etiquette",
+      "start_page": 65,
+      "lessons": [
+        {
+          "number": null,
+          "title": "المطالعة: آداب اجتماعية",
+          "title_en": "Reading: Social Etiquette",
+          "start_page": 65,
+          "end_page": 65,
+          "summary_ar": "نص عن الآداب الاجتماعية وأهميتها في بقاء المجتمعات ونجاح العلاقات بين الأفراد ونشر المحبة.",
+          "summary_en": "A text on social etiquette and its importance for keeping societies together, good relationships and spreading goodwill.",
+          "key_ideas_ar": [
+            "أهمية الآداب في حياة المجتمع",
+            "آداب التعامل بين الناس",
+            "أثر الأخلاق في نشر المحبة"
+          ],
+          "key_ideas_en": [
+            "Why manners matter for society",
+            "Manners in dealing with others",
+            "How morals spread goodwill"
+          ],
+          "keywords_ar": [
+            "آداب اجتماعية",
+            "الأخلاق",
+            "آداب التعامل",
+            "مطالعة"
+          ],
+          "keywords_en": [
+            "social etiquette",
+            "manners",
+            "morals",
+            "reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد اللغوية: الاستثناء (1)",
+          "title_en": "Grammar: Exception 1",
+          "start_page": 66,
+          "end_page": 68,
+          "summary_ar": "يتعرف الطالب على أسلوب الاستثناء بـإلا وأركانه وأنواعه: التام الموجب والتام المنفي والمفرغ، وحكم المستثنى.",
+          "summary_en": "Students learn exception with illa: its parts and types (complete affirmative, complete negative, and incomplete) and how the excepted noun is parsed.",
+          "key_ideas_ar": [
+            "أركان الاستثناء",
+            "الاستثناء التام والمفرغ",
+            "إعراب المستثنى بإلا"
+          ],
+          "key_ideas_en": [
+            "Parts of an exception sentence",
+            "Complete and incomplete exception",
+            "Parsing the noun after illa"
+          ],
+          "keywords_ar": [
+            "الاستثناء",
+            "إلا",
+            "المستثنى",
+            "الاستثناء المفرغ",
+            "نحو"
+          ],
+          "keywords_en": [
+            "exception",
+            "illa",
+            "excepted noun",
+            "Arabic grammar"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "البلاغة: الخبر والإنشاء",
+          "title_en": "Rhetoric: Declarative and Performative Statements",
+          "start_page": 69,
+          "end_page": 71,
+          "summary_ar": "يميز الطالب بين الأسلوب الخبري الذي يحتمل الصدق والكذب والأسلوب الإنشائي كالأمر والنهي والاستفهام.",
+          "summary_en": "Students distinguish declarative statements, which can be true or false, from performative ones such as commands, prohibitions and questions.",
+          "key_ideas_ar": [
+            "تعريف الخبر والإنشاء",
+            "الإنشاء الطلبي وأنواعه",
+            "التمييز بين الأسلوبين في جمل"
+          ],
+          "key_ideas_en": [
+            "Defining declarative and performative statements",
+            "Types of request statements",
+            "Telling the two apart"
+          ],
+          "keywords_ar": [
+            "الخبر والإنشاء",
+            "الأسلوب الخبري",
+            "الأسلوب الإنشائي",
+            "بلاغة"
+          ],
+          "keywords_en": [
+            "declarative and performative",
+            "khabar and insha",
+            "Arabic rhetoric"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 71
+    },
+    {
+      "number": 8,
+      "title": "دير ياسين",
+      "title_en": "Deir Yassin",
+      "start_page": 72,
+      "lessons": [
+        {
+          "number": null,
+          "title": "النص الشعري: دير ياسين",
+          "title_en": "Poem: Deir Yassin",
+          "start_page": 72,
+          "end_page": 73,
+          "summary_ar": "قصيدة دير ياسين للشاعر الجزائري عبد الرحمن الزناقي عن المجزرة وصمود الشعب الفلسطيني.",
+          "summary_en": "The poem Deir Yassin by Algerian poet Abdul Rahman al-Zanaqi about the massacre and the steadfastness of the Palestinian people.",
+          "key_ideas_ar": [
+            "التعريف بالشاعر",
+            "دلالات الأسطر الشعرية",
+            "الصور الفنية في القصيدة"
+          ],
+          "key_ideas_en": [
+            "About the poet",
+            "Meanings of the poem's lines",
+            "Imagery in the poem"
+          ],
+          "keywords_ar": [
+            "دير ياسين",
+            "قصيدة دير ياسين",
+            "الزناقي",
+            "نص شعري"
+          ],
+          "keywords_en": [
+            "Deir Yassin",
+            "Deir Yassin poem",
+            "Palestinian history poetry",
+            "poem analysis"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد اللغوية: الاستثناء (2)",
+          "title_en": "Grammar: Exception 2",
+          "start_page": 74,
+          "end_page": 75,
+          "summary_ar": "يكمل الطالب دراسة الاستثناء بأدوات أخرى مثل غير وسوى وما عدا وما خلا وحاشا، وإعراب المستثنى بها.",
+          "summary_en": "Students continue exception with other particles such as ghayr, siwa, ma ada, ma khala and hasha, and how to parse them.",
+          "key_ideas_ar": [
+            "أدوات الاستثناء غير وسوى",
+            "الاستثناء بعدا وخلا وحاشا",
+            "إعراب غير وسوى"
+          ],
+          "key_ideas_en": [
+            "Exception with ghayr and siwa",
+            "Exception with ada, khala and hasha",
+            "Parsing ghayr and siwa"
+          ],
+          "keywords_ar": [
+            "أدوات الاستثناء",
+            "غير وسوى",
+            "ما عدا",
+            "الاستثناء",
+            "نحو"
+          ],
+          "keywords_en": [
+            "exception particles",
+            "ghayr and siwa",
+            "Arabic grammar",
+            "exception"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "التعبير: كتابة تقرير",
+          "title_en": "Composition: Writing a Report",
+          "start_page": 76,
+          "end_page": 76,
+          "summary_ar": "يتعلم الطالب كتابة تقرير منظم يعرض المعلومات والأحداث بدقة وموضوعية.",
+          "summary_en": "Students learn to write an organised report that presents information and events accurately and objectively.",
+          "key_ideas_ar": [
+            "عناصر التقرير",
+            "ترتيب المعلومات",
+            "اللغة الموضوعية الدقيقة"
+          ],
+          "key_ideas_en": [
+            "Parts of a report",
+            "Organising information",
+            "Objective, precise language"
+          ],
+          "keywords_ar": [
+            "كتابة تقرير",
+            "التقرير",
+            "تعبير كتابي",
+            "إنشاء"
+          ],
+          "keywords_en": [
+            "report writing",
+            "writing a report",
+            "composition",
+            "essay writing"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 76
+    },
+    {
+      "number": 9,
+      "title": "عناقيد عنب",
+      "title_en": "Grape Clusters",
+      "start_page": 77,
+      "lessons": [
+        {
+          "number": null,
+          "title": "المطالعة: عناقيد عنب",
+          "title_en": "Reading: Grape Clusters",
+          "start_page": 77,
+          "end_page": 79,
+          "summary_ar": "قصة عناقيد عنب للكاتب الفلسطيني علي خليل لبد، مع التعريف بالكاتب وتحليل أحداث القصة.",
+          "summary_en": "The story Grape Clusters by Palestinian writer Ali Khalil Labad, with an introduction to the author and analysis of the events.",
+          "key_ideas_ar": [
+            "التعريف بالكاتب علي خليل لبد",
+            "أحداث القصة وشخصياتها",
+            "القيم المستفادة من القصة"
+          ],
+          "key_ideas_en": [
+            "About writer Ali Khalil Labad",
+            "Events and characters",
+            "Lessons from the story"
+          ],
+          "keywords_ar": [
+            "عناقيد عنب",
+            "علي خليل لبد",
+            "قصة قصيرة",
+            "مطالعة"
+          ],
+          "keywords_en": [
+            "Grape Clusters",
+            "Ali Khalil Labad",
+            "short story",
+            "reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "العروض: بحر الهزج",
+          "title_en": "Prosody: The Hazaj Meter",
+          "start_page": 80,
+          "end_page": 81,
+          "summary_ar": "يتعرف الطالب على بحر الهزج وتفعيلاته، ويقطع أبياتًا منه عروضيًا.",
+          "summary_en": "Students learn the Hazaj meter and its feet, and scan verses written in it.",
+          "key_ideas_ar": [
+            "تفعيلات بحر الهزج",
+            "تقطيع أبيات من الهزج",
+            "تمييز الهزج من غيره"
+          ],
+          "key_ideas_en": [
+            "Feet of the Hazaj meter",
+            "Scanning Hazaj verses",
+            "Recognising the Hazaj meter"
+          ],
+          "keywords_ar": [
+            "بحر الهزج",
+            "العروض",
+            "تقطيع الشعر",
+            "تفعيلات"
+          ],
+          "keywords_en": [
+            "Hazaj meter",
+            "Arabic prosody",
+            "scansion",
+            "poetic meter"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 81
+    },
+    {
+      "number": 10,
+      "title": "نمل ونحل",
+      "title_en": "Ants and Bees",
+      "start_page": 82,
+      "lessons": [
+        {
+          "number": null,
+          "title": "المطالعة: نمل ونحل",
+          "title_en": "Reading: Ants and Bees",
+          "start_page": 82,
+          "end_page": 83,
+          "summary_ar": "مقالة للكاتب زكي نجيب محمود يقارن فيها بين النمل الذي يخزن ما يجمعه كما هو والنحل الذي يحوّله إلى شيء جديد.",
+          "summary_en": "An essay by Zaki Naguib Mahmoud comparing ants, which store what they collect unchanged, with bees, which turn it into something new.",
+          "key_ideas_ar": [
+            "المقارنة بين طريقة النمل وطريقة النحل",
+            "الرمز إلى أنماط التفكير والعمل",
+            "التعريف بالكاتب"
+          ],
+          "key_ideas_en": [
+            "Comparing the ant's way with the bee's way",
+            "Symbolism for ways of thinking and working",
+            "About the author"
+          ],
+          "keywords_ar": [
+            "نمل ونحل",
+            "زكي نجيب محمود",
+            "مقالة",
+            "مطالعة"
+          ],
+          "keywords_en": [
+            "Ants and Bees",
+            "Zaki Naguib Mahmoud",
+            "essay",
+            "reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "النص الشعري: بنا افتخر الزمان",
+          "title_en": "Poem: Time Took Pride in Us",
+          "start_page": 84,
+          "end_page": 86,
+          "summary_ar": "قصيدة فخر بعنوان بنا افتخر الزمان، يدرسها الطالب فهمًا وتحليلًا لمعانيها وصورها.",
+          "summary_en": "A poem of pride titled Time Took Pride in Us, studied for its meanings and imagery.",
+          "key_ideas_ar": [
+            "غرض الفخر في الشعر",
+            "فهم معاني الأبيات",
+            "الصور الفنية"
+          ],
+          "key_ideas_en": [
+            "Pride as a poetic theme",
+            "Understanding the verses",
+            "Imagery"
+          ],
+          "keywords_ar": [
+            "بنا افتخر الزمان",
+            "شعر الفخر",
+            "نص شعري",
+            "تحليل قصيدة"
+          ],
+          "keywords_en": [
+            "Time Took Pride in Us",
+            "pride poetry",
+            "Arabic poem",
+            "poem analysis"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": null,
+          "title": "القواعد اللغوية: من معاني حروف الجر",
+          "title_en": "Grammar: Some Meanings of Prepositions",
+          "start_page": 87,
+          "end_page": 95,
+          "summary_ar": "يتعرف الطالب على بعض معاني حروف الجر مثل من وعن وفي والباء واللام في سياقات مختلفة.",
+          "summary_en": "Students learn some meanings of prepositions such as min, an, fi, bi and li in different contexts.",
+          "key_ideas_ar": [
+            "حروف الجر وعملها",
+            "معاني من وعن وفي",
+            "تحديد معنى حرف الجر من السياق"
+          ],
+          "key_ideas_en": [
+            "Prepositions and their effect",
+            "Meanings of min, an and fi",
+            "Finding a preposition's meaning from context"
+          ],
+          "keywords_ar": [
+            "حروف الجر",
+            "معاني حروف الجر",
+            "من وعن وفي",
+            "نحو"
+          ],
+          "keywords_en": [
+            "prepositions",
+            "meanings of prepositions",
+            "Arabic grammar",
+            "huruf al-jarr"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 95
+    },
+    {
+      "number": 11,
+      "title": "آثارنا عنوان تاريخنا وسجل حضارتنا",
+      "title_en": "Our Monuments: Title of Our History and Record of Our Civilization",
+      "start_page": 96,
+      "lessons": [
+        {
+          "number": null,
+          "title": "المطالعة: آثارنا عنوان تاريخنا وسجل حضارتنا",
+          "title_en": "Reading: Our Monuments: Title of Our History and Record of Our Civilization",
+          "start_page": 96,
+          "end_page": 97,
+          "summary_ar": "مقال عن الآثار الثابتة والمنقولة وأهميتها بوصفها سجلًا لتاريخ الشعوب وحضارتها، وضرورة حمايتها.",
+          "summary_en": "An article on fixed and movable antiquities and their importance as a record of a people's history and civilisation, and the need to protect them.",
+          "key_ideas_ar": [
+            "تعريف الآثار الثابتة والمنقولة",
+            "أهمية الآثار في حفظ التاريخ",
+            "حماية الآثار ودور المنظمات الدولية"
+          ],
+          "key_ideas_en": [
+            "Fixed and movable antiquities",
+            "Why monuments preserve history",
+            "Protecting heritage and international organisations"
+          ],
+          "keywords_ar": [
+            "آثارنا عنوان تاريخنا",
+            "الآثار",
+            "التراث",
+            "الحضارة",
+            "مطالعة"
+          ],
+          "keywords_en": [
+            "our monuments",
+            "antiquities",
+            "heritage",
+            "civilisation",
+            "reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد اللغوية: اسم التفضيل",
+          "title_en": "Grammar: The Elative (Comparative/Superlative)",
+          "start_page": 98,
+          "end_page": 101,
+          "summary_ar": "يتعرف الطالب على اسم التفضيل على وزن أفعل وشروط صياغته واستعمالاته المختلفة.",
+          "summary_en": "Students learn the elative (comparative/superlative) on the pattern af'al, the conditions for forming it and how it is used.",
+          "key_ideas_ar": [
+            "صياغة اسم التفضيل على وزن أفعل",
+            "شروط صياغته وطريقته غير المباشرة",
+            "حالات استعماله"
+          ],
+          "key_ideas_en": [
+            "Forming the elative on af'al",
+            "Conditions and the indirect method",
+            "Ways it is used"
+          ],
+          "keywords_ar": [
+            "اسم التفضيل",
+            "أفعل التفضيل",
+            "صرف",
+            "مشتقات"
+          ],
+          "keywords_en": [
+            "elative",
+            "comparative and superlative",
+            "af'al pattern",
+            "Arabic morphology"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 101
+    },
+    {
+      "number": 12,
+      "title": "هكذا لقي الله عمر",
+      "title_en": "Thus Umar Met God",
+      "start_page": 102,
+      "lessons": [
+        {
+          "number": null,
+          "title": "المطالعة: هكذا لقي الله عمر",
+          "title_en": "Reading: Thus Umar Met God (play)",
+          "start_page": 102,
+          "end_page": 107,
+          "summary_ar": "مسرحية للأديب علي أحمد باكثير تصور الساعات الأخيرة من حياة الخليفة عمر بن عبد العزيز.",
+          "summary_en": "A play by Ali Ahmad Bakathir portraying the last hours of the caliph Umar ibn Abd al-Aziz.",
+          "key_ideas_ar": [
+            "التعريف بالكاتب باكثير",
+            "عناصر النص المسرحي",
+            "صفات شخصية عمر بن عبد العزيز"
+          ],
+          "key_ideas_en": [
+            "About Bakathir",
+            "Elements of a play",
+            "Character of Umar ibn Abd al-Aziz"
+          ],
+          "keywords_ar": [
+            "هكذا لقي الله عمر",
+            "عمر بن عبد العزيز",
+            "باكثير",
+            "مسرحية"
+          ],
+          "keywords_en": [
+            "Thus Umar Met God",
+            "Umar ibn Abd al-Aziz",
+            "Bakathir",
+            "play"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "النص الشعري: يا ليل، الصب...",
+          "title_en": "Poem: O Night, the Lover...",
+          "start_page": 108,
+          "end_page": 109,
+          "summary_ar": "قصيدة يا ليل الصب للشاعر أبي الحسن الحصري القيرواني في وصف السهر والشوق.",
+          "summary_en": "The poem O Night, the Lover by Abu al-Hasan al-Husri al-Qayrawani, describing sleeplessness and longing.",
+          "key_ideas_ar": [
+            "التعريف بالشاعر الحصري القيرواني",
+            "معاني الأبيات وعاطفتها",
+            "الصور الفنية"
+          ],
+          "key_ideas_en": [
+            "About the poet al-Husri al-Qayrawani",
+            "Meaning and emotion of the verses",
+            "Imagery"
+          ],
+          "keywords_ar": [
+            "يا ليل الصب",
+            "الحصري القيرواني",
+            "نص شعري",
+            "غزل"
+          ],
+          "keywords_en": [
+            "O Night the Lover",
+            "al-Husri al-Qayrawani",
+            "Arabic poem",
+            "poem analysis"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "العروض: البحر المحدث",
+          "title_en": "Prosody: The Muhdath (Mutadarak) Meter",
+          "start_page": 110,
+          "end_page": 112,
+          "summary_ar": "يتعرف الطالب على البحر المحدث (المتدارك) وتفعيلاته، ويقطع أبياتًا منه عروضيًا.",
+          "summary_en": "Students learn the Muhdath (Mutadarak) meter and its feet, and scan verses written in it.",
+          "key_ideas_ar": [
+            "تفعيلات البحر المحدث",
+            "تقطيع أبيات منه",
+            "صور تفعيلة فاعلن"
+          ],
+          "key_ideas_en": [
+            "Feet of the Mutadarak meter",
+            "Scanning its verses",
+            "Variations of the foot fa'ilun"
+          ],
+          "keywords_ar": [
+            "البحر المحدث",
+            "المتدارك",
+            "العروض",
+            "تقطيع الشعر"
+          ],
+          "keywords_en": [
+            "Mutadarak meter",
+            "Muhdath meter",
+            "Arabic prosody",
+            "scansion"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد اللغوية: التصغير",
+          "title_en": "Grammar: The Diminutive",
+          "start_page": 113,
+          "end_page": 115,
+          "summary_ar": "يتعرف الطالب على التصغير وأوزانه مثل فُعَيل وفُعَيعِل وفُعَيعيل، وأغراضه.",
+          "summary_en": "Students learn the diminutive, its patterns such as fu'ayl, fu'ay'il and fu'ay'il, and its purposes.",
+          "key_ideas_ar": [
+            "أوزان التصغير",
+            "تصغير الأسماء الثلاثية والرباعية",
+            "أغراض التصغير"
+          ],
+          "key_ideas_en": [
+            "Diminutive patterns",
+            "Making three- and four-letter nouns diminutive",
+            "Purposes of the diminutive"
+          ],
+          "keywords_ar": [
+            "التصغير",
+            "أوزان التصغير",
+            "فعيل",
+            "صرف"
+          ],
+          "keywords_en": [
+            "diminutive",
+            "tasghir",
+            "Arabic morphology",
+            "noun patterns"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "التعبير: كتابة قصة",
+          "title_en": "Composition: Writing a Story",
+          "start_page": 116,
+          "end_page": 116,
+          "summary_ar": "يتدرب الطالب على كتابة قصة في أحد موضوعين، مع مراعاة عناصر القصة من شخصيات وأحداث وعقدة وحل.",
+          "summary_en": "Students practise writing a story on one of two topics, using story elements such as characters, events, conflict and resolution.",
+          "key_ideas_ar": [
+            "عناصر القصة",
+            "بناء الحبكة والعقدة والحل",
+            "اختيار موضوع وكتابته"
+          ],
+          "key_ideas_en": [
+            "Story elements",
+            "Building plot, conflict and resolution",
+            "Choosing a topic and writing"
+          ],
+          "keywords_ar": [
+            "كتابة قصة",
+            "تعبير كتابي",
+            "عناصر القصة",
+            "إنشاء"
+          ],
+          "keywords_en": [
+            "story writing",
+            "creative writing",
+            "story elements",
+            "composition"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 116
+    },
+    {
+      "number": 13,
+      "title": "هند طاهر الحسيني",
+      "title_en": "Hind Taher al-Husseini",
+      "start_page": 117,
+      "lessons": [
+        {
+          "number": null,
+          "title": "المطالعة: هند طاهر الحسيني",
+          "title_en": "Reading: Hind Taher al-Husseini",
+          "start_page": 117,
+          "end_page": 119,
+          "summary_ar": "نص عن هند طاهر الحسيني أنموذجًا لدور المرأة الفلسطينية في رعاية الأطفال المحرومين وتعليمهم.",
+          "summary_en": "A text about Hind Taher al-Husseini as a model of the Palestinian woman's role in caring for and educating deprived children.",
+          "key_ideas_ar": [
+            "دور المرأة الفلسطينية في النضال",
+            "رعاية الأيتام والمحرومين",
+            "صفات هند الحسيني"
+          ],
+          "key_ideas_en": [
+            "The role of Palestinian women",
+            "Caring for orphans and deprived children",
+            "Qualities of Hind al-Husseini"
+          ],
+          "keywords_ar": [
+            "هند طاهر الحسيني",
+            "هند الحسيني",
+            "المرأة الفلسطينية",
+            "مطالعة"
+          ],
+          "keywords_en": [
+            "Hind al-Husseini",
+            "Palestinian women",
+            "reading",
+            "biography"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "النص الشعري: سائل العلياء",
+          "title_en": "Poem: Ask the Heights",
+          "start_page": 120,
+          "end_page": 122,
+          "summary_ar": "قصيدة سائل العلياء يدرسها الطالب فهمًا وتحليلًا لمعانيها وصورها الفنية.",
+          "summary_en": "The poem Ask the Heights, studied for its meanings and imagery.",
+          "key_ideas_ar": [
+            "فهم معاني الأبيات",
+            "الصور الفنية في القصيدة",
+            "العاطفة في النص"
+          ],
+          "key_ideas_en": [
+            "Understanding the verses",
+            "Imagery in the poem",
+            "Emotion in the text"
+          ],
+          "keywords_ar": [
+            "سائل العلياء",
+            "نص شعري",
+            "تحليل قصيدة",
+            "شعر"
+          ],
+          "keywords_en": [
+            "Ask the Heights",
+            "Arabic poem",
+            "poem analysis",
+            "poetry"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": null,
+          "title": "القواعد اللغوية: النسب",
+          "title_en": "Grammar: The Relative Adjective (Nisba)",
+          "start_page": 123,
+          "end_page": 131,
+          "summary_ar": "يتعرف الطالب على النسب بإضافة ياء مشددة إلى آخر الاسم، والتغييرات التي تطرأ على الاسم عند النسب إليه.",
+          "summary_en": "Students learn the nisba (relative adjective), formed by adding a stressed -iyy ending, and the changes the noun undergoes.",
+          "key_ideas_ar": [
+            "تعريف النسب وياء النسب",
+            "التغييرات عند النسب",
+            "النسب إلى الأسماء المختومة بتاء أو ألف"
+          ],
+          "key_ideas_en": [
+            "What the nisba is",
+            "Changes when forming it",
+            "Nisba from nouns ending in ta or alif"
+          ],
+          "keywords_ar": [
+            "النسب",
+            "ياء النسب",
+            "الاسم المنسوب",
+            "صرف"
+          ],
+          "keywords_en": [
+            "nisba",
+            "relative adjective",
+            "Arabic morphology"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 131
+    }
+  ]
+}

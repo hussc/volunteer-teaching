@@ -1,0 +1,423 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 12,
+  "track": "العلوم الإنسانية",
+  "section": "الثاني عشر - العلوم الإنسانية",
+  "subject": "الدراسات الجغرافية",
+  "subject_en": "Geographical Studies",
+  "language": "ar",
+  "book_title": "الدراسات الجغرافية – الصف الثاني عشر – الرزمة التعليمية",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/storage/app/gaza/subjects/12l/%D8%AC%D8%BA%D8%B1%D8%A7%D9%81%D9%8A%D8%A7%20%D9%A1%D9%A2%20%D8%B1%D8%B2%D9%85%20%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9.pdf",
+  "pdf": "gaza/الثاني عشر - العلوم الإنسانية/06 الدراسات الجغرافية.pdf",
+  "page_count": 86,
+  "same_book_as": [],
+  "notes": "TOC also lists unit 5 'الجغرافيا السياسية' (Political Geography) but its content is not included in this package. Questions at p. 86. Printed page = PDF page.",
+  "units": [
+    {
+      "number": 1,
+      "title": "الجغرافيا المناخية",
+      "title_en": "Climatic Geography",
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "المناخ وعناصره (الإشعاع الشمسي، والحرارة، والضغط الجوي، والرياح)",
+          "title_en": "Climate and its elements (solar radiation, temperature, air pressure, winds)",
+          "start_page": 6,
+          "end_page": 22,
+          "summary_ar": "المناخ والطقس وعناصر المناخ الحرارية: الإشعاع الشمسي والحرارة والضغط الجوي والرياح ونسيم البر والبحر.",
+          "summary_en": "Climate vs weather and the thermal elements of climate: solar radiation, temperature, air pressure, winds and land/sea breezes.",
+          "key_ideas_ar": [
+            "الفرق بين المناخ والطقس",
+            "الإشعاع الشمسي وأقسامه",
+            "العوامل المؤثرة في الحرارة",
+            "الضغط الجوي والرياح ونسيم البر والبحر"
+          ],
+          "key_ideas_en": [
+            "Climate vs weather",
+            "Solar radiation and its parts",
+            "Factors affecting temperature",
+            "Air pressure, winds, land and sea breezes"
+          ],
+          "keywords_ar": [
+            "عناصر المناخ",
+            "الإشعاع الشمسي",
+            "الضغط الجوي",
+            "الرياح"
+          ],
+          "keywords_en": [
+            "climate elements",
+            "solar radiation",
+            "air pressure",
+            "winds"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "عناصر المناخ الرطبة والاضطرابات الجوية",
+          "title_en": "Moisture elements of climate and atmospheric disturbances",
+          "start_page": 23,
+          "end_page": 34,
+          "summary_ar": "عناصر المناخ الرطبة كالتبخر والرطوبة والتكاثف والتساقط، والاضطرابات الجوية كالكتل والجبهات الهوائية.",
+          "summary_en": "Moisture elements of climate such as evaporation, humidity, condensation and precipitation, and disturbances like air masses and fronts.",
+          "key_ideas_ar": [
+            "التبخر والتسامي",
+            "الرطوبة المطلقة والنسبية",
+            "التكاثف وأشكال التساقط",
+            "الكتل والجبهات الهوائية"
+          ],
+          "key_ideas_en": [
+            "Evaporation and sublimation",
+            "Absolute and relative humidity",
+            "Condensation and precipitation",
+            "Air masses and fronts"
+          ],
+          "keywords_ar": [
+            "الرطوبة الجوية",
+            "التساقط",
+            "الكتل الهوائية",
+            "الجبهات الهوائية"
+          ],
+          "keywords_en": [
+            "humidity",
+            "precipitation",
+            "air masses",
+            "weather fronts"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "الأقاليم الحارة في العالم",
+          "title_en": "Hot climate regions of the world",
+          "start_page": 35,
+          "end_page": 38,
+          "summary_ar": "مفهوم الإقليم المناخي، وامتداد الأقاليم الحارة وخصائصها المناخية.",
+          "summary_en": "The meaning of a climate region, and the location and climate features of hot regions.",
+          "key_ideas_ar": [
+            "مفهوم الإقليم المناخي",
+            "الامتداد الفلكي للأقاليم الحارة",
+            "خصائص الإقليم الاستوائي والمداري والصحراوي"
+          ],
+          "key_ideas_en": [
+            "Meaning of a climate region",
+            "Location of hot regions",
+            "Features of equatorial, tropical and desert climates"
+          ],
+          "keywords_ar": [
+            "الأقاليم المناخية",
+            "الأقاليم الحارة",
+            "الإقليم الاستوائي",
+            "المناخ الصحراوي"
+          ],
+          "keywords_en": [
+            "climate regions",
+            "hot regions",
+            "equatorial climate",
+            "desert climate"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "الأقاليم المعتدلة",
+          "title_en": "Temperate regions",
+          "start_page": 39,
+          "end_page": 43,
+          "summary_ar": "أقسام الأقاليم المعتدلة، وخصائص مناخ البحر المتوسط وموقعه، والعوامل المؤثرة في مناخ فلسطين.",
+          "summary_en": "Types of temperate regions, the Mediterranean climate and its location, and factors affecting Palestine's climate.",
+          "key_ideas_ar": [
+            "أقسام الأقاليم المعتدلة",
+            "موقع إقليم البحر المتوسط",
+            "خصائص مناخ البحر المتوسط",
+            "العوامل المؤثرة في مناخ فلسطين"
+          ],
+          "key_ideas_en": [
+            "Types of temperate regions",
+            "Location of the Mediterranean region",
+            "Mediterranean climate features",
+            "Factors affecting Palestine's climate"
+          ],
+          "keywords_ar": [
+            "الأقاليم المعتدلة",
+            "مناخ البحر المتوسط",
+            "مناخ فلسطين",
+            "الإقليم المعتدل"
+          ],
+          "keywords_en": [
+            "temperate regions",
+            "Mediterranean climate",
+            "climate of Palestine",
+            "temperate climate"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "الأقاليم الباردة",
+          "title_en": "Cold regions",
+          "start_page": 44,
+          "end_page": 45,
+          "summary_ar": "موقع الأقاليم الباردة وأقسامها وخصائص بيئاتها الطبيعية.",
+          "summary_en": "The location of cold regions, their types and the natural features of cold environments.",
+          "key_ideas_ar": [
+            "الموقع الفلكي والجغرافي للأقاليم الباردة",
+            "أقسام الأقاليم الباردة",
+            "خصائص البيئات الباردة"
+          ],
+          "key_ideas_en": [
+            "Location of cold regions",
+            "Types of cold regions",
+            "Features of cold environments"
+          ],
+          "keywords_ar": [
+            "الأقاليم الباردة",
+            "المناخ القطبي",
+            "التندرا",
+            "البيئات الباردة"
+          ],
+          "keywords_en": [
+            "cold regions",
+            "polar climate",
+            "tundra",
+            "cold environments"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 45
+    },
+    {
+      "number": 2,
+      "title": "الموارد الطبيعية والبشرية",
+      "title_en": "Natural and Human Resources",
+      "start_page": 46,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "الموارد المعدنية الطبيعية",
+          "title_en": "Natural mineral resources",
+          "start_page": 48,
+          "end_page": 52,
+          "summary_ar": "الموارد المعدنية والرواسب المعدنية، والعوامل المؤثرة في توزيعها وتصنيفها.",
+          "summary_en": "Mineral resources and deposits, factors affecting their distribution, and how they are classified.",
+          "key_ideas_ar": [
+            "مفهوم الموارد والرواسب المعدنية",
+            "العوامل المؤثرة في توزيع المعادن",
+            "تصنيف الموارد المعدنية",
+            "الثروات المعدنية في الوطن العربي وفلسطين"
+          ],
+          "key_ideas_en": [
+            "Meaning of mineral resources and deposits",
+            "Factors affecting distribution",
+            "Classifying minerals",
+            "Mineral wealth in the Arab world and Palestine"
+          ],
+          "keywords_ar": [
+            "الموارد المعدنية",
+            "المعادن",
+            "الرواسب المعدنية",
+            "الثروة المعدنية"
+          ],
+          "keywords_en": [
+            "mineral resources",
+            "minerals",
+            "mineral deposits",
+            "mining"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "موارد الطاقة",
+          "title_en": "Energy resources",
+          "start_page": 53,
+          "end_page": 58,
+          "summary_ar": "الطاقة وأهميتها ومصادرها المتجددة وغير المتجددة والكتل الحيوية، والمقارنة بينها.",
+          "summary_en": "Energy, its importance and sources, renewable and non-renewable energy and biomass, and comparing them.",
+          "key_ideas_ar": [
+            "مفهوم الطاقة وأهميتها",
+            "الطاقة غير المتجددة (النفط والغاز والفحم)",
+            "الطاقة المتجددة",
+            "الكتل الحيوية"
+          ],
+          "key_ideas_en": [
+            "Meaning and importance of energy",
+            "Non-renewable energy (oil, gas, coal)",
+            "Renewable energy",
+            "Biomass"
+          ],
+          "keywords_ar": [
+            "موارد الطاقة",
+            "الطاقة المتجددة",
+            "الطاقة غير المتجددة",
+            "النفط"
+          ],
+          "keywords_en": [
+            "energy resources",
+            "renewable energy",
+            "non-renewable energy",
+            "oil"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 58
+    },
+    {
+      "number": 3,
+      "title": "مخاطر تهدد الأرض",
+      "title_en": "Hazards Threatening the Earth",
+      "start_page": 59,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "كوارث جيولوجية (الزلازل والبراكين)",
+          "title_en": "Geological disasters (earthquakes and volcanoes)",
+          "start_page": 61,
+          "end_page": 68,
+          "summary_ar": "الزلازل والبراكين كأخطار جيولوجية: أسباب حدوثها ومناطق انتشارها وآثارها وسبل الحد منها.",
+          "summary_en": "Earthquakes and volcanoes as geological hazards: causes, distribution, effects and how to reduce risk.",
+          "key_ideas_ar": [
+            "أسباب حدوث الزلازل",
+            "أسباب حدوث البراكين",
+            "آثار الزلازل والبراكين",
+            "طرق الحماية والحد من الأخطار"
+          ],
+          "key_ideas_en": [
+            "Causes of earthquakes",
+            "Causes of volcanoes",
+            "Effects of earthquakes and volcanoes",
+            "Protection and risk reduction"
+          ],
+          "keywords_ar": [
+            "الزلازل",
+            "البراكين",
+            "الكوارث الجيولوجية",
+            "حركة الصفائح"
+          ],
+          "keywords_en": [
+            "earthquakes",
+            "volcanoes",
+            "geological disasters",
+            "plate movement"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "كوارث مناخية",
+          "title_en": "Climatic disasters",
+          "start_page": 69,
+          "end_page": 74,
+          "summary_ar": "الكوارث المناخية كالأعاصير المدارية والتغير المناخي: مفهومها وأسبابها وآثارها.",
+          "summary_en": "Climatic disasters such as tropical cyclones and climate change: meaning, causes and effects.",
+          "key_ideas_ar": [
+            "مفهوم الأعاصير المدارية وتكوّنها",
+            "آثار الأعاصير",
+            "مفهوم التغير المناخي وأسبابه",
+            "آثار التغير المناخي"
+          ],
+          "key_ideas_en": [
+            "Tropical cyclones and how they form",
+            "Effects of cyclones",
+            "Climate change and its causes",
+            "Effects of climate change"
+          ],
+          "keywords_ar": [
+            "الكوارث المناخية",
+            "الأعاصير",
+            "التغير المناخي",
+            "الاحتباس الحراري"
+          ],
+          "keywords_en": [
+            "climatic disasters",
+            "hurricanes",
+            "climate change",
+            "global warming"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 74
+    },
+    {
+      "number": 4,
+      "title": "السياحة",
+      "title_en": "Tourism",
+      "start_page": 75,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "السياحة: مفهومها وتطورها وآثارها",
+          "title_en": "Tourism: concept, development and impacts",
+          "start_page": 77,
+          "end_page": 81,
+          "summary_ar": "مفهوم السياحة والسائح والجغرافيا السياحية، وأسباب تطور السياحة والآثار المترتبة عليها.",
+          "summary_en": "Tourism, tourists and tourism geography, why tourism has grown, and its impacts.",
+          "key_ideas_ar": [
+            "تعريف السياحة والسائح",
+            "الجغرافيا السياحية",
+            "أسباب تطور السياحة",
+            "الآثار الاقتصادية والاجتماعية والبيئية للسياحة"
+          ],
+          "key_ideas_en": [
+            "Defining tourism and tourist",
+            "Tourism geography",
+            "Why tourism developed",
+            "Economic, social and environmental impacts"
+          ],
+          "keywords_ar": [
+            "السياحة",
+            "الجغرافيا السياحية",
+            "آثار السياحة",
+            "السائح"
+          ],
+          "keywords_en": [
+            "tourism",
+            "tourism geography",
+            "impacts of tourism",
+            "tourist"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "مقومات السياحة",
+          "title_en": "Tourism resources and attractions",
+          "start_page": 82,
+          "end_page": 86,
+          "summary_ar": "المقومات الطبيعية والبشرية للسياحة ودور كل منها في جذب السياح.",
+          "summary_en": "Natural and human tourism resources and how each attracts tourists.",
+          "key_ideas_ar": [
+            "المقومات الطبيعية للسياحة",
+            "المقومات البشرية للسياحة",
+            "المقارنة بين نوعي المقومات"
+          ],
+          "key_ideas_en": [
+            "Natural tourism resources",
+            "Human tourism resources",
+            "Comparing the two"
+          ],
+          "keywords_ar": [
+            "مقومات السياحة",
+            "المقومات الطبيعية",
+            "المقومات البشرية",
+            "السياحة في فلسطين"
+          ],
+          "keywords_en": [
+            "tourism resources",
+            "natural attractions",
+            "human attractions",
+            "tourism in Palestine"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 86
+    }
+  ]
+}

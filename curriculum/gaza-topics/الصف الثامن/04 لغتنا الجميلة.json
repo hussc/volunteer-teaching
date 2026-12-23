@@ -1,0 +1,1279 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 8,
+  "track": null,
+  "section": "الصف الثامن",
+  "subject": "لغتنا الجميلة",
+  "subject_en": "Arabic Language (Our Beautiful Language)",
+  "language": "ar",
+  "book_title": "اللغة العربية ٨ - الرزمة التعليمية",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/m/4084",
+  "pdf": "gaza/الصف الثامن/04 لغتنا الجميلة.pdf",
+  "page_count": 116,
+  "same_book_as": [],
+  "notes": "Grade 8. Units have no titles; unit title = its reading text. TOC is scrambled in extraction, so lessons were built from body headings and cross-checked with the TOC (printed page + 2 = PDF page). Lessons are the branches of each unit (reading, poem, grammar, rhetoric, dictation, handwriting, composition), unnumbered. Assessment tests (اختبار تقويمي) at pages 25-26, 51-53, 83-86, 114-116.",
+  "units": [
+    {
+      "number": 1,
+      "title": "وفوق كل ذي علم عليم",
+      "title_en": "Above Every Knowledgeable One Is One More Knowing",
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": null,
+          "title": "القراءة: وفوق كل ذي علم عليم",
+          "title_en": "Reading: Above Every Knowledgeable One Is One More Knowing",
+          "start_page": 4,
+          "end_page": 5,
+          "summary_ar": "نص قراءة عن عظمة الخالق في الكون وسعة العلم، وأن فوق كل عالم من هو أعلم منه.",
+          "summary_en": "A reading text on the Creator's greatness in the universe and the breadth of knowledge: above every knowledgeable person is one more knowing.",
+          "key_ideas_ar": [
+            "التأمل في الكون",
+            "قيمة العلم والتواضع فيه",
+            "فهم المقروء"
+          ],
+          "key_ideas_en": [
+            "Reflecting on the universe",
+            "Value of knowledge and humility",
+            "Reading comprehension"
+          ],
+          "keywords_ar": [
+            "وفوق كل ذي علم عليم",
+            "قراءة ثامن",
+            "العلم"
+          ],
+          "keywords_en": [
+            "above every knowledgeable one",
+            "reading",
+            "knowledge"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد اللغوية: الإعراب والبناء (مراجعة)",
+          "title_en": "Grammar: Declension and Indeclinability (Review)",
+          "start_page": 6,
+          "end_page": 7,
+          "summary_ar": "مراجعة الإعراب (تغير علامة آخر الكلمة) والبناء (لزوم آخرها حالة واحدة)، مع نموذج إعرابي.",
+          "summary_en": "Review of declension (change of the word's final mark) and indeclinability (fixed ending), with a parsing model.",
+          "key_ideas_ar": [
+            "تعريف الإعراب",
+            "تعريف البناء",
+            "المعرب والمبني من الكلمات"
+          ],
+          "key_ideas_en": [
+            "Definition of i'rab",
+            "Definition of bina'",
+            "Declinable and indeclinable words"
+          ],
+          "keywords_ar": [
+            "الإعراب والبناء",
+            "المعرب والمبني",
+            "نحو"
+          ],
+          "keywords_en": [
+            "declension",
+            "indeclinable words",
+            "Arabic grammar"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "البلاغة: مقدمة في علم البلاغة",
+          "title_en": "Rhetoric: Introduction to Rhetoric",
+          "start_page": 8,
+          "end_page": 8,
+          "summary_ar": "مقدمة في علم البلاغة وفروعه: المعاني والبيان والبديع.",
+          "summary_en": "An introduction to rhetoric and its branches: ma'ani, bayan and badi'.",
+          "key_ideas_ar": [
+            "مفهوم البلاغة",
+            "فروع علم البلاغة",
+            "علم البديع"
+          ],
+          "key_ideas_en": [
+            "What rhetoric is",
+            "Branches of rhetoric",
+            "Badi' (embellishment)"
+          ],
+          "keywords_ar": [
+            "البلاغة",
+            "علم البديع",
+            "علم البيان"
+          ],
+          "keywords_en": [
+            "rhetoric",
+            "balagha",
+            "badi'"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الإملاء: الهمزة المتوسطة (مراجعة)",
+          "title_en": "Dictation: Medial Hamza (Review)",
+          "start_page": 9,
+          "end_page": 9,
+          "summary_ar": "مراجعة قواعد كتابة الهمزة المتوسطة على الألف والواو والياء والسطر.",
+          "summary_en": "Review of the rules for writing the medial hamza on alif, waw, ya' or on the line.",
+          "key_ideas_ar": [
+            "قاعدة أقوى الحركات",
+            "الهمزة على الألف والواو والياء",
+            "الهمزة على السطر"
+          ],
+          "key_ideas_en": [
+            "Strongest-vowel rule",
+            "Hamza on alif, waw, ya'",
+            "Hamza on the line"
+          ],
+          "keywords_ar": [
+            "الهمزة المتوسطة",
+            "إملاء",
+            "كتابة الهمزة"
+          ],
+          "keywords_en": [
+            "medial hamza",
+            "spelling",
+            "hamza rules"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "التعبير: كتابة الفقرة",
+          "title_en": "Composition: Writing a Paragraph",
+          "start_page": 10,
+          "end_page": 10,
+          "summary_ar": "كتابة الفقرة: الجملة المفتاحية والجمل الداعمة والخاتمة.",
+          "summary_en": "Writing a paragraph: topic sentence, supporting sentences and conclusion.",
+          "key_ideas_ar": [
+            "الجملة المفتاحية",
+            "الجمل الداعمة",
+            "ترابط الفقرة"
+          ],
+          "key_ideas_en": [
+            "Topic sentence",
+            "Supporting sentences",
+            "Paragraph coherence"
+          ],
+          "keywords_ar": [
+            "كتابة الفقرة",
+            "تعبير",
+            "الفقرة"
+          ],
+          "keywords_en": [
+            "paragraph writing",
+            "composition",
+            "topic sentence"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 10
+    },
+    {
+      "number": 2,
+      "title": "صناعة النجاح وتجاوز الفشل",
+      "title_en": "Making Success and Overcoming Failure",
+      "start_page": 11,
+      "lessons": [
+        {
+          "number": null,
+          "title": "القراءة: صناعة النجاح وتجاوز الفشل",
+          "title_en": "Reading: Making Success and Overcoming Failure",
+          "start_page": 11,
+          "end_page": 14,
+          "summary_ar": "مقال للكاتب السوداني نصر الدين الزبير عن صناعة النجاح وتحويل الفشل إلى دافع للتقدم.",
+          "summary_en": "An article by Sudanese writer Nasr al-Din al-Zubair on building success and turning failure into motivation.",
+          "key_ideas_ar": [
+            "أسباب النجاح",
+            "التعامل مع الفشل",
+            "فهم المقروء"
+          ],
+          "key_ideas_en": [
+            "Keys to success",
+            "Dealing with failure",
+            "Reading comprehension"
+          ],
+          "keywords_ar": [
+            "صناعة النجاح",
+            "تجاوز الفشل",
+            "النجاح"
+          ],
+          "keywords_en": [
+            "success",
+            "overcoming failure",
+            "reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "النص الشعري: يا قدس",
+          "title_en": "Poem: O Jerusalem",
+          "start_page": 15,
+          "end_page": 18,
+          "summary_ar": "قصيدة \"يا قدس\" للشاعر نزار قباني في حب القدس والحزن على حالها، مع شرحها.",
+          "summary_en": "The poem \"O Jerusalem\" by Nizar Qabbani about love for Jerusalem and grief over its condition, with explanation.",
+          "key_ideas_ar": [
+            "التعريف بالشاعر",
+            "عاطفة القصيدة",
+            "شرح الأبيات"
+          ],
+          "key_ideas_en": [
+            "About the poet",
+            "The poem's emotion",
+            "Explaining the verses"
+          ],
+          "keywords_ar": [
+            "يا قدس",
+            "نزار قباني",
+            "القدس",
+            "قصيدة"
+          ],
+          "keywords_en": [
+            "O Jerusalem",
+            "Nizar Qabbani",
+            "Jerusalem poem"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد اللغوية: صور الفاعل والمفعول به",
+          "title_en": "Grammar: Forms of the Subject and the Object",
+          "start_page": 19,
+          "end_page": 21,
+          "summary_ar": "صور الفاعل والمفعول به: اسم ظاهر وضمير متصل ومنفصل ومستتر.",
+          "summary_en": "Forms of the subject and object: explicit noun, attached, detached and implied pronoun.",
+          "key_ideas_ar": [
+            "الفاعل اسمًا ظاهرًا وضميرًا",
+            "المفعول به اسمًا ظاهرًا وضميرًا",
+            "الضمير المستتر"
+          ],
+          "key_ideas_en": [
+            "Subject as noun or pronoun",
+            "Object as noun or pronoun",
+            "Implied pronoun"
+          ],
+          "keywords_ar": [
+            "صور الفاعل",
+            "صور المفعول به",
+            "الفاعل والمفعول به"
+          ],
+          "keywords_en": [
+            "subject and object",
+            "fa'il",
+            "maf'ul bihi"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الإملاء: ألف تنوين النصب بعد الهمزة المتطرفة",
+          "title_en": "Dictation: Accusative Tanween Alif after Final Hamza",
+          "start_page": 22,
+          "end_page": 22,
+          "summary_ar": "كتابة ألف تنوين النصب بعد الهمزة المتطرفة مثل جزءًا ومساءً وعبئًا.",
+          "summary_en": "Writing the accusative tanween alif after a final hamza, as in juz'an and masa'an.",
+          "key_ideas_ar": [
+            "الهمزة المتطرفة",
+            "متى تكتب ألف تنوين النصب",
+            "حالات عدم كتابتها"
+          ],
+          "key_ideas_en": [
+            "Final hamza",
+            "When to add the tanween alif",
+            "When not to add it"
+          ],
+          "keywords_ar": [
+            "ألف تنوين النصب",
+            "الهمزة المتطرفة",
+            "إملاء"
+          ],
+          "keywords_en": [
+            "tanween alif",
+            "final hamza",
+            "spelling"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الخط: أنواع الخط العربي",
+          "title_en": "Handwriting: Types of Arabic Calligraphy",
+          "start_page": 23,
+          "end_page": 23,
+          "summary_ar": "أنواع الخط العربي كالرقعة والنسخ والثلث والكوفي والديواني والفارسي.",
+          "summary_en": "Types of Arabic calligraphy such as Ruq'a, Naskh, Thuluth, Kufic, Diwani and Farsi.",
+          "key_ideas_ar": [
+            "أنواع الخطوط العربية",
+            "خصائص النسخ والرقعة"
+          ],
+          "key_ideas_en": [
+            "Types of Arabic scripts",
+            "Features of Naskh and Ruq'a"
+          ],
+          "keywords_ar": [
+            "الخط العربي",
+            "خط الرقعة",
+            "خط النسخ"
+          ],
+          "keywords_en": [
+            "Arabic calligraphy",
+            "Ruq'a",
+            "Naskh"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "التعبير: كتابة فقرتين",
+          "title_en": "Composition: Writing Two Paragraphs",
+          "start_page": 24,
+          "end_page": 26,
+          "summary_ar": "كتابة فقرتين مترابطتين عن موضوع واحد، مثل حقوق الأطفال في المدرسة.",
+          "summary_en": "Writing two linked paragraphs on one topic, such as children's rights at school.",
+          "key_ideas_ar": [
+            "ربط الفقرة بالتي قبلها",
+            "أدوات الربط",
+            "وحدة الموضوع"
+          ],
+          "key_ideas_en": [
+            "Linking paragraphs",
+            "Linking words",
+            "Unity of topic"
+          ],
+          "keywords_ar": [
+            "كتابة فقرتين",
+            "تعبير",
+            "ربط الفقرات"
+          ],
+          "keywords_en": [
+            "two paragraphs",
+            "composition",
+            "linking paragraphs"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 26
+    },
+    {
+      "number": 3,
+      "title": "رسالة من طفلة فلسطينية إلى أطفال العالم",
+      "title_en": "A Letter from a Palestinian Girl to the Children of the World",
+      "start_page": 27,
+      "lessons": [
+        {
+          "number": null,
+          "title": "القراءة: رسالة من طفلة فلسطينية إلى أطفال العالم",
+          "title_en": "Reading: A Letter from a Palestinian Girl to the Children of the World",
+          "start_page": 27,
+          "end_page": 30,
+          "summary_ar": "رسالة للكاتب سميح الأعرج على لسان طفلة فلسطينية تخاطب أطفال العالم وتصف معاناتها.",
+          "summary_en": "A letter by Samih al-A'raj in the voice of a Palestinian girl addressing the world's children and describing her suffering.",
+          "key_ideas_ar": [
+            "التعريف بالكاتب",
+            "مضمون الرسالة",
+            "فهم المقروء"
+          ],
+          "key_ideas_en": [
+            "About the author",
+            "Content of the letter",
+            "Reading comprehension"
+          ],
+          "keywords_ar": [
+            "رسالة من طفلة فلسطينية",
+            "أطفال فلسطين",
+            "قراءة"
+          ],
+          "keywords_en": [
+            "letter from a Palestinian girl",
+            "Palestinian children",
+            "reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد اللغوية: أحوال بناء الفعل الماضي",
+          "title_en": "Grammar: Cases of the Indeclinable Past Verb",
+          "start_page": 31,
+          "end_page": 33,
+          "summary_ar": "أحوال بناء الفعل الماضي: على الفتح والضم والسكون.",
+          "summary_en": "When the past-tense verb is built on fatha, damma or sukun.",
+          "key_ideas_ar": [
+            "البناء على الفتح",
+            "البناء على الضم مع واو الجماعة",
+            "البناء على السكون مع ضمائر الرفع المتحركة"
+          ],
+          "key_ideas_en": [
+            "Built on fatha",
+            "Built on damma with waw al-jama'a",
+            "Built on sukun with moving pronouns"
+          ],
+          "keywords_ar": [
+            "بناء الفعل الماضي",
+            "الفعل الماضي",
+            "مبني على الفتح"
+          ],
+          "keywords_en": [
+            "past tense verb",
+            "indeclinable verb",
+            "Arabic grammar"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "البلاغة: المحسنات اللفظية: الجناس",
+          "title_en": "Rhetoric: Verbal Embellishments - Paronomasia (Jinas)",
+          "start_page": 34,
+          "end_page": 35,
+          "summary_ar": "الجناس من المحسنات اللفظية: تشابه كلمتين في اللفظ واختلافهما في المعنى، وأنواعه.",
+          "summary_en": "Jinas (paronomasia): two words alike in sound but different in meaning, and its types.",
+          "key_ideas_ar": [
+            "تعريف الجناس",
+            "الجناس التام والناقص",
+            "أثره الجمالي"
+          ],
+          "key_ideas_en": [
+            "Definition of jinas",
+            "Complete and incomplete jinas",
+            "Its aesthetic effect"
+          ],
+          "keywords_ar": [
+            "الجناس",
+            "المحسنات اللفظية",
+            "بلاغة"
+          ],
+          "keywords_en": [
+            "jinas",
+            "paronomasia",
+            "rhetoric"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الإملاء: الألف اللينة في أواخر الأفعال (إملاء اختباري)",
+          "title_en": "Dictation: Soft Alif at the End of Verbs (Test Dictation)",
+          "start_page": 36,
+          "end_page": 37,
+          "summary_ar": "كتابة الألف اللينة في آخر الأفعال قائمة أو مقصورة حسب أصلها، مع إملاء اختباري.",
+          "summary_en": "Writing the soft alif at the end of verbs as tall or maqsura depending on its origin, with a test dictation.",
+          "key_ideas_ar": [
+            "الألف اللينة في الفعل الثلاثي",
+            "الألف اللينة في الفعل فوق الثلاثي",
+            "معرفة أصل الألف"
+          ],
+          "key_ideas_en": [
+            "Soft alif in 3-letter verbs",
+            "Soft alif in longer verbs",
+            "Finding the alif's origin"
+          ],
+          "keywords_ar": [
+            "الألف اللينة",
+            "الألف المقصورة",
+            "إملاء"
+          ],
+          "keywords_en": [
+            "soft alif",
+            "alif maqsura",
+            "spelling"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 37
+    },
+    {
+      "number": 4,
+      "title": "حكاية اللبؤة والإسوار وابن آوى",
+      "title_en": "The Tale of the Lioness, the Archer and the Jackal",
+      "start_page": 38,
+      "lessons": [
+        {
+          "number": null,
+          "title": "القراءة: حكاية اللبؤة والإسوار وابن آوى",
+          "title_en": "Reading: The Tale of the Lioness, the Archer and the Jackal",
+          "start_page": 38,
+          "end_page": 41,
+          "summary_ar": "حكاية من كتاب كليلة ودمنة عن اللبؤة والإسوار وابن آوى، وما فيها من حكمة وعبرة.",
+          "summary_en": "A tale from Kalila wa Dimna about the lioness, the archer and the jackal, and its wisdom and lesson.",
+          "key_ideas_ar": [
+            "كتاب كليلة ودمنة",
+            "أحداث الحكاية",
+            "العبرة المستفادة"
+          ],
+          "key_ideas_en": [
+            "The book Kalila wa Dimna",
+            "Events of the tale",
+            "The moral"
+          ],
+          "keywords_ar": [
+            "اللبؤة والإسوار وابن آوى",
+            "كليلة ودمنة",
+            "حكاية"
+          ],
+          "keywords_en": [
+            "Kalila wa Dimna",
+            "fable",
+            "lioness and jackal"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "النص الشعري: التربية والأمهات",
+          "title_en": "Poem: Upbringing and Mothers",
+          "start_page": 42,
+          "end_page": 43,
+          "summary_ar": "قصيدة \"التربية والأمهات\" للشاعر العراقي معروف الرصافي عن دور الأم في تربية الأجيال.",
+          "summary_en": "The poem \"Upbringing and Mothers\" by Iraqi poet Ma'ruf al-Rusafi on the mother's role in raising generations.",
+          "key_ideas_ar": [
+            "التعريف بالشاعر",
+            "دور الأم في التربية",
+            "شرح الأبيات"
+          ],
+          "key_ideas_en": [
+            "About the poet",
+            "Mother's role in upbringing",
+            "Explaining verses"
+          ],
+          "keywords_ar": [
+            "التربية والأمهات",
+            "معروف الرصافي",
+            "الأم"
+          ],
+          "keywords_en": [
+            "upbringing and mothers",
+            "al-Rusafi",
+            "mother poem"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد اللغوية: بناء فعل الأمر",
+          "title_en": "Grammar: Indeclinability of the Imperative Verb",
+          "start_page": 44,
+          "end_page": 46,
+          "summary_ar": "بناء فعل الأمر على السكون أو حذف حرف العلة أو حذف النون.",
+          "summary_en": "How the imperative verb is built: on sukun, by dropping the weak letter, or by dropping the nun.",
+          "key_ideas_ar": [
+            "البناء على السكون",
+            "البناء على حذف حرف العلة",
+            "البناء على حذف النون"
+          ],
+          "key_ideas_en": [
+            "Built on sukun",
+            "Dropping the weak letter",
+            "Dropping the nun"
+          ],
+          "keywords_ar": [
+            "فعل الأمر",
+            "بناء فعل الأمر",
+            "نحو"
+          ],
+          "keywords_en": [
+            "imperative verb",
+            "fi'l al-amr",
+            "Arabic grammar"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "البلاغة: المحسنات اللفظية: السجع",
+          "title_en": "Rhetoric: Verbal Embellishments - Rhymed Prose (Saj')",
+          "start_page": 47,
+          "end_page": 48,
+          "summary_ar": "السجع من المحسنات اللفظية: توافق الفاصلتين في الحرف الأخير.",
+          "summary_en": "Saj' (rhymed prose): matching final letters at the end of phrases.",
+          "key_ideas_ar": [
+            "تعريف السجع",
+            "الفاصلة",
+            "أثره الموسيقي"
+          ],
+          "key_ideas_en": [
+            "Definition of saj'",
+            "The rhyming end",
+            "Its musical effect"
+          ],
+          "keywords_ar": [
+            "السجع",
+            "المحسنات اللفظية",
+            "بلاغة"
+          ],
+          "keywords_en": [
+            "saj'",
+            "rhymed prose",
+            "rhetoric"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الخط: كتابة مقولة بخطي النسخ والرقعة",
+          "title_en": "Handwriting: Copying a Saying in Naskh and Ruq'a",
+          "start_page": 49,
+          "end_page": 49,
+          "summary_ar": "كتابة مقولة بخطي النسخ والرقعة مع مراعاة قواعد كل خط.",
+          "summary_en": "Copying a saying in Naskh and Ruq'a scripts following each script's rules.",
+          "key_ideas_ar": [
+            "خط النسخ",
+            "خط الرقعة"
+          ],
+          "key_ideas_en": [
+            "Naskh script",
+            "Ruq'a script"
+          ],
+          "keywords_ar": [
+            "خط النسخ",
+            "خط الرقعة",
+            "الخط العربي"
+          ],
+          "keywords_en": [
+            "Naskh",
+            "Ruq'a",
+            "handwriting"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "التعبير: كيفية كتابة مقدمة لموضوع ما",
+          "title_en": "Composition: How to Write an Introduction",
+          "start_page": 50,
+          "end_page": 53,
+          "summary_ar": "كيفية كتابة مقدمة جيدة لموضوع تعبيري تمهد للفكرة وتشد القارئ.",
+          "summary_en": "How to write a good introduction for an essay that leads into the idea and grabs the reader.",
+          "key_ideas_ar": [
+            "وظيفة المقدمة",
+            "أساليب كتابة المقدمة"
+          ],
+          "key_ideas_en": [
+            "Purpose of an introduction",
+            "Ways to write it"
+          ],
+          "keywords_ar": [
+            "كتابة مقدمة",
+            "تعبير",
+            "مقدمة الموضوع"
+          ],
+          "keywords_en": [
+            "writing an introduction",
+            "composition",
+            "essay intro"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 53
+    },
+    {
+      "number": 5,
+      "title": "الرحمة بالأطفال",
+      "title_en": "Mercy Toward Children",
+      "start_page": 54,
+      "lessons": [
+        {
+          "number": null,
+          "title": "القراءة: الرحمة بالأطفال",
+          "title_en": "Reading: Mercy Toward Children",
+          "start_page": 54,
+          "end_page": 56,
+          "summary_ar": "نص عن رحمة الوالدين بالأطفال وحقوق الطفل في الرعاية والحماية.",
+          "summary_en": "A text on parents' mercy toward children and the child's right to care and protection.",
+          "key_ideas_ar": [
+            "رحمة الوالدين",
+            "حقوق الطفل",
+            "فهم المقروء"
+          ],
+          "key_ideas_en": [
+            "Parents' mercy",
+            "Children's rights",
+            "Reading comprehension"
+          ],
+          "keywords_ar": [
+            "الرحمة بالأطفال",
+            "حقوق الطفل",
+            "قراءة"
+          ],
+          "keywords_en": [
+            "mercy toward children",
+            "children's rights",
+            "reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "النص الشعري: من أجل الطفولة",
+          "title_en": "Poem: For the Sake of Childhood",
+          "start_page": 57,
+          "end_page": 59,
+          "summary_ar": "قصيدة \"من أجل الطفولة\" للشاعر بدوي الجبل (محمد سليمان الأحمد) في الدفاع عن الأطفال.",
+          "summary_en": "The poem \"For the Sake of Childhood\" by Badawi al-Jabal (Muhammad Sulayman al-Ahmad) in defence of children.",
+          "key_ideas_ar": [
+            "التعريف بالشاعر",
+            "عاطفة القصيدة",
+            "شرح الأبيات"
+          ],
+          "key_ideas_en": [
+            "About the poet",
+            "The poem's emotion",
+            "Explaining verses"
+          ],
+          "keywords_ar": [
+            "من أجل الطفولة",
+            "بدوي الجبل",
+            "الطفولة"
+          ],
+          "keywords_en": [
+            "for the sake of childhood",
+            "Badawi al-Jabal",
+            "childhood poem"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد اللغوية: رفع الفعل المضارع",
+          "title_en": "Grammar: The Present Verb in the Nominative",
+          "start_page": 60,
+          "end_page": 63,
+          "summary_ar": "رفع الفعل المضارع وعلامات رفعه: الضمة وثبوت النون.",
+          "summary_en": "The present verb in the nominative and its signs: damma and the retained nun.",
+          "key_ideas_ar": [
+            "متى يرفع المضارع",
+            "الضمة الظاهرة والمقدرة",
+            "ثبوت النون في الأفعال الخمسة"
+          ],
+          "key_ideas_en": [
+            "When the present verb is nominative",
+            "Visible and implied damma",
+            "Retained nun in the five verbs"
+          ],
+          "keywords_ar": [
+            "رفع الفعل المضارع",
+            "الأفعال الخمسة",
+            "المضارع المرفوع"
+          ],
+          "keywords_en": [
+            "present verb nominative",
+            "five verbs",
+            "Arabic grammar"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الإملاء: الألف الفارقة",
+          "title_en": "Dictation: The Separating Alif",
+          "start_page": 64,
+          "end_page": 65,
+          "summary_ar": "الألف الفارقة: الألف التي تكتب بعد واو الجماعة ولا تكتب بعد واو الفعل الأصلية أو جمع المذكر المضاف.",
+          "summary_en": "The separating alif: written after waw al-jama'a, but not after an original waw or a plural noun in idafa.",
+          "key_ideas_ar": [
+            "الألف بعد واو الجماعة",
+            "حالات عدم كتابتها"
+          ],
+          "key_ideas_en": [
+            "Alif after waw al-jama'a",
+            "When not to write it"
+          ],
+          "keywords_ar": [
+            "الألف الفارقة",
+            "واو الجماعة",
+            "إملاء"
+          ],
+          "keywords_en": [
+            "separating alif",
+            "waw al-jama'a",
+            "spelling"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "التعبير: كتابة فقرات مترابطة",
+          "title_en": "Composition: Writing Connected Paragraphs",
+          "start_page": 66,
+          "end_page": 66,
+          "summary_ar": "كتابة ثلاث فقرات مترابطة اعتمادًا على أفكار معطاة.",
+          "summary_en": "Writing three connected paragraphs based on given ideas.",
+          "key_ideas_ar": [
+            "ترتيب الأفكار",
+            "الربط بين الفقرات"
+          ],
+          "key_ideas_en": [
+            "Ordering ideas",
+            "Linking paragraphs"
+          ],
+          "keywords_ar": [
+            "فقرات مترابطة",
+            "تعبير",
+            "كتابة"
+          ],
+          "keywords_en": [
+            "connected paragraphs",
+            "composition",
+            "writing"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 66
+    },
+    {
+      "number": 6,
+      "title": "سنديانة من فلسطين",
+      "title_en": "An Oak Tree from Palestine",
+      "start_page": 67,
+      "lessons": [
+        {
+          "number": null,
+          "title": "القراءة: سنديانة من فلسطين",
+          "title_en": "Reading: An Oak Tree from Palestine",
+          "start_page": 67,
+          "end_page": 70,
+          "summary_ar": "نص للكاتب الفلسطيني وليد سيف عن السنديانة رمزًا للصمود والتجذر في أرض فلسطين.",
+          "summary_en": "A text by Palestinian writer Walid Saif about the oak tree as a symbol of steadfastness and roots in Palestine.",
+          "key_ideas_ar": [
+            "التعريف بالكاتب",
+            "رمزية السنديانة",
+            "فهم المقروء"
+          ],
+          "key_ideas_en": [
+            "About the author",
+            "Symbolism of the oak",
+            "Reading comprehension"
+          ],
+          "keywords_ar": [
+            "سنديانة من فلسطين",
+            "وليد سيف",
+            "قراءة"
+          ],
+          "keywords_en": [
+            "oak tree from Palestine",
+            "Walid Saif",
+            "reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد اللغوية: نصب الفعل المضارع",
+          "title_en": "Grammar: The Present Verb in the Subjunctive",
+          "start_page": 71,
+          "end_page": 74,
+          "summary_ar": "نصب الفعل المضارع بأدوات النصب (أن، لن، كي، حتى...) وعلامات نصبه.",
+          "summary_en": "The present verb in the subjunctive after particles (an, lan, kay, hatta...) and its signs.",
+          "key_ideas_ar": [
+            "أدوات النصب",
+            "الفتحة وحذف النون",
+            "إعراب المضارع المنصوب"
+          ],
+          "key_ideas_en": [
+            "Subjunctive particles",
+            "Fatha and dropping the nun",
+            "Parsing"
+          ],
+          "keywords_ar": [
+            "نصب الفعل المضارع",
+            "أدوات النصب",
+            "أن لن كي"
+          ],
+          "keywords_en": [
+            "present verb subjunctive",
+            "an lan kay",
+            "Arabic grammar"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "البلاغة: الطباق",
+          "title_en": "Rhetoric: Antithesis (Tibaq)",
+          "start_page": 75,
+          "end_page": 77,
+          "summary_ar": "الطباق: الجمع بين الكلمة وضدها، ونوعاه الإيجاب والسلب.",
+          "summary_en": "Tibaq (antithesis): pairing a word with its opposite, and its positive and negative types.",
+          "key_ideas_ar": [
+            "تعريف الطباق",
+            "طباق الإيجاب",
+            "طباق السلب"
+          ],
+          "key_ideas_en": [
+            "Definition of tibaq",
+            "Positive tibaq",
+            "Negative tibaq"
+          ],
+          "keywords_ar": [
+            "الطباق",
+            "المحسنات المعنوية",
+            "بلاغة"
+          ],
+          "keywords_en": [
+            "tibaq",
+            "antithesis",
+            "rhetoric"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الإملاء: أخطاء شائعة في كتابة الألف",
+          "title_en": "Dictation: Common Mistakes in Writing Alif",
+          "start_page": 78,
+          "end_page": 78,
+          "summary_ar": "أخطاء شائعة في كتابة الألف في آخر الفعل المضارع المعتل الآخر.",
+          "summary_en": "Common mistakes in writing alif at the end of weak-ending present verbs.",
+          "key_ideas_ar": [
+            "أحرف العلة",
+            "المضارع معتل الآخر",
+            "تصحيح الأخطاء"
+          ],
+          "key_ideas_en": [
+            "Weak letters",
+            "Weak-ending present verb",
+            "Correcting mistakes"
+          ],
+          "keywords_ar": [
+            "أخطاء الألف",
+            "المعتل الآخر",
+            "إملاء"
+          ],
+          "keywords_en": [
+            "alif mistakes",
+            "weak verbs",
+            "spelling"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الخط: كتابة عبارة بخطي النسخ والرقعة",
+          "title_en": "Handwriting: Copying a Phrase in Naskh and Ruq'a",
+          "start_page": 79,
+          "end_page": 79,
+          "summary_ar": "كتابة عبارة بخطي النسخ والرقعة.",
+          "summary_en": "Copying a phrase in Naskh and Ruq'a scripts.",
+          "key_ideas_ar": [
+            "خط النسخ",
+            "خط الرقعة"
+          ],
+          "key_ideas_en": [
+            "Naskh script",
+            "Ruq'a script"
+          ],
+          "keywords_ar": [
+            "خط النسخ",
+            "خط الرقعة",
+            "الخط العربي"
+          ],
+          "keywords_en": [
+            "Naskh",
+            "Ruq'a",
+            "handwriting"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "التعبير: فن التلخيص",
+          "title_en": "Composition: The Art of Summarizing",
+          "start_page": 80,
+          "end_page": 86,
+          "summary_ar": "فن التلخيص: إعادة صياغة النص بكلمات أقل مع الحفاظ على أفكاره الأساسية.",
+          "summary_en": "The art of summarising: rewriting a text in fewer words while keeping its main ideas.",
+          "key_ideas_ar": [
+            "تعريف التلخيص",
+            "خطوات التلخيص",
+            "الحفاظ على الأفكار الرئيسة"
+          ],
+          "key_ideas_en": [
+            "What summarising is",
+            "Steps to summarise",
+            "Keeping main ideas"
+          ],
+          "keywords_ar": [
+            "التلخيص",
+            "فن التلخيص",
+            "تعبير"
+          ],
+          "keywords_en": [
+            "summarizing",
+            "summary",
+            "composition"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 86
+    },
+    {
+      "number": 7,
+      "title": "زراعة الورد في غزة",
+      "title_en": "Growing Roses in Gaza",
+      "start_page": 87,
+      "lessons": [
+        {
+          "number": null,
+          "title": "القراءة: زراعة الورد في غزة",
+          "title_en": "Reading: Growing Roses in Gaza",
+          "start_page": 87,
+          "end_page": 91,
+          "summary_ar": "نص عن زراعة الورد في غزة وتصديره مصدرًا اقتصاديًا ورسالة جمال وأمل.",
+          "summary_en": "A text on growing and exporting roses in Gaza as an economic resource and a message of beauty and hope.",
+          "key_ideas_ar": [
+            "زراعة الورد في غزة",
+            "أهميتها الاقتصادية",
+            "فهم المقروء"
+          ],
+          "key_ideas_en": [
+            "Rose farming in Gaza",
+            "Its economic value",
+            "Reading comprehension"
+          ],
+          "keywords_ar": [
+            "زراعة الورد في غزة",
+            "الورد",
+            "غزة"
+          ],
+          "keywords_en": [
+            "roses in Gaza",
+            "flower farming",
+            "reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد اللغوية: جزم الفعل المضارع",
+          "title_en": "Grammar: The Present Verb in the Jussive",
+          "start_page": 92,
+          "end_page": 95,
+          "summary_ar": "جزم الفعل المضارع بأدوات الجزم (لم، لمّا، لام الأمر، لا الناهية) وعلامات جزمه.",
+          "summary_en": "The present verb in the jussive after lam, lamma, lam of command and la of prohibition, and its signs.",
+          "key_ideas_ar": [
+            "أدوات الجزم",
+            "السكون وحذف حرف العلة وحذف النون",
+            "إعراب المضارع المجزوم"
+          ],
+          "key_ideas_en": [
+            "Jussive particles",
+            "Sukun, dropping weak letter or nun",
+            "Parsing"
+          ],
+          "keywords_ar": [
+            "جزم الفعل المضارع",
+            "أدوات الجزم",
+            "لم لما"
+          ],
+          "keywords_en": [
+            "present verb jussive",
+            "lam lamma",
+            "Arabic grammar"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "البلاغة: المقابلة",
+          "title_en": "Rhetoric: Contrast (Muqabala)",
+          "start_page": 96,
+          "end_page": 96,
+          "summary_ar": "المقابلة: أن يؤتى بمعنيين أو أكثر ثم بما يقابلها على الترتيب.",
+          "summary_en": "Muqabala (contrast): bringing two or more meanings, then their opposites in the same order.",
+          "key_ideas_ar": [
+            "تعريف المقابلة",
+            "الفرق بين المقابلة والطباق"
+          ],
+          "key_ideas_en": [
+            "Definition of muqabala",
+            "Difference from tibaq"
+          ],
+          "keywords_ar": [
+            "المقابلة",
+            "المحسنات المعنوية",
+            "بلاغة"
+          ],
+          "keywords_en": [
+            "muqabala",
+            "contrast",
+            "rhetoric"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الإملاء: أخطاء شائعة في كتابة فعل الأمر معتل الآخر",
+          "title_en": "Dictation: Common Mistakes Writing Weak-Ending Imperatives",
+          "start_page": 97,
+          "end_page": 97,
+          "summary_ar": "أخطاء شائعة في كتابة فعل الأمر معتل الآخر بحذف حرف العلة.",
+          "summary_en": "Common mistakes in writing weak-ending imperative verbs by dropping the weak letter.",
+          "key_ideas_ar": [
+            "فعل الأمر معتل الآخر",
+            "حذف حرف العلة",
+            "تصحيح الأخطاء"
+          ],
+          "key_ideas_en": [
+            "Weak-ending imperative",
+            "Dropping the weak letter",
+            "Correcting mistakes"
+          ],
+          "keywords_ar": [
+            "فعل الأمر المعتل",
+            "أخطاء إملائية",
+            "إملاء"
+          ],
+          "keywords_en": [
+            "weak imperative",
+            "spelling mistakes",
+            "spelling"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 97
+    },
+    {
+      "number": 8,
+      "title": "قصة (ثم عاد)",
+      "title_en": "Story: (Then He Returned)",
+      "start_page": 98,
+      "lessons": [
+        {
+          "number": null,
+          "title": "القراءة: قصة (ثم عاد)",
+          "title_en": "Reading: Story (Then He Returned)",
+          "start_page": 98,
+          "end_page": 102,
+          "summary_ar": "قصة \"ثم عاد\" للكاتبة السورية حنان درويش، مع تحليل أحداثها وشخصياتها.",
+          "summary_en": "The short story \"Then He Returned\" by Syrian writer Hanan Darwish, with analysis of events and characters.",
+          "key_ideas_ar": [
+            "التعريف بالكاتبة",
+            "أحداث القصة وشخصياتها",
+            "عناصر القصة"
+          ],
+          "key_ideas_en": [
+            "About the author",
+            "Plot and characters",
+            "Story elements"
+          ],
+          "keywords_ar": [
+            "قصة ثم عاد",
+            "حنان درويش",
+            "قصة قصيرة"
+          ],
+          "keywords_en": [
+            "Then He Returned",
+            "Hanan Darwish",
+            "short story"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "النص الشعري: في المنفى",
+          "title_en": "Poem: In Exile",
+          "start_page": 103,
+          "end_page": 107,
+          "summary_ar": "قصيدة \"في المنفى\" للشاعر الفلسطيني محمد القيسي عن الغربة والحنين إلى الوطن.",
+          "summary_en": "The poem \"In Exile\" by Palestinian poet Muhammad al-Qaysi about exile and longing for the homeland.",
+          "key_ideas_ar": [
+            "التعريف بالشاعر",
+            "الحنين والغربة",
+            "شرح الأبيات"
+          ],
+          "key_ideas_en": [
+            "About the poet",
+            "Longing and exile",
+            "Explaining verses"
+          ],
+          "keywords_ar": [
+            "في المنفى",
+            "محمد القيسي",
+            "الغربة",
+            "شعر فلسطيني"
+          ],
+          "keywords_en": [
+            "In Exile",
+            "al-Qaysi",
+            "exile poem"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد اللغوية: المبتدأ والخبر",
+          "title_en": "Grammar: Subject and Predicate of Nominal Sentence",
+          "start_page": 108,
+          "end_page": 112,
+          "summary_ar": "المبتدأ والخبر: تعريفهما وأنواع الخبر وإعرابهما.",
+          "summary_en": "The subject and predicate of the nominal sentence: definitions, types of predicate and parsing.",
+          "key_ideas_ar": [
+            "تعريف المبتدأ والخبر",
+            "أنواع الخبر",
+            "الإعراب"
+          ],
+          "key_ideas_en": [
+            "Definitions",
+            "Types of predicate",
+            "Parsing"
+          ],
+          "keywords_ar": [
+            "المبتدأ والخبر",
+            "الجملة الاسمية",
+            "نحو"
+          ],
+          "keywords_en": [
+            "mubtada and khabar",
+            "nominal sentence",
+            "Arabic grammar"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "التعبير: تدريب على الرسالة الإخوانية",
+          "title_en": "Composition: Practising the Personal Letter",
+          "start_page": 113,
+          "end_page": 116,
+          "summary_ar": "كتابة رسالة إخوانية (شخصية) بعناصرها، مثل رسالة من ابن إلى أبيه.",
+          "summary_en": "Writing a personal (friendly) letter with its parts, such as a letter from a son to his father.",
+          "key_ideas_ar": [
+            "عناصر الرسالة الإخوانية",
+            "التحية والخاتمة",
+            "أسلوب الرسالة"
+          ],
+          "key_ideas_en": [
+            "Parts of a personal letter",
+            "Greeting and closing",
+            "Letter style"
+          ],
+          "keywords_ar": [
+            "الرسالة الإخوانية",
+            "كتابة رسالة",
+            "تعبير"
+          ],
+          "keywords_en": [
+            "personal letter",
+            "letter writing",
+            "composition"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 116
+    }
+  ]
+}

@@ -1,0 +1,467 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 12,
+  "track": "شرعي",
+  "section": "الثاني عشر- شرعي",
+  "subject": "الفقه الإسلامي",
+  "subject_en": "Islamic Jurisprudence (Transactions)",
+  "language": "ar",
+  "book_title": "الفقه الإسلامي (المعاملات) - الصف الثاني عشر - الفرع الشرعي",
+  "year": null,
+  "source_url": "https://moe.edu.ps/m/4150",
+  "pdf": "gaza/الثاني عشر- شرعي/01 الفقه الإسلامي.pdf",
+  "page_count": 65,
+  "same_book_as": [],
+  "notes": "Grade 12 Sharia stream. Text extraction of this PDF is garbled (legacy Arabic glyph font encoding), so there is no readable TOC; lessons were identified from the 'الدرس' heading pages and titles decoded by hand. Lessons only, no units. Lessons 9, 12 and 13 are absent from this package (condensed). Each lesson ends with an assessment (التقويم). Publication year not legible in the extracted text. Some title_en include subtopics seen in the lesson body (salam/istisna', murabaha).",
+  "units": [
+    {
+      "number": null,
+      "title": null,
+      "title_en": null,
+      "start_page": 2,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "العقد وأحكامه",
+          "title_en": "The Contract and Its Rulings",
+          "start_page": 2,
+          "end_page": 5,
+          "summary_ar": "مفهوم العقد والتصرف في الفقه الإسلامي والعلاقة بينهما، والتفريق بين الركن والشرط والسبب.",
+          "summary_en": "The concept of the contract and of legal acts in Islamic jurisprudence and how they relate, and the difference between a pillar, a condition and a cause.",
+          "key_ideas_ar": [
+            "تعريف العقد والتصرف",
+            "العلاقة بين العقد والتصرف",
+            "الفرق بين الركن والشرط والسبب"
+          ],
+          "key_ideas_en": [
+            "Definitions of contract and legal act",
+            "How contract and act relate",
+            "Pillar vs condition vs cause"
+          ],
+          "keywords_ar": [
+            "العقد في الفقه",
+            "التصرف",
+            "الركن والشرط",
+            "فقه المعاملات",
+            "فقه توجيهي"
+          ],
+          "keywords_en": [
+            "contract in Islamic law",
+            "Islamic jurisprudence",
+            "pillar and condition",
+            "fiqh of transactions"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": 2,
+          "title": "مقومات العقد (1)",
+          "title_en": "Elements of the Contract (1)",
+          "start_page": 6,
+          "end_page": 9,
+          "summary_ar": "صيغة العقد (الإيجاب والقبول) وشروطها وألفاظها، وحكم التعبير عن الإرادة بغير اللفظ.",
+          "summary_en": "The form of the contract (offer and acceptance), its conditions and wording, and expressing consent without words.",
+          "key_ideas_ar": [
+            "تعريف الصيغة",
+            "الفرق بين الإيجاب والقبول",
+            "شروط الصيغة",
+            "التعبير عن الإرادة بالكتابة أو الإشارة أو الفعل"
+          ],
+          "key_ideas_en": [
+            "Definition of the form",
+            "Offer vs acceptance",
+            "Conditions of the form",
+            "Expressing consent by writing, gesture or action"
+          ],
+          "keywords_ar": [
+            "الإيجاب والقبول",
+            "صيغة العقد",
+            "مقومات العقد",
+            "فقه"
+          ],
+          "keywords_en": [
+            "offer and acceptance",
+            "contract form",
+            "elements of contract",
+            "fiqh"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": 3,
+          "title": "مقومات العقد (2): المعقود عليه، العاقدان",
+          "title_en": "Elements of the Contract (2): Subject Matter and Contracting Parties",
+          "start_page": 10,
+          "end_page": 14,
+          "summary_ar": "المعقود عليه وشروطه، والعاقدان وأهليتهما: أهلية الوجوب وأهلية الأداء، وتصنيف الناس بحسب الأهلية.",
+          "summary_en": "The subject matter of the contract and its conditions, and the contracting parties and their capacity: capacity to hold rights and capacity to act.",
+          "key_ideas_ar": [
+            "شروط المعقود عليه",
+            "أهلية الوجوب وأهلية الأداء",
+            "أصناف الناس بحسب الأهلية",
+            "حكم تصرفات ناقص الأهلية"
+          ],
+          "key_ideas_en": [
+            "Conditions of the subject matter",
+            "Capacity to hold rights vs capacity to act",
+            "Categories of people by capacity",
+            "Rulings on acts of those with limited capacity"
+          ],
+          "keywords_ar": [
+            "المعقود عليه",
+            "العاقدان",
+            "الأهلية",
+            "أهلية الأداء"
+          ],
+          "keywords_en": [
+            "subject of contract",
+            "contracting parties",
+            "legal capacity",
+            "fiqh"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": 4,
+          "title": "عوارض الأهلية",
+          "title_en": "Impediments to Legal Capacity",
+          "start_page": 15,
+          "end_page": 18,
+          "summary_ar": "عوارض الأهلية التي تزيلها أو تنقصها، مثل الجنون والنوم والإغماء ومرض الموت، وحكم تصرفات أصحابها.",
+          "summary_en": "Impediments to legal capacity that remove or reduce it, such as insanity, sleep, fainting and terminal illness, and the rulings on such people's acts.",
+          "key_ideas_ar": [
+            "أقسام عوارض الأهلية",
+            "أحكام الجنون المطبق وغير المطبق",
+            "تصرفات النائم والمغمى عليه",
+            "تصرفات السفيه والمريض مرض الموت"
+          ],
+          "key_ideas_en": [
+            "Types of impediments",
+            "Rulings on continuous and intermittent insanity",
+            "Acts of the sleeping and unconscious",
+            "Acts of the foolish spender and the terminally ill"
+          ],
+          "keywords_ar": [
+            "عوارض الأهلية",
+            "الجنون",
+            "مرض الموت",
+            "السفه"
+          ],
+          "keywords_en": [
+            "impediments to capacity",
+            "insanity",
+            "terminal illness",
+            "fiqh"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": 5,
+          "title": "الولاية والوكالة",
+          "title_en": "Guardianship and Agency",
+          "start_page": 19,
+          "end_page": 23,
+          "summary_ar": "الولاية وأقسامها وشروط الولي، والوكالة ومشروعيتها وشروطها وأنواعها ومبطلاتها.",
+          "summary_en": "Guardianship, its types and the guardian's conditions, and agency (wakala): its legitimacy, conditions, types and what ends it.",
+          "key_ideas_ar": [
+            "تعريف الولاية وأقسامها",
+            "شروط الولي",
+            "مشروعية الوكالة وحكمتها",
+            "الوكالة العامة والخاصة ومبطلاتها"
+          ],
+          "key_ideas_en": [
+            "Definition and types of guardianship",
+            "Conditions of the guardian",
+            "Legitimacy and wisdom of agency",
+            "General and specific agency and what voids it"
+          ],
+          "keywords_ar": [
+            "الولاية",
+            "الوكالة",
+            "شروط الولي",
+            "مبطلات الوكالة"
+          ],
+          "keywords_en": [
+            "guardianship",
+            "agency wakala",
+            "guardian conditions",
+            "fiqh"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": 6,
+          "title": "عقد البيع",
+          "title_en": "The Sale Contract",
+          "start_page": 24,
+          "end_page": 28,
+          "summary_ar": "عقد البيع: تعريفه ومشروعيته وحكمته وأركانه وشروطه وآدابه.",
+          "summary_en": "The sale contract: its definition, legitimacy, wisdom, pillars, conditions and etiquette.",
+          "key_ideas_ar": [
+            "تعريف البيع ودليل مشروعيته",
+            "أركان البيع",
+            "شروط الانعقاد والصحة والنفاذ واللزوم",
+            "آداب البيع"
+          ],
+          "key_ideas_en": [
+            "Definition and evidence for sale",
+            "Pillars of sale",
+            "Conditions of formation, validity, effect and bindingness",
+            "Etiquette of selling"
+          ],
+          "keywords_ar": [
+            "عقد البيع",
+            "أركان البيع",
+            "شروط البيع",
+            "آداب البيع"
+          ],
+          "keywords_en": [
+            "sale contract",
+            "pillars of sale",
+            "conditions of sale",
+            "fiqh of trade"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": 7,
+          "title": "الخيارات (1)",
+          "title_en": "Options in Sales (1)",
+          "start_page": 29,
+          "end_page": 34,
+          "summary_ar": "الخيارات في البيع (1): خيار المجلس وخيار الشرط وخيار الرؤية وأحكامها وآراء العلماء فيها.",
+          "summary_en": "Options in sales (1): the option of the session, the option of condition and the option of inspection, their rulings and scholars' views.",
+          "key_ideas_ar": [
+            "الأصل في العقود اللزوم",
+            "خيار المجلس",
+            "خيار الشرط",
+            "خيار الرؤية"
+          ],
+          "key_ideas_en": [
+            "Contracts are binding by default",
+            "Option of the session",
+            "Option of condition",
+            "Option of inspection"
+          ],
+          "keywords_ar": [
+            "الخيارات في البيع",
+            "خيار المجلس",
+            "خيار الشرط",
+            "خيار الرؤية"
+          ],
+          "keywords_en": [
+            "options in sale",
+            "khiyar",
+            "option of session",
+            "option of inspection"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": 8,
+          "title": "الخيارات (2)",
+          "title_en": "Options in Sales (2)",
+          "start_page": 35,
+          "end_page": 38,
+          "summary_ar": "الخيارات في البيع (2): خيار التعيين وخيار العيب وشروطهما وحالات سقوطهما.",
+          "summary_en": "Options in sales (2): the option of selection and the option of defect, their conditions and when they lapse.",
+          "key_ideas_ar": [
+            "خيار التعيين وشروطه",
+            "خيار العيب وثبوته",
+            "حالات سقوط خيار العيب"
+          ],
+          "key_ideas_en": [
+            "Option of selection and its conditions",
+            "Option of defect and how it is established",
+            "When the defect option lapses"
+          ],
+          "keywords_ar": [
+            "خيار العيب",
+            "خيار التعيين",
+            "الخيارات",
+            "فقه البيوع"
+          ],
+          "keywords_en": [
+            "option of defect",
+            "option of selection",
+            "khiyar",
+            "fiqh"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": 10,
+          "title": "البيع الصحيح (1)",
+          "title_en": "Valid Sales (1): Salam and Istisna'",
+          "start_page": 39,
+          "end_page": 45,
+          "summary_ar": "من البيوع الصحيحة: بيع السلم وعقد الاستصناع، تعريفهما ومشروعيتهما وأركانهما وشروطهما وصورهما المعاصرة والفرق بينهما.",
+          "summary_en": "Valid sales: salam (advance payment sale) and istisna' (manufacturing contract) – definitions, legitimacy, pillars, conditions, modern forms and differences.",
+          "key_ideas_ar": [
+            "تعريف السلم والاستصناع",
+            "أركانهما وشروطهما",
+            "صور معاصرة لهما",
+            "الفرق بين السلم والاستصناع"
+          ],
+          "key_ideas_en": [
+            "Definitions of salam and istisna'",
+            "Their pillars and conditions",
+            "Modern applications",
+            "Differences between them"
+          ],
+          "keywords_ar": [
+            "بيع السلم",
+            "الاستصناع",
+            "البيوع الصحيحة",
+            "فقه"
+          ],
+          "keywords_en": [
+            "salam sale",
+            "istisna",
+            "valid sales",
+            "Islamic finance"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": 11,
+          "title": "البيع الصحيح (2)",
+          "title_en": "Valid Sales (2): Murabaha",
+          "start_page": 46,
+          "end_page": 50,
+          "summary_ar": "بيع المرابحة البسيطة والمرابحة للآمر بالشراء كما تجريها المصارف الإسلامية، وأحكامهما وحكم الخيانة فيها.",
+          "summary_en": "Murabaha (cost-plus sale), simple and \"to the purchase orderer\" as practised by Islamic banks, their rulings and the ruling on deception in them.",
+          "key_ideas_ar": [
+            "تعريف المرابحة وحكمها",
+            "شروط المرابحة البسيطة",
+            "المرابحة المركبة في المصارف الإسلامية",
+            "حكم الخيانة في المرابحة"
+          ],
+          "key_ideas_en": [
+            "Definition and ruling of murabaha",
+            "Conditions of simple murabaha",
+            "Compound murabaha in Islamic banks",
+            "Ruling on deception"
+          ],
+          "keywords_ar": [
+            "المرابحة",
+            "المرابحة للآمر بالشراء",
+            "المصارف الإسلامية",
+            "بيع المرابحة"
+          ],
+          "keywords_en": [
+            "murabaha",
+            "cost-plus sale",
+            "Islamic banks",
+            "Islamic finance"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": 14,
+          "title": "الصرف",
+          "title_en": "Currency Exchange (Sarf)",
+          "start_page": 51,
+          "end_page": 54,
+          "summary_ar": "الصرف (بيع العملات): تعريفه وحكمه وشروطه عند اتحاد العملة واختلافها، وحكم الأوراق النقدية والحوالة المصرفية.",
+          "summary_en": "Currency exchange (sarf): its definition, ruling and conditions when currencies are the same or different, and rulings on paper money and bank transfers.",
+          "key_ideas_ar": [
+            "تعريف الصرف ودليل مشروعيته",
+            "شروط الصرف عند اتحاد العملة واختلافها",
+            "الصرف في الأوراق النقدية",
+            "الحوالة المصرفية"
+          ],
+          "key_ideas_en": [
+            "Definition and evidence for sarf",
+            "Conditions for same and different currencies",
+            "Exchange of paper money",
+            "Bank transfers"
+          ],
+          "keywords_ar": [
+            "الصرف",
+            "تبديل العملات",
+            "الربا",
+            "الحوالة المصرفية"
+          ],
+          "keywords_en": [
+            "currency exchange",
+            "sarf",
+            "riba",
+            "bank transfer"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": 15,
+          "title": "الإجارة (1)",
+          "title_en": "Leasing (Ijara) (1)",
+          "start_page": 55,
+          "end_page": 58,
+          "summary_ar": "الإجارة (1): تعريفها ومشروعيتها والفرق بينها وبين الإعارة، وأركانها وشروطها وآثارها.",
+          "summary_en": "Leasing (ijara) (1): its definition and legitimacy, how it differs from lending (i'ara), and its pillars, conditions and effects.",
+          "key_ideas_ar": [
+            "تعريف الإجارة ودليل مشروعيتها",
+            "الفرق بين الإجارة والإعارة",
+            "أركان عقد الإجارة وشروطه",
+            "آثار عقد الإجارة"
+          ],
+          "key_ideas_en": [
+            "Definition and evidence for ijara",
+            "Ijara vs i'ara",
+            "Pillars and conditions",
+            "Effects of the lease"
+          ],
+          "keywords_ar": [
+            "الإجارة",
+            "عقد الإجارة",
+            "الإعارة",
+            "الإيجار"
+          ],
+          "keywords_en": [
+            "leasing",
+            "ijara",
+            "rent contract",
+            "fiqh"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": 16,
+          "title": "الإجارة (2)",
+          "title_en": "Leasing (Ijara) (2)",
+          "start_page": 59,
+          "end_page": 65,
+          "summary_ar": "الإجارة (2): إجارة الأعيان وإجارة الأعمال، والأجير الخاص والعام، وانتهاء الإجارة، وأحكام الخلوّ.",
+          "summary_en": "Leasing (ijara) (2): leasing things vs hiring labour, the private and general employee, how a lease ends, and rulings on key money (khuluw).",
+          "key_ideas_ar": [
+            "إجارة الأعيان وإجارة الأعمال",
+            "الأجير الخاص والأجير العام",
+            "حالات انتهاء الإجارة",
+            "الخلو وصوره"
+          ],
+          "key_ideas_en": [
+            "Leasing assets vs hiring work",
+            "Private vs general employee",
+            "When a lease ends",
+            "Key money and its forms"
+          ],
+          "keywords_ar": [
+            "إجارة الأعمال",
+            "الأجير الخاص والعام",
+            "الخلو",
+            "انتهاء الإجارة"
+          ],
+          "keywords_en": [
+            "hiring labour",
+            "employee in fiqh",
+            "key money",
+            "end of lease"
+          ],
+          "summary_low_confidence": true
+        }
+      ],
+      "end_page": 65
+    }
+  ]
+}

@@ -1,0 +1,447 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 12,
+  "track": "ريادة الأعمال",
+  "section": "الثاني عشر - ريادة الأعمال",
+  "subject": "الكيمياء",
+  "subject_en": "Chemistry",
+  "language": "ar",
+  "book_title": "المادة المطلوبة لمبحث الكيمياء – فرع الاقتصاد المنزلي – الدورة الاستثنائية توجيهي غزة – دورة شهر شباط 2025",
+  "year": 2025,
+  "source_url": "https://moe.edu.ps/m/4149",
+  "pdf": "gaza/الثاني عشر - ريادة الأعمال/07 الكيمياء.pdf",
+  "page_count": 1,
+  "same_book_as": [],
+  "notes": "Not a textbook: a one-page syllabus listing the required material for the Feb 2025 exceptional Tawjihi exam session in Gaza (labelled home-economics branch in the document, filed under entrepreneurship). Required textbook pages (printed pages of the grade-12 chemistry book, not in this PDF): unit 1 pp. 4-18, unit 2 pp. 40-57, unit 3 pp. 63-74, unit 4 pp. 85-104, plus related questions. Lesson order inside units 3-4 is reconstructed from a scrambled table; 'المركبات الغذائية' is as printed. All start_page values null.",
+  "units": [
+    {
+      "number": 1,
+      "title": "سرعة التفاعل والاتزان الكيميائي",
+      "title_en": "Reaction Rate and Chemical Equilibrium",
+      "start_page": null,
+      "lessons": [
+        {
+          "number": null,
+          "title": "مفهوم معدل سرعة التفاعل",
+          "title_en": "Concept of reaction rate",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "مفهوم معدل سرعة التفاعل الكيميائي وكيفية حسابه من تغير تراكيز المواد مع الزمن.",
+          "summary_en": "The meaning of reaction rate and how to calculate it from concentration changes over time.",
+          "key_ideas_ar": [
+            "تعريف سرعة التفاعل",
+            "حساب معدل استهلاك المتفاعلات وتكون النواتج"
+          ],
+          "key_ideas_en": [
+            "Definition of reaction rate",
+            "Calculating rates of consumption and formation"
+          ],
+          "keywords_ar": [
+            "سرعة التفاعل",
+            "معدل التفاعل",
+            "حساب سرعة التفاعل"
+          ],
+          "keywords_en": [
+            "reaction rate",
+            "rate of reaction",
+            "calculate rate"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": null,
+          "title": "نظرية التصادم",
+          "title_en": "Collision theory",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "نظرية التصادم وشروط التصادم الفعال وطاقة التنشيط اللازمة لحدوث التفاعل.",
+          "summary_en": "Collision theory, conditions for effective collisions and the activation energy a reaction needs.",
+          "key_ideas_ar": [
+            "التصادم الفعال",
+            "طاقة التنشيط",
+            "الاتجاه المناسب للتصادم"
+          ],
+          "key_ideas_en": [
+            "Effective collisions",
+            "Activation energy",
+            "Correct collision orientation"
+          ],
+          "keywords_ar": [
+            "نظرية التصادم",
+            "طاقة التنشيط",
+            "التصادم الفعال"
+          ],
+          "keywords_en": [
+            "collision theory",
+            "activation energy",
+            "effective collision"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": null,
+          "title": "العوامل المؤثرة في سرعة التفاعل",
+          "title_en": "Factors affecting reaction rate",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "العوامل التي تزيد أو تقلل سرعة التفاعل كالتركيز ودرجة الحرارة ومساحة السطح والعامل المساعد.",
+          "summary_en": "Factors that speed up or slow down reactions, such as concentration, temperature, surface area and catalysts.",
+          "key_ideas_ar": [
+            "أثر التركيز ودرجة الحرارة",
+            "أثر مساحة السطح",
+            "دور العامل المساعد"
+          ],
+          "key_ideas_en": [
+            "Effect of concentration and temperature",
+            "Effect of surface area",
+            "Role of catalysts"
+          ],
+          "keywords_ar": [
+            "العوامل المؤثرة في سرعة التفاعل",
+            "العامل المساعد",
+            "درجة الحرارة"
+          ],
+          "keywords_en": [
+            "factors affecting reaction rate",
+            "catalyst",
+            "temperature"
+          ],
+          "summary_low_confidence": true
+        }
+      ],
+      "end_page": null
+    },
+    {
+      "number": 2,
+      "title": "الحموض والقواعد",
+      "title_en": "Acids and Bases",
+      "start_page": null,
+      "lessons": [
+        {
+          "number": null,
+          "title": "الخواص العامة للحموض والقواعد",
+          "title_en": "General properties of acids and bases",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "الخواص العامة للحموض والقواعد مثل الطعم وأثرها في الكواشف وتفاعلاتها.",
+          "summary_en": "General properties of acids and bases such as taste, effect on indicators and their reactions.",
+          "key_ideas_ar": [
+            "خواص الحموض",
+            "خواص القواعد",
+            "الكواشف"
+          ],
+          "key_ideas_en": [
+            "Properties of acids",
+            "Properties of bases",
+            "Indicators"
+          ],
+          "keywords_ar": [
+            "الحموض والقواعد",
+            "خواص الحموض",
+            "الكواشف",
+            "القواعد"
+          ],
+          "keywords_en": [
+            "acids and bases",
+            "properties of acids",
+            "indicators",
+            "bases"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": null,
+          "title": "تطور مفهومي الحمض والقاعدة",
+          "title_en": "Development of acid-base concepts",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "تطور مفهومي الحمض والقاعدة عبر تعريفات أرهينيوس وبرونستد-لوري ولويس.",
+          "summary_en": "How the definitions of acids and bases developed: Arrhenius, Brønsted-Lowry and Lewis.",
+          "key_ideas_ar": [
+            "مفهوم أرهينيوس",
+            "مفهوم برونستد-لوري والأزواج المترافقة",
+            "مفهوم لويس"
+          ],
+          "key_ideas_en": [
+            "Arrhenius concept",
+            "Brønsted-Lowry concept and conjugate pairs",
+            "Lewis concept"
+          ],
+          "keywords_ar": [
+            "تعريف الحمض والقاعدة",
+            "أرهينيوس",
+            "برونستد لوري",
+            "لويس"
+          ],
+          "keywords_en": [
+            "acid base definitions",
+            "Arrhenius",
+            "Bronsted-Lowry",
+            "Lewis acid"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": null,
+          "title": "التأين الذاتي للماء والرقم الهيدروجيني",
+          "title_en": "Self-ionization of water and pH",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "التأين الذاتي للماء وثابت تأين الماء، ومفهوم الرقم الهيدروجيني pH وحسابه.",
+          "summary_en": "Self-ionisation of water, the water ionisation constant, and the meaning and calculation of pH.",
+          "key_ideas_ar": [
+            "التأين الذاتي للماء",
+            "ثابت تأين الماء",
+            "حساب الرقم الهيدروجيني pH"
+          ],
+          "key_ideas_en": [
+            "Self-ionisation of water",
+            "Ion product of water",
+            "Calculating pH"
+          ],
+          "keywords_ar": [
+            "الرقم الهيدروجيني",
+            "pH",
+            "تأين الماء",
+            "الحموضة"
+          ],
+          "keywords_en": [
+            "pH",
+            "self-ionization of water",
+            "Kw",
+            "acidity"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": null,
+          "title": "الحموض والقواعد الضعيفة",
+          "title_en": "Weak acids and bases",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "الحموض والقواعد الضعيفة التي تتأين جزئياً في الماء وثوابت تأينها.",
+          "summary_en": "Weak acids and bases that only partly ionise in water, and their ionisation constants.",
+          "key_ideas_ar": [
+            "الفرق بين الحمض القوي والضعيف",
+            "التأين الجزئي",
+            "ثابت تأين الحمض أو القاعدة"
+          ],
+          "key_ideas_en": [
+            "Strong vs weak acids",
+            "Partial ionisation",
+            "Acid/base ionisation constants"
+          ],
+          "keywords_ar": [
+            "الحموض الضعيفة",
+            "القواعد الضعيفة",
+            "ثابت التأين",
+            "الحمض الضعيف"
+          ],
+          "keywords_en": [
+            "weak acids",
+            "weak bases",
+            "ionization constant",
+            "Ka"
+          ],
+          "summary_low_confidence": true
+        }
+      ],
+      "end_page": null
+    },
+    {
+      "number": 3,
+      "title": "الكيمياء العضوية",
+      "title_en": "Organic Chemistry",
+      "start_page": null,
+      "lessons": [
+        {
+          "number": null,
+          "title": "المركبات الغذائية",
+          "title_en": "Food compounds",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "المركبات الغذائية العضوية الرئيسية مثل الكربوهيدرات والدهون والبروتينات.",
+          "summary_en": "The main organic food compounds such as carbohydrates, fats and proteins.",
+          "key_ideas_ar": [
+            "الكربوهيدرات",
+            "الدهون والزيوت",
+            "البروتينات"
+          ],
+          "key_ideas_en": [
+            "Carbohydrates",
+            "Fats and oils",
+            "Proteins"
+          ],
+          "keywords_ar": [
+            "المركبات الغذائية",
+            "الكربوهيدرات",
+            "البروتينات",
+            "الدهون"
+          ],
+          "keywords_en": [
+            "food compounds",
+            "carbohydrates",
+            "proteins",
+            "fats"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": null,
+          "title": "هاليدات الألكيل",
+          "title_en": "Alkyl halides",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "هاليدات الألكيل: مركبات عضوية تحتوي على هالوجين، وتسميتها وبعض تفاعلاتها.",
+          "summary_en": "Alkyl halides: organic compounds containing a halogen, their naming and some reactions.",
+          "key_ideas_ar": [
+            "تعريف هاليدات الألكيل",
+            "تسمية هاليدات الألكيل",
+            "تفاعلات هاليدات الألكيل"
+          ],
+          "key_ideas_en": [
+            "Definition of alkyl halides",
+            "Naming alkyl halides",
+            "Reactions of alkyl halides"
+          ],
+          "keywords_ar": [
+            "هاليدات الألكيل",
+            "الهاليدات",
+            "الكيمياء العضوية"
+          ],
+          "keywords_en": [
+            "alkyl halides",
+            "haloalkanes",
+            "organic chemistry"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": null,
+          "title": "الكحولات",
+          "title_en": "Alcohols",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "الكحولات: مجموعة الهيدروكسيل وتسمية الكحولات وتصنيفها وبعض تفاعلاتها.",
+          "summary_en": "Alcohols: the hydroxyl group, naming and classifying alcohols, and some reactions.",
+          "key_ideas_ar": [
+            "مجموعة الهيدروكسيل",
+            "تسمية الكحولات",
+            "تصنيف الكحولات وتفاعلاتها"
+          ],
+          "key_ideas_en": [
+            "The hydroxyl group",
+            "Naming alcohols",
+            "Classifying alcohols and their reactions"
+          ],
+          "keywords_ar": [
+            "الكحولات",
+            "الإيثانول",
+            "مجموعة الهيدروكسيل"
+          ],
+          "keywords_en": [
+            "alcohols",
+            "ethanol",
+            "hydroxyl group"
+          ],
+          "summary_low_confidence": true
+        }
+      ],
+      "end_page": null
+    },
+    {
+      "number": 4,
+      "title": "الكيمياء في حياتنا",
+      "title_en": "Chemistry in Our Lives",
+      "start_page": null,
+      "lessons": [
+        {
+          "number": null,
+          "title": "الغذاء والطاقة",
+          "title_en": "Food and energy",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "الغذاء كمصدر للطاقة في الجسم، والمواد الغذائية التي تزود الجسم بالطاقة.",
+          "summary_en": "Food as the body's energy source and the nutrients that supply energy.",
+          "key_ideas_ar": [
+            "الغذاء مصدر الطاقة",
+            "العناصر الغذائية المزودة للطاقة"
+          ],
+          "key_ideas_en": [
+            "Food as an energy source",
+            "Energy-giving nutrients"
+          ],
+          "keywords_ar": [
+            "الغذاء والطاقة",
+            "السعرات الحرارية",
+            "الكيمياء في حياتنا"
+          ],
+          "keywords_en": [
+            "food and energy",
+            "calories",
+            "chemistry in daily life"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": null,
+          "title": "الغذاء والبناء",
+          "title_en": "Food and growth",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "دور الغذاء في بناء الجسم ونموه، والمواد الغذائية اللازمة لذلك.",
+          "summary_en": "The role of food in building and growing the body, and the nutrients needed.",
+          "key_ideas_ar": [
+            "الغذاء ونمو الجسم",
+            "العناصر الغذائية البانية"
+          ],
+          "key_ideas_en": [
+            "Food and body growth",
+            "Body-building nutrients"
+          ],
+          "keywords_ar": [
+            "الغذاء والبناء",
+            "البروتينات",
+            "النمو"
+          ],
+          "keywords_en": [
+            "food and growth",
+            "proteins",
+            "body building"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": null,
+          "title": "الغذاء والوقاية",
+          "title_en": "Food and protection",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "دور الغذاء في وقاية الجسم من الأمراض، والمواد الغذائية الواقية.",
+          "summary_en": "The role of food in protecting the body from disease, and protective nutrients.",
+          "key_ideas_ar": [
+            "الغذاء والوقاية من الأمراض",
+            "العناصر الغذائية الواقية"
+          ],
+          "key_ideas_en": [
+            "Food and disease prevention",
+            "Protective nutrients"
+          ],
+          "keywords_ar": [
+            "الغذاء والوقاية",
+            "الفيتامينات",
+            "الأملاح المعدنية"
+          ],
+          "keywords_en": [
+            "food and protection",
+            "vitamins",
+            "minerals"
+          ],
+          "summary_low_confidence": true
+        }
+      ],
+      "end_page": null
+    }
+  ]
+}

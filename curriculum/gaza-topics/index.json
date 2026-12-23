@@ -1,0 +1,1244 @@
+[
+  {
+    "grade": 1,
+    "track": null,
+    "subject": "التربية الوطنية",
+    "subject_en": "National and Life Education",
+    "units": 4,
+    "lessons": 20,
+    "file": "الصف الأول/01 التربية الوطنية.json"
+  },
+  {
+    "grade": 1,
+    "track": null,
+    "subject": "اللغة الانجليزية",
+    "subject_en": "English",
+    "units": 14,
+    "lessons": 42,
+    "file": "الصف الأول/02 اللغة الانجليزية.json"
+  },
+  {
+    "grade": 1,
+    "track": null,
+    "subject": "الرياضيات",
+    "subject_en": "Mathematics",
+    "units": 4,
+    "lessons": 46,
+    "file": "الصف الأول/03 الرياضيات.json"
+  },
+  {
+    "grade": 1,
+    "track": null,
+    "subject": "لغتنا الجميلة",
+    "subject_en": "Arabic Language (Our Beautiful Language)",
+    "units": 1,
+    "lessons": 30,
+    "file": "الصف الأول/04 لغتنا الجميلة.json"
+  },
+  {
+    "grade": 2,
+    "track": null,
+    "subject": "التربية الوطنية",
+    "subject_en": "National and Life Education",
+    "units": 1,
+    "lessons": 20,
+    "file": "الصف الثاني/01 التربية الوطنية.json"
+  },
+  {
+    "grade": 2,
+    "track": null,
+    "subject": "اللغة الانجليزية",
+    "subject_en": "English",
+    "units": 14,
+    "lessons": 42,
+    "file": "الصف الثاني/02 اللغة الانجليزية.json"
+  },
+  {
+    "grade": 2,
+    "track": null,
+    "subject": "الرياضيات",
+    "subject_en": "Mathematics",
+    "units": 1,
+    "lessons": 37,
+    "file": "الصف الثاني/03 الرياضيات.json"
+  },
+  {
+    "grade": 2,
+    "track": null,
+    "subject": "لغتنا الجميلة",
+    "subject_en": "Arabic Language (Our Beautiful Language)",
+    "units": 1,
+    "lessons": 12,
+    "file": "الصف الثاني/04 لغتنا الجميلة.json"
+  },
+  {
+    "grade": 3,
+    "track": null,
+    "subject": "العلوم والحياة",
+    "subject_en": "Science and Life",
+    "units": 4,
+    "lessons": 17,
+    "file": "الصف الثالث/01 العلوم والحياة.json"
+  },
+  {
+    "grade": 3,
+    "track": null,
+    "subject": "اللغة الانجليزية",
+    "subject_en": "English",
+    "units": 14,
+    "lessons": 39,
+    "file": "الصف الثالث/02 اللغة الانجليزية.json"
+  },
+  {
+    "grade": 3,
+    "track": null,
+    "subject": "الرياضيات",
+    "subject_en": "Mathematics",
+    "units": 1,
+    "lessons": 41,
+    "file": "الصف الثالث/03 الرياضيات.json"
+  },
+  {
+    "grade": 3,
+    "track": null,
+    "subject": "لغتنا الجميلة",
+    "subject_en": "Arabic Language (Our Beautiful Language)",
+    "units": 1,
+    "lessons": 12,
+    "file": "الصف الثالث/04 لغتنا الجميلة.json"
+  },
+  {
+    "grade": 4,
+    "track": null,
+    "subject": "العلوم والحياة",
+    "subject_en": "Science and Life",
+    "units": 4,
+    "lessons": 27,
+    "file": "الصف الرابع/01 العلوم والحياة.json"
+  },
+  {
+    "grade": 4,
+    "track": null,
+    "subject": "اللغة الانجليزية",
+    "subject_en": "English",
+    "units": 14,
+    "lessons": 0,
+    "file": "الصف الرابع/02 اللغة الانجليزية.json"
+  },
+  {
+    "grade": 4,
+    "track": null,
+    "subject": "الرياضيات",
+    "subject_en": "Mathematics",
+    "units": 1,
+    "lessons": 38,
+    "file": "الصف الرابع/03 الرياضيات.json"
+  },
+  {
+    "grade": 4,
+    "track": null,
+    "subject": "لغتنا الجميلة",
+    "subject_en": "Arabic Language (Our Beautiful Language)",
+    "units": 1,
+    "lessons": 12,
+    "file": "الصف الرابع/04 لغتنا الجميلة.json"
+  },
+  {
+    "grade": 5,
+    "track": null,
+    "subject": "العلوم والحياة",
+    "subject_en": "Science and Life",
+    "units": 4,
+    "lessons": 15,
+    "file": "الصف الخامس/01 العلوم والحياة.json"
+  },
+  {
+    "grade": 5,
+    "track": null,
+    "subject": "اللغة الانجليزية",
+    "subject_en": "English",
+    "units": 14,
+    "lessons": 35,
+    "file": "الصف الخامس/02 اللغة الانجليزية.json"
+  },
+  {
+    "grade": 5,
+    "track": null,
+    "subject": "الرياضيات",
+    "subject_en": "Mathematics",
+    "units": 1,
+    "lessons": 22,
+    "file": "الصف الخامس/03 الرياضيات.json"
+  },
+  {
+    "grade": 5,
+    "track": null,
+    "subject": "لغتنا الجميلة",
+    "subject_en": "Arabic Language (Our Beautiful Language)",
+    "units": 8,
+    "lessons": 47,
+    "file": "الصف الخامس/04 لغتنا الجميلة.json"
+  },
+  {
+    "grade": 6,
+    "track": null,
+    "subject": "العلوم والحياة",
+    "subject_en": "Science and Life",
+    "units": 4,
+    "lessons": 18,
+    "file": "الصف السادس/01 العلوم والحياة.json"
+  },
+  {
+    "grade": 6,
+    "track": null,
+    "subject": "اللغة الانجليزية",
+    "subject_en": "English",
+    "units": 14,
+    "lessons": 46,
+    "file": "الصف السادس/02 اللغة الانجليزية.json"
+  },
+  {
+    "grade": 6,
+    "track": null,
+    "subject": "الرياضيات",
+    "subject_en": "Mathematics",
+    "units": 1,
+    "lessons": 26,
+    "file": "الصف السادس/03 الرياضيات.json"
+  },
+  {
+    "grade": 6,
+    "track": null,
+    "subject": "لغتنا الجميلة",
+    "subject_en": "Arabic Language (Our Beautiful Language)",
+    "units": 12,
+    "lessons": 46,
+    "file": "الصف السادس/04 لغتنا الجميلة.json"
+  },
+  {
+    "grade": 7,
+    "track": null,
+    "subject": "العلوم والحياة",
+    "subject_en": "Science and Life",
+    "units": 4,
+    "lessons": 30,
+    "file": "الصف السابع/01 العلوم والحياة.json"
+  },
+  {
+    "grade": 7,
+    "track": null,
+    "subject": "اللغة الانجليزية",
+    "subject_en": "English",
+    "units": 14,
+    "lessons": 0,
+    "file": "الصف السابع/02 اللغة الانجليزية.json"
+  },
+  {
+    "grade": 7,
+    "track": null,
+    "subject": "الرياضيات",
+    "subject_en": "Mathematics",
+    "units": 1,
+    "lessons": 35,
+    "file": "الصف السابع/03 الرياضيات.json"
+  },
+  {
+    "grade": 7,
+    "track": null,
+    "subject": "لغتنا الجميلة",
+    "subject_en": "Arabic Language",
+    "units": 15,
+    "lessons": 44,
+    "file": "الصف السابع/04 لغتنا الجميلة.json"
+  },
+  {
+    "grade": 8,
+    "track": null,
+    "subject": "العلوم والحياة",
+    "subject_en": "Science and Life",
+    "units": 1,
+    "lessons": 19,
+    "file": "الصف الثامن/01 العلوم والحياة.json"
+  },
+  {
+    "grade": 8,
+    "track": null,
+    "subject": "اللغة الانجليزية",
+    "subject_en": "English",
+    "units": 12,
+    "lessons": 41,
+    "file": "الصف الثامن/02 اللغة الانجليزية.json"
+  },
+  {
+    "grade": 8,
+    "track": null,
+    "subject": "الرياضيات",
+    "subject_en": "Mathematics",
+    "units": 1,
+    "lessons": 28,
+    "file": "الصف الثامن/03 الرياضيات.json"
+  },
+  {
+    "grade": 8,
+    "track": null,
+    "subject": "لغتنا الجميلة",
+    "subject_en": "Arabic Language (Our Beautiful Language)",
+    "units": 8,
+    "lessons": 40,
+    "file": "الصف الثامن/04 لغتنا الجميلة.json"
+  },
+  {
+    "grade": 9,
+    "track": null,
+    "subject": "العلوم والحياة",
+    "subject_en": "Science and Life",
+    "units": 1,
+    "lessons": 19,
+    "file": "الصف التاسع/01 العلوم والحياة.json"
+  },
+  {
+    "grade": 9,
+    "track": null,
+    "subject": "اللغة الانجليزية",
+    "subject_en": "English",
+    "units": 12,
+    "lessons": 40,
+    "file": "الصف التاسع/02 اللغة الانجليزية.json"
+  },
+  {
+    "grade": 9,
+    "track": null,
+    "subject": "الرياضيات",
+    "subject_en": "Mathematics",
+    "units": 4,
+    "lessons": 30,
+    "file": "الصف التاسع/03 الرياضيات.json"
+  },
+  {
+    "grade": 9,
+    "track": null,
+    "subject": "لغتنا الجميلة",
+    "subject_en": "Arabic Language",
+    "units": 12,
+    "lessons": 44,
+    "file": "الصف التاسع/04 لغتنا الجميلة.json"
+  },
+  {
+    "grade": 10,
+    "track": null,
+    "subject": "اللغة العربية / المسار المهني",
+    "subject_en": "Arabic Language",
+    "units": 4,
+    "lessons": 18,
+    "file": "الصف العاشر/01 اللغة العربية - المسار المهني.json"
+  },
+  {
+    "grade": 10,
+    "track": null,
+    "subject": "اللغة العربية",
+    "subject_en": "Arabic Language",
+    "units": 13,
+    "lessons": 39,
+    "file": "الصف العاشر/02 اللغة العربية.json"
+  },
+  {
+    "grade": 10,
+    "track": null,
+    "subject": "اللغة الإنجليزية",
+    "subject_en": "English",
+    "units": 10,
+    "lessons": 31,
+    "file": "الصف العاشر/03 اللغة الإنجليزية.json"
+  },
+  {
+    "grade": 10,
+    "track": null,
+    "subject": "العلوم الحياتية",
+    "subject_en": "Biology (Life Sciences)",
+    "units": 9,
+    "lessons": 25,
+    "file": "الصف العاشر/04 العلوم الحياتية.json"
+  },
+  {
+    "grade": 10,
+    "track": null,
+    "subject": "الفيزياء",
+    "subject_en": "Physics",
+    "units": 5,
+    "lessons": 21,
+    "file": "الصف العاشر/05 الفيزياء.json"
+  },
+  {
+    "grade": 10,
+    "track": null,
+    "subject": "الكيمياء",
+    "subject_en": "Chemistry",
+    "units": 4,
+    "lessons": 12,
+    "file": "الصف العاشر/06 الكيمياء.json"
+  },
+  {
+    "grade": 10,
+    "track": null,
+    "subject": "الرياضيات",
+    "subject_en": "Mathematics",
+    "units": 4,
+    "lessons": 27,
+    "file": "الصف العاشر/07 الرياضيات.json"
+  },
+  {
+    "grade": 10,
+    "track": null,
+    "subject": "رياضيات مهني",
+    "subject_en": "Vocational Mathematics",
+    "units": 4,
+    "lessons": 23,
+    "file": "الصف العاشر/08 رياضيات مهني.json"
+  },
+  {
+    "grade": 11,
+    "track": "العلوم الإنسانية",
+    "subject": "التربية الإسلامية",
+    "subject_en": "Islamic Education",
+    "units": 2,
+    "lessons": 27,
+    "file": "الحادي عشر - العلوم الإنسانية/01 التربية الإسلامية.json"
+  },
+  {
+    "grade": 11,
+    "track": "العلوم الإنسانية",
+    "subject": "اللغة العربية- الأدب والبلاغة",
+    "subject_en": "Arabic Language – Literature and Rhetoric",
+    "units": 4,
+    "lessons": 21,
+    "file": "الحادي عشر - العلوم الإنسانية/02 اللغة العربية- الأدب والبلاغة.json"
+  },
+  {
+    "grade": 11,
+    "track": "العلوم الإنسانية",
+    "subject": "اللغة العربية- المطالعة والقواعد والعروض والتعبير",
+    "subject_en": "Arabic Language (1): Reading, Grammar, Prosody and Composition",
+    "units": 8,
+    "lessons": 20,
+    "file": "الحادي عشر - العلوم الإنسانية/03 اللغة العربية- المطالعة والقواعد والعروض والتعبير.json"
+  },
+  {
+    "grade": 11,
+    "track": "العلوم الإنسانية",
+    "subject": "اللغة الإنجليزية",
+    "subject_en": "English",
+    "units": 8,
+    "lessons": 31,
+    "file": "الحادي عشر - العلوم الإنسانية/04 اللغة الإنجليزية.json"
+  },
+  {
+    "grade": 11,
+    "track": "العلوم الإنسانية",
+    "subject": "الدراسات التاريخية",
+    "subject_en": "Historical Studies",
+    "units": 4,
+    "lessons": 14,
+    "file": "الحادي عشر - العلوم الإنسانية/05 الدراسات التاريخية.json"
+  },
+  {
+    "grade": 11,
+    "track": "العلوم الإنسانية",
+    "subject": "الدراسات الجغرافية",
+    "subject_en": "Geographical Studies",
+    "units": 8,
+    "lessons": 12,
+    "file": "الحادي عشر - العلوم الإنسانية/06 الدراسات الجغرافية.json"
+  },
+  {
+    "grade": 11,
+    "track": "العلوم الإنسانية",
+    "subject": "الثقافة العلمية",
+    "subject_en": "Scientific Culture (Humanities stream)",
+    "units": 4,
+    "lessons": 11,
+    "file": "الحادي عشر - العلوم الإنسانية/07 الثقافة العلمية.json"
+  },
+  {
+    "grade": 11,
+    "track": "العلوم الإنسانية",
+    "subject": "الرياضيات",
+    "subject_en": "Mathematics",
+    "units": 3,
+    "lessons": 9,
+    "file": "الحادي عشر - العلوم الإنسانية/08 الرياضيات.json"
+  },
+  {
+    "grade": 11,
+    "track": "العلوم الإنسانية",
+    "subject": "تكنولوجيا المعلومات",
+    "subject_en": "Technology (Information Technology)",
+    "units": 3,
+    "lessons": 5,
+    "file": "الحادي عشر - العلوم الإنسانية/09 تكنولوجيا المعلومات.json"
+  },
+  {
+    "grade": 11,
+    "track": "العلوم الإنسانية",
+    "subject": "التربية المسيحية",
+    "subject_en": "Christian Religious Education",
+    "units": 1,
+    "lessons": 14,
+    "file": "الحادي عشر - العلوم الإنسانية/10 التربية المسيحية.json"
+  },
+  {
+    "grade": 11,
+    "track": "ريادة الأعمال",
+    "subject": "التربية الإسلامية",
+    "subject_en": "Islamic Education",
+    "units": 2,
+    "lessons": 27,
+    "file": "الحادي عشر - ريادة الأعمال/01 التربية الإسلامية.json"
+  },
+  {
+    "grade": 11,
+    "track": "ريادة الأعمال",
+    "subject": "اللغة العربية",
+    "subject_en": "Arabic Language (1): Reading, Grammar, Prosody and Composition",
+    "units": 8,
+    "lessons": 20,
+    "file": "الحادي عشر - ريادة الأعمال/02 اللغة العربية.json"
+  },
+  {
+    "grade": 11,
+    "track": "ريادة الأعمال",
+    "subject": "اللغة الإنجليزية",
+    "subject_en": "English",
+    "units": 8,
+    "lessons": 31,
+    "file": "الحادي عشر - ريادة الأعمال/03 اللغة الإنجليزية.json"
+  },
+  {
+    "grade": 11,
+    "track": "ريادة الأعمال",
+    "subject": "الرياضيات",
+    "subject_en": "Mathematics",
+    "units": 1,
+    "lessons": 20,
+    "file": "الحادي عشر - ريادة الأعمال/04 الرياضيات.json"
+  },
+  {
+    "grade": 11,
+    "track": "ريادة الأعمال",
+    "subject": "تكنولوجيا المعلومات",
+    "subject_en": "Technology (Information Technology)",
+    "units": 3,
+    "lessons": 5,
+    "file": "الحادي عشر - ريادة الأعمال/05 تكنولوجيا المعلومات.json"
+  },
+  {
+    "grade": 11,
+    "track": "ريادة الأعمال",
+    "subject": "التربية المسيحية",
+    "subject_en": "Christian Religious Education",
+    "units": 1,
+    "lessons": 14,
+    "file": "الحادي عشر - ريادة الأعمال/06 التربية المسيحية.json"
+  },
+  {
+    "grade": 11,
+    "track": "صناعي",
+    "subject": "التربية الإسلامية",
+    "subject_en": "Islamic Education",
+    "units": 2,
+    "lessons": 27,
+    "file": "الحادي عشر - صناعي/01 التربية الإسلامية.json"
+  },
+  {
+    "grade": 11,
+    "track": "صناعي",
+    "subject": "اللغة العربية",
+    "subject_en": "Arabic Language (1): Reading, Grammar, Prosody and Composition",
+    "units": 8,
+    "lessons": 20,
+    "file": "الحادي عشر - صناعي/02 اللغة العربية.json"
+  },
+  {
+    "grade": 11,
+    "track": "صناعي",
+    "subject": "اللغة الإنجليزية",
+    "subject_en": "English",
+    "units": 8,
+    "lessons": 31,
+    "file": "الحادي عشر - صناعي/03 اللغة الإنجليزية.json"
+  },
+  {
+    "grade": 11,
+    "track": "صناعي",
+    "subject": "الرياضيات",
+    "subject_en": "Mathematics (Scientific and Industrial streams)",
+    "units": 4,
+    "lessons": 22,
+    "file": "الحادي عشر - صناعي/04 الرياضيات.json"
+  },
+  {
+    "grade": 11,
+    "track": "صناعي",
+    "subject": "الفيزياء",
+    "subject_en": "Physics",
+    "units": 8,
+    "lessons": 32,
+    "file": "الحادي عشر - صناعي/05 الفيزياء.json"
+  },
+  {
+    "grade": 11,
+    "track": "صناعي",
+    "subject": "تكنولوجيا المعلومات",
+    "subject_en": "Information Technology",
+    "units": 3,
+    "lessons": 7,
+    "file": "الحادي عشر - صناعي/06 تكنولوجيا المعلومات.json"
+  },
+  {
+    "grade": 11,
+    "track": "صناعي",
+    "subject": "التربية المسيحية",
+    "subject_en": "Christian Religious Education",
+    "units": 1,
+    "lessons": 14,
+    "file": "الحادي عشر - صناعي/07 التربية المسيحية.json"
+  },
+  {
+    "grade": 11,
+    "track": "علمي",
+    "subject": "التربية الإسلامية",
+    "subject_en": "Islamic Education",
+    "units": 2,
+    "lessons": 27,
+    "file": "الحادي عشر - علمي/01 التربية الإسلامية.json"
+  },
+  {
+    "grade": 11,
+    "track": "علمي",
+    "subject": "اللغة العربية",
+    "subject_en": "Arabic Language (1): Reading, Grammar, Prosody and Composition",
+    "units": 8,
+    "lessons": 20,
+    "file": "الحادي عشر - علمي/02 اللغة العربية.json"
+  },
+  {
+    "grade": 11,
+    "track": "علمي",
+    "subject": "اللغة الإنجليزية",
+    "subject_en": "English",
+    "units": 8,
+    "lessons": 31,
+    "file": "الحادي عشر - علمي/03 اللغة الإنجليزية.json"
+  },
+  {
+    "grade": 11,
+    "track": "علمي",
+    "subject": "العلوم الحياتية",
+    "subject_en": "Biology (Life Sciences)",
+    "units": 10,
+    "lessons": 20,
+    "file": "الحادي عشر - علمي/04 العلوم الحياتية.json"
+  },
+  {
+    "grade": 11,
+    "track": "علمي",
+    "subject": "الفيزياء",
+    "subject_en": "Physics",
+    "units": 8,
+    "lessons": 32,
+    "file": "الحادي عشر - علمي/05 الفيزياء.json"
+  },
+  {
+    "grade": 11,
+    "track": "علمي",
+    "subject": "الكيمياء",
+    "subject_en": "Chemistry",
+    "units": 4,
+    "lessons": 26,
+    "file": "الحادي عشر - علمي/06 الكيمياء.json"
+  },
+  {
+    "grade": 11,
+    "track": "علمي",
+    "subject": "الرياضيات",
+    "subject_en": "Mathematics (Scientific and Industrial streams)",
+    "units": 4,
+    "lessons": 22,
+    "file": "الحادي عشر - علمي/07 الرياضيات.json"
+  },
+  {
+    "grade": 11,
+    "track": "علمي",
+    "subject": "تكنولوجيا المعلومات",
+    "subject_en": "Information Technology",
+    "units": 3,
+    "lessons": 7,
+    "file": "الحادي عشر - علمي/08 تكنولوجيا المعلومات.json"
+  },
+  {
+    "grade": 11,
+    "track": "علمي",
+    "subject": "التربية المسيحية",
+    "subject_en": "Christian Religious Education",
+    "units": 1,
+    "lessons": 14,
+    "file": "الحادي عشر - علمي/09 التربية المسيحية.json"
+  },
+  {
+    "grade": 12,
+    "track": "اقتصاد منزلي",
+    "subject": "الرسم المهني",
+    "subject_en": "Vocational Drawing (Home Economics)",
+    "units": 3,
+    "lessons": 12,
+    "file": "الثاني عشر - اقتصاد منزلي/01 الرسم المهني.json"
+  },
+  {
+    "grade": 12,
+    "track": "اقتصاد منزلي",
+    "subject": "علوم مهنية خاصة ازياء وملابس",
+    "subject_en": "Vocational Home Economics: Clothing Design",
+    "units": 4,
+    "lessons": 14,
+    "file": "الثاني عشر - اقتصاد منزلي/02 علوم مهنية خاصة ازياء وملابس.json"
+  },
+  {
+    "grade": 12,
+    "track": "اقتصاد منزلي",
+    "subject": "علوم مهنية خاصة تجميل",
+    "subject_en": "Beauty / Cosmetology (Home Economics vocational track)",
+    "units": 4,
+    "lessons": 10,
+    "file": "الثاني عشر - اقتصاد منزلي/03 علوم مهنية خاصة تجميل.json"
+  },
+  {
+    "grade": 12,
+    "track": "الصناعي",
+    "subject": "التربية الإسلامية",
+    "subject_en": "Islamic Education",
+    "units": 5,
+    "lessons": 18,
+    "file": "الثاني عشر- الصناعي/01 التربية الإسلامية.json"
+  },
+  {
+    "grade": 12,
+    "track": "الصناعي",
+    "subject": "اللغة العربية",
+    "subject_en": "Arabic Language",
+    "units": 4,
+    "lessons": 14,
+    "file": "الثاني عشر- الصناعي/02 اللغة العربية.json"
+  },
+  {
+    "grade": 12,
+    "track": "الصناعي",
+    "subject": "اللغة الإنجليزية",
+    "subject_en": "English",
+    "units": 7,
+    "lessons": 21,
+    "file": "الثاني عشر- الصناعي/03 اللغة الإنجليزية.json"
+  },
+  {
+    "grade": 12,
+    "track": "الصناعي",
+    "subject": "الرياضيات",
+    "subject_en": "Mathematics",
+    "units": 3,
+    "lessons": 25,
+    "file": "الثاني عشر- الصناعي/04 الرياضيات.json"
+  },
+  {
+    "grade": 12,
+    "track": "الصناعي",
+    "subject": "الفيزياء",
+    "subject_en": "Physics",
+    "units": 7,
+    "lessons": 28,
+    "file": "الثاني عشر- الصناعي/05 الفيزياء.json"
+  },
+  {
+    "grade": 12,
+    "track": "الصناعي",
+    "subject": "تكنولوجيا المعلومات",
+    "subject_en": "Information Technology",
+    "units": 3,
+    "lessons": 5,
+    "file": "الثاني عشر- الصناعي/06 تكنولوجيا المعلومات.json"
+  },
+  {
+    "grade": 12,
+    "track": "الصناعي",
+    "subject": "التربية المسيحية",
+    "subject_en": "Christian Education",
+    "units": 4,
+    "lessons": 16,
+    "file": "الثاني عشر- الصناعي/07 التربية المسيحية.json"
+  },
+  {
+    "grade": 12,
+    "track": "العلوم الإنسانية",
+    "subject": "التربية الإسلامية",
+    "subject_en": "Islamic Education",
+    "units": 5,
+    "lessons": 18,
+    "file": "الثاني عشر - العلوم الإنسانية/01 التربية الإسلامية.json"
+  },
+  {
+    "grade": 12,
+    "track": "العلوم الإنسانية",
+    "subject": "اللغة العربية- الأدب والبلاغة",
+    "subject_en": "Arabic Language (2): Literature and Rhetoric",
+    "units": 3,
+    "lessons": 17,
+    "file": "الثاني عشر - العلوم الإنسانية/02 اللغة العربية- الأدب والبلاغة.json"
+  },
+  {
+    "grade": 12,
+    "track": "العلوم الإنسانية",
+    "subject": "اللغة العربية- المطالعة والقواعد والعروض والتعبير",
+    "subject_en": "Arabic Language (1)",
+    "units": 6,
+    "lessons": 18,
+    "file": "الثاني عشر - العلوم الإنسانية/03 اللغة العربية- المطالعة والقواعد والعروض والتعبير.json"
+  },
+  {
+    "grade": 12,
+    "track": "العلوم الإنسانية",
+    "subject": "اللغة الإنجليزية",
+    "subject_en": "English",
+    "units": 7,
+    "lessons": 21,
+    "file": "الثاني عشر - العلوم الإنسانية/04 اللغة الإنجليزية.json"
+  },
+  {
+    "grade": 12,
+    "track": "العلوم الإنسانية",
+    "subject": "الدراسات التاريخية",
+    "subject_en": "Historical Studies",
+    "units": 2,
+    "lessons": 9,
+    "file": "الثاني عشر - العلوم الإنسانية/05 الدراسات التاريخية.json"
+  },
+  {
+    "grade": 12,
+    "track": "العلوم الإنسانية",
+    "subject": "الدراسات الجغرافية",
+    "subject_en": "Geographical Studies",
+    "units": 4,
+    "lessons": 11,
+    "file": "الثاني عشر - العلوم الإنسانية/06 الدراسات الجغرافية.json"
+  },
+  {
+    "grade": 12,
+    "track": "العلوم الإنسانية",
+    "subject": "الثقافة العلمية",
+    "subject_en": "Scientific Culture",
+    "units": 3,
+    "lessons": 6,
+    "file": "الثاني عشر - العلوم الإنسانية/07 الثقافة العلمية.json"
+  },
+  {
+    "grade": 12,
+    "track": "العلوم الإنسانية",
+    "subject": "الرياضيات",
+    "subject_en": "Mathematics",
+    "units": 3,
+    "lessons": 17,
+    "file": "الثاني عشر - العلوم الإنسانية/08 الرياضيات.json"
+  },
+  {
+    "grade": 12,
+    "track": "العلوم الإنسانية",
+    "subject": "تكنولوجيا المعلومات",
+    "subject_en": "Information Technology",
+    "units": 2,
+    "lessons": 5,
+    "file": "الثاني عشر - العلوم الإنسانية/09 تكنولوجيا المعلومات.json"
+  },
+  {
+    "grade": 12,
+    "track": "العلوم الإنسانية",
+    "subject": "التربية المسيحية",
+    "subject_en": "Christian Education",
+    "units": 4,
+    "lessons": 16,
+    "file": "الثاني عشر - العلوم الإنسانية/10 التربية المسيحية.json"
+  },
+  {
+    "grade": 12,
+    "track": "ريادة الأعمال",
+    "subject": "مباحث التخصص",
+    "subject_en": "Entrepreneurship track – specialization subjects (study scope)",
+    "units": 10,
+    "lessons": 26,
+    "file": "الثاني عشر - ريادة الأعمال/01 مباحث التخصص.json"
+  },
+  {
+    "grade": 12,
+    "track": "ريادة الأعمال",
+    "subject": "التربية الإسلامية",
+    "subject_en": "Islamic Education",
+    "units": 5,
+    "lessons": 18,
+    "file": "الثاني عشر - ريادة الأعمال/02 التربية الإسلامية.json"
+  },
+  {
+    "grade": 12,
+    "track": "ريادة الأعمال",
+    "subject": "اللغة العربية",
+    "subject_en": "Arabic Language (1)",
+    "units": 6,
+    "lessons": 18,
+    "file": "الثاني عشر - ريادة الأعمال/03 اللغة العربية.json"
+  },
+  {
+    "grade": 12,
+    "track": "ريادة الأعمال",
+    "subject": "اللغة الإنجليزية",
+    "subject_en": "English",
+    "units": 7,
+    "lessons": 21,
+    "file": "الثاني عشر - ريادة الأعمال/04 اللغة الإنجليزية.json"
+  },
+  {
+    "grade": 12,
+    "track": "ريادة الأعمال",
+    "subject": "الرياضيات",
+    "subject_en": "Mathematics",
+    "units": 1,
+    "lessons": 21,
+    "file": "الثاني عشر - ريادة الأعمال/05 الرياضيات.json"
+  },
+  {
+    "grade": 12,
+    "track": "ريادة الأعمال",
+    "subject": "تكنولوجيا المعلومات",
+    "subject_en": "Information Technology",
+    "units": 2,
+    "lessons": 5,
+    "file": "الثاني عشر - ريادة الأعمال/06 تكنولوجيا المعلومات.json"
+  },
+  {
+    "grade": 12,
+    "track": "ريادة الأعمال",
+    "subject": "الكيمياء",
+    "subject_en": "Chemistry",
+    "units": 4,
+    "lessons": 13,
+    "file": "الثاني عشر - ريادة الأعمال/07 الكيمياء.json"
+  },
+  {
+    "grade": 12,
+    "track": "ريادة الأعمال",
+    "subject": "التربية المسيحية",
+    "subject_en": "Christian Education",
+    "units": 4,
+    "lessons": 16,
+    "file": "الثاني عشر - ريادة الأعمال/08 التربية المسيحية.json"
+  },
+  {
+    "grade": 12,
+    "track": "زراعي",
+    "subject": "انتاج حيواني",
+    "subject_en": "Agriculture: Animal Production and Food Processing",
+    "units": 4,
+    "lessons": 16,
+    "file": "الثاني عشر - زراعي/01 انتاج حيواني.json"
+  },
+  {
+    "grade": 12,
+    "track": "زراعي",
+    "subject": "الإنتاج النباتي+ التصنيع الغذائي",
+    "subject_en": "Agricultural Science - Plant Production and Food Processing",
+    "units": 3,
+    "lessons": 6,
+    "file": "الثاني عشر - زراعي/02 الإنتاج النباتي+ التصنيع الغذائي.json"
+  },
+  {
+    "grade": 12,
+    "track": "شرعي",
+    "subject": "الفقه الإسلامي",
+    "subject_en": "Islamic Jurisprudence (Transactions)",
+    "units": 1,
+    "lessons": 13,
+    "file": "الثاني عشر- شرعي/01 الفقه الإسلامي.json"
+  },
+  {
+    "grade": 12,
+    "track": "شرعي",
+    "subject": "الحديث الشريف وعلومه",
+    "subject_en": "Hadith and its Sciences (Sharia stream)",
+    "units": 2,
+    "lessons": 18,
+    "file": "الثاني عشر- شرعي/02 الحديث الشريف وعلومه.json"
+  },
+  {
+    "grade": 12,
+    "track": "شرعي",
+    "subject": "القرآن الكريم وعلومه",
+    "subject_en": "The Holy Quran and its Sciences (Sharia stream)",
+    "units": 6,
+    "lessons": 28,
+    "file": "الثاني عشر- شرعي/03 القرآن الكريم وعلومه.json"
+  },
+  {
+    "grade": 12,
+    "track": "صناعي - الرسم الصناعي",
+    "subject": "التصميم الجرافيكي",
+    "subject_en": "Industrial Drawing (Electronics family) – Graphic Design track",
+    "units": 2,
+    "lessons": 23,
+    "file": "الثاني عشر - صناعي - الرسم الصناعي/01 التصميم الجرافيكي.json"
+  },
+  {
+    "grade": 12,
+    "track": "صناعي - الرسم الصناعي",
+    "subject": "الكترونيات صناعية",
+    "subject_en": "Technical Drawing (Electronics family)",
+    "units": 7,
+    "lessons": 48,
+    "file": "الثاني عشر - صناعي - الرسم الصناعي/02 الكترونيات صناعية.json"
+  },
+  {
+    "grade": 12,
+    "track": "صناعي - الرسم الصناعي",
+    "subject": "النجارة والديكور",
+    "subject_en": "Industrial Drawing (Carpentry and Decoration)",
+    "units": 8,
+    "lessons": 9,
+    "file": "الثاني عشر - صناعي - الرسم الصناعي/03 النجارة والديكور.json"
+  },
+  {
+    "grade": 12,
+    "track": "صناعي - الرسم الصناعي",
+    "subject": "تصميم صفحات الويب",
+    "subject_en": "Industrial Drawing (Electronics family) - Web Page Design track",
+    "units": 2,
+    "lessons": 16,
+    "file": "الثاني عشر - صناعي - الرسم الصناعي/04 تصميم صفحات الويب.json"
+  },
+  {
+    "grade": 12,
+    "track": "صناعي - الرسم الصناعي",
+    "subject": "تطبيقات الهواتف",
+    "subject_en": "Industrial Drawing (Electronics family) – Mobile Applications track",
+    "units": 2,
+    "lessons": 14,
+    "file": "الثاني عشر - صناعي - الرسم الصناعي/05 تطبيقات الهواتف.json"
+  },
+  {
+    "grade": 12,
+    "track": "صناعي - الرسم الصناعي",
+    "subject": "طاقة متجددة",
+    "subject_en": "Vocational Industrial: Technical Drawing (Electricity family)",
+    "units": 9,
+    "lessons": 36,
+    "file": "الثاني عشر - صناعي - الرسم الصناعي/06 طاقة متجددة.json"
+  },
+  {
+    "grade": 12,
+    "track": "صناعي - الرسم الصناعي",
+    "subject": "ميكانيك سيارات",
+    "subject_en": "Industrial Drawing (Mechanics family) – Automotive Mechanics track",
+    "units": 4,
+    "lessons": 9,
+    "file": "الثاني عشر - صناعي - الرسم الصناعي/07 ميكانيك سيارات.json"
+  },
+  {
+    "grade": 12,
+    "track": "صناعي - الرسم الصناعي",
+    "subject": "كهرباء سيارات",
+    "subject_en": "Technical Drawing (Automotive Electrics)",
+    "units": 2,
+    "lessons": 14,
+    "file": "الثاني عشر - صناعي - الرسم الصناعي/08 كهرباء سيارات.json"
+  },
+  {
+    "grade": 12,
+    "track": "صناعي - الرسم الصناعي",
+    "subject": "صيانة حاسوب",
+    "subject_en": "Industrial Drawing (Electronics Family - Computer Maintenance)",
+    "units": 3,
+    "lessons": 10,
+    "file": "الثاني عشر - صناعي - الرسم الصناعي/09 صيانة حاسوب.json"
+  },
+  {
+    "grade": 12,
+    "track": "صناعي - الرسم الصناعي",
+    "subject": "كهرباء استعمال",
+    "subject_en": "Industrial Drawing (Electricity family) - Electrical Installations (Domestic Electricity) track",
+    "units": 2,
+    "lessons": 4,
+    "file": "الثاني عشر - صناعي - الرسم الصناعي/10 كهرباء استعمال.json"
+  },
+  {
+    "grade": 12,
+    "track": "صناعي - علم الصناعة",
+    "subject": "التصميم الجرافيكي",
+    "subject_en": "Industrial Science – Graphic Design",
+    "units": 4,
+    "lessons": 15,
+    "file": "الثاني عشر - صناعي - علم الصناعة/01 التصميم الجرافيكي.json"
+  },
+  {
+    "grade": 12,
+    "track": "صناعي - علم الصناعة",
+    "subject": "الطاقة المتجددة",
+    "subject_en": "Vocational Industrial: Industrial Science (Renewable Energy)",
+    "units": 5,
+    "lessons": 23,
+    "file": "الثاني عشر - صناعي - علم الصناعة/02 الطاقة المتجددة.json"
+  },
+  {
+    "grade": 12,
+    "track": "صناعي - علم الصناعة",
+    "subject": "الكترونيات صناعية",
+    "subject_en": "Industrial Electronics (Industrial Science, theory and practice)",
+    "units": 4,
+    "lessons": 10,
+    "file": "الثاني عشر - صناعي - علم الصناعة/03 الكترونيات صناعية.json"
+  },
+  {
+    "grade": 12,
+    "track": "صناعي - علم الصناعة",
+    "subject": "النجارة والديكور",
+    "subject_en": "Carpentry and Decoration (Industrial Science)",
+    "units": 5,
+    "lessons": 15,
+    "file": "الثاني عشر - صناعي - علم الصناعة/04 النجارة والديكور.json"
+  },
+  {
+    "grade": 12,
+    "track": "صناعي - علم الصناعة",
+    "subject": "تطبيقات الهواتف الذكية",
+    "subject_en": "Smartphone Applications (Industrial Science)",
+    "units": 5,
+    "lessons": 17,
+    "file": "الثاني عشر - صناعي - علم الصناعة/05 تطبيقات الهواتف الذكية.json"
+  },
+  {
+    "grade": 12,
+    "track": "صناعي - علم الصناعة",
+    "subject": "تطبيقات الويب",
+    "subject_en": "Web Page Design (Industrial Science - Web Applications)",
+    "units": 3,
+    "lessons": 8,
+    "file": "الثاني عشر - صناعي - علم الصناعة/06 تطبيقات الويب.json"
+  },
+  {
+    "grade": 12,
+    "track": "صناعي - علم الصناعة",
+    "subject": "صيانة حاسوب",
+    "subject_en": "Industrial Science – Computer Maintenance",
+    "units": 4,
+    "lessons": 16,
+    "file": "الثاني عشر - صناعي - علم الصناعة/07 صيانة حاسوب.json"
+  },
+  {
+    "grade": 12,
+    "track": "صناعي - علم الصناعة",
+    "subject": "ميكانيك سيارات",
+    "subject_en": "Vocational Industrial: Industrial Science (Auto Mechanics)",
+    "units": 7,
+    "lessons": 26,
+    "file": "الثاني عشر - صناعي - علم الصناعة/08 ميكانيك سيارات.json"
+  },
+  {
+    "grade": 12,
+    "track": "صناعي - علم الصناعة",
+    "subject": "كهرباء استعمال",
+    "subject_en": "Electrical Installation (Industrial Science)",
+    "units": 3,
+    "lessons": 12,
+    "file": "الثاني عشر - صناعي - علم الصناعة/09 كهرباء استعمال.json"
+  },
+  {
+    "grade": 12,
+    "track": "صناعي - علم الصناعة",
+    "subject": "كهرباء سيارات",
+    "subject_en": "Automotive Electrics (Industrial Science)",
+    "units": 5,
+    "lessons": 15,
+    "file": "الثاني عشر - صناعي - علم الصناعة/10 كهرباء سيارات.json"
+  },
+  {
+    "grade": 12,
+    "track": "علمي",
+    "subject": "التربية الإسلامية",
+    "subject_en": "Islamic Education",
+    "units": 5,
+    "lessons": 18,
+    "file": "الثاني عشر- علمي/01 التربية الإسلامية.json"
+  },
+  {
+    "grade": 12,
+    "track": "علمي",
+    "subject": "اللغة العربية",
+    "subject_en": "Arabic Language (1)",
+    "units": 6,
+    "lessons": 18,
+    "file": "الثاني عشر- علمي/02 اللغة العربية.json"
+  },
+  {
+    "grade": 12,
+    "track": "علمي",
+    "subject": "اللغة الإنجليزية",
+    "subject_en": "English",
+    "units": 7,
+    "lessons": 21,
+    "file": "الثاني عشر- علمي/03 اللغة الإنجليزية.json"
+  },
+  {
+    "grade": 12,
+    "track": "علمي",
+    "subject": "العلوم الحياتية",
+    "subject_en": "Biology (Life Sciences)",
+    "units": 9,
+    "lessons": 27,
+    "file": "الثاني عشر- علمي/04 العلوم الحياتية.json"
+  },
+  {
+    "grade": 12,
+    "track": "علمي",
+    "subject": "الفيزياء",
+    "subject_en": "Physics",
+    "units": 7,
+    "lessons": 28,
+    "file": "الثاني عشر- علمي/05 الفيزياء.json"
+  },
+  {
+    "grade": 12,
+    "track": "علمي",
+    "subject": "الكيمياء",
+    "subject_en": "Chemistry",
+    "units": 3,
+    "lessons": 21,
+    "file": "الثاني عشر- علمي/06 الكيمياء.json"
+  },
+  {
+    "grade": 12,
+    "track": "علمي",
+    "subject": "الرياضيات",
+    "subject_en": "Mathematics",
+    "units": 3,
+    "lessons": 25,
+    "file": "الثاني عشر- علمي/07 الرياضيات.json"
+  },
+  {
+    "grade": 12,
+    "track": "علمي",
+    "subject": "تكنولوجيا المعلومات",
+    "subject_en": "Information Technology",
+    "units": 3,
+    "lessons": 5,
+    "file": "الثاني عشر- علمي/08 تكنولوجيا المعلومات.json"
+  },
+  {
+    "grade": 12,
+    "track": "علمي",
+    "subject": "التربية المسيحية",
+    "subject_en": "Christian Education",
+    "units": 4,
+    "lessons": 16,
+    "file": "الثاني عشر- علمي/09 التربية المسيحية.json"
+  }
+]

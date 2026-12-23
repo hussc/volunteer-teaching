@@ -1,0 +1,357 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 12,
+  "track": "اقتصاد منزلي",
+  "section": "الثاني عشر - اقتصاد منزلي",
+  "subject": "علوم مهنية خاصة تجميل",
+  "subject_en": "Beauty / Cosmetology (Home Economics vocational track)",
+  "language": "ar",
+  "book_title": "التجميل (نظري وعملي) – المسار المهني، اقتصاد منزلي – الصف الثاني عشر",
+  "year": 2020,
+  "source_url": "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/HomeEconomics/%D8%B9%D9%84%D9%88%D9%85%20%D9%85%D9%87%D9%86%D9%8A%D8%A9%20%D8%AE%D8%A7%D8%B5%D8%A9%20%D8%AA%D8%AC%D9%85%D9%8A%D9%84.pdf",
+  "pdf": "gaza/الثاني عشر - اقتصاد منزلي/03 علوم مهنية خاصة تجميل.pdf",
+  "page_count": 107,
+  "same_book_as": [],
+  "notes": "Gaza condensed package of a 5-unit book; lessons are practical 'learning situations'. Omitted from the package: 1-2 (extensions and wigs), 2-4 (crazy-color ombré), 3-2 (make-up by skin tone), 3-5 (theatrical make-up), the whole unit 4 (skin: fruit-acid/crystal peeling, melasma, masks, wrinkles) and 5-3 (acrylic nails).",
+  "units": [
+    {
+      "number": 1,
+      "title": "الشنيون",
+      "title_en": "Chignon (Updo Hairstyling)",
+      "start_page": 6,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "التسريحات الأساسية",
+          "title_en": "Basic hairstyles",
+          "start_page": 10,
+          "end_page": 15,
+          "summary_ar": "تنفيذ التسريحات الأساسية للشعر (تسريحة الرفع للأعلى) بعد جمع بيانات الزبونة عن مناسبتها وشعرها وشكل وجهها.",
+          "summary_en": "Doing basic updo hairstyles after gathering client information about the occasion, her hair and face shape.",
+          "key_ideas_ar": [
+            "جمع بيانات الزبونة وتحليلها",
+            "أنواع التسريحات الأساسية",
+            "اختيار التسريحة حسب شكل الوجه"
+          ],
+          "key_ideas_en": [
+            "Collecting and analysing client data",
+            "Types of basic hairstyles",
+            "Choosing a style for the face shape"
+          ],
+          "keywords_ar": [
+            "تسريحات الشعر",
+            "الشنيون",
+            "تسريحة رفع",
+            "تجميل"
+          ],
+          "keywords_en": [
+            "hairstyles",
+            "chignon",
+            "updo",
+            "beauty"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "تسريحات الفير",
+          "title_en": "Fair (formal) hairstyles",
+          "start_page": 16,
+          "end_page": 23,
+          "summary_ar": "تشكيل تسريحات الفير المرتفعة والمسترسلة بما يناسب شكل الوجه والفستان.",
+          "summary_en": "Styling fair (formal) hairstyles, raised or flowing, to suit the face shape and dress.",
+          "key_ideas_ar": [
+            "مهارة عمل تسريحات الفير",
+            "مشكلات تشكيل الفير",
+            "اختيار الشكل المناسب للوجه والفستان"
+          ],
+          "key_ideas_en": [
+            "Fair styling skills",
+            "Common styling problems",
+            "Matching face and dress"
+          ],
+          "keywords_ar": [
+            "تسريحة فير",
+            "تسريحات أعراس",
+            "تسريحات الشعر"
+          ],
+          "keywords_en": [
+            "fair hairstyle",
+            "formal hairstyles",
+            "wedding hair"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 23
+    },
+    {
+      "number": 2,
+      "title": "الصبغة",
+      "title_en": "Hair Coloring",
+      "start_page": 24,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "اختبار صحة الشعر وحساسية الجلد",
+          "title_en": "Hair health and skin sensitivity test",
+          "start_page": 28,
+          "end_page": 42,
+          "summary_ar": "إجراء اختبار صحة الشعر وحساسية الجلد قبل صبغ الشعر، واختيار اللون المناسب.",
+          "summary_en": "Doing a hair health and skin sensitivity (patch) test before colouring, and choosing a suitable colour.",
+          "key_ideas_ar": [
+            "اختبار صحة الشعرة",
+            "اختبار حساسية الجلد",
+            "اختيار اللون حسب البشرة والعمر"
+          ],
+          "key_ideas_en": [
+            "Hair health (strand) test",
+            "Skin patch test",
+            "Choosing colour by skin tone and age"
+          ],
+          "keywords_ar": [
+            "صبغة الشعر",
+            "اختبار الحساسية",
+            "صحة الشعر"
+          ],
+          "keywords_en": [
+            "hair colouring",
+            "patch test",
+            "hair health"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "صبغ الشعر عن طريق سحب اللون",
+          "title_en": "Hair coloring by color lifting (bleaching)",
+          "start_page": 43,
+          "end_page": 48,
+          "summary_ar": "تفتيح الشعر عدة درجات بطريقة سحب اللون، وتحديد كمية الخلطة والمحافظة على صحة الشعر.",
+          "summary_en": "Lightening hair several levels by colour lifting (bleaching), measuring the mixture and protecting hair health.",
+          "key_ideas_ar": [
+            "خطوات سحب اللون",
+            "حساب كمية الخلطة",
+            "حماية الشعر أثناء التفتيح"
+          ],
+          "key_ideas_en": [
+            "Colour lifting steps",
+            "Measuring the mixture",
+            "Protecting hair while lightening"
+          ],
+          "keywords_ar": [
+            "سحب اللون",
+            "تفتيح الشعر",
+            "صبغة"
+          ],
+          "keywords_en": [
+            "bleaching",
+            "hair lightening",
+            "colour lifting"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "صبغ جميع الشعر وصبغ الخصل بلون مختلف",
+          "title_en": "Full hair coloring and highlighting strands in a different color",
+          "start_page": 49,
+          "end_page": 63,
+          "summary_ar": "صبغ الشعر كاملًا وصبغ الخصل بلون مختلف، واختيار درجات الصبغة المناسبة.",
+          "summary_en": "Colouring the whole head and highlighting strands in a different colour, choosing suitable dye levels.",
+          "key_ideas_ar": [
+            "صبغ الشعر بالكامل",
+            "صبغ الخصل (الهايلايت)",
+            "درجات الصبغة"
+          ],
+          "key_ideas_en": [
+            "Full hair colouring",
+            "Highlighting strands",
+            "Dye levels"
+          ],
+          "keywords_ar": [
+            "صبغ الخصل",
+            "هايلايت",
+            "صبغة الشعر"
+          ],
+          "keywords_en": [
+            "highlights",
+            "hair dye",
+            "full colouring"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 63
+    },
+    {
+      "number": 3,
+      "title": "الماكياج",
+      "title_en": "Make-up",
+      "start_page": 64,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "تحضير البشرة للماكياج",
+          "title_en": "Preparing the skin for make-up",
+          "start_page": 68,
+          "end_page": 74,
+          "summary_ar": "تحضير البشرة للماكياج حسب نوعها لضمان ثباته، والتعرف على أنواع البشرة.",
+          "summary_en": "Preparing the skin for make-up according to skin type so it lasts, and learning skin types.",
+          "key_ideas_ar": [
+            "أنواع البشرة",
+            "خطوات تحضير الوجه للماكياج",
+            "مواد تثبيت الماكياج"
+          ],
+          "key_ideas_en": [
+            "Skin types",
+            "Steps to prepare the face",
+            "Make-up setting products"
+          ],
+          "keywords_ar": [
+            "تحضير البشرة",
+            "أنواع البشرة",
+            "ماكياج"
+          ],
+          "keywords_en": [
+            "skin prep",
+            "skin types",
+            "make-up"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "نحت الوجه (الكنتور)",
+          "title_en": "Face contouring",
+          "start_page": 75,
+          "end_page": 80,
+          "summary_ar": "نحت الوجه (الكنتور) باستخدام الألوان والدمج، وتوظيفه لإخفاء آثار مثل الحروق.",
+          "summary_en": "Face contouring with colours and blending, including using it to conceal marks such as burns.",
+          "key_ideas_ar": [
+            "ألوان الكنتور",
+            "دمج الألوان",
+            "إخفاء العيوب والآثار"
+          ],
+          "key_ideas_en": [
+            "Contour colours",
+            "Blending",
+            "Concealing marks and scars"
+          ],
+          "keywords_ar": [
+            "الكنتور",
+            "نحت الوجه",
+            "ماكياج"
+          ],
+          "keywords_en": [
+            "contouring",
+            "face sculpting",
+            "concealing"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "الماكياج النهاري وماكياج السهرات",
+          "title_en": "Day and evening make-up",
+          "start_page": 81,
+          "end_page": 89,
+          "summary_ar": "وضع الماكياج النهاري وماكياج السهرات بطريقة احترافية والفرق بينهما في الألوان والمواد.",
+          "summary_en": "Applying day and evening make-up professionally and the differences in colours and products.",
+          "key_ideas_ar": [
+            "الماكياج النهاري",
+            "ماكياج السهرة",
+            "الأدوات والمواد"
+          ],
+          "key_ideas_en": [
+            "Day make-up",
+            "Evening make-up",
+            "Tools and products"
+          ],
+          "keywords_ar": [
+            "ماكياج نهاري",
+            "ماكياج سهرة",
+            "مكياج"
+          ],
+          "keywords_en": [
+            "day make-up",
+            "evening make-up",
+            "makeup"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 89
+    },
+    {
+      "number": 5,
+      "title": "الأظافر",
+      "title_en": "Nails",
+      "start_page": 90,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "تركيب الأظافر المستعارة",
+          "title_en": "Applying artificial nails",
+          "start_page": 94,
+          "end_page": 98,
+          "summary_ar": "تركيب الأظافر المستعارة وبردها بما يناسب شكل اليد والأظافر الطبيعية.",
+          "summary_en": "Applying artificial nails and filing them to suit the hand and natural nail shape.",
+          "key_ideas_ar": [
+            "طرق تركيب الأظافر",
+            "فن برد الأظافر",
+            "الاختيار حسب شكل اليد"
+          ],
+          "key_ideas_en": [
+            "Methods of applying nails",
+            "Filing technique",
+            "Choosing by hand shape"
+          ],
+          "keywords_ar": [
+            "أظافر مستعارة",
+            "تركيب أظافر",
+            "عناية بالأظافر"
+          ],
+          "keywords_en": [
+            "artificial nails",
+            "nail extensions",
+            "nail care"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "طلاء الجل",
+          "title_en": "Gel polish",
+          "start_page": 99,
+          "end_page": 107,
+          "summary_ar": "وضع طلاء الجل على الأظافر ليدوم فترة طويلة، وطرق العناية بالأظافر.",
+          "summary_en": "Applying gel polish so it lasts longer, and ways to care for nails.",
+          "key_ideas_ar": [
+            "خطوات طلاء الجل",
+            "العناية بالأظافر",
+            "اختيار اللون والشكل"
+          ],
+          "key_ideas_en": [
+            "Gel polish steps",
+            "Nail care",
+            "Choosing colour and shape"
+          ],
+          "keywords_ar": [
+            "طلاء جل",
+            "مناكير",
+            "أظافر"
+          ],
+          "keywords_en": [
+            "gel polish",
+            "manicure",
+            "nails"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 107
+    }
+  ]
+}

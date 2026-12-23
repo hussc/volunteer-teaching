@@ -1,0 +1,1129 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 11,
+  "track": "صناعي",
+  "section": "الحادي عشر - صناعي",
+  "subject": "الفيزياء",
+  "subject_en": "Physics",
+  "language": "ar",
+  "book_title": "الفيزياء - الحادي عشر - العلمي والصناعي - الرزمة التعليمية",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/m/4130",
+  "pdf": "gaza/الحادي عشر - صناعي/05 الفيزياء.pdf",
+  "page_count": 85,
+  "same_book_as": [
+    "gaza/الحادي عشر - علمي/05 الفيزياء.pdf"
+  ],
+  "notes": "Units are chapters (الفصل); TOC on page 2 (printed page + 2 = PDF page). Lessons are the numbered sections (n-k) found in the body; sections 2-3 and 7-4 are absent from the package. Chapters 1-5 are mechanics, 6-8 electrostatics. Each chapter ends with self-test questions (omitted).",
+  "units": [
+    {
+      "number": 1,
+      "title": "الكميات المتجهة والحركة في بعدين",
+      "title_en": "Vectors and two-dimensional motion",
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "الكميات المتجهة",
+          "title_en": "Vectors",
+          "start_page": 5,
+          "end_page": 7,
+          "summary_ar": "الكميات المتجهة والقياسية، وتمثيل المتجه بسهم، وتحليله إلى مركبتين متعامدتين.",
+          "summary_en": "Vector vs scalar quantities, representing a vector with an arrow, and resolving it into perpendicular components.",
+          "key_ideas_ar": [
+            "الفرق بين الكمية القياسية والمتجهة",
+            "تمثيل المتجه بالرسم",
+            "تحليل المتجه إلى مركبتين"
+          ],
+          "key_ideas_en": [
+            "Scalar vs vector quantities",
+            "Drawing vectors",
+            "Resolving a vector into components"
+          ],
+          "keywords_ar": [
+            "الكميات المتجهة",
+            "المتجهات",
+            "تحليل المتجه",
+            "الكميات القياسية"
+          ],
+          "keywords_en": [
+            "vectors",
+            "vector quantities",
+            "vector components",
+            "scalars"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "جمع المتجهات",
+          "title_en": "Vector addition",
+          "start_page": 5,
+          "end_page": 7,
+          "summary_ar": "جمع المتجهات بالرسم وبطريقة المركبات لإيجاد المحصلة مقداراً واتجاهاً.",
+          "summary_en": "Adding vectors graphically and by components to find the resultant's magnitude and direction.",
+          "key_ideas_ar": [
+            "جمع المتجهات بالرسم",
+            "جمع المتجهات بالمركبات",
+            "إيجاد مقدار المحصلة واتجاهها"
+          ],
+          "key_ideas_en": [
+            "Graphical vector addition",
+            "Adding vectors by components",
+            "Finding the resultant magnitude and direction"
+          ],
+          "keywords_ar": [
+            "جمع المتجهات",
+            "المحصلة",
+            "محصلة القوى",
+            "طريقة المركبات"
+          ],
+          "keywords_en": [
+            "vector addition",
+            "resultant",
+            "resultant force",
+            "component method"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "عمليات ضرب الكميات المتجهة",
+          "title_en": "Vector multiplication",
+          "start_page": 8,
+          "end_page": 9,
+          "summary_ar": "ضرب المتجهات: الضرب القياسي (النقطي) والضرب الاتجاهي (التقاطعي) واتجاه ناتجه.",
+          "summary_en": "Vector multiplication: the scalar (dot) product and the vector (cross) product and its direction.",
+          "key_ideas_ar": [
+            "ضرب متجه في كمية قياسية",
+            "الضرب القياسي (النقطي)",
+            "الضرب الاتجاهي (التقاطعي) وقاعدة اليد اليمنى"
+          ],
+          "key_ideas_en": [
+            "Multiplying a vector by a scalar",
+            "Dot product",
+            "Cross product and the right-hand rule"
+          ],
+          "keywords_ar": [
+            "ضرب المتجهات",
+            "الضرب النقطي",
+            "الضرب التقاطعي",
+            "قاعدة اليد اليمنى"
+          ],
+          "keywords_en": [
+            "vector multiplication",
+            "dot product",
+            "cross product",
+            "right-hand rule"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "الحركة في بعدين",
+          "title_en": "Motion in two dimensions",
+          "start_page": 10,
+          "end_page": 15,
+          "summary_ar": "الحركة في بعدين، ومنها حركة المقذوفات الأفقية والمائلة وتحليلها إلى حركتين أفقية ورأسية.",
+          "summary_en": "Motion in two dimensions, including horizontal and angled projectile motion, split into horizontal and vertical parts.",
+          "key_ideas_ar": [
+            "تحليل الحركة إلى مركبتين أفقية ورأسية",
+            "المقذوفات الأفقية",
+            "المقذوفات بزاوية",
+            "أقصى ارتفاع والمدى الأفقي"
+          ],
+          "key_ideas_en": [
+            "Splitting motion into horizontal and vertical parts",
+            "Horizontal projectiles",
+            "Projectiles at an angle",
+            "Maximum height and range"
+          ],
+          "keywords_ar": [
+            "الحركة في بعدين",
+            "المقذوفات",
+            "حركة المقذوف",
+            "المدى الأفقي"
+          ],
+          "keywords_en": [
+            "two-dimensional motion",
+            "projectile motion",
+            "projectiles",
+            "range"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 15
+    },
+    {
+      "number": 2,
+      "title": "القوى والعزوم",
+      "title_en": "Forces and torques",
+      "start_page": 16,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "القوة والحركة",
+          "title_en": "Force and motion",
+          "start_page": 17,
+          "end_page": 18,
+          "summary_ar": "القوة وعلاقتها بالحركة، وأنواع القوى ومنها قوة الاحتكاك السكوني والحركي.",
+          "summary_en": "Force and its relation to motion, types of forces including static and kinetic friction.",
+          "key_ideas_ar": [
+            "تطور مفهوم القوة والحركة",
+            "أنواع القوى",
+            "الاحتكاك السكوني والحركي ومعامل الاحتكاك"
+          ],
+          "key_ideas_en": [
+            "How ideas of force and motion developed",
+            "Types of forces",
+            "Static and kinetic friction and the friction coefficient"
+          ],
+          "keywords_ar": [
+            "القوة والحركة",
+            "قوة الاحتكاك",
+            "معامل الاحتكاك",
+            "أنواع القوى"
+          ],
+          "keywords_en": [
+            "force and motion",
+            "friction",
+            "coefficient of friction",
+            "types of forces"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "مركز الثقل",
+          "title_en": "Centre of gravity",
+          "start_page": 19,
+          "end_page": 19,
+          "summary_ar": "مفهوم مركز الثقل للأجسام وتحديد موقعه وعلاقته بالاتزان.",
+          "summary_en": "The centre of gravity of objects, locating it, and its link to stability.",
+          "key_ideas_ar": [
+            "تعريف مركز الثقل",
+            "تحديد مركز الثقل للأجسام المنتظمة",
+            "مركز الثقل والاستقرار"
+          ],
+          "key_ideas_en": [
+            "Definition of centre of gravity",
+            "Finding it for regular objects",
+            "Centre of gravity and stability"
+          ],
+          "keywords_ar": [
+            "مركز الثقل",
+            "الاتزان",
+            "استقرار الأجسام",
+            "مركز الكتلة"
+          ],
+          "keywords_en": [
+            "centre of gravity",
+            "balance",
+            "stability",
+            "centre of mass"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "العزم",
+          "title_en": "Torque",
+          "start_page": 20,
+          "end_page": 25,
+          "summary_ar": "عزم القوة وشروط اتزان الأجسام انتقالياً ودورانياً، وحساب قوى الشد في الحبال.",
+          "summary_en": "Torque and the conditions for translational and rotational equilibrium, including tension in ropes.",
+          "key_ideas_ar": [
+            "تعريف العزم وحسابه",
+            "الشرط الأول للاتزان: محصلة القوى صفر",
+            "الشرط الثاني للاتزان: محصلة العزوم صفر",
+            "مخطط القوى المؤثرة"
+          ],
+          "key_ideas_en": [
+            "Definition and calculation of torque",
+            "First condition: net force zero",
+            "Second condition: net torque zero",
+            "Free-body diagrams"
+          ],
+          "keywords_ar": [
+            "العزم",
+            "عزم القوة",
+            "شروط الاتزان",
+            "قوة الشد"
+          ],
+          "keywords_en": [
+            "torque",
+            "moment of force",
+            "equilibrium conditions",
+            "tension"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 25
+    },
+    {
+      "number": 3,
+      "title": "قوانين نيوتن في الحركة",
+      "title_en": "Newton's laws of motion",
+      "start_page": 26,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "قوانين نيوتن في الحركة",
+          "title_en": "Newton's laws of motion",
+          "start_page": 26,
+          "end_page": 28,
+          "summary_ar": "قوانين نيوتن الثلاثة في الحركة: القصور الذاتي، والعلاقة بين القوة والكتلة والتسارع، والفعل ورد الفعل.",
+          "summary_en": "Newton's three laws of motion: inertia, force-mass-acceleration, and action-reaction.",
+          "key_ideas_ar": [
+            "القانون الأول والقصور الذاتي",
+            "القانون الثاني ق = ك × ت",
+            "القانون الثالث: الفعل ورد الفعل"
+          ],
+          "key_ideas_en": [
+            "First law and inertia",
+            "Second law F = ma",
+            "Third law: action and reaction"
+          ],
+          "keywords_ar": [
+            "قوانين نيوتن",
+            "القانون الثاني لنيوتن",
+            "القصور الذاتي",
+            "الفعل ورد الفعل"
+          ],
+          "keywords_en": [
+            "Newton's laws",
+            "second law",
+            "inertia",
+            "action reaction"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "تطبيقات على قوانين نيوتن",
+          "title_en": "Applications of Newton's laws",
+          "start_page": 29,
+          "end_page": 32,
+          "summary_ar": "تطبيقات قوانين نيوتن مثل الوزن الظاهري في المصعد والأجسام المتصلة والسطوح المائلة.",
+          "summary_en": "Applying Newton's laws to cases like apparent weight in a lift, connected bodies and inclined planes.",
+          "key_ideas_ar": [
+            "الوزن الظاهري في المصعد",
+            "حركة الأجسام المتصلة بحبل",
+            "الحركة على المستوى المائل"
+          ],
+          "key_ideas_en": [
+            "Apparent weight in a lift",
+            "Connected bodies",
+            "Motion on an inclined plane"
+          ],
+          "keywords_ar": [
+            "تطبيقات قوانين نيوتن",
+            "المصعد",
+            "المستوى المائل",
+            "الوزن الظاهري"
+          ],
+          "keywords_en": [
+            "applications of Newton's laws",
+            "elevator problem",
+            "inclined plane",
+            "apparent weight"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 32
+    },
+    {
+      "number": 4,
+      "title": "الشغل والطاقة الميكانيكية",
+      "title_en": "Work and mechanical energy",
+      "start_page": 33,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "الشغل",
+          "title_en": "Work",
+          "start_page": 34,
+          "end_page": 36,
+          "summary_ar": "الشغل في الفيزياء: الشغل الذي تبذله قوة ثابتة وحسابه ووحدته الجول.",
+          "summary_en": "Work in physics: work done by a constant force, how to calculate it, and the joule.",
+          "key_ideas_ar": [
+            "التعريف الفيزيائي للشغل",
+            "الشغل = القوة × الإزاحة × جتا الزاوية",
+            "الشغل الموجب والسالب والصفري"
+          ],
+          "key_ideas_en": [
+            "Physics definition of work",
+            "W = F d cos θ",
+            "Positive, negative and zero work"
+          ],
+          "keywords_ar": [
+            "الشغل",
+            "حساب الشغل",
+            "الجول",
+            "الشغل المبذول"
+          ],
+          "keywords_en": [
+            "work",
+            "work done",
+            "joule",
+            "calculate work"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "الشغل الذي تبذله قوة متغيرة",
+          "title_en": "Work done by a variable force",
+          "start_page": 37,
+          "end_page": 37,
+          "summary_ar": "الشغل الذي تبذله قوة متغيرة كمساحة تحت منحنى القوة-الإزاحة، ومثاله شغل النابض.",
+          "summary_en": "Work done by a variable force as the area under the force-displacement graph, such as stretching a spring.",
+          "key_ideas_ar": [
+            "الشغل كمساحة تحت منحنى القوة-الإزاحة",
+            "قوة النابض المتغيرة",
+            "شغل النابض = ½ ك س²"
+          ],
+          "key_ideas_en": [
+            "Work as area under the F-x graph",
+            "Variable spring force",
+            "Spring work = ½ k x²"
+          ],
+          "keywords_ar": [
+            "الشغل بقوة متغيرة",
+            "منحنى القوة الإزاحة",
+            "النابض",
+            "طاقة الوضع المرونية"
+          ],
+          "keywords_en": [
+            "variable force work",
+            "force-displacement graph",
+            "spring",
+            "elastic potential energy"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "طاقة الحركة",
+          "title_en": "Kinetic energy",
+          "start_page": 38,
+          "end_page": 39,
+          "summary_ar": "طاقة الحركة وحسابها من الكتلة والسرعة.",
+          "summary_en": "Kinetic energy and calculating it from mass and speed.",
+          "key_ideas_ar": [
+            "تعريف طاقة الحركة",
+            "طاقة الحركة = ½ ك ع²",
+            "العلاقة بين السرعة وطاقة الحركة"
+          ],
+          "key_ideas_en": [
+            "Definition of kinetic energy",
+            "KE = ½ m v²",
+            "How speed affects kinetic energy"
+          ],
+          "keywords_ar": [
+            "طاقة الحركة",
+            "الطاقة الحركية",
+            "حساب طاقة الحركة",
+            "الطاقة"
+          ],
+          "keywords_en": [
+            "kinetic energy",
+            "KE",
+            "calculate kinetic energy",
+            "energy"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "نظرية الشغل والطاقة",
+          "title_en": "Work-energy theorem",
+          "start_page": 38,
+          "end_page": 39,
+          "summary_ar": "نظرية الشغل والطاقة: الشغل الكلي المبذول على جسم يساوي التغير في طاقته الحركية.",
+          "summary_en": "The work-energy theorem: net work done on an object equals its change in kinetic energy.",
+          "key_ideas_ar": [
+            "نص نظرية الشغل والطاقة",
+            "حساب التغير في طاقة الحركة",
+            "تطبيقات مثل الكوابح"
+          ],
+          "key_ideas_en": [
+            "Statement of the work-energy theorem",
+            "Calculating change in kinetic energy",
+            "Applications like braking"
+          ],
+          "keywords_ar": [
+            "نظرية الشغل والطاقة",
+            "التغير في طاقة الحركة",
+            "الشغل الكلي",
+            "الكوابح"
+          ],
+          "keywords_en": [
+            "work-energy theorem",
+            "change in kinetic energy",
+            "net work",
+            "braking"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "طاقة الوضع في مجال الجاذبية",
+          "title_en": "Gravitational potential energy",
+          "start_page": 40,
+          "end_page": 40,
+          "summary_ar": "طاقة الوضع في مجال الجاذبية الأرضية وحسابها من الكتلة والارتفاع.",
+          "summary_en": "Gravitational potential energy and calculating it from mass and height.",
+          "key_ideas_ar": [
+            "تعريف طاقة الوضع الجاذبية",
+            "طاقة الوضع = ك × ج × ف",
+            "مستوى الإسناد (الصفر)"
+          ],
+          "key_ideas_en": [
+            "Definition of gravitational potential energy",
+            "PE = m g h",
+            "Reference level (zero)"
+          ],
+          "keywords_ar": [
+            "طاقة الوضع",
+            "طاقة الوضع الجاذبية",
+            "الارتفاع",
+            "الجاذبية"
+          ],
+          "keywords_en": [
+            "potential energy",
+            "gravitational potential energy",
+            "height",
+            "gravity"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 6,
+          "title": "حفظ الطاقة الميكانيكية",
+          "title_en": "Conservation of mechanical energy",
+          "start_page": 41,
+          "end_page": 45,
+          "summary_ar": "حفظ الطاقة الميكانيكية وتحولها بين طاقة الوضع وطاقة الحركة.",
+          "summary_en": "Conservation of mechanical energy and conversion between potential and kinetic energy.",
+          "key_ideas_ar": [
+            "الطاقة الميكانيكية = طاقة الحركة + طاقة الوضع",
+            "قانون حفظ الطاقة الميكانيكية",
+            "تحولات الطاقة",
+            "القدرة"
+          ],
+          "key_ideas_en": [
+            "Mechanical energy = KE + PE",
+            "Law of conservation of mechanical energy",
+            "Energy transformations",
+            "Power"
+          ],
+          "keywords_ar": [
+            "حفظ الطاقة",
+            "الطاقة الميكانيكية",
+            "تحولات الطاقة",
+            "قانون حفظ الطاقة"
+          ],
+          "keywords_en": [
+            "conservation of energy",
+            "mechanical energy",
+            "energy transformation",
+            "energy conservation law"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 45
+    },
+    {
+      "number": 5,
+      "title": "الحركة الدائرية",
+      "title_en": "Circular motion",
+      "start_page": 46,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "الحركة الدورانية",
+          "title_en": "Rotational motion",
+          "start_page": 46,
+          "end_page": 46,
+          "summary_ar": "الحركة الدورانية والدائرية، والقوة المركزية اللازمة لحركة الجسم في مسار دائري.",
+          "summary_en": "Rotational and circular motion, and the centripetal force needed to keep an object in a circle.",
+          "key_ideas_ar": [
+            "تعريف الحركة الدورانية",
+            "الحركة الدائرية المنتظمة",
+            "القوة المركزية والتسارع المركزي"
+          ],
+          "key_ideas_en": [
+            "Definition of rotational motion",
+            "Uniform circular motion",
+            "Centripetal force and acceleration"
+          ],
+          "keywords_ar": [
+            "الحركة الدائرية",
+            "القوة المركزية",
+            "الحركة الدورانية",
+            "التسارع المركزي"
+          ],
+          "keywords_en": [
+            "circular motion",
+            "centripetal force",
+            "rotational motion",
+            "centripetal acceleration"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "الموضع الزاوي والسرعة الزاوية",
+          "title_en": "Angular position and average angular speed",
+          "start_page": 47,
+          "end_page": 48,
+          "summary_ar": "الموضع الزاوي والإزاحة الزاوية والسرعة الزاوية المتوسطة ووحداتها.",
+          "summary_en": "Angular position, angular displacement and average angular speed and their units.",
+          "key_ideas_ar": [
+            "الموضع الزاوي بالراديان",
+            "الإزاحة الزاوية",
+            "السرعة الزاوية المتوسطة"
+          ],
+          "key_ideas_en": [
+            "Angular position in radians",
+            "Angular displacement",
+            "Average angular speed"
+          ],
+          "keywords_ar": [
+            "السرعة الزاوية",
+            "الموضع الزاوي",
+            "الإزاحة الزاوية",
+            "الراديان"
+          ],
+          "keywords_en": [
+            "angular speed",
+            "angular position",
+            "angular displacement",
+            "radian"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "السرعة الزاوية اللحظية",
+          "title_en": "Instantaneous angular velocity",
+          "start_page": 49,
+          "end_page": 49,
+          "summary_ar": "السرعة الزاوية اللحظية لجسم يدور في لحظة معينة.",
+          "summary_en": "Instantaneous angular velocity of a rotating object at a given moment.",
+          "key_ideas_ar": [
+            "تعريف السرعة الزاوية اللحظية",
+            "الفرق بين السرعة الزاوية المتوسطة واللحظية",
+            "وحدات السرعة الزاوية"
+          ],
+          "key_ideas_en": [
+            "Definition of instantaneous angular velocity",
+            "Average vs instantaneous",
+            "Units of angular velocity"
+          ],
+          "keywords_ar": [
+            "السرعة الزاوية اللحظية",
+            "السرعة الزاوية",
+            "الدوران",
+            "دورة في الدقيقة"
+          ],
+          "keywords_en": [
+            "instantaneous angular velocity",
+            "angular velocity",
+            "rotation",
+            "rpm"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "التسارع الزاوي",
+          "title_en": "Angular acceleration",
+          "start_page": 49,
+          "end_page": 49,
+          "summary_ar": "التسارع الزاوي: معدل تغير السرعة الزاوية مع الزمن وحسابه.",
+          "summary_en": "Angular acceleration: the rate of change of angular velocity and how to calculate it.",
+          "key_ideas_ar": [
+            "تعريف التسارع الزاوي",
+            "حساب متوسط التسارع الزاوي",
+            "وحدة التسارع الزاوي"
+          ],
+          "key_ideas_en": [
+            "Definition of angular acceleration",
+            "Calculating average angular acceleration",
+            "Unit of angular acceleration"
+          ],
+          "keywords_ar": [
+            "التسارع الزاوي",
+            "الحركة الدورانية",
+            "معدل تغير السرعة الزاوية",
+            "وحدة التسارع الزاوي"
+          ],
+          "keywords_en": [
+            "angular acceleration",
+            "rotational motion",
+            "rad/s²",
+            "change in angular velocity"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "الحركة الدائرية بتسارع زاوي ثابت",
+          "title_en": "Circular motion with constant angular acceleration",
+          "start_page": 50,
+          "end_page": 51,
+          "summary_ar": "معادلات الحركة الدورانية بتسارع زاوي ثابت ونظيرها في الحركة الخطية.",
+          "summary_en": "Equations of rotational motion with constant angular acceleration and their linear counterparts.",
+          "key_ideas_ar": [
+            "معادلات الحركة الدورانية",
+            "التناظر مع معادلات الحركة الخطية",
+            "حل مسائل الدوران بتسارع ثابت"
+          ],
+          "key_ideas_en": [
+            "Rotational kinematic equations",
+            "Analogy with linear equations",
+            "Solving constant-acceleration rotation problems"
+          ],
+          "keywords_ar": [
+            "معادلات الحركة الدورانية",
+            "تسارع زاوي ثابت",
+            "الحركة الدائرية",
+            "حركة العجلة"
+          ],
+          "keywords_en": [
+            "rotational kinematics",
+            "constant angular acceleration",
+            "circular motion equations",
+            "wheel rotation"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 6,
+          "title": "العلاقة بين متغيرات الحركة الدورانية والحركة الانتقالية",
+          "title_en": "Relating rotational and translational motion variables",
+          "start_page": 52,
+          "end_page": 55,
+          "summary_ar": "العلاقة بين متغيرات الحركة الدورانية (الزاوية) والانتقالية (الخطية) مثل ع = نق × ω.",
+          "summary_en": "Relating rotational (angular) and translational (linear) motion variables, e.g. v = rω.",
+          "key_ideas_ar": [
+            "الإزاحة الخطية = نق × الإزاحة الزاوية",
+            "السرعة الخطية = نق × السرعة الزاوية",
+            "التسارع المماسي والمركزي"
+          ],
+          "key_ideas_en": [
+            "Arc length = r × angle",
+            "Linear speed = r × angular speed",
+            "Tangential and centripetal acceleration"
+          ],
+          "keywords_ar": [
+            "السرعة الخطية والزاوية",
+            "العلاقة بين الحركة الدورانية والانتقالية",
+            "التسارع المماسي",
+            "نصف القطر"
+          ],
+          "keywords_en": [
+            "linear and angular velocity",
+            "v = r omega",
+            "tangential acceleration",
+            "rotational vs linear"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 55
+    },
+    {
+      "number": 6,
+      "title": "الشحنة الكهربائية وقانون كولوم",
+      "title_en": "Electric charge and Coulomb's law",
+      "start_page": 56,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "الشحنة الكهربائية وخصائصها",
+          "title_en": "Electric charge and its properties",
+          "start_page": 56,
+          "end_page": 56,
+          "summary_ar": "الشحنة الكهربائية وخصائصها: تكميم الشحنة وحفظها ونوعاها.",
+          "summary_en": "Electric charge and its properties: quantisation, conservation and the two types of charge.",
+          "key_ideas_ar": [
+            "الشحنات الموجبة والسالبة",
+            "تكميم الشحنة (مضاعفات شحنة الإلكترون)",
+            "حفظ الشحنة",
+            "الكشاف الكهربائي"
+          ],
+          "key_ideas_en": [
+            "Positive and negative charges",
+            "Charge quantisation",
+            "Conservation of charge",
+            "The electroscope"
+          ],
+          "keywords_ar": [
+            "الشحنة الكهربائية",
+            "خصائص الشحنة",
+            "تكميم الشحنة",
+            "الكشاف الكهربائي"
+          ],
+          "keywords_en": [
+            "electric charge",
+            "properties of charge",
+            "charge quantisation",
+            "electroscope"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "شحن الأجسام كهربائياً (التكهرب)",
+          "title_en": "Charging objects (electrification)",
+          "start_page": 57,
+          "end_page": 57,
+          "summary_ar": "طرق شحن الأجسام كهربائياً: الدلك والحث واللمس.",
+          "summary_en": "Ways of charging objects: friction, induction and contact.",
+          "key_ideas_ar": [
+            "الشحن بالدلك",
+            "الشحن بالحث (الحث الكهروستاتيكي)",
+            "الشحن باللمس"
+          ],
+          "key_ideas_en": [
+            "Charging by friction",
+            "Charging by induction",
+            "Charging by contact"
+          ],
+          "keywords_ar": [
+            "التكهرب",
+            "الشحن بالحث",
+            "الشحن بالدلك",
+            "الشحن باللمس"
+          ],
+          "keywords_en": [
+            "electrification",
+            "charging by induction",
+            "charging by friction",
+            "charging by contact"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "قانون كولوم",
+          "title_en": "Coulomb's law",
+          "start_page": 58,
+          "end_page": 63,
+          "summary_ar": "قانون كولوم لحساب القوة الكهربائية بين شحنتين نقطيتين، ومحصلة القوى على شحنة.",
+          "summary_en": "Coulomb's law for the electric force between two point charges, and the net force on a charge.",
+          "key_ideas_ar": [
+            "نص قانون كولوم",
+            "العلاقة بين القوة والمسافة والشحنة",
+            "محصلة القوى الكهربائية على شحنة"
+          ],
+          "key_ideas_en": [
+            "Statement of Coulomb's law",
+            "How force depends on charge and distance",
+            "Net electric force on a charge"
+          ],
+          "keywords_ar": [
+            "قانون كولوم",
+            "القوة الكهربائية",
+            "القوة بين شحنتين",
+            "الكهرباء الساكنة"
+          ],
+          "keywords_en": [
+            "Coulomb's law",
+            "electric force",
+            "force between charges",
+            "electrostatics"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 63
+    },
+    {
+      "number": 7,
+      "title": "المجال الكهربائي",
+      "title_en": "Electric field",
+      "start_page": 64,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "المجال الكهربائي",
+          "title_en": "Electric field",
+          "start_page": 65,
+          "end_page": 65,
+          "summary_ar": "المجال الكهربائي وشدته الناتجة عن شحنة نقطية، باستخدام شحنة الاختبار.",
+          "summary_en": "The electric field and its strength from a point charge, using a test charge.",
+          "key_ideas_ar": [
+            "مفهوم المجال الكهربائي",
+            "شحنة الاختبار",
+            "شدة المجال = القوة ÷ الشحنة",
+            "المجال الناتج عن عدة شحنات"
+          ],
+          "key_ideas_en": [
+            "Concept of electric field",
+            "Test charge",
+            "Field strength E = F/q",
+            "Field from several charges"
+          ],
+          "keywords_ar": [
+            "المجال الكهربائي",
+            "شدة المجال الكهربائي",
+            "شحنة الاختبار",
+            "حساب المجال"
+          ],
+          "keywords_en": [
+            "electric field",
+            "electric field strength",
+            "test charge",
+            "calculate field"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "خطوط المجال الكهربائي",
+          "title_en": "Electric field lines",
+          "start_page": 66,
+          "end_page": 66,
+          "summary_ar": "خطوط المجال الكهربائي وخصائصها وتمثيل مجالات الشحنات المختلفة.",
+          "summary_en": "Electric field lines, their properties and how they show fields around charges.",
+          "key_ideas_ar": [
+            "رسم خطوط المجال حول الشحنات",
+            "خصائص خطوط المجال",
+            "نقطة انعدام المجال بين شحنتين"
+          ],
+          "key_ideas_en": [
+            "Drawing field lines around charges",
+            "Properties of field lines",
+            "Null point between two charges"
+          ],
+          "keywords_ar": [
+            "خطوط المجال الكهربائي",
+            "رسم المجال",
+            "خصائص خطوط المجال",
+            "نقطة التعادل"
+          ],
+          "keywords_en": [
+            "electric field lines",
+            "field line properties",
+            "null point",
+            "field diagrams"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "حركة جسيم مشحون في مجال كهربائي منتظم",
+          "title_en": "Motion of a charged particle in a uniform electric field",
+          "start_page": 67,
+          "end_page": 67,
+          "summary_ar": "حركة جسيم مشحون كالإلكترون في مجال كهربائي منتظم بين لوحين مشحونين.",
+          "summary_en": "Motion of a charged particle such as an electron in a uniform field between charged plates.",
+          "key_ideas_ar": [
+            "المجال المنتظم بين لوحين",
+            "تسارع الجسيم المشحون في المجال",
+            "حساب السرعة والزمن"
+          ],
+          "key_ideas_en": [
+            "Uniform field between plates",
+            "Acceleration of a charged particle",
+            "Calculating speed and time"
+          ],
+          "keywords_ar": [
+            "حركة الشحنة في مجال",
+            "المجال المنتظم",
+            "الإلكترون في مجال كهربائي",
+            "لوحان مشحونان"
+          ],
+          "keywords_en": [
+            "charged particle motion",
+            "uniform electric field",
+            "electron in field",
+            "parallel plates"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "التدفق الكهربائي وقانون جاوس",
+          "title_en": "Electric flux and Gauss's law",
+          "start_page": 68,
+          "end_page": 75,
+          "summary_ar": "التدفق الكهربائي وقانون جاوس واستخدامه لحساب المجال الكهربائي.",
+          "summary_en": "Electric flux and Gauss's law and using it to find electric fields.",
+          "key_ideas_ar": [
+            "مفهوم التدفق الكهربائي",
+            "نص قانون جاوس",
+            "تطبيقات قانون جاوس على أشكال متماثلة"
+          ],
+          "key_ideas_en": [
+            "Concept of electric flux",
+            "Statement of Gauss's law",
+            "Applying Gauss's law to symmetric shapes"
+          ],
+          "keywords_ar": [
+            "التدفق الكهربائي",
+            "قانون جاوس",
+            "السطح المغلق",
+            "المجال الكهربائي"
+          ],
+          "keywords_en": [
+            "electric flux",
+            "Gauss's law",
+            "closed surface",
+            "electric field"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 75
+    },
+    {
+      "number": 8,
+      "title": "الجهد الكهربائي",
+      "title_en": "Electric potential",
+      "start_page": 76,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "طاقة الوضع وفرق الجهد الكهربائيين",
+          "title_en": "Electric potential energy and potential difference",
+          "start_page": 77,
+          "end_page": 77,
+          "summary_ar": "طاقة الوضع الكهربائية وفرق الجهد الكهربائي بين نقطتين ووحدة الفولت.",
+          "summary_en": "Electric potential energy and potential difference between two points, and the volt.",
+          "key_ideas_ar": [
+            "طاقة الوضع الكهربائية",
+            "تعريف فرق الجهد",
+            "الفولت وحدة فرق الجهد"
+          ],
+          "key_ideas_en": [
+            "Electric potential energy",
+            "Definition of potential difference",
+            "The volt"
+          ],
+          "keywords_ar": [
+            "فرق الجهد",
+            "طاقة الوضع الكهربائية",
+            "الجهد الكهربائي",
+            "الفولت"
+          ],
+          "keywords_en": [
+            "potential difference",
+            "electric potential energy",
+            "voltage",
+            "volt"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "فرق الجهد بين نقطتين في مجال كهربائي منتظم",
+          "title_en": "Potential difference in a uniform electric field",
+          "start_page": 78,
+          "end_page": 79,
+          "summary_ar": "حساب فرق الجهد في مجال كهربائي منتظم، والشغل اللازم لنقل شحنة، ووحدة الإلكترون فولت.",
+          "summary_en": "Potential difference in a uniform electric field, work to move a charge, and the electron-volt.",
+          "key_ideas_ar": [
+            "فرق الجهد = شدة المجال × المسافة",
+            "الشغل لنقل شحنة بين نقطتين",
+            "الإلكترون فولت"
+          ],
+          "key_ideas_en": [
+            "ΔV = E × d",
+            "Work to move a charge",
+            "The electron-volt"
+          ],
+          "keywords_ar": [
+            "فرق الجهد في مجال منتظم",
+            "الإلكترون فولت",
+            "الشغل الكهربائي",
+            "المجال المنتظم"
+          ],
+          "keywords_en": [
+            "potential difference uniform field",
+            "electron volt",
+            "electric work",
+            "uniform field"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "الجهد الكهربائي الناشئ عن شحنات نقطية",
+          "title_en": "Electric potential due to point charges",
+          "start_page": 80,
+          "end_page": 80,
+          "summary_ar": "الجهد الكهربائي الناشئ عن شحنة نقطية أو عدة شحنات وجمعه جبرياً.",
+          "summary_en": "Electric potential due to one or more point charges, added algebraically.",
+          "key_ideas_ar": [
+            "قانون الجهد لشحنة نقطية",
+            "الجهد كمية قياسية",
+            "جهد مجموعة شحنات",
+            "سطوح تساوي الجهد"
+          ],
+          "key_ideas_en": [
+            "Potential of a point charge",
+            "Potential is a scalar",
+            "Potential of several charges",
+            "Equipotential surfaces"
+          ],
+          "keywords_ar": [
+            "الجهد الكهربائي",
+            "جهد شحنة نقطية",
+            "سطوح تساوي الجهد",
+            "الجهد الكلي"
+          ],
+          "keywords_en": [
+            "electric potential",
+            "point charge potential",
+            "equipotential",
+            "total potential"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "الجهد الكهربائي لموصل كروي مشحون",
+          "title_en": "Electric potential of a charged spherical conductor",
+          "start_page": 81,
+          "end_page": 85,
+          "summary_ar": "الجهد الكهربائي لموصل كروي مشحون داخله وعلى سطحه وخارجه، وتوزع الشحنة على سطحه.",
+          "summary_en": "Electric potential of a charged spherical conductor inside, on and outside it, and how charge sits on its surface.",
+          "key_ideas_ar": [
+            "انعدام المجال داخل الموصل",
+            "توزع الشحنة على السطح الخارجي",
+            "جهد الموصل الكروي داخله وخارجه"
+          ],
+          "key_ideas_en": [
+            "Zero field inside a conductor",
+            "Charge on the outer surface",
+            "Potential inside and outside a sphere"
+          ],
+          "keywords_ar": [
+            "الموصل الكروي",
+            "جهد الكرة المشحونة",
+            "الموصل المشحون",
+            "الجهد الكهربائي"
+          ],
+          "keywords_en": [
+            "spherical conductor",
+            "potential of charged sphere",
+            "charged conductor",
+            "electric potential"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 85
+    }
+  ]
+}

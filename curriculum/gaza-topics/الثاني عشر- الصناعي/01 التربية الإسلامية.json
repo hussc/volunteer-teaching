@@ -1,0 +1,644 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 12,
+  "track": "الصناعي",
+  "section": "الثاني عشر- الصناعي",
+  "subject": "التربية الإسلامية",
+  "subject_en": "Islamic Education",
+  "language": "ar",
+  "book_title": "التربية الإسلامية - الثاني عشر - الرزمة التعليمية",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/storage/app/gaza/subjects/12v/%D8%A7%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A9%20%D9%A1%D9%A2%20%D8%B1%D8%B2%D9%85%20%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9.pdf",
+  "pdf": "gaza/الثاني عشر- الصناعي/01 التربية الإسلامية.pdf",
+  "page_count": 91,
+  "same_book_as": [
+    "gaza/الثاني عشر- علمي/01 التربية الإسلامية.pdf",
+    "gaza/الثاني عشر - العلوم الإنسانية/01 التربية الإسلامية.pdf",
+    "gaza/الثاني عشر - ريادة الأعمال/02 التربية الإسلامية.pdf"
+  ],
+  "notes": "TOC on page 3 (no page numbers usable beyond unit 1; start pages taken from body headings). Lessons are numbered continuously 1-18 across units. The introduction mentions six units including Islamic thought (الفكر الإسلامي), but the package contains only five. Scientific stream (علمي) edition.",
+  "units": [
+    {
+      "number": 1,
+      "title": "القرآن الكريم",
+      "title_en": "The Holy Quran",
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "منهج التعامل مع القرآن الكريم والسنة النبوية الشريفة",
+          "title_en": "Methodology for engaging with the Quran and Sunnah",
+          "start_page": 5,
+          "end_page": 10,
+          "summary_ar": "يتعرف الطالب على أهمية القرآن الكريم والسنة النبوية للأمة، والمنهج الصحيح في التعامل معهما والأسس الواجب مراعاتها.",
+          "summary_en": "Students learn the importance of the Qur'an and Sunnah for the Muslim community and the proper method and principles for engaging with them.",
+          "key_ideas_ar": [
+            "أهمية القرآن والسنة للأمة",
+            "المقصود بمنهج التعامل مع النصوص",
+            "الأسس الواجب مراعاتها في الفهم"
+          ],
+          "key_ideas_en": [
+            "Importance of the Qur'an and Sunnah",
+            "Meaning of a method for engaging with texts",
+            "Principles to observe in understanding"
+          ],
+          "keywords_ar": [
+            "منهج التعامل مع القرآن والسنة",
+            "القرآن الكريم",
+            "السنة النبوية",
+            "فهم النصوص"
+          ],
+          "keywords_en": [
+            "approach to Qur'an and Sunnah",
+            "Qur'an",
+            "Sunnah",
+            "understanding texts"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "منهج القرآن الكريم في التربية (سورة البقرة 151-157)",
+          "title_en": "The Quranic approach to education (al-Baqarah 151-157)",
+          "start_page": 11,
+          "end_page": 15,
+          "summary_ar": "يتلو الطالب الآيات 151-157 من سورة البقرة ويحفظها ويفسرها، ويستنبط منها ملامح المنهج القرآني في التربية.",
+          "summary_en": "Students recite, memorise and interpret al-Baqarah 151-157 and draw out the features of the Qur'anic approach to education.",
+          "key_ideas_ar": [
+            "تلاوة الآيات وحفظها",
+            "تفسير معاني الآيات",
+            "استنباط قيم المنهج التربوي"
+          ],
+          "key_ideas_en": [
+            "Reciting and memorising the verses",
+            "Interpreting their meaning",
+            "Drawing out educational values"
+          ],
+          "keywords_ar": [
+            "منهج القرآن في التربية",
+            "سورة البقرة",
+            "تفسير",
+            "حفظ"
+          ],
+          "keywords_en": [
+            "Qur'anic approach to education",
+            "Surat al-Baqarah",
+            "tafsir",
+            "memorisation"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "التحاكم لشرع الله تعالى (سورة المائدة 48-50)",
+          "title_en": "Judging by God's law (al-Ma'idah 48-50)",
+          "start_page": 16,
+          "end_page": 19,
+          "summary_ar": "يفسر الطالب الآيات 48-50 من سورة المائدة ويتعرف على سبب نزولها ومعنى الهيمنة والشرعة والمنهاج والتحاكم لشرع الله.",
+          "summary_en": "Students interpret al-Ma'idah 48-50, learn the occasion of revelation and the meaning of terms such as supremacy, law and way, and judging by God's law.",
+          "key_ideas_ar": [
+            "سبب نزول الآيات",
+            "المقصود بالهيمنة والشرعة والمنهاج",
+            "وجوب التحاكم لشرع الله"
+          ],
+          "key_ideas_en": [
+            "Occasion of revelation",
+            "Meaning of supremacy, law and way",
+            "Judging by God's law"
+          ],
+          "keywords_ar": [
+            "التحاكم لشرع الله",
+            "سورة المائدة",
+            "تفسير",
+            "الشريعة"
+          ],
+          "keywords_en": [
+            "judging by God's law",
+            "Surat al-Ma'idah",
+            "tafsir",
+            "sharia"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "الاعتصام بالله تعالى (سورة آل عمران 100-105)",
+          "title_en": "Holding fast to God (Al Imran 100-105)",
+          "start_page": 20,
+          "end_page": 24,
+          "summary_ar": "يتلو الطالب الآيات 100-105 من سورة آل عمران ويحفظها ويفسرها، ويتعرف على معنى الاعتصام بالله وتصنيف أهل الكتاب حسب علاقتهم بالمسلمين.",
+          "summary_en": "Students recite, memorise and interpret Al Imran 100-105, learning the meaning of holding fast to God and how the verses describe the People of the Book.",
+          "key_ideas_ar": [
+            "معنى الاعتصام بالله",
+            "تفسير الآيات وحفظها",
+            "الدروس المستفادة من الآيات"
+          ],
+          "key_ideas_en": [
+            "Meaning of holding fast to God",
+            "Interpreting and memorising the verses",
+            "Lessons from the verses"
+          ],
+          "keywords_ar": [
+            "الاعتصام بالله",
+            "سورة آل عمران",
+            "تفسير",
+            "حفظ"
+          ],
+          "keywords_en": [
+            "holding fast to God",
+            "Surat Al Imran",
+            "tafsir",
+            "memorisation"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "سنن الله تعالى في المجتمعات",
+          "title_en": "God's laws in societies",
+          "start_page": 25,
+          "end_page": 29,
+          "summary_ar": "يتعرف الطالب على سنن الله في المجتمعات وسماتها، ويستدل عليها من القرآن، ويستنتج موقف المسلم منها.",
+          "summary_en": "Students learn about God's laws (sunan) in societies and their features, find evidence for them in the Qur'an, and the Muslim's stance towards them.",
+          "key_ideas_ar": [
+            "تعريف سنن الله في المجتمعات",
+            "سمات السنن الإلهية",
+            "أمثلة على السنن من القرآن"
+          ],
+          "key_ideas_en": [
+            "Definition of God's laws in societies",
+            "Features of these laws",
+            "Examples from the Qur'an"
+          ],
+          "keywords_ar": [
+            "سنن الله في المجتمعات",
+            "السنن الإلهية",
+            "المجتمع",
+            "العقيدة"
+          ],
+          "keywords_en": [
+            "God's laws in society",
+            "divine laws",
+            "sunan",
+            "society"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 6,
+          "title": "سورة إبراهيم (1-12) - تلاوة وتجويد",
+          "title_en": "Surat Ibrahim 1-12 (recitation and tajweed)",
+          "start_page": 30,
+          "end_page": 33,
+          "summary_ar": "يتلو الطالب الآيات 1-12 من سورة إبراهيم تلاوة سليمة، ويفرق بين أنواع المدود ويتعرف على أحكام المد بسبب الهمز.",
+          "summary_en": "Students recite Surat Ibrahim 1-12 correctly, distinguish types of elongation (madd) and learn the rules of madd caused by a hamza.",
+          "key_ideas_ar": [
+            "معاني المفردات والتراكيب",
+            "التفريق بين المدود",
+            "أحكام المد بسبب الهمز"
+          ],
+          "key_ideas_en": [
+            "Meanings of words and phrases",
+            "Distinguishing types of madd",
+            "Rules of madd before a hamza"
+          ],
+          "keywords_ar": [
+            "سورة إبراهيم",
+            "تجويد",
+            "المد بسبب الهمز",
+            "أحكام المد"
+          ],
+          "keywords_en": [
+            "Surat Ibrahim",
+            "tajweed",
+            "madd before hamza",
+            "elongation rules"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 7,
+          "title": "سورة إبراهيم (13-34) - تلاوة وتجويد",
+          "title_en": "Surat Ibrahim 13-34 (recitation and tajweed)",
+          "start_page": 34,
+          "end_page": 38,
+          "summary_ar": "يتلو الطالب الآيات 13-34 من سورة إبراهيم، ويميز بين أنواع السكون ويتعرف على أحكام المد بسبب السكون.",
+          "summary_en": "Students recite Surat Ibrahim 13-34, distinguish types of sukun and learn the rules of madd caused by a sukun.",
+          "key_ideas_ar": [
+            "التمييز بين السكون الأصلي والعارض",
+            "أحكام المد بسبب السكون",
+            "استخراج أنواع المد من الآيات"
+          ],
+          "key_ideas_en": [
+            "Original and temporary sukun",
+            "Rules of madd before a sukun",
+            "Finding madd types in the verses"
+          ],
+          "keywords_ar": [
+            "سورة إبراهيم",
+            "تجويد",
+            "المد بسبب السكون",
+            "المد اللازم والعارض"
+          ],
+          "keywords_en": [
+            "Surat Ibrahim",
+            "tajweed",
+            "madd before sukun",
+            "elongation rules"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 8,
+          "title": "سورة إبراهيم (35-52) - تلاوة وتجويد",
+          "title_en": "Surat Ibrahim 35-52 (recitation and tajweed)",
+          "start_page": 39,
+          "end_page": 42,
+          "summary_ar": "يتلو الطالب الآيات 35-52 من سورة إبراهيم، ويتعرف على التفخيم والترقيق ويميز بين الحروف المفخمة والمرققة.",
+          "summary_en": "Students recite Surat Ibrahim 35-52 and learn heavy and light pronunciation (tafkhim and tarqiq), distinguishing heavy and light letters.",
+          "key_ideas_ar": [
+            "تعريف التفخيم والترقيق",
+            "الحروف المفخمة دائمًا",
+            "الحروف المرققة"
+          ],
+          "key_ideas_en": [
+            "Definition of tafkhim and tarqiq",
+            "Always-heavy letters",
+            "Light letters"
+          ],
+          "keywords_ar": [
+            "سورة إبراهيم",
+            "التفخيم والترقيق",
+            "تجويد",
+            "الحروف المفخمة"
+          ],
+          "keywords_en": [
+            "Surat Ibrahim",
+            "tafkhim and tarqiq",
+            "tajweed",
+            "heavy letters"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 42
+    },
+    {
+      "number": 2,
+      "title": "العقيدة الإسلامية",
+      "title_en": "Islamic creed",
+      "start_page": 43,
+      "lessons": [
+        {
+          "number": 9,
+          "title": "أثر الإيمان في المجتمع البشري",
+          "title_en": "The effect of faith on human society",
+          "start_page": 44,
+          "end_page": 47,
+          "summary_ar": "يتعرف الطالب على معنى الإيمان وآثاره في حياة الفرد والمجتمع، ويستدل على ذلك من القرآن الكريم.",
+          "summary_en": "Students learn the meaning of faith and its effects on individual and social life, with evidence from the Qur'an.",
+          "key_ideas_ar": [
+            "تعريف الإيمان",
+            "آثار الإيمان في حياة الفرد",
+            "آثار الإيمان في المجتمع"
+          ],
+          "key_ideas_en": [
+            "Definition of faith",
+            "Effects of faith on the individual",
+            "Effects of faith on society"
+          ],
+          "keywords_ar": [
+            "أثر الإيمان",
+            "الإيمان والمجتمع",
+            "العقيدة الإسلامية",
+            "الإيمان"
+          ],
+          "keywords_en": [
+            "effect of faith",
+            "faith and society",
+            "Islamic creed",
+            "iman"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 10,
+          "title": "الشرك بالله تعالى ظاهر وخفي",
+          "title_en": "Polytheism, open and hidden",
+          "start_page": 48,
+          "end_page": 51,
+          "summary_ar": "يتعرف الطالب على معنى الشرك وبدايته التاريخية ونوعيه الظاهر والخفي ومظاهر كل منهما، وأهمية الإخلاص لله.",
+          "summary_en": "Students learn the meaning of shirk (associating partners with God), its historical beginnings, its open and hidden forms and their signs, and the importance of sincerity.",
+          "key_ideas_ar": [
+            "تعريف الشرك",
+            "الشرك الظاهر والشرك الخفي",
+            "الإخلاص في الأقوال والأعمال"
+          ],
+          "key_ideas_en": [
+            "Definition of shirk",
+            "Open and hidden shirk",
+            "Sincerity in words and deeds"
+          ],
+          "keywords_ar": [
+            "الشرك",
+            "الشرك الخفي",
+            "الرياء",
+            "العقيدة"
+          ],
+          "keywords_en": [
+            "shirk",
+            "hidden shirk",
+            "showing off",
+            "Islamic creed"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 51
+    },
+    {
+      "number": 3,
+      "title": "الحديث الشريف",
+      "title_en": "Prophetic Hadith",
+      "start_page": 52,
+      "lessons": [
+        {
+          "number": 11,
+          "title": "الأعمال التي لا ينقطع ثوابها",
+          "title_en": "Deeds whose reward never ends",
+          "start_page": 53,
+          "end_page": 56,
+          "summary_ar": "يحفظ الطالب حديثًا شريفًا ويشرحه ويستنبط منه الأعمال التي يستمر ثوابها بعد الموت كالصدقة الجارية.",
+          "summary_en": "Students memorise and explain a hadith and identify the deeds whose reward continues after death, such as ongoing charity.",
+          "key_ideas_ar": [
+            "الأعمال التي لا ينقطع ثوابها",
+            "فضل الصدقة الجارية",
+            "أمثلة على كل عمل"
+          ],
+          "key_ideas_en": [
+            "Deeds whose reward continues",
+            "Merit of ongoing charity",
+            "Examples of each deed"
+          ],
+          "keywords_ar": [
+            "الأعمال التي لا ينقطع ثوابها",
+            "الصدقة الجارية",
+            "حديث شريف",
+            "العلم النافع"
+          ],
+          "keywords_en": [
+            "deeds with lasting reward",
+            "ongoing charity",
+            "hadith",
+            "beneficial knowledge"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 12,
+          "title": "موقف الإسلام من البدع",
+          "title_en": "Islam's position on religious innovations",
+          "start_page": 57,
+          "end_page": 60,
+          "summary_ar": "يشرح الطالب حديثين شريفين عن البدع، ويتعرف على تعريف البدعة وصورها وحكمها في الإسلام.",
+          "summary_en": "Students explain two hadiths about religious innovation (bid'a), learning its definition, forms and ruling in Islam.",
+          "key_ideas_ar": [
+            "تعريف البدعة",
+            "صور من البدع المحرمة",
+            "حكم البدع في الإسلام"
+          ],
+          "key_ideas_en": [
+            "Definition of bid'a",
+            "Examples of forbidden innovations",
+            "Ruling on innovations"
+          ],
+          "keywords_ar": [
+            "البدع",
+            "البدعة",
+            "موقف الإسلام من البدع",
+            "حديث شريف"
+          ],
+          "keywords_en": [
+            "religious innovation",
+            "bid'a",
+            "hadith",
+            "Islamic ruling"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 60
+    },
+    {
+      "number": 4,
+      "title": "السير والتراجم",
+      "title_en": "Biographies",
+      "start_page": 61,
+      "lessons": [
+        {
+          "number": 13,
+          "title": "القائد الفاتح صلاح الدين الأيوبي رحمه الله",
+          "title_en": "The conqueror Salah al-Din al-Ayyubi",
+          "start_page": 62,
+          "end_page": 65,
+          "summary_ar": "يتعرف الطالب على القائد صلاح الدين الأيوبي نسبًا ونشأة، وأهم صفاته ودوره في نشر العلم والجهاد.",
+          "summary_en": "Students learn about the leader Salah al-Din al-Ayyubi: his lineage and upbringing, main qualities, and his role in spreading knowledge and in jihad.",
+          "key_ideas_ar": [
+            "نسب صلاح الدين ونشأته",
+            "صفاته القيادية",
+            "دوره في نشر العلم وتحرير القدس"
+          ],
+          "key_ideas_en": [
+            "Salah al-Din's lineage and upbringing",
+            "His leadership qualities",
+            "His role in knowledge and liberating Jerusalem"
+          ],
+          "keywords_ar": [
+            "صلاح الدين الأيوبي",
+            "القائد الفاتح",
+            "السير والتراجم",
+            "حطين"
+          ],
+          "keywords_en": [
+            "Salah al-Din",
+            "Saladin",
+            "biography",
+            "Islamic history"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 14,
+          "title": "من أعلام المسلمين: العز بن عبد السلام",
+          "title_en": "Muslim figures: al-Izz ibn Abd al-Salam",
+          "start_page": 66,
+          "end_page": 68,
+          "summary_ar": "يتعرف الطالب على العالم العز بن عبد السلام نسبًا ونشأة، وصفاته ودوره في نشر العلم.",
+          "summary_en": "Students learn about the scholar al-Izz ibn Abd al-Salam: his lineage and upbringing, qualities and role in spreading knowledge.",
+          "key_ideas_ar": [
+            "نسب العز بن عبد السلام ونشأته",
+            "صفاته العلمية والخلقية",
+            "دوره في نشر العلم ومواقفه"
+          ],
+          "key_ideas_en": [
+            "His lineage and upbringing",
+            "His scholarly and moral qualities",
+            "His role in knowledge and his stances"
+          ],
+          "keywords_ar": [
+            "العز بن عبد السلام",
+            "أعلام المسلمين",
+            "سلطان العلماء",
+            "السير والتراجم"
+          ],
+          "keywords_en": [
+            "al-Izz ibn Abd al-Salam",
+            "Muslim scholars",
+            "biography",
+            "Islamic history"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 68
+    },
+    {
+      "number": 5,
+      "title": "الفقه الإسلامي",
+      "title_en": "Islamic jurisprudence",
+      "start_page": 69,
+      "lessons": [
+        {
+          "number": 15,
+          "title": "فقه الدعوة والجهاد",
+          "title_en": "Jurisprudence of da'wah and jihad",
+          "start_page": 70,
+          "end_page": 75,
+          "summary_ar": "يتعرف الطالب على مفهوم الجهاد والدعوة في الفقه الإسلامي، وحكمه وفضله وضوابطه، والرد على الشبهات حوله.",
+          "summary_en": "Students learn the concept of jihad and da'wah in Islamic jurisprudence, its ruling, merit and limits, and responses to misconceptions.",
+          "key_ideas_ar": [
+            "تعريف الجهاد",
+            "سبب عدم مشروعية القتال في العهد المكي",
+            "أحكام الجهاد وضوابطه"
+          ],
+          "key_ideas_en": [
+            "Definition of jihad",
+            "Why fighting was not permitted in the Meccan period",
+            "Rulings and limits of jihad"
+          ],
+          "keywords_ar": [
+            "فقه الدعوة والجهاد",
+            "الجهاد",
+            "الدعوة",
+            "الفقه الإسلامي"
+          ],
+          "keywords_en": [
+            "da'wah and jihad",
+            "jihad in Islam",
+            "Islamic jurisprudence",
+            "fiqh"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 16,
+          "title": "الأيمان والنذور",
+          "title_en": "Oaths and vows",
+          "start_page": 76,
+          "end_page": 79,
+          "summary_ar": "يتعرف الطالب على معنى اليمين والنذر وأدلة مشروعيتهما، وأقسام اليمين والأحكام المتعلقة بهما.",
+          "summary_en": "Students learn the meaning of oaths and vows, their basis in Islamic law, the types of oaths and the related rulings.",
+          "key_ideas_ar": [
+            "تعريف اليمين والنذر",
+            "أقسام اليمين",
+            "كفارة اليمين وأحكام النذر"
+          ],
+          "key_ideas_en": [
+            "Definition of oaths and vows",
+            "Types of oaths",
+            "Expiation and rulings on vows"
+          ],
+          "keywords_ar": [
+            "الأيمان والنذور",
+            "اليمين",
+            "النذر",
+            "كفارة اليمين"
+          ],
+          "keywords_en": [
+            "oaths and vows",
+            "oath",
+            "vow",
+            "expiation"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 17,
+          "title": "الربا",
+          "title_en": "Usury (riba)",
+          "start_page": 80,
+          "end_page": 83,
+          "summary_ar": "يتعرف الطالب على معنى الربا وحكمه وأنواعه وأضراره، وعقوبة التعامل به.",
+          "summary_en": "Students learn the meaning of riba (usury/interest), its ruling, types and harms, and the penalty for dealing in it.",
+          "key_ideas_ar": [
+            "تعريف الربا",
+            "حكم الربا وأنواعه",
+            "أضرار الربا على الفرد والمجتمع"
+          ],
+          "key_ideas_en": [
+            "Definition of riba",
+            "Ruling and types",
+            "Harms to individuals and society"
+          ],
+          "keywords_ar": [
+            "الربا",
+            "الفوائد البنكية",
+            "المعاملات المالية",
+            "الفقه الإسلامي"
+          ],
+          "keywords_en": [
+            "riba",
+            "usury",
+            "interest",
+            "Islamic finance"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 18,
+          "title": "قضايا معاصرة (2): تنظيم النسل وتحديده",
+          "title_en": "Contemporary issues (2): family planning and birth control",
+          "start_page": 84,
+          "end_page": 91,
+          "summary_ar": "يتعرف الطالب على قضايا معاصرة مثل تنظيم النسل وتحديده والإخصاب الصناعي والإجهاض، والفرق بين التنظيم والتحديد وحكم كل منهما.",
+          "summary_en": "Students learn about contemporary issues such as family planning, birth control, artificial fertilisation and abortion, the difference between planning and limiting births, and their rulings.",
+          "key_ideas_ar": [
+            "الفرق بين تنظيم النسل وتحديده",
+            "شروط إباحة تنظيم النسل",
+            "مفاهيم الإخصاب الصناعي والإجهاض"
+          ],
+          "key_ideas_en": [
+            "Difference between family planning and birth limitation",
+            "Conditions for permitting family planning",
+            "IVF and abortion concepts"
+          ],
+          "keywords_ar": [
+            "تنظيم النسل",
+            "تحديد النسل",
+            "قضايا معاصرة",
+            "الإجهاض"
+          ],
+          "keywords_en": [
+            "family planning",
+            "birth control",
+            "contemporary issues",
+            "abortion ruling"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 91
+    }
+  ]
+}

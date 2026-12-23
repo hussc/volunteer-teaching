@@ -1,0 +1,923 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 8,
+  "track": null,
+  "section": "الصف الثامن",
+  "subject": "الرياضيات",
+  "subject_en": "Mathematics",
+  "language": "ar",
+  "book_title": "الرياضيات - الصف الثامن - الرزمة التعليمية",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/m/4086",
+  "pdf": "gaza/الصف الثامن/03 الرياضيات.pdf",
+  "page_count": 82,
+  "same_book_as": [],
+  "notes": "Single sequence of 28 lessons coded 1-1 ... 28-1 (TOC on page 2; offset between printed and PDF pages varies by 2-3, so start pages were taken from the lesson codes in the body). Worksheets and self-tests (ورقة عمل، اختبار ذاتي) between lessons are omitted.",
+  "units": [
+    {
+      "number": 1,
+      "title": null,
+      "title_en": null,
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "العدد النسبي",
+          "title_en": "Rational numbers",
+          "start_page": 4,
+          "end_page": 5,
+          "summary_ar": "يتعرف الطالب على العدد النسبي، وهو كل عدد يمكن كتابته على صورة كسر أ/ب حيث ب لا تساوي صفرًا، والعلاقة بين مجموعات الأعداد ط وص ون.",
+          "summary_en": "Students learn that a rational number is any number that can be written as a/b with b ≠ 0, and how the sets of natural numbers, integers and rationals relate.",
+          "key_ideas_ar": [
+            "تعريف العدد النسبي أ/ب حيث ب ≠ 0",
+            "مجموعة الأعداد النسبية ن",
+            "العلاقة بين ط وص ون"
+          ],
+          "key_ideas_en": [
+            "Definition of a rational number a/b with b ≠ 0",
+            "The set of rational numbers",
+            "How naturals, integers and rationals relate"
+          ],
+          "keywords_ar": [
+            "العدد النسبي",
+            "الأعداد النسبية",
+            "مجموعات الأعداد",
+            "رياضيات ثامن"
+          ],
+          "keywords_en": [
+            "rational numbers",
+            "sets of numbers",
+            "integers",
+            "grade 8 math"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "الجذر التربيعي والجذر التكعيبي لعدد نسبي",
+          "title_en": "Square and cube roots of a rational number",
+          "start_page": 6,
+          "end_page": 6,
+          "summary_ar": "يجد الطالب الجذر التربيعي والجذر التكعيبي لعدد نسبي، بما في ذلك الكسور والأعداد العشرية.",
+          "summary_en": "Students find the square root and cube root of rational numbers, including fractions and decimals.",
+          "key_ideas_ar": [
+            "الجذر التربيعي لعدد نسبي موجب",
+            "الجذر التكعيبي",
+            "جذر الكسر = جذر البسط ÷ جذر المقام"
+          ],
+          "key_ideas_en": [
+            "Square root of a positive rational",
+            "Cube root",
+            "Root of a fraction = root of numerator ÷ root of denominator"
+          ],
+          "keywords_ar": [
+            "الجذر التربيعي",
+            "الجذر التكعيبي",
+            "جذور الكسور",
+            "الأعداد النسبية"
+          ],
+          "keywords_en": [
+            "square root",
+            "cube root",
+            "roots of fractions",
+            "rational numbers"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "مقارنة الأعداد النسبية",
+          "title_en": "Comparing rational numbers",
+          "start_page": 7,
+          "end_page": 8,
+          "summary_ar": "يقارن الطالب بين الأعداد النسبية ويرتبها تصاعديًا وتنازليًا باستخدام توحيد المقامات أو الصورة العشرية.",
+          "summary_en": "Students compare rational numbers and order them, using common denominators or decimal form.",
+          "key_ideas_ar": [
+            "مقارنة عددين نسبيين",
+            "توحيد المقامات للمقارنة",
+            "ترتيب الأعداد النسبية"
+          ],
+          "key_ideas_en": [
+            "Comparing two rational numbers",
+            "Using common denominators",
+            "Ordering rational numbers"
+          ],
+          "keywords_ar": [
+            "مقارنة الأعداد النسبية",
+            "ترتيب الكسور",
+            "الأعداد النسبية",
+            "أكبر وأصغر"
+          ],
+          "keywords_en": [
+            "comparing rational numbers",
+            "ordering fractions",
+            "rational numbers",
+            "greater less"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "جمع الأعداد النسبية وطرحها",
+          "title_en": "Adding and subtracting rational numbers",
+          "start_page": 9,
+          "end_page": 10,
+          "summary_ar": "يجمع الطالب الأعداد النسبية ويطرحها بما فيها الكسور السالبة والأعداد العشرية، ويطبق ذلك على مسائل حياتية.",
+          "summary_en": "Students add and subtract rational numbers, including negative fractions and decimals, and apply this to word problems.",
+          "key_ideas_ar": [
+            "جمع كسرين بتوحيد المقامات",
+            "طرح الأعداد النسبية",
+            "خصائص الجمع على ن"
+          ],
+          "key_ideas_en": [
+            "Adding fractions with common denominators",
+            "Subtracting rational numbers",
+            "Properties of addition on rationals"
+          ],
+          "keywords_ar": [
+            "جمع الأعداد النسبية",
+            "طرح الأعداد النسبية",
+            "جمع الكسور",
+            "الأعداد النسبية"
+          ],
+          "keywords_en": [
+            "adding rational numbers",
+            "subtracting rational numbers",
+            "adding fractions",
+            "rationals"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "ضرب الأعداد النسبية وقسمتها",
+          "title_en": "Multiplying and dividing rational numbers",
+          "start_page": 11,
+          "end_page": 13,
+          "summary_ar": "يضرب الطالب الأعداد النسبية ويقسمها، ويتعرف على النظير الضربي وخصائص العمليتين.",
+          "summary_en": "Students multiply and divide rational numbers and learn about multiplicative inverses and the properties of these operations.",
+          "key_ideas_ar": [
+            "ضرب الأعداد النسبية",
+            "القسمة بالضرب في النظير الضربي",
+            "القسمة ليست تبديلية ولا تجميعية"
+          ],
+          "key_ideas_en": [
+            "Multiplying rational numbers",
+            "Dividing by multiplying by the reciprocal",
+            "Division is not commutative or associative"
+          ],
+          "keywords_ar": [
+            "ضرب الأعداد النسبية",
+            "قسمة الأعداد النسبية",
+            "النظير الضربي",
+            "الكسور"
+          ],
+          "keywords_en": [
+            "multiplying rational numbers",
+            "dividing rational numbers",
+            "reciprocal",
+            "fractions"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 6,
+          "title": "العدد غير النسبي",
+          "title_en": "Irrational numbers",
+          "start_page": 14,
+          "end_page": 15,
+          "summary_ar": "يتعرف الطالب على العدد غير النسبي الذي لا يمكن كتابته على صورة كسر، مثل جذور الأعداد غير المربعة الكاملة.",
+          "summary_en": "Students learn about irrational numbers, which cannot be written as fractions, such as square roots of non-perfect squares.",
+          "key_ideas_ar": [
+            "تعريف العدد غير النسبي",
+            "أمثلة كالجذور غير الكاملة",
+            "تقدير قيمة العدد غير النسبي"
+          ],
+          "key_ideas_en": [
+            "Definition of an irrational number",
+            "Examples like non-perfect square roots",
+            "Estimating irrational values"
+          ],
+          "keywords_ar": [
+            "العدد غير النسبي",
+            "الأعداد غير النسبية",
+            "الجذور",
+            "الأعداد الحقيقية"
+          ],
+          "keywords_en": [
+            "irrational numbers",
+            "square roots",
+            "real numbers",
+            "grade 8 math"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 7,
+          "title": "العمليات على الأعداد غير النسبية",
+          "title_en": "Operations on irrational numbers",
+          "start_page": 16,
+          "end_page": 16,
+          "summary_ar": "يجري الطالب العمليات على الأعداد غير النسبية كجمع الجذور المتشابهة وطرحها وضربها وتبسيطها.",
+          "summary_en": "Students perform operations on irrational numbers, such as adding, subtracting, multiplying and simplifying like radicals.",
+          "key_ideas_ar": [
+            "جمع الجذور المتشابهة وطرحها",
+            "ضرب الجذور",
+            "تبسيط الجذر مثل √20 = 2√5"
+          ],
+          "key_ideas_en": [
+            "Adding and subtracting like radicals",
+            "Multiplying radicals",
+            "Simplifying roots like √20 = 2√5"
+          ],
+          "keywords_ar": [
+            "العمليات على الجذور",
+            "تبسيط الجذور",
+            "الأعداد غير النسبية",
+            "ضرب الجذور"
+          ],
+          "keywords_en": [
+            "operations on radicals",
+            "simplifying square roots",
+            "irrational numbers",
+            "multiplying radicals"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 8,
+          "title": "جمع المقادير الجبرية وطرحها",
+          "title_en": "Adding and subtracting algebraic expressions",
+          "start_page": 17,
+          "end_page": 18,
+          "summary_ar": "يجمع الطالب المقادير الجبرية ويطرحها بجمع الحدود المتشابهة.",
+          "summary_en": "Students add and subtract algebraic expressions by combining like terms.",
+          "key_ideas_ar": [
+            "الحدود الجبرية المتشابهة",
+            "جمع المقادير الجبرية",
+            "طرح المقادير الجبرية"
+          ],
+          "key_ideas_en": [
+            "Like terms",
+            "Adding algebraic expressions",
+            "Subtracting algebraic expressions"
+          ],
+          "keywords_ar": [
+            "المقادير الجبرية",
+            "جمع المقادير الجبرية",
+            "الحدود المتشابهة",
+            "جبر"
+          ],
+          "keywords_en": [
+            "algebraic expressions",
+            "adding expressions",
+            "like terms",
+            "algebra"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 9,
+          "title": "ضرب المقادير الجبرية",
+          "title_en": "Multiplying algebraic expressions",
+          "start_page": 19,
+          "end_page": 20,
+          "summary_ar": "يضرب الطالب المقادير الجبرية، كضرب حد في مقدار وضرب مقدارين، ويربط ذلك بحساب المساحات.",
+          "summary_en": "Students multiply algebraic expressions, such as a term by an expression and two binomials, linking this to area.",
+          "key_ideas_ar": [
+            "ضرب حد جبري في مقدار",
+            "ضرب مقدارين جبريين",
+            "تمثيل الضرب بالمساحة"
+          ],
+          "key_ideas_en": [
+            "Multiplying a term by an expression",
+            "Multiplying two expressions",
+            "Modelling multiplication with area"
+          ],
+          "keywords_ar": [
+            "ضرب المقادير الجبرية",
+            "فك الأقواس",
+            "جبر",
+            "توزيع الضرب"
+          ],
+          "keywords_en": [
+            "multiplying algebraic expressions",
+            "expanding brackets",
+            "algebra",
+            "distributive property"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 10,
+          "title": "تحليل المقادير الجبرية بإخراج العامل المشترك",
+          "title_en": "Factoring by taking out the common factor",
+          "start_page": 21,
+          "end_page": 22,
+          "summary_ar": "يحلل الطالب المقادير الجبرية بإخراج العامل المشترك الأكبر للحدود.",
+          "summary_en": "Students factor algebraic expressions by taking out the greatest common factor of the terms.",
+          "key_ideas_ar": [
+            "إيجاد العامل المشترك الأكبر للحدود",
+            "إخراج العامل المشترك",
+            "التحقق من التحليل بالضرب"
+          ],
+          "key_ideas_en": [
+            "Finding the greatest common factor of terms",
+            "Taking out the common factor",
+            "Checking by multiplying back"
+          ],
+          "keywords_ar": [
+            "التحليل بإخراج العامل المشترك",
+            "العامل المشترك الأكبر",
+            "تحليل المقادير الجبرية",
+            "جبر"
+          ],
+          "keywords_en": [
+            "factoring by common factor",
+            "greatest common factor",
+            "factorisation",
+            "algebra"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 11,
+          "title": "تحليل العبارة التربيعية",
+          "title_en": "Factoring quadratic expressions",
+          "start_page": 23,
+          "end_page": 25,
+          "summary_ar": "يتعرف الطالب على العبارة التربيعية أس² + ب س + ج ويحللها إلى عاملين.",
+          "summary_en": "Students learn the quadratic expression ax² + bx + c and factor it into two binomials.",
+          "key_ideas_ar": [
+            "تعريف العبارة التربيعية ومعاملاتها",
+            "تحليل العبارة التربيعية إلى قوسين",
+            "إيجاد عددين حاصل ضربهما ج ومجموعهما ب"
+          ],
+          "key_ideas_en": [
+            "Definition of a quadratic expression and its coefficients",
+            "Factoring into two brackets",
+            "Finding two numbers with product c and sum b"
+          ],
+          "keywords_ar": [
+            "تحليل العبارة التربيعية",
+            "العبارة التربيعية",
+            "تحليل ثلاثي الحدود",
+            "جبر"
+          ],
+          "keywords_en": [
+            "factoring quadratics",
+            "quadratic expression",
+            "trinomial factoring",
+            "algebra"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 12,
+          "title": "تحليل الفرق بين مربعين",
+          "title_en": "Factoring the difference of two squares",
+          "start_page": 26,
+          "end_page": 26,
+          "summary_ar": "يحلل الطالب الفرق بين مربعين وفق القاعدة س² − ص² = (س + ص)(س − ص).",
+          "summary_en": "Students factor the difference of two squares using x² − y² = (x + y)(x − y).",
+          "key_ideas_ar": [
+            "قاعدة الفرق بين مربعين",
+            "التفسير الهندسي بالمساحات",
+            "تطبيق القاعدة على أعداد ومقادير"
+          ],
+          "key_ideas_en": [
+            "Difference of two squares rule",
+            "Geometric meaning with areas",
+            "Applying the rule to numbers and expressions"
+          ],
+          "keywords_ar": [
+            "الفرق بين مربعين",
+            "تحليل الفرق بين مربعين",
+            "تحليل",
+            "جبر"
+          ],
+          "keywords_en": [
+            "difference of two squares",
+            "factoring",
+            "algebra",
+            "special products"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 13,
+          "title": "قسمة المقادير الجبرية",
+          "title_en": "Dividing algebraic expressions",
+          "start_page": 27,
+          "end_page": 32,
+          "summary_ar": "يقسم الطالب المقادير الجبرية، كقسمة مقدار على حد جبري أو على مقدار آخر بعد التحليل.",
+          "summary_en": "Students divide algebraic expressions, such as dividing an expression by a monomial or by another expression after factoring.",
+          "key_ideas_ar": [
+            "قسمة مقدار على حد جبري",
+            "القسمة باستخدام التحليل",
+            "تبسيط الناتج"
+          ],
+          "key_ideas_en": [
+            "Dividing an expression by a monomial",
+            "Division using factoring",
+            "Simplifying the result"
+          ],
+          "keywords_ar": [
+            "قسمة المقادير الجبرية",
+            "القسمة الجبرية",
+            "تبسيط",
+            "جبر"
+          ],
+          "keywords_en": [
+            "dividing algebraic expressions",
+            "algebraic division",
+            "simplifying",
+            "algebra"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 14,
+          "title": "نظرية فيثاغورس",
+          "title_en": "The Pythagorean theorem",
+          "start_page": 33,
+          "end_page": 34,
+          "summary_ar": "يتعرف الطالب على نظرية فيثاغورس في المثلث القائم: مربع الوتر يساوي مجموع مربعي ضلعي القائمة، ويستخدمها لإيجاد طول ضلع.",
+          "summary_en": "Students learn the Pythagorean theorem for right triangles - the square of the hypotenuse equals the sum of the squares of the other two sides - and use it to find side lengths.",
+          "key_ideas_ar": [
+            "نص نظرية فيثاغورس",
+            "التحقق بالمربعات المنشأة على الأضلاع",
+            "إيجاد طول ضلع مجهول"
+          ],
+          "key_ideas_en": [
+            "Statement of the theorem",
+            "Checking with squares on the sides",
+            "Finding a missing side"
+          ],
+          "keywords_ar": [
+            "نظرية فيثاغورس",
+            "المثلث القائم",
+            "الوتر",
+            "هندسة"
+          ],
+          "keywords_en": [
+            "Pythagorean theorem",
+            "right triangle",
+            "hypotenuse",
+            "geometry"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 15,
+          "title": "عكس نظرية فيثاغورس",
+          "title_en": "Converse of the Pythagorean theorem",
+          "start_page": 35,
+          "end_page": 36,
+          "summary_ar": "يستخدم الطالب عكس نظرية فيثاغورس ليتحقق من أن المثلث قائم الزاوية بمعرفة أطوال أضلاعه.",
+          "summary_en": "Students use the converse of the Pythagorean theorem to check whether a triangle is right-angled from its side lengths.",
+          "key_ideas_ar": [
+            "نص عكس نظرية فيثاغورس",
+            "التحقق من أن المثلث قائم",
+            "تحديد الزاوية القائمة"
+          ],
+          "key_ideas_en": [
+            "Statement of the converse",
+            "Checking if a triangle is right-angled",
+            "Locating the right angle"
+          ],
+          "keywords_ar": [
+            "عكس نظرية فيثاغورس",
+            "المثلث القائم",
+            "فيثاغورس",
+            "هندسة"
+          ],
+          "keywords_en": [
+            "converse of Pythagorean theorem",
+            "right triangle test",
+            "geometry"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 16,
+          "title": "تطابق المثلثات",
+          "title_en": "Congruent triangles",
+          "start_page": 37,
+          "end_page": 41,
+          "summary_ar": "يتعرف الطالب على المثلثات المتطابقة التي تتساوى أضلاعها وزواياها المتناظرة، وحالات التطابق.",
+          "summary_en": "Students learn about congruent triangles, whose corresponding sides and angles are equal, and the congruence cases.",
+          "key_ideas_ar": [
+            "تعريف تطابق المثلثات",
+            "العناصر المتناظرة",
+            "حالات التطابق"
+          ],
+          "key_ideas_en": [
+            "Definition of congruent triangles",
+            "Corresponding parts",
+            "Congruence conditions"
+          ],
+          "keywords_ar": [
+            "تطابق المثلثات",
+            "المثلثات المتطابقة",
+            "حالات التطابق",
+            "هندسة"
+          ],
+          "keywords_en": [
+            "congruent triangles",
+            "congruence",
+            "corresponding parts",
+            "geometry"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 17,
+          "title": "تشابه المثلثات",
+          "title_en": "Similar triangles",
+          "start_page": 42,
+          "end_page": 45,
+          "summary_ar": "يتعرف الطالب على المثلثات المتشابهة التي تتساوى زواياها المتناظرة وتتناسب أضلاعها، ويستخدم ذلك لإيجاد أطوال مجهولة.",
+          "summary_en": "Students learn about similar triangles, whose corresponding angles are equal and sides proportional, and use this to find unknown lengths.",
+          "key_ideas_ar": [
+            "شروط تشابه المثلثات",
+            "تناسب الأضلاع المتناظرة",
+            "إيجاد طول مجهول بالتناسب"
+          ],
+          "key_ideas_en": [
+            "Conditions for similarity",
+            "Proportional corresponding sides",
+            "Finding unknown lengths by proportion"
+          ],
+          "keywords_ar": [
+            "تشابه المثلثات",
+            "المثلثات المتشابهة",
+            "التناسب",
+            "هندسة"
+          ],
+          "keywords_en": [
+            "similar triangles",
+            "similarity",
+            "proportion",
+            "geometry"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 18,
+          "title": "تمثيل البيانات بطريقة القطاعات الدائرية",
+          "title_en": "Pie charts",
+          "start_page": 46,
+          "end_page": 47,
+          "summary_ar": "يمثل الطالب البيانات بالقطاعات الدائرية، فيحسب زاوية كل قطاع من عدد عناصره نسبة إلى المجموع الكلي.",
+          "summary_en": "Students represent data with pie charts, calculating each sector's angle from its share of the total.",
+          "key_ideas_ar": [
+            "تعريف القطاع الدائري",
+            "زاوية القطاع = (عدد العناصر ÷ العدد الكلي) × 360",
+            "قراءة التمثيل بالقطاعات"
+          ],
+          "key_ideas_en": [
+            "Definition of a sector",
+            "Sector angle = (count ÷ total) × 360",
+            "Reading a pie chart"
+          ],
+          "keywords_ar": [
+            "القطاعات الدائرية",
+            "تمثيل البيانات",
+            "إحصاء",
+            "زاوية القطاع"
+          ],
+          "keywords_en": [
+            "pie chart",
+            "representing data",
+            "statistics",
+            "sector angle"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 19,
+          "title": "مقاييس التشتت",
+          "title_en": "Measures of dispersion",
+          "start_page": 48,
+          "end_page": 54,
+          "summary_ar": "يتعرف الطالب على مقاييس التشتت مثل المدى، ويحسبه بطرح أصغر قيمة من أكبر قيمة.",
+          "summary_en": "Students learn measures of dispersion such as the range, calculated by subtracting the smallest value from the largest.",
+          "key_ideas_ar": [
+            "تعريف التشتت",
+            "المدى = أكبر قيمة − أصغر قيمة",
+            "المقارنة بين تشتت مجموعتين"
+          ],
+          "key_ideas_en": [
+            "Meaning of dispersion",
+            "Range = largest − smallest",
+            "Comparing the spread of two sets"
+          ],
+          "keywords_ar": [
+            "مقاييس التشتت",
+            "المدى",
+            "إحصاء",
+            "التشتت"
+          ],
+          "keywords_en": [
+            "measures of dispersion",
+            "range",
+            "statistics",
+            "spread"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 20,
+          "title": "حل المعادلة التربيعية بالتحليل",
+          "title_en": "Solving quadratic equations by factoring",
+          "start_page": 55,
+          "end_page": 56,
+          "summary_ar": "يحل الطالب المعادلة التربيعية أس² + ب س + ج = 0 بالتحليل إلى عوامل ثم مساواة كل عامل بالصفر.",
+          "summary_en": "Students solve quadratic equations ax² + bx + c = 0 by factoring and setting each factor to zero.",
+          "key_ideas_ar": [
+            "تعريف المعادلة التربيعية وجذورها",
+            "التحليل إلى عوامل",
+            "مساواة كل عامل بالصفر"
+          ],
+          "key_ideas_en": [
+            "Definition of a quadratic equation and its roots",
+            "Factoring",
+            "Setting each factor to zero"
+          ],
+          "keywords_ar": [
+            "حل المعادلة التربيعية",
+            "التحليل",
+            "جذور المعادلة",
+            "معادلة تربيعية"
+          ],
+          "keywords_en": [
+            "solving quadratic equations",
+            "factoring",
+            "roots",
+            "quadratic equation"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 21,
+          "title": "حل المعادلة التربيعية بطريقة إكمال المربع",
+          "title_en": "Solving quadratic equations by completing the square",
+          "start_page": 57,
+          "end_page": 59,
+          "summary_ar": "يحل الطالب المعادلة التربيعية بطريقة إكمال المربع.",
+          "summary_en": "Students solve quadratic equations by completing the square.",
+          "key_ideas_ar": [
+            "إضافة مربع نصف معامل س للطرفين",
+            "كتابة الطرف الأيسر مربعًا كاملًا",
+            "أخذ الجذر وإيجاد الحلول"
+          ],
+          "key_ideas_en": [
+            "Adding the square of half the x-coefficient",
+            "Writing a perfect square",
+            "Taking roots to find solutions"
+          ],
+          "keywords_ar": [
+            "إكمال المربع",
+            "حل المعادلة التربيعية",
+            "معادلة تربيعية",
+            "جبر"
+          ],
+          "keywords_en": [
+            "completing the square",
+            "solving quadratics",
+            "quadratic equation",
+            "algebra"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 22,
+          "title": "حل المعادلة التربيعية باستخدام القانون العام",
+          "title_en": "Solving quadratic equations with the quadratic formula",
+          "start_page": 60,
+          "end_page": 62,
+          "summary_ar": "يحل الطالب المعادلة التربيعية باستخدام القانون العام، ويستخدم المميز ب² − 4أج لتحديد عدد الحلول.",
+          "summary_en": "Students solve quadratic equations with the quadratic formula and use the discriminant b² − 4ac to find the number of solutions.",
+          "key_ideas_ar": [
+            "القانون العام لحل المعادلة التربيعية",
+            "المميز ب² − 4أج",
+            "عدد الجذور حسب إشارة المميز"
+          ],
+          "key_ideas_en": [
+            "The quadratic formula",
+            "The discriminant b² − 4ac",
+            "Number of roots from the discriminant's sign"
+          ],
+          "keywords_ar": [
+            "القانون العام",
+            "المميز",
+            "حل المعادلة التربيعية",
+            "معادلة تربيعية"
+          ],
+          "keywords_en": [
+            "quadratic formula",
+            "discriminant",
+            "solving quadratics",
+            "roots"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 23,
+          "title": "تحليل الفرق بين مكعبين ومجموع مكعبين",
+          "title_en": "Factoring the difference and sum of two cubes",
+          "start_page": 63,
+          "end_page": 64,
+          "summary_ar": "يحلل الطالب الفرق بين مكعبين ومجموع مكعبين باستخدام القاعدتين الخاصتين بهما.",
+          "summary_en": "Students factor the difference and sum of two cubes using their special formulas.",
+          "key_ideas_ar": [
+            "قاعدة الفرق بين مكعبين",
+            "قاعدة مجموع مكعبين",
+            "التحقق بالضرب"
+          ],
+          "key_ideas_en": [
+            "Difference of cubes formula",
+            "Sum of cubes formula",
+            "Checking by multiplying"
+          ],
+          "keywords_ar": [
+            "الفرق بين مكعبين",
+            "مجموع مكعبين",
+            "التحليل",
+            "جبر"
+          ],
+          "keywords_en": [
+            "difference of cubes",
+            "sum of cubes",
+            "factoring",
+            "algebra"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 24,
+          "title": "حل معادلتين خطيتين بمتغيرين",
+          "title_en": "Solving two linear equations in two variables",
+          "start_page": 65,
+          "end_page": 68,
+          "summary_ar": "يحل الطالب نظامًا من معادلتين خطيتين بمتغيرين بطريقتي التعويض والحذف.",
+          "summary_en": "Students solve a system of two linear equations in two variables by substitution and elimination.",
+          "key_ideas_ar": [
+            "مجموعة الحل",
+            "طريقة التعويض",
+            "طريقة الحذف"
+          ],
+          "key_ideas_en": [
+            "The solution set",
+            "Substitution method",
+            "Elimination method"
+          ],
+          "keywords_ar": [
+            "حل معادلتين خطيتين",
+            "التعويض",
+            "الحذف",
+            "معادلات"
+          ],
+          "keywords_en": [
+            "simultaneous equations",
+            "substitution",
+            "elimination",
+            "linear equations"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 25,
+          "title": "متوازي الأضلاع",
+          "title_en": "The parallelogram",
+          "start_page": 69,
+          "end_page": 70,
+          "summary_ar": "يتعرف الطالب على خصائص متوازي الأضلاع، وينشئه من مثلث معلوم باستخدام تساوي الأضلاع المتقابلة.",
+          "summary_en": "Students learn the properties of a parallelogram and construct one from a given triangle using equal opposite sides.",
+          "key_ideas_ar": [
+            "خصائص متوازي الأضلاع",
+            "إنشاء متوازي أضلاع من مثلث",
+            "العلاقة بين مساحتي المثلث ومتوازي الأضلاع"
+          ],
+          "key_ideas_en": [
+            "Properties of a parallelogram",
+            "Constructing one from a triangle",
+            "Relating triangle and parallelogram areas"
+          ],
+          "keywords_ar": [
+            "متوازي الأضلاع",
+            "خصائص متوازي الأضلاع",
+            "هندسة",
+            "إنشاءات هندسية"
+          ],
+          "keywords_en": [
+            "parallelogram",
+            "properties of parallelogram",
+            "geometry",
+            "constructions"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 26,
+          "title": "القطاع الدائري والقطعة الدائرية",
+          "title_en": "Circular sector and circular segment",
+          "start_page": 71,
+          "end_page": 74,
+          "summary_ar": "يتعرف الطالب على القوس والقطاع الدائري والقطعة الدائرية في الدائرة، ويميز بينها ويحسب مساحاتها.",
+          "summary_en": "Students learn about arcs, circular sectors and circular segments, tell them apart and find their areas.",
+          "key_ideas_ar": [
+            "القوس الأصغر والأكبر",
+            "القطاع الدائري بين نصفي قطرين وقوس",
+            "القطعة الدائرية بين وتر وقوس"
+          ],
+          "key_ideas_en": [
+            "Minor and major arcs",
+            "Sector between two radii and an arc",
+            "Segment between a chord and an arc"
+          ],
+          "keywords_ar": [
+            "القطاع الدائري",
+            "القطعة الدائرية",
+            "القوس",
+            "الدائرة"
+          ],
+          "keywords_en": [
+            "circular sector",
+            "circular segment",
+            "arc",
+            "circle"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 27,
+          "title": "الأسطوانة",
+          "title_en": "The cylinder",
+          "start_page": 75,
+          "end_page": 77,
+          "summary_ar": "يتعرف الطالب على الأسطوانة الدائرية القائمة المتولدة من دوران مستطيل، ويحسب مساحتها الجانبية والكلية وحجمها.",
+          "summary_en": "Students learn about the right circular cylinder, formed by rotating a rectangle, and find its lateral area, total area and volume.",
+          "key_ideas_ar": [
+            "تعريف الأسطوانة ومولدها",
+            "شبكة الأسطوانة",
+            "المساحة الجانبية والكلية والحجم"
+          ],
+          "key_ideas_en": [
+            "Definition of a cylinder and its generator",
+            "Net of a cylinder",
+            "Lateral area, total area and volume"
+          ],
+          "keywords_ar": [
+            "الأسطوانة",
+            "مساحة الأسطوانة",
+            "حجم الأسطوانة",
+            "مجسمات"
+          ],
+          "keywords_en": [
+            "cylinder",
+            "surface area of cylinder",
+            "volume of cylinder",
+            "solids"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 28,
+          "title": "المخروط",
+          "title_en": "The cone",
+          "start_page": 78,
+          "end_page": 82,
+          "summary_ar": "يتعرف الطالب على المخروط القائم المتولد من دوران مثلث قائم، وعناصره كالراسم والارتفاع، ويحسب مساحته وحجمه.",
+          "summary_en": "Students learn about the right cone, formed by rotating a right triangle, its parts such as slant height and height, and find its area and volume.",
+          "key_ideas_ar": [
+            "تعريف المخروط القائم",
+            "الراسم والارتفاع ونصف القطر",
+            "مساحة المخروط وحجمه"
+          ],
+          "key_ideas_en": [
+            "Definition of a right cone",
+            "Slant height, height and radius",
+            "Area and volume of a cone"
+          ],
+          "keywords_ar": [
+            "المخروط",
+            "مساحة المخروط",
+            "حجم المخروط",
+            "مجسمات"
+          ],
+          "keywords_en": [
+            "cone",
+            "surface area of cone",
+            "volume of cone",
+            "solids"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 82
+    }
+  ]
+}

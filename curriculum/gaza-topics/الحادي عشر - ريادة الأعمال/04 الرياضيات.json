@@ -1,0 +1,669 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 11,
+  "track": "ريادة الأعمال",
+  "section": "الحادي عشر - ريادة الأعمال",
+  "subject": "الرياضيات",
+  "subject_en": "Mathematics",
+  "language": "ar",
+  "book_title": "الرياضيات – الصف الحادي عشر – الفروع: الريادي والفندقي والاقتصاد المنزلي والزراعي – الرزم التعليمية",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/m/4121",
+  "pdf": "gaza/الحادي عشر - ريادة الأعمال/04 الرياضيات.pdf",
+  "page_count": 74,
+  "same_book_as": [],
+  "notes": "No units; 20 numbered lessons in three blocks, each followed by general exercises, a worksheet and a self-test: lessons 1-9 sequences/series and index numbers (pp. 25-31), lessons 10-17 equations and financial mathematics (pp. 51-55), lessons 18-21 limits and continuity (pp. 69-73). Lesson 12 is absent from the package (numbering jumps 11 to 13). Random-number table at p. 74. Printed page = PDF page - 2.",
+  "units": [
+    {
+      "number": null,
+      "title": null,
+      "title_en": null,
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "المتتاليات",
+          "title_en": "Sequences",
+          "start_page": 4,
+          "end_page": 5,
+          "summary_ar": "التعرف إلى المتتالية بوصفها قائمة مرتبة من الأعداد تتبع نمطاً، وكتابة حدودها وحدها العام من مواقف حياتية مثل سلم الرواتب.",
+          "summary_en": "Learning what a sequence is, an ordered list of numbers following a pattern, and writing its terms and general term from real situations like salary scales.",
+          "key_ideas_ar": [
+            "تعريف المتتالية",
+            "إيجاد حدود متتالية من حدها العام",
+            "استنتاج الحد العام من نمط"
+          ],
+          "key_ideas_en": [
+            "Definition of a sequence",
+            "Finding terms from the general term",
+            "Deriving the general term from a pattern"
+          ],
+          "keywords_ar": [
+            "المتتاليات",
+            "المتتالية",
+            "الحد العام",
+            "أنماط عددية"
+          ],
+          "keywords_en": [
+            "sequences",
+            "sequence",
+            "general term",
+            "number patterns"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "المتسلسلات",
+          "title_en": "Series",
+          "start_page": 6,
+          "end_page": 8,
+          "summary_ar": "التعرف إلى المتسلسلة بوصفها مجموع حدود متتالية واستخدام رمز المجموع للتعبير عنها.",
+          "summary_en": "Learning that a series is the sum of the terms of a sequence and using sigma notation to express it.",
+          "key_ideas_ar": [
+            "الفرق بين المتتالية والمتسلسلة",
+            "رمز المجموع سيجما",
+            "إيجاد مجموع حدود متسلسلة"
+          ],
+          "key_ideas_en": [
+            "Sequence vs series",
+            "Sigma (summation) notation",
+            "Finding the sum of a series"
+          ],
+          "keywords_ar": [
+            "المتسلسلات",
+            "المتسلسلة",
+            "رمز المجموع",
+            "سيجما"
+          ],
+          "keywords_en": [
+            "series",
+            "summation notation",
+            "sigma notation",
+            "sum of terms"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "المتتاليات الحسابية",
+          "title_en": "Arithmetic sequences",
+          "start_page": 9,
+          "end_page": 10,
+          "summary_ar": "دراسة المتتالية الحسابية التي يكون الفرق بين حدودها المتتالية ثابتاً، وإيجاد أساسها وحدها العام.",
+          "summary_en": "Studying arithmetic sequences, where consecutive terms differ by a constant, and finding the common difference and general term.",
+          "key_ideas_ar": [
+            "تعريف المتتالية الحسابية",
+            "أساس المتتالية (الفرق المشترك)",
+            "الحد العام ح ن = أ + (ن - 1) د"
+          ],
+          "key_ideas_en": [
+            "Definition of an arithmetic sequence",
+            "Common difference",
+            "General term a_n = a + (n - 1)d"
+          ],
+          "keywords_ar": [
+            "المتتالية الحسابية",
+            "أساس المتتالية",
+            "الحد العام للمتتالية الحسابية",
+            "متتالية حسابية"
+          ],
+          "keywords_en": [
+            "arithmetic sequence",
+            "common difference",
+            "nth term",
+            "arithmetic progression"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "مجموع المتسلسلة الحسابية",
+          "title_en": "Sum of arithmetic series",
+          "start_page": 11,
+          "end_page": 12,
+          "summary_ar": "حساب مجموع أول ن حداً من متسلسلة حسابية بمعلومية الحد الأخير أو الأساس.",
+          "summary_en": "Calculating the sum of the first n terms of an arithmetic series given the last term or the common difference.",
+          "key_ideas_ar": [
+            "قانون المجموع بمعلومية الحد الأول والأخير",
+            "قانون المجموع بمعلومية الأساس",
+            "تطبيقات حياتية على المجموع"
+          ],
+          "key_ideas_en": [
+            "Sum formula using first and last terms",
+            "Sum formula using the common difference",
+            "Real-life applications"
+          ],
+          "keywords_ar": [
+            "مجموع المتسلسلة الحسابية",
+            "مجموع ن حد",
+            "المتسلسلة الحسابية",
+            "قانون المجموع"
+          ],
+          "keywords_en": [
+            "sum of arithmetic series",
+            "arithmetic series formula",
+            "sum of n terms",
+            "arithmetic series"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "المتتاليات الهندسية",
+          "title_en": "Geometric sequences",
+          "start_page": 13,
+          "end_page": 14,
+          "summary_ar": "دراسة المتتالية الهندسية التي يكون ناتج قسمة كل حد على سابقه ثابتاً، وإيجاد أساسها وحدها العام.",
+          "summary_en": "Studying geometric sequences, where each term divided by the previous one is constant, and finding the common ratio and general term.",
+          "key_ideas_ar": [
+            "تعريف المتتالية الهندسية",
+            "أساس المتتالية الهندسية (النسبة المشتركة)",
+            "الحد العام ح ن = أ ر^(ن-1)"
+          ],
+          "key_ideas_en": [
+            "Definition of a geometric sequence",
+            "Common ratio",
+            "General term a_n = a·r^(n-1)"
+          ],
+          "keywords_ar": [
+            "المتتالية الهندسية",
+            "أساس المتتالية الهندسية",
+            "الحد العام",
+            "متتالية هندسية"
+          ],
+          "keywords_en": [
+            "geometric sequence",
+            "common ratio",
+            "nth term geometric",
+            "geometric progression"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 6,
+          "title": "مجموع المتسلسلة الهندسية",
+          "title_en": "Sum of geometric series",
+          "start_page": 15,
+          "end_page": 16,
+          "summary_ar": "حساب مجموع أول ن حداً من متسلسلة هندسية باستخدام القانون، بما في ذلك حالة الأساس يساوي 1.",
+          "summary_en": "Calculating the sum of the first n terms of a geometric series using the formula, including the case where the ratio is 1.",
+          "key_ideas_ar": [
+            "قانون مجموع المتسلسلة الهندسية",
+            "حالة الأساس يساوي 1",
+            "إيجاد عدد الحدود والمجموع في أمثلة"
+          ],
+          "key_ideas_en": [
+            "Geometric series sum formula",
+            "Case when the ratio equals 1",
+            "Finding the number of terms and the sum"
+          ],
+          "keywords_ar": [
+            "مجموع المتسلسلة الهندسية",
+            "المتسلسلة الهندسية",
+            "قانون مجموع هندسية"
+          ],
+          "keywords_en": [
+            "sum of geometric series",
+            "geometric series formula",
+            "geometric series",
+            "sum of n terms"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 7,
+          "title": "الأرقام القياسية",
+          "title_en": "Index numbers",
+          "start_page": 17,
+          "end_page": 19,
+          "summary_ar": "التعرف إلى الأرقام القياسية واستخدامها لمقارنة الأسعار أو الكميات بين فترتين زمنيتين.",
+          "summary_en": "Learning index numbers and using them to compare prices or quantities between two time periods.",
+          "key_ideas_ar": [
+            "مفهوم الرقم القياسي وتاريخه",
+            "سنة الأساس وسنة المقارنة",
+            "حساب الرقم القياسي البسيط للأسعار"
+          ],
+          "key_ideas_en": [
+            "What an index number is and its history",
+            "Base year and comparison year",
+            "Computing a simple price index"
+          ],
+          "keywords_ar": [
+            "الأرقام القياسية",
+            "الرقم القياسي",
+            "سنة الأساس",
+            "الرقم القياسي للأسعار"
+          ],
+          "keywords_en": [
+            "index numbers",
+            "price index",
+            "base year",
+            "simple index"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 8,
+          "title": "الرقم القياسي لمجموعة من السلع",
+          "title_en": "Index of a group of goods",
+          "start_page": 20,
+          "end_page": 22,
+          "summary_ar": "حساب الرقم القياسي لأسعار مجموعة من السلع مثل النفط والذهب بين زمانين أو مكانين.",
+          "summary_en": "Calculating the price index for a group of goods, such as oil and gold, across time or place.",
+          "key_ideas_ar": [
+            "الرقم القياسي التجميعي البسيط",
+            "الرقم القياسي لمتوسط المناسيب",
+            "مقارنة الأسعار لمجموعة سلع"
+          ],
+          "key_ideas_en": [
+            "Simple aggregate index",
+            "Average of relatives index",
+            "Comparing prices of a group of goods"
+          ],
+          "keywords_ar": [
+            "الرقم القياسي لمجموعة سلع",
+            "الرقم القياسي التجميعي",
+            "أسعار السلع",
+            "الأرقام القياسية"
+          ],
+          "keywords_en": [
+            "index of a group of goods",
+            "aggregate price index",
+            "commodity prices",
+            "index numbers"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 9,
+          "title": "الأرقام القياسية المرجحة",
+          "title_en": "Weighted index numbers",
+          "start_page": 23,
+          "end_page": 31,
+          "summary_ar": "حساب الأرقام القياسية المرجحة التي تأخذ كميات السلع في الحسبان عند مقارنة الأسعار بين سنتين.",
+          "summary_en": "Calculating weighted index numbers that take quantities of goods into account when comparing prices between two years.",
+          "key_ideas_ar": [
+            "مفهوم الترجيح بالكميات",
+            "الرقم القياسي المرجح بكميات سنة الأساس (لاسبير)",
+            "الرقم القياسي المرجح بكميات سنة المقارنة (باش)"
+          ],
+          "key_ideas_en": [
+            "Weighting by quantities",
+            "Index weighted by base-year quantities (Laspeyres)",
+            "Index weighted by current-year quantities (Paasche)"
+          ],
+          "keywords_ar": [
+            "الأرقام القياسية المرجحة",
+            "رقم لاسبير",
+            "رقم باش",
+            "الترجيح"
+          ],
+          "keywords_en": [
+            "weighted index numbers",
+            "Laspeyres index",
+            "Paasche index",
+            "weighted price index"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 10,
+          "title": "حل معادلة خطية بمتغير واحد",
+          "title_en": "Solving a linear equation in one variable",
+          "start_page": 32,
+          "end_page": 34,
+          "summary_ar": "حل المعادلات الخطية بمتغير واحد واستخدامها في حل مسائل حياتية.",
+          "summary_en": "Solving linear equations in one variable and using them to solve word problems.",
+          "key_ideas_ar": [
+            "تكوين معادلة خطية من مسألة كلامية",
+            "حل المعادلة الخطية بمتغير واحد",
+            "التحقق من صحة الحل"
+          ],
+          "key_ideas_en": [
+            "Forming a linear equation from a word problem",
+            "Solving a one-variable linear equation",
+            "Checking the solution"
+          ],
+          "keywords_ar": [
+            "حل معادلة خطية",
+            "معادلة بمتغير واحد",
+            "المعادلات الخطية",
+            "مسائل كلامية"
+          ],
+          "keywords_en": [
+            "solve linear equation",
+            "one variable equation",
+            "linear equations",
+            "word problems"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 11,
+          "title": "حل نظام من معادلتين خطيتين",
+          "title_en": "Solving a system of two linear equations",
+          "start_page": 35,
+          "end_page": 38,
+          "summary_ar": "حل نظام من معادلتين خطيتين بمتغيرين بطرق مثل التعويض والحذف وتطبيقه على مسائل حياتية.",
+          "summary_en": "Solving a system of two linear equations in two variables by methods such as substitution and elimination, applied to real problems.",
+          "key_ideas_ar": [
+            "طريقة التعويض",
+            "طريقة الحذف",
+            "تكوين نظام معادلتين من مسألة حياتية"
+          ],
+          "key_ideas_en": [
+            "Substitution method",
+            "Elimination method",
+            "Forming a system from a real-life problem"
+          ],
+          "keywords_ar": [
+            "نظام معادلتين خطيتين",
+            "حل معادلتين بمتغيرين",
+            "التعويض",
+            "الحذف"
+          ],
+          "keywords_en": [
+            "system of linear equations",
+            "two equations two unknowns",
+            "substitution method",
+            "elimination method"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 13,
+          "title": "الدفعات",
+          "title_en": "Payments (annuities)",
+          "start_page": 39,
+          "end_page": 40,
+          "summary_ar": "التعرف إلى مفهوم الدفعات المنتظمة وأنواعها وتطبيقاتها في التمويل مثل شراء بيت.",
+          "summary_en": "Learning the concept of regular payments (annuities), their types, and uses in financing such as buying a house.",
+          "key_ideas_ar": [
+            "مفهوم الدفعات المنتظمة",
+            "الدفعات العادية والفورية",
+            "استخدام الدفعات في الادخار والقروض"
+          ],
+          "key_ideas_en": [
+            "Concept of annuities (regular payments)",
+            "Ordinary annuities and annuities due",
+            "Use in saving and loans"
+          ],
+          "keywords_ar": [
+            "الدفعات",
+            "الدفعات المنتظمة",
+            "دفعات عادية",
+            "دفعات فورية",
+            "رياضيات مالية"
+          ],
+          "keywords_en": [
+            "annuities",
+            "regular payments",
+            "ordinary annuity",
+            "annuity due",
+            "financial math"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 14,
+          "title": "القيمة المستقبلية للدفعات المنتظمة",
+          "title_en": "Future value of an annuity",
+          "start_page": 41,
+          "end_page": 43,
+          "summary_ar": "حساب القيمة المستقبلية (جملة) الدفعات المنتظمة العادية والفورية.",
+          "summary_en": "Calculating the future value of ordinary annuities and annuities due.",
+          "key_ideas_ar": [
+            "القيمة المستقبلية لدفعات دورية عادية",
+            "القيمة المستقبلية لدفعات دورية فورية",
+            "تطبيقات على الادخار في البنوك"
+          ],
+          "key_ideas_en": [
+            "Future value of an ordinary annuity",
+            "Future value of an annuity due",
+            "Bank savings applications"
+          ],
+          "keywords_ar": [
+            "القيمة المستقبلية للدفعات",
+            "جملة الدفعات",
+            "الدفعات المنتظمة",
+            "ادخار"
+          ],
+          "keywords_en": [
+            "future value of annuity",
+            "annuity future value",
+            "savings",
+            "regular payments"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 15,
+          "title": "القيمة الحالية للدفعات المنتظمة",
+          "title_en": "Present value of an annuity",
+          "start_page": 44,
+          "end_page": 45,
+          "summary_ar": "حساب القيمة الحالية للدفعات المنتظمة العادية والفورية.",
+          "summary_en": "Calculating the present value of ordinary annuities and annuities due.",
+          "key_ideas_ar": [
+            "القيمة الحالية لدفعات دورية عادية",
+            "القيمة الحالية لدفعات دورية فورية",
+            "تطبيقات على القروض"
+          ],
+          "key_ideas_en": [
+            "Present value of an ordinary annuity",
+            "Present value of an annuity due",
+            "Loan applications"
+          ],
+          "keywords_ar": [
+            "القيمة الحالية للدفعات",
+            "القيمة الحالية",
+            "الدفعات المنتظمة",
+            "قروض"
+          ],
+          "keywords_en": [
+            "present value of annuity",
+            "present value",
+            "loans",
+            "regular payments"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 16,
+          "title": "التقسيط",
+          "title_en": "Installments",
+          "start_page": 46,
+          "end_page": 47,
+          "summary_ar": "فهم البيع بالتقسيط ومقارنة عروض التقسيط وحساب الأقساط والتكلفة الكلية.",
+          "summary_en": "Understanding installment purchases, comparing installment offers, and calculating installments and total cost.",
+          "key_ideas_ar": [
+            "مفهوم البيع بالتقسيط",
+            "الدفعة الأولى وقيمة القسط",
+            "مقارنة سعر النقد بسعر التقسيط"
+          ],
+          "key_ideas_en": [
+            "What installment buying is",
+            "Down payment and installment amount",
+            "Cash price vs installment price"
+          ],
+          "keywords_ar": [
+            "التقسيط",
+            "البيع بالتقسيط",
+            "حساب القسط",
+            "أقساط"
+          ],
+          "keywords_en": [
+            "installments",
+            "installment buying",
+            "calculate installment",
+            "hire purchase"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 17,
+          "title": "الفائدة",
+          "title_en": "Interest",
+          "start_page": 48,
+          "end_page": 55,
+          "summary_ar": "حساب الفائدة البسيطة والمركبة على المبالغ المستثمرة أو المقترضة.",
+          "summary_en": "Calculating simple and compound interest on invested or borrowed money.",
+          "key_ideas_ar": [
+            "الفائدة البسيطة",
+            "الفائدة المركبة",
+            "جملة المبلغ بعد مدة",
+            "مقارنة البسيطة بالمركبة"
+          ],
+          "key_ideas_en": [
+            "Simple interest",
+            "Compound interest",
+            "Total amount after a period",
+            "Comparing simple and compound"
+          ],
+          "keywords_ar": [
+            "الفائدة",
+            "الفائدة البسيطة",
+            "الفائدة المركبة",
+            "جملة المبلغ"
+          ],
+          "keywords_en": [
+            "interest",
+            "simple interest",
+            "compound interest",
+            "investment"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 18,
+          "title": "نهاية الاقتران",
+          "title_en": "Limit of a function",
+          "start_page": 56,
+          "end_page": 58,
+          "summary_ar": "التعرف إلى مفهوم نهاية الاقتران عند نقطة من خلال الجداول والرسوم البيانية.",
+          "summary_en": "Understanding the limit of a function at a point using tables and graphs.",
+          "key_ideas_ar": [
+            "مفهوم النهاية",
+            "النهاية من اليمين ومن اليسار",
+            "وجود النهاية عند نقطة"
+          ],
+          "key_ideas_en": [
+            "Concept of a limit",
+            "Left-hand and right-hand limits",
+            "When a limit exists"
+          ],
+          "keywords_ar": [
+            "نهاية الاقتران",
+            "النهايات",
+            "النهاية من اليمين",
+            "النهاية من اليسار"
+          ],
+          "keywords_en": [
+            "limit of a function",
+            "limits",
+            "one-sided limits",
+            "left and right limit"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 19,
+          "title": "قوانين النهايات",
+          "title_en": "Limit rules",
+          "start_page": 59,
+          "end_page": 62,
+          "summary_ar": "استخدام قوانين النهايات لإيجاد نهايات الاقترانات جبرياً.",
+          "summary_en": "Using limit laws to find limits of functions algebraically.",
+          "key_ideas_ar": [
+            "نهاية الاقتران الثابت",
+            "نهاية المجموع والفرق والضرب والقسمة",
+            "نهاية كثيرات الحدود والاقترانات النسبية"
+          ],
+          "key_ideas_en": [
+            "Limit of a constant",
+            "Limits of sums, differences, products and quotients",
+            "Limits of polynomials and rational functions"
+          ],
+          "keywords_ar": [
+            "قوانين النهايات",
+            "نظريات النهايات",
+            "إيجاد النهاية",
+            "النهايات"
+          ],
+          "keywords_en": [
+            "limit laws",
+            "limit rules",
+            "evaluating limits",
+            "limits"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 20,
+          "title": "نهاية الاقتران متعدد القاعدة",
+          "title_en": "Limits of piecewise functions",
+          "start_page": 63,
+          "end_page": 64,
+          "summary_ar": "إيجاد نهاية الاقتران متعدد القاعدة عند نقاط التحول باستخدام النهاية من اليمين ومن اليسار.",
+          "summary_en": "Finding limits of piecewise functions at break points using left- and right-hand limits.",
+          "key_ideas_ar": [
+            "النهاية عند نقطة تغير القاعدة",
+            "مقارنة النهايتين من اليمين واليسار",
+            "تطبيقات حياتية على الاقتران متعدد القاعدة"
+          ],
+          "key_ideas_en": [
+            "Limit at a point where the rule changes",
+            "Comparing one-sided limits",
+            "Real-life piecewise examples"
+          ],
+          "keywords_ar": [
+            "نهاية الاقتران متعدد القاعدة",
+            "متعدد القاعدة",
+            "النهاية من اليمين واليسار"
+          ],
+          "keywords_en": [
+            "limit of piecewise function",
+            "piecewise limits",
+            "one-sided limits"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 21,
+          "title": "الاتصال",
+          "title_en": "Continuity",
+          "start_page": 65,
+          "end_page": 74,
+          "summary_ar": "دراسة اتصال الاقتران عند نقطة وعلى فترة وشروط الاتصال.",
+          "summary_en": "Studying the continuity of a function at a point and on an interval, and the conditions for continuity.",
+          "key_ideas_ar": [
+            "شروط اتصال الاقتران عند نقطة",
+            "الاتصال على فترة",
+            "اتصال الاقتران متعدد القاعدة"
+          ],
+          "key_ideas_en": [
+            "Conditions for continuity at a point",
+            "Continuity on an interval",
+            "Continuity of piecewise functions"
+          ],
+          "keywords_ar": [
+            "الاتصال",
+            "اتصال الاقتران",
+            "اقتران متصل",
+            "شروط الاتصال"
+          ],
+          "keywords_en": [
+            "continuity",
+            "continuous function",
+            "continuity at a point",
+            "conditions for continuity"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 74
+    }
+  ]
+}

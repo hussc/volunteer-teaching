@@ -1,0 +1,569 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 12,
+  "track": "زراعي",
+  "section": "الثاني عشر - زراعي",
+  "subject": "انتاج حيواني",
+  "subject_en": "Agriculture: Animal Production and Food Processing",
+  "language": "ar",
+  "book_title": "علم الزراعة: الإنتاج الحيواني والتصنيع الغذائي (نظري وعملي)",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/agricultural/%D8%A7%D9%86%D8%AA%D8%A7%D8%AC%20%D8%AD%D9%8A%D9%88%D8%A7%D9%86%D9%8A.pdf",
+  "pdf": "gaza/الثاني عشر - زراعي/01 انتاج حيواني.pdf",
+  "page_count": 116,
+  "same_book_as": [],
+  "notes": "Agricultural vocational stream, grade 12. Lessons are 'learning situations' (الموقف التعليمي التعلمي). Condensed package: lessons with null start_page are in the TOC but omitted from this package (printed pages 5-9, 71-79, 115-127, 141-147, 161-166).",
+  "units": [
+    {
+      "number": 1,
+      "title": "تربية الأبقار",
+      "title_en": "Cattle Breeding",
+      "start_page": 6,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "تصنيف الأبقار وفق أنواعها، وأهم سلالات كل نوع",
+          "title_en": "Classifying Cattle by Type and Main Breeds of Each",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "تصنيف الأبقار حسب الغرض من تربيتها (حليب ولحم وثنائية الغرض) والتعرف إلى أهم سلالات كل نوع.",
+          "summary_en": "Classifying cattle by purpose (dairy, beef, dual-purpose) and learning the main breeds of each type.",
+          "key_ideas_ar": [
+            "أنواع الأبقار حسب الإنتاج",
+            "أهم سلالات أبقار الحليب",
+            "أهم سلالات أبقار اللحم"
+          ],
+          "key_ideas_en": [
+            "Types of cattle by production",
+            "Main dairy breeds",
+            "Main beef breeds"
+          ],
+          "keywords_ar": [
+            "سلالات الأبقار",
+            "تصنيف الأبقار",
+            "أبقار الحليب",
+            "أبقار اللحم",
+            "تربية الأبقار"
+          ],
+          "keywords_en": [
+            "cattle breeds",
+            "cattle classification",
+            "dairy cattle",
+            "beef cattle",
+            "cattle breeding"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": 2,
+          "title": "أنواع حظائر أبقار الحليب، وأهم المباني الملحقة، والأدوات المستخدمة",
+          "title_en": "Dairy Cattle Barns, Ancillary Buildings and Equipment",
+          "start_page": 9,
+          "end_page": 21,
+          "summary_ar": "التعرف إلى أنواع حظائر أبقار الحليب والمباني الملحقة بها والأدوات المستخدمة في المزرعة، ضمن موقف تطوير مزرعة أبقار صغيرة.",
+          "summary_en": "Learning the types of dairy cattle barns, ancillary buildings and farm equipment, through the case of developing a small cattle farm.",
+          "key_ideas_ar": [
+            "أنواع حظائر أبقار الحليب",
+            "المباني الملحقة بالمزرعة",
+            "الأدوات والمعدات المستخدمة في مزرعة الأبقار"
+          ],
+          "key_ideas_en": [
+            "Types of dairy barns",
+            "Ancillary farm buildings",
+            "Tools and equipment on a cattle farm"
+          ],
+          "keywords_ar": [
+            "حظائر الأبقار",
+            "حظيرة أبقار الحليب",
+            "مزرعة أبقار",
+            "أدوات مزرعة الأبقار"
+          ],
+          "keywords_en": [
+            "dairy barns",
+            "cattle housing",
+            "cattle farm buildings",
+            "dairy farm equipment"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "إدارة مزارع الأبقار",
+          "title_en": "Cattle Farm Management",
+          "start_page": 22,
+          "end_page": 29,
+          "summary_ar": "التعرف إلى أسس إدارة مزارع أبقار الحليب لرفع الإنتاج، من خلال موقف حوار مع مهندس إنتاج حيواني.",
+          "summary_en": "Learning the principles of managing dairy cattle farms to raise production, through a scenario interviewing an animal production engineer.",
+          "key_ideas_ar": [
+            "الإدارة اليومية لمزرعة الأبقار",
+            "السجلات في مزرعة الأبقار",
+            "إدارة التكاثر والحلب"
+          ],
+          "key_ideas_en": [
+            "Daily management of a cattle farm",
+            "Farm records",
+            "Managing breeding and milking"
+          ],
+          "keywords_ar": [
+            "إدارة مزارع الأبقار",
+            "إدارة مزرعة الأبقار",
+            "أبقار الحليب",
+            "سجلات المزرعة"
+          ],
+          "keywords_en": [
+            "cattle farm management",
+            "dairy farm management",
+            "farm records",
+            "milking management"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "التغذية والرعاية لقطيع أبقار الحليب",
+          "title_en": "Feeding and Care of the Dairy Herd",
+          "start_page": 30,
+          "end_page": 37,
+          "summary_ar": "التعرف إلى تغذية قطيع أبقار الحليب ورعايته الصحية، من خلال إعداد مادة لدورة تدريبية لمربي الأبقار.",
+          "summary_en": "Learning how to feed a dairy herd and care for its health, through preparing material for a training course for cattle farmers.",
+          "key_ideas_ar": [
+            "الاحتياجات الغذائية لأبقار الحليب",
+            "مكونات العلائق",
+            "الرعاية الصحية والوقاية من الأمراض"
+          ],
+          "key_ideas_en": [
+            "Nutritional needs of dairy cows",
+            "Feed ration components",
+            "Health care and disease prevention"
+          ],
+          "keywords_ar": [
+            "تغذية الأبقار",
+            "رعاية أبقار الحليب",
+            "علائق الأبقار",
+            "صحة الأبقار"
+          ],
+          "keywords_en": [
+            "dairy cattle feeding",
+            "cattle nutrition",
+            "feed ration",
+            "cattle health care"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 37
+    },
+    {
+      "number": 2,
+      "title": "تربية الأرانب",
+      "title_en": "Rabbit Breeding",
+      "start_page": 38,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "التعرف إلى سلالات الأرانب",
+          "title_en": "Rabbit Breeds",
+          "start_page": 41,
+          "end_page": 45,
+          "summary_ar": "التعرف إلى سلالات الأرانب واختيار المناسب منها لمشروع مزرعة أرانب مربح يلائم السوق المحلي.",
+          "summary_en": "Learning rabbit breeds and choosing suitable ones for a profitable rabbit farm that fits the local market.",
+          "key_ideas_ar": [
+            "أهم سلالات الأرانب",
+            "سلالات اللحم والفراء",
+            "الجدوى الاقتصادية لتربية الأرانب"
+          ],
+          "key_ideas_en": [
+            "Main rabbit breeds",
+            "Meat and fur breeds",
+            "Economic feasibility of rabbit farming"
+          ],
+          "keywords_ar": [
+            "سلالات الأرانب",
+            "تربية الأرانب",
+            "مزرعة أرانب",
+            "أرانب اللحم"
+          ],
+          "keywords_en": [
+            "rabbit breeds",
+            "rabbit farming",
+            "rabbit farm",
+            "meat rabbits"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "التعرف إلى مزارع الأرانب والأدوات المستخدمة فيها",
+          "title_en": "Rabbit Farms and Their Equipment",
+          "start_page": 46,
+          "end_page": 54,
+          "summary_ar": "التعرف إلى مباني مزارع الأرانب وأقفاصها والأدوات المستخدمة في تربيتها.",
+          "summary_en": "Learning about rabbit farm buildings, cages and the equipment used in rearing rabbits.",
+          "key_ideas_ar": [
+            "مواصفات مباني مزارع الأرانب",
+            "أنواع الأقفاص",
+            "المعالف والمساقي وصناديق الولادة"
+          ],
+          "key_ideas_en": [
+            "Requirements for rabbit farm buildings",
+            "Types of cages",
+            "Feeders, drinkers and nest boxes"
+          ],
+          "keywords_ar": [
+            "مزارع الأرانب",
+            "أقفاص الأرانب",
+            "أدوات تربية الأرانب",
+            "مباني الأرانب"
+          ],
+          "keywords_en": [
+            "rabbit farms",
+            "rabbit cages",
+            "rabbit equipment",
+            "rabbit housing"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "إدارة قطيع الأرانب",
+          "title_en": "Rabbit Herd Management",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "التعرف إلى إدارة قطيع الأرانب من حيث التغذية والتزاوج والرعاية الصحية.",
+          "summary_en": "Learning how to manage a rabbit herd, including feeding, breeding and health care.",
+          "key_ideas_ar": [
+            "تغذية الأرانب",
+            "إدارة التزاوج والولادة",
+            "الرعاية الصحية للأرانب"
+          ],
+          "key_ideas_en": [
+            "Feeding rabbits",
+            "Managing mating and kindling",
+            "Rabbit health care"
+          ],
+          "keywords_ar": [
+            "إدارة قطيع الأرانب",
+            "تغذية الأرانب",
+            "تزاوج الأرانب",
+            "أمراض الأرانب"
+          ],
+          "keywords_en": [
+            "rabbit herd management",
+            "feeding rabbits",
+            "rabbit breeding",
+            "rabbit diseases"
+          ],
+          "summary_low_confidence": true
+        }
+      ],
+      "end_page": 54
+    },
+    {
+      "number": 3,
+      "title": "تربية دجاج اللحم والبيض",
+      "title_en": "Broiler and Layer Chicken Breeding",
+      "start_page": 55,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "مميزات وأصول دجاج اللحم والعوامل المؤثرة في تركيب اللحم",
+          "title_en": "Broiler Characteristics, Origins and Factors Affecting Meat Composition",
+          "start_page": 59,
+          "end_page": 65,
+          "summary_ar": "التعرف إلى مميزات دجاج اللحم وأصوله والعوامل المؤثرة في خواص اللحم وتركيبه.",
+          "summary_en": "Learning the characteristics and origins of broiler chickens and the factors that affect meat composition and quality.",
+          "key_ideas_ar": [
+            "مميزات دجاج اللحم",
+            "أصول وسلالات دجاج اللحم",
+            "العوامل المؤثرة في تركيب اللحم"
+          ],
+          "key_ideas_en": [
+            "Characteristics of broilers",
+            "Origins and strains of broilers",
+            "Factors affecting meat composition"
+          ],
+          "keywords_ar": [
+            "دجاج اللحم",
+            "سلالات دجاج اللحم",
+            "تركيب اللحم",
+            "الدواجن"
+          ],
+          "keywords_en": [
+            "broiler chickens",
+            "broiler breeds",
+            "meat composition",
+            "poultry"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "إدارة قطيع دجاج اللحم",
+          "title_en": "Broiler Flock Management",
+          "start_page": 66,
+          "end_page": 76,
+          "summary_ar": "التعرف إلى أسس إدارة قطيع دجاج اللحم لتقليل النفوق ورفع الإنتاج والمردود الاقتصادي.",
+          "summary_en": "Learning how to manage a broiler flock to reduce mortality and raise production and profit.",
+          "key_ideas_ar": [
+            "تجهيز المزرعة واستقبال الصيصان",
+            "ضبط الحرارة والتهوية والإضاءة",
+            "التغذية والوقاية من الأمراض"
+          ],
+          "key_ideas_en": [
+            "Preparing the farm and receiving chicks",
+            "Controlling temperature, ventilation and lighting",
+            "Feeding and disease prevention"
+          ],
+          "keywords_ar": [
+            "إدارة قطيع دجاج اللحم",
+            "مزرعة دجاج لاحم",
+            "نفوق الدجاج",
+            "رعاية الصيصان"
+          ],
+          "keywords_en": [
+            "broiler flock management",
+            "broiler farm",
+            "chick brooding",
+            "poultry mortality"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "أصول وصفات دجاج البيض والعوامل المؤثرة على جودة البيض",
+          "title_en": "Layer Origins, Traits and Factors Affecting Egg Quality",
+          "start_page": 77,
+          "end_page": 86,
+          "summary_ar": "التعرف إلى أصناف دجاج البيض وصفاتها والعوامل المؤثرة في إنتاج البيض وجودته.",
+          "summary_en": "Learning the breeds and traits of laying hens and the factors that affect egg production and quality.",
+          "key_ideas_ar": [
+            "أصول وسلالات دجاج البيض",
+            "صفات الدجاجة البياضة",
+            "العوامل المؤثرة في جودة البيض"
+          ],
+          "key_ideas_en": [
+            "Origins and breeds of layers",
+            "Traits of a good laying hen",
+            "Factors affecting egg quality"
+          ],
+          "keywords_ar": [
+            "دجاج البيض",
+            "الدجاج البياض",
+            "جودة البيض",
+            "سلالات دجاج البيض"
+          ],
+          "keywords_en": [
+            "laying hens",
+            "layer chickens",
+            "egg quality",
+            "layer breeds"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "إدارة قطيع دجاج البيض",
+          "title_en": "Layer Flock Management",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "التعرف إلى أسس إدارة قطيع دجاج البيض من الرعاية والتغذية والإضاءة إلى جمع البيض.",
+          "summary_en": "Learning how to manage a laying flock, from care, feeding and lighting to egg collection.",
+          "key_ideas_ar": [
+            "تغذية دجاج البيض",
+            "برامج الإضاءة",
+            "جمع البيض وتخزينه"
+          ],
+          "key_ideas_en": [
+            "Feeding layers",
+            "Lighting programs",
+            "Collecting and storing eggs"
+          ],
+          "keywords_ar": [
+            "إدارة قطيع دجاج البيض",
+            "مزرعة دجاج بياض",
+            "إنتاج البيض",
+            "رعاية الدواجن"
+          ],
+          "keywords_en": [
+            "layer flock management",
+            "laying hen farm",
+            "egg production",
+            "poultry care"
+          ],
+          "summary_low_confidence": true
+        }
+      ],
+      "end_page": 86
+    },
+    {
+      "number": 4,
+      "title": "طرق حفظ الأغذية (وحدة التصنيع الغذائي)",
+      "title_en": "Food Preservation Methods (Food Processing Unit)",
+      "start_page": 87,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "حفظ الغذاء بالتجفيف",
+          "title_en": "Preserving Food by Drying",
+          "start_page": 90,
+          "end_page": 97,
+          "summary_ar": "التعرف إلى حفظ الخضراوات والفواكه بالتجفيف وطرقه الصحيحة في المنزل.",
+          "summary_en": "Learning to preserve vegetables and fruits by drying, using correct methods at home.",
+          "key_ideas_ar": [
+            "مبدأ الحفظ بالتجفيف",
+            "طرق التجفيف الشمسي والصناعي",
+            "تجهيز الخضراوات والفواكه للتجفيف"
+          ],
+          "key_ideas_en": [
+            "Principle of preservation by drying",
+            "Sun drying and artificial drying",
+            "Preparing produce for drying"
+          ],
+          "keywords_ar": [
+            "حفظ الغذاء بالتجفيف",
+            "تجفيف الخضراوات",
+            "تجفيف الفواكه",
+            "التصنيع الغذائي"
+          ],
+          "keywords_en": [
+            "food drying",
+            "drying vegetables",
+            "drying fruits",
+            "food preservation"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "حفظ الغذاء بالتجميد",
+          "title_en": "Preserving Food by Freezing",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "التعرف إلى حفظ الأغذية بالتجميد وخطوات تجهيزها وتخزينها بشكل صحيح.",
+          "summary_en": "Learning to preserve food by freezing and how to prepare and store it correctly.",
+          "key_ideas_ar": [
+            "مبدأ الحفظ بالتجميد",
+            "تجهيز الخضراوات قبل التجميد",
+            "شروط التخزين المجمد"
+          ],
+          "key_ideas_en": [
+            "Principle of preservation by freezing",
+            "Preparing vegetables before freezing",
+            "Frozen storage conditions"
+          ],
+          "keywords_ar": [
+            "حفظ الغذاء بالتجميد",
+            "تجميد الخضراوات",
+            "التجميد",
+            "حفظ الأغذية"
+          ],
+          "keywords_en": [
+            "food freezing",
+            "freezing vegetables",
+            "frozen food",
+            "food preservation"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": 3,
+          "title": "حفظ الغذاء بالتخليل",
+          "title_en": "Preserving Food by Pickling",
+          "start_page": 98,
+          "end_page": 103,
+          "summary_ar": "التعرف إلى حفظ الخضراوات بالتخليل وطرقه الصحيحة، ضمن فكرة مشروع صغير لبيع المخللات.",
+          "summary_en": "Learning to preserve vegetables by pickling using correct methods, framed as a small pickle-selling business.",
+          "key_ideas_ar": [
+            "مبدأ الحفظ بالتخليل",
+            "خطوات تخليل الخضراوات",
+            "شروط سلامة المخللات وجودتها"
+          ],
+          "key_ideas_en": [
+            "Principle of pickling",
+            "Steps of pickling vegetables",
+            "Safety and quality of pickles"
+          ],
+          "keywords_ar": [
+            "التخليل",
+            "حفظ الغذاء بالتخليل",
+            "المخللات",
+            "تخليل الخيار"
+          ],
+          "keywords_en": [
+            "pickling",
+            "food pickling",
+            "pickles",
+            "pickled vegetables"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "حفظ الغذاء بالتعليب",
+          "title_en": "Preserving Food by Canning",
+          "start_page": 104,
+          "end_page": 116,
+          "summary_ar": "التعرف إلى حفظ الخضراوات والفواكه بالتعليب وخطواته الصحيحة.",
+          "summary_en": "Learning to preserve vegetables and fruits by canning and the correct canning steps.",
+          "key_ideas_ar": [
+            "مبدأ الحفظ بالتعليب",
+            "خطوات التعليب والتعقيم",
+            "شروط سلامة المعلبات"
+          ],
+          "key_ideas_en": [
+            "Principle of canning",
+            "Canning and sterilization steps",
+            "Safety of canned food"
+          ],
+          "keywords_ar": [
+            "التعليب",
+            "حفظ الغذاء بالتعليب",
+            "المعلبات",
+            "تعقيم المعلبات"
+          ],
+          "keywords_en": [
+            "canning",
+            "food canning",
+            "canned food",
+            "sterilization"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "صناعة المربيات",
+          "title_en": "Making Jams",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "التعرف إلى صناعة المربيات من الفواكه وخطواتها وشروط جودتها.",
+          "summary_en": "Learning how to make fruit jams, the steps involved and the quality requirements.",
+          "key_ideas_ar": [
+            "مكونات المربى",
+            "خطوات صناعة المربى",
+            "حفظ المربى وشروط جودتها"
+          ],
+          "key_ideas_en": [
+            "Jam ingredients",
+            "Steps of jam making",
+            "Storing jam and quality requirements"
+          ],
+          "keywords_ar": [
+            "صناعة المربيات",
+            "المربى",
+            "مربى الفواكه",
+            "التصنيع الغذائي"
+          ],
+          "keywords_en": [
+            "jam making",
+            "fruit jam",
+            "making jam",
+            "food processing"
+          ],
+          "summary_low_confidence": true
+        }
+      ],
+      "end_page": 116
+    }
+  ]
+}

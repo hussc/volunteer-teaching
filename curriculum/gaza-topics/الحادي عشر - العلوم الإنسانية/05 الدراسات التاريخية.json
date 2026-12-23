@@ -1,0 +1,521 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 11,
+  "track": "العلوم الإنسانية",
+  "section": "الحادي عشر - العلوم الإنسانية",
+  "subject": "الدراسات التاريخية",
+  "subject_en": "Historical Studies",
+  "language": "ar",
+  "book_title": "الدراسات التاريخية - الحادي عشر - الرزمة التعليمية",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/m/4113",
+  "pdf": "gaza/الحادي عشر - العلوم الإنسانية/05 الدراسات التاريخية.pdf",
+  "page_count": 80,
+  "same_book_as": [],
+  "notes": "TOC on page 2 (printed page + 2 = PDF page); all lesson starts verified against body headings. Unit and lesson pages from unit 3 on use a legacy Arabic font, so extracted text there is heavily garbled (missing alif-lam etc.). Bibliography on page 80.",
+  "units": [
+    {
+      "number": 1,
+      "title": "الاستعمار ونظرية ما بعد الاستعمار",
+      "title_en": "Colonialism and post-colonial theory",
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "الاستعمار: مفهومه، ودوافعه، وأشكاله",
+          "title_en": "Colonialism: concept, motives and forms",
+          "start_page": 5,
+          "end_page": 6,
+          "summary_ar": "مفهوم الاستعمار لغةً واصطلاحاً، ودوافعه الاقتصادية والسياسية وغيرها، وأشكاله المختلفة.",
+          "summary_en": "The concept of colonialism in language and as a term, its economic, political and other motives, and its different forms.",
+          "key_ideas_ar": [
+            "تعريف الاستعمار وما يقابله أوروبياً (الكولونيالية والإمبريالية)",
+            "دوافع الاستعمار",
+            "أشكال الاستعمار مع أمثلة"
+          ],
+          "key_ideas_en": [
+            "Definition of colonialism and its European terms (colonialism, imperialism)",
+            "Motives of colonialism",
+            "Forms of colonialism with examples"
+          ],
+          "keywords_ar": [
+            "الاستعمار",
+            "دوافع الاستعمار",
+            "أشكال الاستعمار",
+            "الإمبريالية",
+            "تاريخ حادي عشر"
+          ],
+          "keywords_en": [
+            "colonialism",
+            "motives of colonialism",
+            "forms of colonialism",
+            "imperialism"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "الاحتلال الفرنسي والإسباني للمغرب (مراكش)",
+          "title_en": "French and Spanish occupation of Morocco",
+          "start_page": 7,
+          "end_page": 11,
+          "summary_ar": "الاحتلال الفرنسي والإسباني للمغرب (مراكش): سياقه التاريخي ودوافعه ومقاومة المغاربة له.",
+          "summary_en": "The French and Spanish occupation of Morocco (Marrakesh): its historical context, motives and Moroccan resistance.",
+          "key_ideas_ar": [
+            "التنافس الأوروبي على المغرب",
+            "دوافع الاحتلال الفرنسي والإسباني",
+            "السياسة الاستعمارية في المغرب",
+            "المقاومة الوطنية"
+          ],
+          "key_ideas_en": [
+            "European rivalry over Morocco",
+            "Motives of the French and Spanish occupation",
+            "Colonial policy in Morocco",
+            "National resistance"
+          ],
+          "keywords_ar": [
+            "احتلال المغرب",
+            "الاستعمار الفرنسي للمغرب",
+            "الاستعمار الإسباني",
+            "مراكش"
+          ],
+          "keywords_en": [
+            "occupation of Morocco",
+            "French colonialism Morocco",
+            "Spanish Morocco",
+            "protectorate"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "الحماية الفرنسية على تونس والحماية البريطانية على مصر",
+          "title_en": "The French protectorate over Tunisia and the British protectorate over Egypt",
+          "start_page": 12,
+          "end_page": 14,
+          "summary_ar": "الحماية الفرنسية على تونس والحماية البريطانية على مصر: سياقهما التاريخي ودوافعهما.",
+          "summary_en": "The French protectorate over Tunisia and the British protectorate over Egypt: historical context and motives.",
+          "key_ideas_ar": [
+            "التنافس الفرنسي البريطاني على شمال إفريقيا",
+            "المعاهدات التجارية والامتيازات",
+            "دوافع فرض الحماية"
+          ],
+          "key_ideas_en": [
+            "French-British rivalry over North Africa",
+            "Trade treaties and privileges",
+            "Motives for imposing protectorates"
+          ],
+          "keywords_ar": [
+            "الحماية الفرنسية على تونس",
+            "الاحتلال البريطاني لمصر",
+            "الحماية",
+            "الاستعمار"
+          ],
+          "keywords_en": [
+            "French protectorate Tunisia",
+            "British Egypt",
+            "protectorate",
+            "colonialism"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "الانتداب الفرنسي على سوريا ولبنان",
+          "title_en": "The French mandate over Syria and Lebanon",
+          "start_page": 15,
+          "end_page": 16,
+          "summary_ar": "الانتداب الفرنسي على سوريا ولبنان: سياقه التاريخي من مراسلات الحسين-مكماهون ودوافع فرنسا.",
+          "summary_en": "The French mandate over Syria and Lebanon: its historical context starting from the Hussein–McMahon correspondence, and France's motives.",
+          "key_ideas_ar": [
+            "مراسلات الحسين مكماهون",
+            "تقسيم المشرق العربي",
+            "دوافع الانتداب الفرنسي"
+          ],
+          "key_ideas_en": [
+            "Hussein–McMahon correspondence",
+            "Dividing the Arab East",
+            "Motives of the French mandate"
+          ],
+          "keywords_ar": [
+            "الانتداب الفرنسي",
+            "سوريا ولبنان",
+            "مراسلات الحسين مكماهون",
+            "سايكس بيكو"
+          ],
+          "keywords_en": [
+            "French mandate",
+            "Syria and Lebanon",
+            "Hussein-McMahon",
+            "Sykes-Picot"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "الانتداب البريطاني على العراق والأردن وفلسطين",
+          "title_en": "The British mandate over Iraq, Jordan and Palestine",
+          "start_page": 17,
+          "end_page": 20,
+          "summary_ar": "الانتداب البريطاني على العراق والأردن وفلسطين: سياقه ودوافعه وسياسته والموقف الوطني منه.",
+          "summary_en": "The British mandate over Iraq, Jordan and Palestine: its context, motives, policy and the national response.",
+          "key_ideas_ar": [
+            "السياق التاريخي للانتداب البريطاني",
+            "دوافع بريطانيا",
+            "السياسة الاستعمارية البريطانية",
+            "الموقف الوطني والمقاومة"
+          ],
+          "key_ideas_en": [
+            "Historical context of the British mandate",
+            "Britain's motives",
+            "British colonial policy",
+            "National stance and resistance"
+          ],
+          "keywords_ar": [
+            "الانتداب البريطاني",
+            "فلسطين",
+            "العراق والأردن",
+            "وعد بلفور"
+          ],
+          "keywords_en": [
+            "British mandate",
+            "Palestine mandate",
+            "Iraq Jordan",
+            "Balfour"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 20
+    },
+    {
+      "number": 2,
+      "title": "الاستعمار الاستيطاني وتطبيقاته",
+      "title_en": "Settler colonialism and its applications",
+      "start_page": 21,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "الاستعمار الاستيطاني: المفهوم، والدوافع",
+          "title_en": "Settler colonialism: concept and motives",
+          "start_page": 22,
+          "end_page": 24,
+          "summary_ar": "مفهوم الاستعمار الاستيطاني ودوافعه وأهدافه.",
+          "summary_en": "The concept of settler colonialism, its motives and aims.",
+          "key_ideas_ar": [
+            "تعريف الاستعمار الاستيطاني",
+            "إحلال المستوطنين مكان السكان الأصليين",
+            "التمييز العنصري",
+            "دوافع الاستيطان وأهدافه"
+          ],
+          "key_ideas_en": [
+            "Definition of settler colonialism",
+            "Replacing indigenous people with settlers",
+            "Racial discrimination",
+            "Motives and aims of settlement"
+          ],
+          "keywords_ar": [
+            "الاستعمار الاستيطاني",
+            "الاستيطان",
+            "السكان الأصليين",
+            "دوافع الاستيطان"
+          ],
+          "keywords_en": [
+            "settler colonialism",
+            "settlement",
+            "indigenous people",
+            "motives"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "الاستعمار الاستيطاني الفرنسي في الجزائر",
+          "title_en": "French settler colonialism in Algeria",
+          "start_page": 25,
+          "end_page": 27,
+          "summary_ar": "الاستعمار الاستيطاني الفرنسي في الجزائر: دوافعه ومظاهر سياسته الاستيطانية.",
+          "summary_en": "French settler colonialism in Algeria: its motives and the features of its settlement policy.",
+          "key_ideas_ar": [
+            "الصراع الأوروبي العثماني وأثر الثورة الصناعية",
+            "دوافع احتلال الجزائر",
+            "مظاهر السياسة الاستيطانية كمصادرة الأراضي"
+          ],
+          "key_ideas_en": [
+            "European–Ottoman struggle and the Industrial Revolution",
+            "Motives for occupying Algeria",
+            "Settlement policies such as land confiscation"
+          ],
+          "keywords_ar": [
+            "الاستعمار الفرنسي للجزائر",
+            "الاستيطان في الجزائر",
+            "الجزائر",
+            "الاحتلال الفرنسي"
+          ],
+          "keywords_en": [
+            "French Algeria",
+            "settler colonialism Algeria",
+            "Algeria colonization"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "الاستعمار الاستيطاني الصهيوني في فلسطين",
+          "title_en": "Zionist settler colonialism in Palestine",
+          "start_page": 28,
+          "end_page": 37,
+          "summary_ar": "الاستعمار الاستيطاني الصهيوني في فلسطين: مفهومه ودوافعه وسياساته ومشاريعه، والمواقف منه ونتائجه وآثاره.",
+          "summary_en": "Zionist settler colonialism in Palestine: its meaning, motives, policies and projects, the positions towards it, and its results and effects.",
+          "key_ideas_ar": [
+            "مفهوم الاستيطان الصهيوني ودوافعه",
+            "السياسات والمشاريع الاستيطانية",
+            "المواقف الدولية والوطنية",
+            "نتائجه وآثاره على فلسطين"
+          ],
+          "key_ideas_en": [
+            "Meaning and motives of Zionist settlement",
+            "Settlement policies and projects",
+            "International and national positions",
+            "Results and effects on Palestine"
+          ],
+          "keywords_ar": [
+            "الاستيطان الصهيوني",
+            "المستوطنات",
+            "فلسطين",
+            "الاستعمار الاستيطاني"
+          ],
+          "keywords_en": [
+            "Zionist settlement",
+            "settlements in Palestine",
+            "settler colonialism",
+            "Palestine history"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 37
+    },
+    {
+      "number": 3,
+      "title": "حركات تحررية ونضالية",
+      "title_en": "Liberation and resistance movements",
+      "start_page": 38,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "حركات التحرر الوطني: مفهومها، وأهدافها",
+          "title_en": "National liberation movements: concept and aims",
+          "start_page": 39,
+          "end_page": 48,
+          "summary_ar": "مفهوم حركات التحرر الوطني وأسباب ظهورها وأهدافها وأساليبها وعوامل نجاحها والموقف الدولي منها.",
+          "summary_en": "National liberation movements: what they are, why they arose, their aims and methods, what made them succeed, and the international stance on them.",
+          "key_ideas_ar": [
+            "تعريف حركات التحرر الوطني والمقاومة",
+            "أسباب ظهورها",
+            "أساليبها ووسائلها",
+            "عوامل نجاحها"
+          ],
+          "key_ideas_en": [
+            "Definition of liberation movements and resistance",
+            "Why they emerged",
+            "Their methods",
+            "Factors for success"
+          ],
+          "keywords_ar": [
+            "حركات التحرر الوطني",
+            "المقاومة",
+            "التحرر",
+            "الاستقلال"
+          ],
+          "keywords_en": [
+            "national liberation movements",
+            "resistance",
+            "independence",
+            "decolonization"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "حركات التحرر في الوطن العربي",
+          "title_en": "Liberation movements in the Arab world",
+          "start_page": 49,
+          "end_page": 59,
+          "summary_ar": "حركات التحرر في الوطن العربي: الحالة السياسية قبلها وأسبابها وأساليبها، وانطلاق الثورة الفلسطينية المعاصرة.",
+          "summary_en": "Liberation movements in the Arab world: the political situation before them, their causes and methods, and the start of the modern Palestinian revolution.",
+          "key_ideas_ar": [
+            "الحالة السياسية للوطن العربي قبل حركات التحرر",
+            "أمثلة مثل مجزرة سطيف وثورة الضباط الأحرار",
+            "أساليب التحرر",
+            "السياق التاريخي للثورة الفلسطينية المعاصرة"
+          ],
+          "key_ideas_en": [
+            "Political situation before liberation",
+            "Examples like the Setif massacre and the Free Officers' revolution",
+            "Methods of liberation",
+            "Context of the modern Palestinian revolution"
+          ],
+          "keywords_ar": [
+            "حركات التحرر العربية",
+            "الثورة الفلسطينية",
+            "ثورة الضباط الأحرار",
+            "الاستقلال العربي"
+          ],
+          "keywords_en": [
+            "Arab liberation movements",
+            "Palestinian revolution",
+            "Free Officers",
+            "Arab independence"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 59
+    },
+    {
+      "number": 4,
+      "title": "النظم السياسية في العالم، وتطبيقاتها",
+      "title_en": "Political systems in the world and their applications",
+      "start_page": 60,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "النظام السياسي: مفهومه، وأشكاله",
+          "title_en": "The political system: concept and forms",
+          "start_page": 61,
+          "end_page": 67,
+          "summary_ar": "مفهوم النظام السياسي والدولة وأركانها ووظائفها، ومقومات الدولة المدنية، والديمقراطية وأشكالها.",
+          "summary_en": "The political system and the state, its pillars and functions, the foundations of a civil state, and democracy and its forms.",
+          "key_ideas_ar": [
+            "تعريف النظام السياسي",
+            "أركان الدولة ووظائفها",
+            "مقومات الدولة المدنية: المواطنة وسيادة القانون وحقوق الإنسان",
+            "الديمقراطية المباشرة وغير المباشرة وشبه المباشرة"
+          ],
+          "key_ideas_en": [
+            "Definition of a political system",
+            "Pillars and functions of the state",
+            "Civil state: citizenship, rule of law, human rights",
+            "Direct, indirect and semi-direct democracy"
+          ],
+          "keywords_ar": [
+            "النظام السياسي",
+            "الدولة المدنية",
+            "الديمقراطية",
+            "أركان الدولة"
+          ],
+          "keywords_en": [
+            "political system",
+            "civil state",
+            "democracy",
+            "elements of the state"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "الخلافة الإسلامية",
+          "title_en": "The Islamic caliphate",
+          "start_page": 68,
+          "end_page": 73,
+          "summary_ar": "الخلافة الإسلامية: مفهومها وسياق ظهورها وشروط الخليفة وطرق تعيينه وصلاحياته وعلاقتها بولاية العهد.",
+          "summary_en": "The Islamic caliphate: its meaning, how it emerged, the conditions for a caliph, how he was chosen, his powers, and its link to hereditary succession.",
+          "key_ideas_ar": [
+            "تعريف الخلافة وسقيفة بني ساعدة",
+            "شروط الخليفة",
+            "طرق تعيينه: البيعة وأهل الحل والعقد وولاية العهد",
+            "صلاحيات الخليفة ومهامه"
+          ],
+          "key_ideas_en": [
+            "Definition of the caliphate and Saqifat Bani Sa'ida",
+            "Conditions for the caliph",
+            "Ways of appointment: bay'a, ahl al-hall wal-'aqd, succession",
+            "Caliph's powers and duties"
+          ],
+          "keywords_ar": [
+            "الخلافة الإسلامية",
+            "البيعة",
+            "ولاية العهد",
+            "شروط الخليفة"
+          ],
+          "keywords_en": [
+            "Islamic caliphate",
+            "bay'a",
+            "succession",
+            "caliph"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "النظام الملكي البرلماني",
+          "title_en": "Parliamentary monarchy",
+          "start_page": 74,
+          "end_page": 75,
+          "summary_ar": "النظام الملكي البرلماني: مفهومه ومهام الملك وطريقة تشكيل الحكومة وصلاحياتها.",
+          "summary_en": "Parliamentary monarchy: what it is, the monarch's role, and how the government is formed and its powers.",
+          "key_ideas_ar": [
+            "الملك يملك ولا يحكم",
+            "تشكيل الحكومة من البرلمان",
+            "صلاحيات الحكومة"
+          ],
+          "key_ideas_en": [
+            "The monarch reigns but does not rule",
+            "Government formed from parliament",
+            "Government powers"
+          ],
+          "keywords_ar": [
+            "النظام الملكي البرلماني",
+            "الملكية الدستورية",
+            "البرلمان",
+            "الحكومة"
+          ],
+          "keywords_en": [
+            "parliamentary monarchy",
+            "constitutional monarchy",
+            "parliament",
+            "government"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "النظام الجمهوري",
+          "title_en": "The republican system",
+          "start_page": 76,
+          "end_page": 80,
+          "summary_ar": "النظام الجمهوري: مفهومه والسلطات الثلاث ومهام الرئيس، وأهمية الانتخابات، وإيجابياته وسلبياته.",
+          "summary_en": "The republican system: its meaning, the three branches of power, the president's role, the importance of elections, and its pros and cons.",
+          "key_ideas_ar": [
+            "تعريف النظام الجمهوري",
+            "السلطات التشريعية والتنفيذية والقضائية",
+            "صلاحيات الرئيس",
+            "الانتخابات والحياة الديمقراطية"
+          ],
+          "key_ideas_en": [
+            "Definition of a republic",
+            "Legislative, executive and judicial powers",
+            "President's powers",
+            "Elections and democratic life"
+          ],
+          "keywords_ar": [
+            "النظام الجمهوري",
+            "السلطات الثلاث",
+            "الانتخابات",
+            "فصل السلطات"
+          ],
+          "keywords_en": [
+            "republican system",
+            "three branches of government",
+            "elections",
+            "separation of powers"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 80
+    }
+  ]
+}

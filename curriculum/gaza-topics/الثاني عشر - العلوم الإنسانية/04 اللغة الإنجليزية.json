@@ -1,0 +1,761 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 12,
+  "track": "العلوم الإنسانية",
+  "section": "الثاني عشر - العلوم الإنسانية",
+  "subject": "اللغة الإنجليزية",
+  "subject_en": "English",
+  "language": "en",
+  "book_title": "English for Palestine 12 - Blended Learning Modules (New Edition)",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/m/4183",
+  "pdf": "gaza/الثاني عشر - العلوم الإنسانية/04 اللغة الإنجليزية.pdf",
+  "page_count": 69,
+  "same_book_as": [
+    "gaza/الثاني عشر- علمي/03 اللغة الإنجليزية.pdf",
+    "gaza/الثاني عشر - ريادة الأعمال/04 اللغة الإنجليزية.pdf",
+    "gaza/الثاني عشر- الصناعي/03 اللغة الإنجليزية.pdf"
+  ],
+  "notes": "2024 blended-learning module edition. Units 2 and 7 are 'Reading Plus' units for the literary (humanities) stream only; the other units are for all streams. Units are divided into Periods (Reading and comprehension / Language and vocabulary study / Writing) whose numbers are scrambled in the extraction, so lessons here are the main content sections with descriptive titles taken from the printed unit outcomes (p. 2-3). Printed page = PDF page - 2. Unit worksheets, progress tests and unit tests are skipped.",
+  "units": [
+    {
+      "number": 1,
+      "title": "A new start",
+      "title_en": "A new start",
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": null,
+          "title": "Reading: Freshers' week activities and leaving your comfort zone",
+          "title_en": "Reading: Freshers' week activities and leaving your comfort zone",
+          "start_page": 5,
+          "end_page": 7,
+          "summary_ar": "قراءة إعلان عن أنشطة أسبوع الطلاب الجدد في الجامعة ونص عن الخروج من منطقة الراحة وتجربة أشياء جديدة.",
+          "summary_en": "Reading a notice about freshers' week activities at college and a text about leaving your comfort zone and trying new things.",
+          "key_ideas_ar": [
+            "أهمية الأندية والجمعيات في الحياة الجامعية",
+            "معنى منطقة الراحة والخروج منها",
+            "مهارات الفهم القرائي"
+          ],
+          "key_ideas_en": [
+            "Why clubs and societies matter at college",
+            "What a comfort zone is and how to leave it",
+            "Reading comprehension skills"
+          ],
+          "keywords_ar": [
+            "أسبوع الطلاب الجدد",
+            "منطقة الراحة",
+            "الحياة الجامعية",
+            "freshers week"
+          ],
+          "keywords_en": [
+            "freshers' week",
+            "comfort zone",
+            "college life",
+            "clubs and societies"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "Grammar: present simple and continuous; present perfect simple and continuous; forming questions",
+          "title_en": "Grammar: present simple and continuous; present perfect simple and continuous; forming questions",
+          "start_page": 8,
+          "end_page": 10,
+          "summary_ar": "مراجعة المضارع البسيط والمستمر والمضارع التام البسيط والمستمر، وتكوين الأسئلة.",
+          "summary_en": "Reviewing the present simple and continuous, the present perfect simple and continuous, and forming questions.",
+          "key_ideas_ar": [
+            "المضارع البسيط للعادات والحقائق",
+            "المضارع المستمر للأحداث الجارية",
+            "المضارع التام البسيط والمستمر",
+            "صياغة الأسئلة"
+          ],
+          "key_ideas_en": [
+            "Present simple for habits and facts",
+            "Present continuous for actions in progress",
+            "Present perfect simple and continuous",
+            "Forming questions"
+          ],
+          "keywords_ar": [
+            "المضارع البسيط والمستمر",
+            "المضارع التام",
+            "present perfect continuous",
+            "تكوين الأسئلة"
+          ],
+          "keywords_en": [
+            "present simple and continuous",
+            "present perfect continuous",
+            "forming questions",
+            "tenses"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "Writing: a college application form",
+          "title_en": "Writing: a college application form",
+          "start_page": 11,
+          "end_page": 14,
+          "summary_ar": "تعبئة نموذج التقديم للكلية وكتابة فقرة تشرح أسباب اختيار التخصص والخبرة فيه.",
+          "summary_en": "Completing a college application form and writing a paragraph explaining why you chose the course and your experience.",
+          "key_ideas_ar": [
+            "تعبئة نموذج التقديم",
+            "كتابة أسباب اختيار التخصص",
+            "عرض الخبرات والاهتمامات"
+          ],
+          "key_ideas_en": [
+            "Filling in the application form",
+            "Explaining reasons for choosing a course",
+            "Presenting experience and interests"
+          ],
+          "keywords_ar": [
+            "نموذج التقديم للجامعة",
+            "طلب التحاق",
+            "كتابة",
+            "application form"
+          ],
+          "keywords_en": [
+            "college application form",
+            "apply to college",
+            "writing",
+            "personal statement"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 14
+    },
+    {
+      "number": 2,
+      "title": "Reading Plus: Making changes",
+      "title_en": "Reading Plus: Making changes",
+      "start_page": 15,
+      "lessons": [
+        {
+          "number": null,
+          "title": "Reading: New Year traditions in different countries",
+          "title_en": "Reading: New Year traditions in different countries",
+          "start_page": 15,
+          "end_page": 16,
+          "summary_ar": "قراءة مقال عن تقاليد رأس السنة في ثقافات وبلدان مختلفة. (للفرع الأدبي)",
+          "summary_en": "Reading an article about New Year traditions in different countries and cultures. (Arts stream)",
+          "key_ideas_ar": [
+            "عادات رأس السنة حول العالم",
+            "مقارنة التقاليد بين الثقافات",
+            "مفردات المناسبات"
+          ],
+          "key_ideas_en": [
+            "New Year customs around the world",
+            "Comparing traditions across cultures",
+            "Celebration vocabulary"
+          ],
+          "keywords_ar": [
+            "تقاليد رأس السنة",
+            "عادات الشعوب",
+            "الثقافات",
+            "new year traditions"
+          ],
+          "keywords_en": [
+            "New Year traditions",
+            "customs",
+            "cultures",
+            "Chinese New Year"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "Reading: New Year, New You! (making and keeping resolutions)",
+          "title_en": "Reading: New Year, New You! (making and keeping resolutions)",
+          "start_page": 17,
+          "end_page": 20,
+          "summary_ar": "قراءة مقال بعنوان \"سنة جديدة، أنت جديد\" عن وضع قرارات التغيير والالتزام بها وفوائد تجربة أشياء جديدة.",
+          "summary_en": "Reading \"New Year, New You!\" about making and keeping resolutions and the benefits of doing something new.",
+          "key_ideas_ar": [
+            "معنى قرارات السنة الجديدة",
+            "طرق الالتزام بالقرارات",
+            "فوائد التغيير وتجربة الجديد"
+          ],
+          "key_ideas_en": [
+            "What New Year resolutions are",
+            "Ways to keep resolutions",
+            "Benefits of change and trying new things"
+          ],
+          "keywords_ar": [
+            "قرارات السنة الجديدة",
+            "التغيير",
+            "أهداف",
+            "resolutions"
+          ],
+          "keywords_en": [
+            "New Year resolutions",
+            "making changes",
+            "keeping resolutions",
+            "new you"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 20
+    },
+    {
+      "number": 3,
+      "title": "A funny thing happened",
+      "title_en": "A funny thing happened",
+      "start_page": 21,
+      "lessons": [
+        {
+          "number": null,
+          "title": "Reading: funny stories, coincidences and misunderstandings",
+          "title_en": "Reading: funny stories, coincidences and misunderstandings",
+          "start_page": 22,
+          "end_page": 24,
+          "summary_ar": "قراءة قصص طريفة عن المصادفات وسوء الفهم والمعاني غير المقصودة، وتعلّم مفرداتها.",
+          "summary_en": "Reading funny stories about coincidences, misunderstandings and unintended meanings, and learning their vocabulary.",
+          "key_ideas_ar": [
+            "التمييز بين المصادفة وسوء الفهم",
+            "مطابقة العبارات بمعانيها",
+            "تحديد فكرة القصة"
+          ],
+          "key_ideas_en": [
+            "Coincidence vs misunderstanding",
+            "Matching phrases to meanings",
+            "Finding each story's point"
+          ],
+          "keywords_ar": [
+            "قصص طريفة",
+            "مصادفة",
+            "سوء فهم",
+            "funny stories"
+          ],
+          "keywords_en": [
+            "funny stories",
+            "coincidence",
+            "misunderstanding",
+            "anecdotes"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "Grammar: three past tenses together in narratives; phrasal verbs; prefixes co- and mis-",
+          "title_en": "Grammar: three past tenses together in narratives; phrasal verbs; prefixes co- and mis-",
+          "start_page": 25,
+          "end_page": 27,
+          "summary_ar": "استخدام الماضي البسيط والمستمر والتام معاً في السرد، والأفعال المركبة، والبادئتين co- وmis-.",
+          "summary_en": "Using the past simple, past continuous and past perfect together in narratives, phrasal verbs, and the prefixes co- and mis-.",
+          "key_ideas_ar": [
+            "الماضي البسيط للأحداث المتتالية",
+            "الماضي المستمر مع when وwhile",
+            "الماضي التام لحدث أسبق",
+            "البادئتان co- وmis-"
+          ],
+          "key_ideas_en": [
+            "Past simple for sequences of events",
+            "Past continuous with when/while",
+            "Past perfect for an earlier event",
+            "Prefixes co- and mis-"
+          ],
+          "keywords_ar": [
+            "أزمنة الماضي",
+            "الماضي التام",
+            "phrasal verbs",
+            "البادئة mis"
+          ],
+          "keywords_en": [
+            "past tenses in narratives",
+            "past perfect",
+            "phrasal verbs",
+            "prefixes co mis"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "Writing: a personal story or anecdote",
+          "title_en": "Writing: a personal story or anecdote",
+          "start_page": 28,
+          "end_page": 31,
+          "summary_ar": "كتابة قصة شخصية أو طرفة عن مصادفة غريبة أو سوء فهم، مع تنظيم الأحداث والربط بينها.",
+          "summary_en": "Writing a personal story or anecdote about a strange coincidence or a misunderstanding, organising and linking events.",
+          "key_ideas_ar": [
+            "التخطيط للقصة: الأشخاص والمكان والزمان",
+            "ربط الأحداث بأدوات الربط",
+            "استخدام أزمنة الماضي"
+          ],
+          "key_ideas_en": [
+            "Planning: who, where, when",
+            "Linking events with connectors",
+            "Using past tenses"
+          ],
+          "keywords_ar": [
+            "كتابة قصة",
+            "قصة شخصية",
+            "طرفة",
+            "anecdote"
+          ],
+          "keywords_en": [
+            "write a story",
+            "personal anecdote",
+            "narrative writing",
+            "coincidence story"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 31
+    },
+    {
+      "number": 4,
+      "title": "The world of work",
+      "title_en": "The world of work",
+      "start_page": 32,
+      "lessons": [
+        {
+          "number": null,
+          "title": "Reading: dream jobs and preparing for the world of work",
+          "title_en": "Reading: dream jobs and preparing for the world of work",
+          "start_page": 32,
+          "end_page": 35,
+          "summary_ar": "قراءة ومناقشة وظائف الأحلام والاستعداد لعالم العمل.",
+          "summary_en": "Reading and discussing dream jobs and preparing for the world of work.",
+          "key_ideas_ar": [
+            "معنى وظيفة الأحلام",
+            "أكثر الوظائف المرغوبة",
+            "الاستعداد لسوق العمل"
+          ],
+          "key_ideas_en": [
+            "What a dream job means",
+            "Most popular dream jobs",
+            "Preparing for working life"
+          ],
+          "keywords_ar": [
+            "وظيفة الأحلام",
+            "عالم العمل",
+            "المهن",
+            "dream job"
+          ],
+          "keywords_en": [
+            "dream jobs",
+            "world of work",
+            "careers",
+            "jobs"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "Grammar: reported questions",
+          "title_en": "Grammar: reported questions",
+          "start_page": 36,
+          "end_page": 36,
+          "summary_ar": "تحويل الأسئلة المباشرة إلى أسئلة منقولة (غير مباشرة) مع تغيير ترتيب الكلمات والأزمنة.",
+          "summary_en": "Changing direct questions into reported (indirect) questions, with changes to word order and tense.",
+          "key_ideas_ar": [
+            "استخدام asked if/whether لأسئلة نعم/لا",
+            "الإبقاء على أداة السؤال wh",
+            "ترتيب الجملة الخبرية وتغيير الزمن"
+          ],
+          "key_ideas_en": [
+            "asked if/whether for yes/no questions",
+            "Keeping the wh-word",
+            "Statement word order and backshift"
+          ],
+          "keywords_ar": [
+            "الأسئلة المنقولة",
+            "الكلام المنقول",
+            "reported questions",
+            "الكلام غير المباشر"
+          ],
+          "keywords_en": [
+            "reported questions",
+            "indirect questions",
+            "reported speech",
+            "asked if"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "Grammar: question tags",
+          "title_en": "Grammar: question tags",
+          "start_page": 37,
+          "end_page": 37,
+          "summary_ar": "تكوين الأسئلة الذيلية مثل isn't it? وshould I? وقواعد اختيارها.",
+          "summary_en": "Forming question tags like \"isn't it?\" and \"should I?\" and the rules for choosing them.",
+          "key_ideas_ar": [
+            "جملة مثبتة يتبعها ذيل منفي والعكس",
+            "استخدام الفعل المساعد نفسه",
+            "الذيل مع do وdon't"
+          ],
+          "key_ideas_en": [
+            "Positive sentence, negative tag and vice versa",
+            "Using the same auxiliary",
+            "Tags with do/don't"
+          ],
+          "keywords_ar": [
+            "الأسئلة الذيلية",
+            "question tags",
+            "isn't it",
+            "السؤال الذيلي"
+          ],
+          "keywords_en": [
+            "question tags",
+            "tag questions",
+            "isn't it",
+            "grammar"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "Writing: a general enquiry letter",
+          "title_en": "Writing: a general enquiry letter",
+          "start_page": 38,
+          "end_page": 42,
+          "summary_ar": "كتابة رسالة استفسار عامة رسمية، مثل طلب فرصة تدريب عملي في شركة.",
+          "summary_en": "Writing a general formal enquiry letter, such as asking a company for work experience.",
+          "key_ideas_ar": [
+            "افتتاحية الرسالة الرسمية Dear Sir/Madam",
+            "توضيح سبب الكتابة",
+            "الخاتمة الرسمية"
+          ],
+          "key_ideas_en": [
+            "Formal opening \"Dear Sir/Madam\"",
+            "Stating the reason for writing",
+            "Formal closing"
+          ],
+          "keywords_ar": [
+            "رسالة رسمية",
+            "رسالة استفسار",
+            "كتابة رسالة",
+            "تدريب عملي"
+          ],
+          "keywords_en": [
+            "enquiry letter",
+            "formal letter",
+            "work experience",
+            "letter writing"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 42
+    },
+    {
+      "number": 5,
+      "title": "In business",
+      "title_en": "In business",
+      "start_page": 43,
+      "lessons": [
+        {
+          "number": null,
+          "title": "Reading: young business people",
+          "title_en": "Reading: young business people",
+          "start_page": 44,
+          "end_page": 46,
+          "summary_ar": "قراءة نص عن رواد أعمال شباب وتعلّم مفردات الأعمال والتجارة.",
+          "summary_en": "Reading about young business people and learning business vocabulary.",
+          "key_ideas_ar": [
+            "قصص رواد أعمال شباب",
+            "مفردات الأعمال مثل profits وexport",
+            "إيجاد معاني الكلمات من السياق"
+          ],
+          "key_ideas_en": [
+            "Young entrepreneurs' stories",
+            "Business words like profits, export",
+            "Finding meaning from context"
+          ],
+          "keywords_ar": [
+            "رواد الأعمال",
+            "مشروع تجاري",
+            "مفردات التجارة",
+            "business"
+          ],
+          "keywords_en": [
+            "young business people",
+            "entrepreneurs",
+            "business vocabulary",
+            "start-up"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "Grammar: reporting orders, advice and warnings; noun phrases from phrasal verbs",
+          "title_en": "Grammar: reporting orders, advice and warnings; noun phrases from phrasal verbs",
+          "start_page": 47,
+          "end_page": 48,
+          "summary_ar": "نقل الأوامر والنصائح والتحذيرات باستخدام told وadvised وwarned + to، وتكوين أسماء من الأفعال المركبة.",
+          "summary_en": "Reporting orders, advice and warnings with told/advised/warned + to, and nouns formed from phrasal verbs.",
+          "key_ideas_ar": [
+            "told/advised/warned + مفعول + to",
+            "النفي بـ not to",
+            "أسماء مثل start-up من الأفعال المركبة"
+          ],
+          "key_ideas_en": [
+            "told/advised/warned + object + to",
+            "Negative with \"not to\"",
+            "Nouns like start-up from phrasal verbs"
+          ],
+          "keywords_ar": [
+            "نقل الأوامر",
+            "الكلام المنقول",
+            "advised warned",
+            "نقل النصيحة"
+          ],
+          "keywords_en": [
+            "reporting orders",
+            "reported advice",
+            "warned not to",
+            "phrasal verb nouns"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "Grammar: causatives (have / get something done)",
+          "title_en": "Grammar: causatives (have / get something done)",
+          "start_page": 49,
+          "end_page": 49,
+          "summary_ar": "صيغة السببية have/get something done للحديث عن عمل يقوم به شخص آخر لنا.",
+          "summary_en": "The causative have/get something done for things someone else does for us.",
+          "key_ideas_ar": [
+            "تكوين have/get + مفعول + اسم المفعول",
+            "استخدامها للخدمات مثل الإصلاح",
+            "الفرق بين have وget"
+          ],
+          "key_ideas_en": [
+            "Form: have/get + object + past participle",
+            "Used for services like repairs",
+            "have vs get"
+          ],
+          "keywords_ar": [
+            "السببية",
+            "have something done",
+            "get something done",
+            "causative"
+          ],
+          "keywords_en": [
+            "causative",
+            "have something done",
+            "get something done",
+            "grammar"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "Writing: business letters and emails",
+          "title_en": "Writing: business letters and emails",
+          "start_page": 50,
+          "end_page": 54,
+          "summary_ar": "كتابة رسائل الأعمال الرسمية والبريد الإلكتروني بالصيغ والعبارات المناسبة.",
+          "summary_en": "Writing formal business letters and emails with suitable formats and phrases.",
+          "key_ideas_ar": [
+            "العبارات الافتتاحية والختامية الرسمية",
+            "طلب معلومات أو منتجات",
+            "الفرق بين الرسالة والبريد الإلكتروني"
+          ],
+          "key_ideas_en": [
+            "Formal opening and closing phrases",
+            "Requesting information or products",
+            "Letter vs email"
+          ],
+          "keywords_ar": [
+            "رسالة عمل",
+            "بريد الكتروني رسمي",
+            "كتابة إيميل",
+            "business letter"
+          ],
+          "keywords_en": [
+            "business letter",
+            "formal email",
+            "writing emails",
+            "letter phrases"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 54
+    },
+    {
+      "number": 6,
+      "title": "Only a game?",
+      "title_en": "Only a game?",
+      "start_page": 55,
+      "lessons": [
+        {
+          "number": null,
+          "title": "Reading: sport and the Olympic Games",
+          "title_en": "Reading: sport and the Olympic Games",
+          "start_page": 56,
+          "end_page": 58,
+          "summary_ar": "قراءة نص عن الرياضة والألعاب الأولمبية وتعلّم مفرداته.",
+          "summary_en": "Reading a text about sport and the Olympic Games and learning its vocabulary.",
+          "key_ideas_ar": [
+            "تاريخ وقيم الألعاب الأولمبية",
+            "الرياضة الاحترافية والهواة",
+            "إيجاد معاني الكلمات في الفقرات"
+          ],
+          "key_ideas_en": [
+            "History and values of the Olympics",
+            "Professional vs amateur sport",
+            "Finding word meanings in paragraphs"
+          ],
+          "keywords_ar": [
+            "الألعاب الأولمبية",
+            "الرياضة",
+            "الأولمبياد",
+            "olympics"
+          ],
+          "keywords_en": [
+            "Olympic Games",
+            "sport",
+            "amateur",
+            "only a game"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "Grammar: past wishes and regrets; should(n't) have + past participle",
+          "title_en": "Grammar: past wishes and regrets; should(n't) have + past participle",
+          "start_page": 59,
+          "end_page": 59,
+          "summary_ar": "التعبير عن الأمنيات والندم في الماضي باستخدام wish + الماضي التام، وshould(n't) have + اسم المفعول.",
+          "summary_en": "Expressing past wishes and regrets with wish + past perfect, and should(n't) have + past participle.",
+          "key_ideas_ar": [
+            "wish + had + اسم المفعول",
+            "should have للندم على ما لم يحدث",
+            "shouldn't have للندم على ما حدث"
+          ],
+          "key_ideas_en": [
+            "wish + had + past participle",
+            "should have for regret about what didn't happen",
+            "shouldn't have for regret about what did"
+          ],
+          "keywords_ar": [
+            "الندم",
+            "wish had",
+            "should have",
+            "الأمنيات في الماضي"
+          ],
+          "keywords_en": [
+            "past wishes",
+            "regrets",
+            "should have",
+            "I wish I had"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "Vocabulary: prefixes under- and over-",
+          "title_en": "Vocabulary: prefixes under- and over-",
+          "start_page": 60,
+          "end_page": 63,
+          "summary_ar": "معنى البادئتين under- وover- واستخدامهما في كلمات مثل underpaid وoverpaid.",
+          "summary_en": "The meaning of the prefixes under- and over- and using them in words like underpaid and overpaid.",
+          "key_ideas_ar": [
+            "over- بمعنى أكثر من اللازم",
+            "under- بمعنى أقل من اللازم",
+            "تكوين الكلمات بالبادئات"
+          ],
+          "key_ideas_en": [
+            "over- means too much",
+            "under- means too little",
+            "Word formation with prefixes"
+          ],
+          "keywords_ar": [
+            "البادئة over",
+            "البادئة under",
+            "prefixes",
+            "overpaid underpaid"
+          ],
+          "keywords_en": [
+            "prefixes under over",
+            "overpaid underpaid",
+            "word formation"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 63
+    },
+    {
+      "number": 7,
+      "title": "Reading Plus: Past History",
+      "title_en": "Reading Plus: Past History",
+      "start_page": 64,
+      "lessons": [
+        {
+          "number": null,
+          "title": "Reading: the Palestinian Nakba and diaspora",
+          "title_en": "Reading: the Palestinian Nakba and diaspora",
+          "start_page": 64,
+          "end_page": 65,
+          "summary_ar": "قراءة نص عن النكبة الفلسطينية والشتات الفلسطيني وأعداد اللاجئين في العالم. (للفرع الأدبي)",
+          "summary_en": "Reading about the Palestinian Nakba and the diaspora and where Palestinians live around the world. (Arts stream)",
+          "key_ideas_ar": [
+            "معنى النكبة والشتات",
+            "قراءة خريطة توزيع الفلسطينيين",
+            "مفردات التاريخ واللجوء"
+          ],
+          "key_ideas_en": [
+            "Meaning of Nakba and diaspora",
+            "Reading a map of Palestinians abroad",
+            "History and refugee vocabulary"
+          ],
+          "keywords_ar": [
+            "النكبة",
+            "الشتات الفلسطيني",
+            "اللاجئين",
+            "Nakba"
+          ],
+          "keywords_en": [
+            "Nakba",
+            "Palestinian diaspora",
+            "refugees",
+            "history"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "Reading: different views of history",
+          "title_en": "Reading: different views of history",
+          "start_page": 66,
+          "end_page": 69,
+          "summary_ar": "قراءة مقال عن وجهات النظر المختلفة للتاريخ وكيف يرى الناس الأحداث نفسها بطرق مختلفة.",
+          "summary_en": "Reading an article about different views of history and how people see the same events differently.",
+          "key_ideas_ar": [
+            "اختلاف روايات التاريخ",
+            "ربط العنوان بالصورة",
+            "التفكير الناقد في المصادر"
+          ],
+          "key_ideas_en": [
+            "Different accounts of history",
+            "Linking title and picture",
+            "Thinking critically about sources"
+          ],
+          "keywords_ar": [
+            "وجهات نظر التاريخ",
+            "التاريخ",
+            "رواية الأحداث",
+            "history"
+          ],
+          "keywords_en": [
+            "views of history",
+            "different perspectives",
+            "past history",
+            "critical reading"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 69
+    }
+  ]
+}

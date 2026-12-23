@@ -1,0 +1,916 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 12,
+  "track": "علمي",
+  "section": "الثاني عشر- علمي",
+  "subject": "العلوم الحياتية",
+  "subject_en": "Biology (Life Sciences)",
+  "language": "ar",
+  "book_title": "العلوم الحياتية - العلمي والزراعي - الرزمة التعليمية",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/m/4061",
+  "pdf": "gaza/الثاني عشر- علمي/04 العلوم الحياتية.pdf",
+  "page_count": 70,
+  "same_book_as": [],
+  "notes": "Grade 12 (scientific and agricultural streams), 2024 learning package. The book has three levels: unit (الوحدة 1-3) > chapter (الفصل) > section. Here 'units' are chapters, numbered '<unit>.<chapter>' (unit 1: energy and protein synthesis; unit 2: genetics; unit 3: body systems and microbes); lesson numbers are as printed ('section.chapter'). Chapter 3.1 (skeletal system) and section 4.2 (multiple alleles) are for the scientific stream only. Printed page = PDF page. Worksheets and tests (pp21-22, 38-41, 68-69) are not listed.",
+  "units": [
+    {
+      "number": "1.1",
+      "title": "تدفق الطاقة",
+      "title_en": "Energy flow",
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": "1.1",
+          "title": "البناء الضوئي",
+          "title_en": "Photosynthesis",
+          "start_page": 5,
+          "end_page": 9,
+          "summary_ar": "البناء الضوئي: تحويل النبات للطاقة الشمسية إلى طاقة كيميائية في السكر باستخدام ثاني أكسيد الكربون والماء وإطلاق الأكسجين.",
+          "summary_en": "Photosynthesis: how plants turn solar energy into chemical energy stored in sugar using CO2 and water, releasing oxygen.",
+          "key_ideas_ar": [
+            "مفهوم البناء الضوئي",
+            "مصدر كتلة النبات وCO2",
+            "التفاعلات الضوئية وحلقة كالفن"
+          ],
+          "key_ideas_en": [
+            "What photosynthesis is",
+            "CO2 as the source of plant mass",
+            "Light reactions and Calvin cycle"
+          ],
+          "keywords_ar": [
+            "البناء الضوئي",
+            "التمثيل الضوئي",
+            "البلاستيدات الخضراء",
+            "حلقة كالفن"
+          ],
+          "keywords_en": [
+            "photosynthesis",
+            "chloroplast",
+            "Calvin cycle",
+            "light reactions"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": "2.1",
+          "title": "التنفس الخلوي",
+          "title_en": "Cellular respiration",
+          "start_page": 10,
+          "end_page": 13,
+          "summary_ar": "التنفس الخلوي: تحليل الغلوكوز وغيره لإنتاج الطاقة (ATP) اللازمة للأنشطة الحيوية في الخلية.",
+          "summary_en": "Cellular respiration: breaking down glucose and other nutrients to produce the energy (ATP) cells need.",
+          "key_ideas_ar": [
+            "حاجة الخلية للطاقة",
+            "مراحل التنفس الخلوي",
+            "التنفس الهوائي واللاهوائي"
+          ],
+          "key_ideas_en": [
+            "Why cells need energy",
+            "Stages of cellular respiration",
+            "Aerobic and anaerobic respiration"
+          ],
+          "keywords_ar": [
+            "التنفس الخلوي",
+            "ATP",
+            "التحلل الغلايكولي",
+            "حلقة كربس"
+          ],
+          "keywords_en": [
+            "cellular respiration",
+            "ATP",
+            "glycolysis",
+            "Krebs cycle"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 13
+    },
+    {
+      "number": "1.2",
+      "title": "من الجين إلى البروتين",
+      "title_en": "From gene to protein",
+      "start_page": 14,
+      "lessons": [
+        {
+          "number": "1.2",
+          "title": "الشيفرة الوراثية",
+          "title_en": "The genetic code",
+          "start_page": 14,
+          "end_page": 14,
+          "summary_ar": "الشيفرة الوراثية: كيف تحدد الجينات في DNA تسلسل الحموض الأمينية في البروتين عبر الكودونات.",
+          "summary_en": "The genetic code: how genes in DNA specify the amino acid sequence of proteins through codons.",
+          "key_ideas_ar": [
+            "الجين والبروتين",
+            "الكودون",
+            "كودونات البدء والإيقاف"
+          ],
+          "key_ideas_en": [
+            "Genes and proteins",
+            "Codons",
+            "Start and stop codons"
+          ],
+          "keywords_ar": [
+            "الشيفرة الوراثية",
+            "الكودون",
+            "الجين"
+          ],
+          "keywords_en": [
+            "genetic code",
+            "codon",
+            "gene"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": "2.2",
+          "title": "بناء البروتين",
+          "title_en": "Protein synthesis",
+          "start_page": 15,
+          "end_page": 23,
+          "summary_ar": "بناء البروتين بمرحلتي النسخ والترجمة، واستخدام جدول الشيفرة الوراثية.",
+          "summary_en": "Protein synthesis through transcription and translation, using the genetic code table.",
+          "key_ideas_ar": [
+            "النسخ وتكوين mRNA",
+            "الترجمة والرايبوسوم",
+            "قراءة جدول الشيفرة"
+          ],
+          "key_ideas_en": [
+            "Transcription and mRNA",
+            "Translation and ribosomes",
+            "Reading the codon table"
+          ],
+          "keywords_ar": [
+            "بناء البروتين",
+            "النسخ",
+            "الترجمة",
+            "mRNA"
+          ],
+          "keywords_en": [
+            "protein synthesis",
+            "transcription",
+            "translation",
+            "mRNA"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 23
+    },
+    {
+      "number": "2.1",
+      "title": "قانون مندل في الوراثة",
+      "title_en": "Mendel's laws of inheritance",
+      "start_page": 24,
+      "lessons": [
+        {
+          "number": "1.1",
+          "title": "الوراثة المندلية",
+          "title_en": "Mendelian genetics",
+          "start_page": 24,
+          "end_page": 26,
+          "summary_ar": "الوراثة المندلية: قانونا مندل في انعزال الصفات والتوزيع المستقل، وحل مسائل التزاوج.",
+          "summary_en": "Mendelian genetics: Mendel's laws of segregation and independent assortment, and solving cross problems.",
+          "key_ideas_ar": [
+            "قانون انعزال الصفات",
+            "قانون التوزيع المستقل",
+            "الطراز الجيني والشكلي"
+          ],
+          "key_ideas_en": [
+            "Law of segregation",
+            "Law of independent assortment",
+            "Genotype and phenotype"
+          ],
+          "keywords_ar": [
+            "قوانين مندل",
+            "الوراثة",
+            "مربع بانيت",
+            "صفات سائدة ومتنحية"
+          ],
+          "keywords_en": [
+            "Mendel's laws",
+            "genetics",
+            "Punnett square",
+            "dominant recessive"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 26
+    },
+    {
+      "number": "2.2",
+      "title": "الصفات غير المندلية",
+      "title_en": "Non-Mendelian traits",
+      "start_page": 27,
+      "lessons": [
+        {
+          "number": "1.2",
+          "title": "أنماط التوارث غير المندلية",
+          "title_en": "Non-Mendelian inheritance patterns",
+          "start_page": 28,
+          "end_page": 28,
+          "summary_ar": "أنماط التوارث غير المندلية حيث تتأثر الصفة بأكثر من جين أو لا تكون السيادة تامة.",
+          "summary_en": "Non-Mendelian inheritance patterns, where traits involve more than one gene or dominance is not complete.",
+          "key_ideas_ar": [
+            "العلاقة بين الطراز الجيني والشكلي",
+            "صفات تتأثر بعدة جينات"
+          ],
+          "key_ideas_en": [
+            "Genotype–phenotype relationship",
+            "Traits affected by several genes"
+          ],
+          "keywords_ar": [
+            "الوراثة غير المندلية",
+            "أنماط التوارث",
+            "صفات متعددة الجينات"
+          ],
+          "keywords_en": [
+            "non-Mendelian inheritance",
+            "inheritance patterns",
+            "polygenic traits"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": "2.2",
+          "title": "السيادة غير التامة",
+          "title_en": "Incomplete dominance",
+          "start_page": 28,
+          "end_page": 28,
+          "summary_ar": "السيادة غير التامة: ظهور صفة وسطية في الهجين مثل لون الأزهار.",
+          "summary_en": "Incomplete dominance: an intermediate trait appears in the hybrid, as in flower colour.",
+          "key_ideas_ar": [
+            "تعريف السيادة غير التامة",
+            "الصفة الوسطية",
+            "حل مسائل وراثية"
+          ],
+          "key_ideas_en": [
+            "Definition of incomplete dominance",
+            "Intermediate phenotype",
+            "Solving genetics problems"
+          ],
+          "keywords_ar": [
+            "السيادة غير التامة",
+            "صفة وسطية",
+            "الوراثة"
+          ],
+          "keywords_en": [
+            "incomplete dominance",
+            "intermediate trait",
+            "genetics"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": "3.2",
+          "title": "السيادة المشتركة",
+          "title_en": "Codominance",
+          "start_page": 29,
+          "end_page": 29,
+          "summary_ar": "السيادة المشتركة: ظهور تأثير الأليلين معًا في الفرد الهجين كما في لون ريش الدجاج.",
+          "summary_en": "Codominance: both alleles show fully in the hybrid, as in chicken feather colour.",
+          "key_ideas_ar": [
+            "تعريف السيادة المشتركة",
+            "مثال لون الدجاج",
+            "الفرق عن السيادة غير التامة"
+          ],
+          "key_ideas_en": [
+            "Definition of codominance",
+            "Chicken colour example",
+            "Difference from incomplete dominance"
+          ],
+          "keywords_ar": [
+            "السيادة المشتركة",
+            "الوراثة",
+            "أليلات"
+          ],
+          "keywords_en": [
+            "codominance",
+            "alleles",
+            "genetics"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": "4.2",
+          "title": "الأليلات المتعددة",
+          "title_en": "Multiple alleles",
+          "start_page": 30,
+          "end_page": 31,
+          "summary_ar": "الأليلات المتعددة: جينات لها أكثر من أليلين مثل نظام فصائل الدم ABO في الإنسان.",
+          "summary_en": "Multiple alleles: genes with more than two alleles, such as the ABO blood group system in humans.",
+          "key_ideas_ar": [
+            "مفهوم الأليلات المتعددة",
+            "نظام فصائل الدم ABO",
+            "مسائل فصائل الدم"
+          ],
+          "key_ideas_en": [
+            "Multiple alleles",
+            "ABO blood groups",
+            "Blood group problems"
+          ],
+          "keywords_ar": [
+            "الأليلات المتعددة",
+            "فصائل الدم",
+            "ABO"
+          ],
+          "keywords_en": [
+            "multiple alleles",
+            "blood groups",
+            "ABO"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": "5.2",
+          "title": "أنظمة تحديد الجنس في الكائنات الحية",
+          "title_en": "Sex-determination systems in organisms",
+          "start_page": 32,
+          "end_page": 32,
+          "summary_ar": "أنظمة تحديد الجنس في الكائنات الحية مثل نظام XX-XY في الثدييات وZZ-ZW في الطيور.",
+          "summary_en": "Sex-determination systems in organisms, such as XX-XY in mammals and ZZ-ZW in birds.",
+          "key_ideas_ar": [
+            "نظام XX-XY",
+            "نظام ZZ-ZW",
+            "الكروموسومات الجنسية"
+          ],
+          "key_ideas_en": [
+            "XX-XY system",
+            "ZZ-ZW system",
+            "Sex chromosomes"
+          ],
+          "keywords_ar": [
+            "تحديد الجنس",
+            "الكروموسومات الجنسية",
+            "XY"
+          ],
+          "keywords_en": [
+            "sex determination",
+            "sex chromosomes",
+            "XY system"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": "6.2",
+          "title": "الصفات المرتبطة بالجنس",
+          "title_en": "Sex-linked traits",
+          "start_page": 32,
+          "end_page": 32,
+          "summary_ar": "الصفات المرتبطة بالجنس المحمولة على الكروموسوم X وطريقة توارثها.",
+          "summary_en": "Sex-linked traits carried on the X chromosome and how they are inherited.",
+          "key_ideas_ar": [
+            "الجينات على الكروموسوم X",
+            "توارث الصفات المرتبطة بالجنس",
+            "حل مسائل"
+          ],
+          "key_ideas_en": [
+            "Genes on the X chromosome",
+            "Inheritance of sex-linked traits",
+            "Solving problems"
+          ],
+          "keywords_ar": [
+            "الصفات المرتبطة بالجنس",
+            "الكروموسوم X",
+            "عمى الألوان"
+          ],
+          "keywords_en": [
+            "sex-linked traits",
+            "X chromosome",
+            "colour blindness"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": "7.2",
+          "title": "الصفات المتأثرة بالجنس",
+          "title_en": "Sex-influenced traits",
+          "start_page": 33,
+          "end_page": 34,
+          "summary_ar": "الصفات المتأثرة بالجنس: جينات على كروموسومات جسمية تتأثر بالهرمونات الجنسية مثل صفة الصلع.",
+          "summary_en": "Sex-influenced traits: genes on autosomes affected by sex hormones, like baldness.",
+          "key_ideas_ar": [
+            "تعريف الصفات المتأثرة بالجنس",
+            "مثال الصلع",
+            "الفرق عن المرتبطة بالجنس"
+          ],
+          "key_ideas_en": [
+            "Definition of sex-influenced traits",
+            "Baldness example",
+            "Difference from sex-linked"
+          ],
+          "keywords_ar": [
+            "الصفات المتأثرة بالجنس",
+            "الصلع",
+            "الوراثة"
+          ],
+          "keywords_en": [
+            "sex-influenced traits",
+            "baldness",
+            "genetics"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": "8.2",
+          "title": "الارتباط والعبور",
+          "title_en": "Linkage and crossing over",
+          "start_page": 33,
+          "end_page": 34,
+          "summary_ar": "الارتباط بين الجينات على الكروموسوم نفسه والعبور وتجارب مورغان على ذبابة الفاكهة.",
+          "summary_en": "Gene linkage on the same chromosome, crossing over, and Morgan's fruit fly experiments.",
+          "key_ideas_ar": [
+            "الجينات المرتبطة",
+            "العبور وإعادة التركيب",
+            "حساب نسبة التراكيب الجديدة"
+          ],
+          "key_ideas_en": [
+            "Linked genes",
+            "Crossing over and recombination",
+            "Calculating recombination frequency"
+          ],
+          "keywords_ar": [
+            "الارتباط",
+            "العبور",
+            "مورغان",
+            "ذبابة الفاكهة"
+          ],
+          "keywords_en": [
+            "linkage",
+            "crossing over",
+            "Morgan",
+            "fruit fly"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": "9.2",
+          "title": "الاختلالات الوراثية",
+          "title_en": "Genetic disorders",
+          "start_page": 35,
+          "end_page": 41,
+          "summary_ar": "الاختلالات الوراثية الناتجة عن تغيرات في الجينات أو الكروموسومات.",
+          "summary_en": "Genetic disorders caused by changes in genes or chromosomes.",
+          "key_ideas_ar": [
+            "الاختلالات الجينية",
+            "الاختلالات الكروموسومية",
+            "أمثلة على أمراض وراثية"
+          ],
+          "key_ideas_en": [
+            "Gene disorders",
+            "Chromosomal disorders",
+            "Examples of genetic diseases"
+          ],
+          "keywords_ar": [
+            "الاختلالات الوراثية",
+            "الأمراض الوراثية",
+            "الطفرات"
+          ],
+          "keywords_en": [
+            "genetic disorders",
+            "genetic diseases",
+            "mutations"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 41
+    },
+    {
+      "number": "3.1",
+      "title": "الجهاز الهيكلي",
+      "title_en": "The skeletal system",
+      "start_page": 42,
+      "lessons": [
+        {
+          "number": "1.1",
+          "title": "أقسام الجهاز الهيكلي",
+          "title_en": "Divisions of the skeletal system",
+          "start_page": 43,
+          "end_page": 46,
+          "summary_ar": "أقسام الجهاز الهيكلي في الإنسان وعدد عظامه: الهيكل المحوري والطرفي.",
+          "summary_en": "Divisions of the human skeleton and number of bones: axial and appendicular skeleton.",
+          "key_ideas_ar": [
+            "عدد عظام الإنسان البالغ",
+            "الهيكل المحوري",
+            "الهيكل الطرفي"
+          ],
+          "key_ideas_en": [
+            "Number of adult bones",
+            "Axial skeleton",
+            "Appendicular skeleton"
+          ],
+          "keywords_ar": [
+            "الجهاز الهيكلي",
+            "الهيكل العظمي",
+            "العظام"
+          ],
+          "keywords_en": [
+            "skeletal system",
+            "skeleton",
+            "bones"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": "2.1",
+          "title": "أشكال العظم",
+          "title_en": "Bone shapes",
+          "start_page": 47,
+          "end_page": 47,
+          "summary_ar": "أشكال العظام وتصنيفها إلى مجموعات حسب شكلها، مع أمثلة.",
+          "summary_en": "Bone shapes and their classification into groups by shape, with examples.",
+          "key_ideas_ar": [
+            "تصنيف العظام حسب الشكل",
+            "عظام طويلة وقصيرة ومسطحة",
+            "أمثلة"
+          ],
+          "key_ideas_en": [
+            "Classifying bones by shape",
+            "Long, short and flat bones",
+            "Examples"
+          ],
+          "keywords_ar": [
+            "أشكال العظام",
+            "عظام طويلة",
+            "عظام مسطحة"
+          ],
+          "keywords_en": [
+            "bone shapes",
+            "long bones",
+            "flat bones"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": "3.1",
+          "title": "تركيب نسيج العظم",
+          "title_en": "Structure of bone tissue",
+          "start_page": 47,
+          "end_page": 47,
+          "summary_ar": "تركيب نسيج العظم من خلايا حية ومادة بين خلوية صلبة، وأنواع العظم.",
+          "summary_en": "Structure of bone tissue: living cells in a hard matrix, and types of bone.",
+          "key_ideas_ar": [
+            "خلايا العظم",
+            "المادة بين الخلوية",
+            "العظم الكثيف والإسفنجي"
+          ],
+          "key_ideas_en": [
+            "Bone cells",
+            "Bone matrix",
+            "Compact and spongy bone"
+          ],
+          "keywords_ar": [
+            "نسيج العظم",
+            "تركيب العظم",
+            "العظم الإسفنجي"
+          ],
+          "keywords_en": [
+            "bone tissue",
+            "bone structure",
+            "spongy bone"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 47
+    },
+    {
+      "number": "3.2",
+      "title": "جهاز الدوران",
+      "title_en": "The circulatory system",
+      "start_page": 48,
+      "lessons": [
+        {
+          "number": "1.2",
+          "title": "تركيب جهاز الدوران",
+          "title_en": "Structure of the circulatory system",
+          "start_page": 49,
+          "end_page": 52,
+          "summary_ar": "تركيب جهاز الدوران: القلب وأجزاؤه والأوعية الدموية والدم.",
+          "summary_en": "Structure of the circulatory system: the heart and its parts, blood vessels and blood.",
+          "key_ideas_ar": [
+            "تركيب القلب",
+            "الأوعية الدموية",
+            "مكونات الدم"
+          ],
+          "key_ideas_en": [
+            "Heart structure",
+            "Blood vessels",
+            "Blood components"
+          ],
+          "keywords_ar": [
+            "جهاز الدوران",
+            "القلب",
+            "الأوعية الدموية"
+          ],
+          "keywords_en": [
+            "circulatory system",
+            "heart",
+            "blood vessels"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 52
+    },
+    {
+      "number": "3.3",
+      "title": "الجهاز المناعي",
+      "title_en": "The immune system",
+      "start_page": 53,
+      "lessons": [
+        {
+          "number": "1.3",
+          "title": "الأنظمة المناعية في الجسم",
+          "title_en": "The body's immune systems",
+          "start_page": 54,
+          "end_page": 56,
+          "summary_ar": "الأنظمة المناعية في الجسم: المناعة الفطرية كالجلد والاستجابة الالتهابية، والمناعة المكتسبة.",
+          "summary_en": "The body's immune systems: innate immunity such as skin and inflammation, and acquired immunity.",
+          "key_ideas_ar": [
+            "المناعة الفطرية",
+            "الاستجابة الالتهابية",
+            "المناعة المكتسبة"
+          ],
+          "key_ideas_en": [
+            "Innate immunity",
+            "Inflammatory response",
+            "Acquired immunity"
+          ],
+          "keywords_ar": [
+            "الجهاز المناعي",
+            "المناعة الفطرية",
+            "المناعة المكتسبة"
+          ],
+          "keywords_en": [
+            "immune system",
+            "innate immunity",
+            "acquired immunity"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": "2.3",
+          "title": "المناعة الإيجابية والمناعة السلبية",
+          "title_en": "Active and passive immunity",
+          "start_page": 57,
+          "end_page": 57,
+          "summary_ar": "المناعة الإيجابية والسلبية والفرق بينهما، ودور اللقاحات والأجسام المضادة.",
+          "summary_en": "Active and passive immunity and the difference between them, and the role of vaccines and antibodies.",
+          "key_ideas_ar": [
+            "المناعة الإيجابية",
+            "المناعة السلبية",
+            "اللقاحات"
+          ],
+          "key_ideas_en": [
+            "Active immunity",
+            "Passive immunity",
+            "Vaccines"
+          ],
+          "keywords_ar": [
+            "المناعة الإيجابية",
+            "المناعة السلبية",
+            "اللقاح"
+          ],
+          "keywords_en": [
+            "active immunity",
+            "passive immunity",
+            "vaccine"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 57
+    },
+    {
+      "number": "3.4",
+      "title": "البكتيريا",
+      "title_en": "Bacteria",
+      "start_page": 58,
+      "lessons": [
+        {
+          "number": "1.4",
+          "title": "تصنيف بدائية النوى",
+          "title_en": "Classification of prokaryotes",
+          "start_page": 59,
+          "end_page": 59,
+          "summary_ar": "تصنيف بدائية النوى إلى مملكتي البكتيريا القديمة والبكتيريا الحقيقية وشعبها.",
+          "summary_en": "Classifying prokaryotes into the archaebacteria and eubacteria kingdoms and their phyla.",
+          "key_ideas_ar": [
+            "البكتيريا القديمة",
+            "البكتيريا الحقيقية",
+            "أسس التصنيف"
+          ],
+          "key_ideas_en": [
+            "Archaebacteria",
+            "Eubacteria",
+            "Basis of classification"
+          ],
+          "keywords_ar": [
+            "بدائية النوى",
+            "البكتيريا القديمة",
+            "تصنيف البكتيريا"
+          ],
+          "keywords_en": [
+            "prokaryotes",
+            "archaebacteria",
+            "bacteria classification"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": "2.4",
+          "title": "أشكال البكتيريا",
+          "title_en": "Bacterial shapes",
+          "start_page": 60,
+          "end_page": 61,
+          "summary_ar": "أشكال البكتيريا الرئيسة: الكروية والعصوية والحلزونية.",
+          "summary_en": "The main bacterial shapes: cocci, bacilli and spirilla.",
+          "key_ideas_ar": [
+            "البكتيريا الكروية",
+            "البكتيريا العصوية",
+            "البكتيريا الحلزونية"
+          ],
+          "key_ideas_en": [
+            "Cocci",
+            "Bacilli",
+            "Spirilla"
+          ],
+          "keywords_ar": [
+            "أشكال البكتيريا",
+            "كروية",
+            "عصوية"
+          ],
+          "keywords_en": [
+            "bacteria shapes",
+            "cocci",
+            "bacilli"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": "3.4",
+          "title": "تركيب الخلية البكتيرية",
+          "title_en": "Structure of the bacterial cell",
+          "start_page": 62,
+          "end_page": 64,
+          "summary_ar": "تركيب الخلية البكتيرية: الجدار الخلوي والغشاء والسيتوبلازم والمنطقة النووية والتراكيب الإضافية.",
+          "summary_en": "Structure of the bacterial cell: cell wall, membrane, cytoplasm, nucleoid region and extra structures.",
+          "key_ideas_ar": [
+            "الجدار الخلوي والببتيدوغلايكان",
+            "المنطقة النووية",
+            "تراكيب إضافية كالسوط"
+          ],
+          "key_ideas_en": [
+            "Cell wall and peptidoglycan",
+            "Nucleoid region",
+            "Extra structures like flagella"
+          ],
+          "keywords_ar": [
+            "تركيب البكتيريا",
+            "الخلية البكتيرية",
+            "الجدار الخلوي"
+          ],
+          "keywords_en": [
+            "bacterial cell",
+            "cell wall",
+            "peptidoglycan"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 64
+    },
+    {
+      "number": "3.5",
+      "title": "الفيروسات",
+      "title_en": "Viruses",
+      "start_page": 65,
+      "lessons": [
+        {
+          "number": "1.5",
+          "title": "تركيب الفيروسات",
+          "title_en": "Virus structure",
+          "start_page": 66,
+          "end_page": 66,
+          "summary_ar": "تركيب الفيروس: حمض نووي DNA أو RNA داخل غطاء بروتيني (كابسيد) وأحيانًا غلاف خارجي.",
+          "summary_en": "Virus structure: DNA or RNA inside a protein coat (capsid), sometimes with an outer envelope.",
+          "key_ideas_ar": [
+            "الحمض النووي للفيروس",
+            "الكابسيد",
+            "الغلاف الخارجي"
+          ],
+          "key_ideas_en": [
+            "Viral nucleic acid",
+            "Capsid",
+            "Envelope"
+          ],
+          "keywords_ar": [
+            "تركيب الفيروس",
+            "الكابسيد",
+            "الفيروسات"
+          ],
+          "keywords_en": [
+            "virus structure",
+            "capsid",
+            "viruses"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": "2.5",
+          "title": "أشكال الفيروسات",
+          "title_en": "Virus shapes",
+          "start_page": 66,
+          "end_page": 66,
+          "summary_ar": "أشكال الفيروسات وتنوعها حسب شكل الغطاء البروتيني.",
+          "summary_en": "Virus shapes and how they vary with the shape of the protein coat.",
+          "key_ideas_ar": [
+            "أشكال الفيروسات",
+            "علاقة الشكل بالكابسيد"
+          ],
+          "key_ideas_en": [
+            "Virus shapes",
+            "Shape and capsid"
+          ],
+          "keywords_ar": [
+            "أشكال الفيروسات",
+            "فيروس",
+            "كابسيد"
+          ],
+          "keywords_en": [
+            "virus shapes",
+            "viruses",
+            "capsid"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": "3.5",
+          "title": "تصنيف الفيروسات",
+          "title_en": "Virus classification",
+          "start_page": 67,
+          "end_page": 70,
+          "summary_ar": "تصنيف الفيروسات حسب نوع الحمض النووي وطرق الانتقال والمضيف والشكل والغلاف.",
+          "summary_en": "Classifying viruses by nucleic acid type, transmission, host, shape and envelope.",
+          "key_ideas_ar": [
+            "فيروسات DNA وRNA",
+            "طرق الانتقال",
+            "نوع المضيف"
+          ],
+          "key_ideas_en": [
+            "DNA and RNA viruses",
+            "Transmission routes",
+            "Host type"
+          ],
+          "keywords_ar": [
+            "تصنيف الفيروسات",
+            "فيروسات RNA",
+            "انتقال الفيروس"
+          ],
+          "keywords_en": [
+            "virus classification",
+            "RNA viruses",
+            "transmission"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": "4.5",
+          "title": "تكاثر الفيروسات",
+          "title_en": "Virus reproduction",
+          "start_page": 67,
+          "end_page": 70,
+          "summary_ar": "تكاثر الفيروسات داخل الخلية المضيفة ودوراته.",
+          "summary_en": "How viruses reproduce inside a host cell and their cycles.",
+          "key_ideas_ar": [
+            "تكاثر الفيروس",
+            "الدورة التحللية",
+            "الدورة الاندماجية"
+          ],
+          "key_ideas_en": [
+            "Viral reproduction",
+            "Lytic cycle",
+            "Lysogenic cycle"
+          ],
+          "keywords_ar": [
+            "تكاثر الفيروسات",
+            "الدورة التحللية",
+            "الدورة الاندماجية"
+          ],
+          "keywords_en": [
+            "virus reproduction",
+            "lytic cycle",
+            "lysogenic cycle"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 70
+    }
+  ]
+}

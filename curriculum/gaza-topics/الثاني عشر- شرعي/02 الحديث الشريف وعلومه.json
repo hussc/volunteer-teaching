@@ -1,0 +1,619 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 12,
+  "track": "شرعي",
+  "section": "الثاني عشر- شرعي",
+  "subject": "الحديث الشريف وعلومه",
+  "subject_en": "Hadith and its Sciences (Sharia stream)",
+  "language": "ar",
+  "book_title": "الحديث الشريف وعلومه - الصف الثاني عشر - فرع التعليم الشرعي",
+  "year": null,
+  "source_url": "https://moe.edu.ps/m/4151",
+  "pdf": "gaza/الثاني عشر- شرعي/02 الحديث الشريف وعلومه.pdf",
+  "page_count": 80,
+  "same_book_as": [],
+  "notes": "The text layer uses a legacy (non-Unicode) Arabic font encoding, so the extracted text is unreadable as-is; titles were recovered by decoding the glyph mapping and checked against the lesson objectives, so treat spellings as reconstructed. No TOC and no year printed. The file is a selection of 18 lessons from the full book: lessons keep their original numbers (1, 2, 3, 6, 7, 10, 11, 14, 15, 17, 20, 23, 24, 26, 27, 31, 32, 33). Unit 1 lessons are for memorisation and explanation (حفظ وشرح), unit 2 lessons for explanation only (شرح).",
+  "units": [
+    {
+      "number": 1,
+      "title": "الحديث النبوي الشريف (حفظ وشرح)",
+      "title_en": "Prophetic hadith (memorisation and explanation)",
+      "start_page": 2,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "التقليد (حفظ وشرح)",
+          "title_en": "Imitation (taqlid)",
+          "start_page": 2,
+          "end_page": 6,
+          "summary_ar": "حفظ حديث نبوي عن تقليد الأمم السابقة وشرحه، والتعرف إلى راويه أبي هريرة، وبيان بعض مظاهر التقليد وخصائص الأمة الإسلامية.",
+          "summary_en": "Memorising and explaining a hadith about imitating earlier nations, learning about its narrator Abu Hurayra, and identifying forms of imitation and the distinct features of the Muslim community.",
+          "key_ideas_ar": [
+            "حفظ الحديث وشرحه إجمالياً",
+            "التعريف براوي الحديث أبي هريرة",
+            "ذكر بعض مظاهر التقليد",
+            "توضيح خصائص الأمة الإسلامية"
+          ],
+          "key_ideas_en": [
+            "Memorising and explaining the hadith",
+            "Introducing the narrator Abu Hurayra",
+            "Forms of blind imitation",
+            "Distinct features of the Muslim community"
+          ],
+          "keywords_ar": [
+            "حديث التقليد",
+            "التقليد الأعمى",
+            "أبو هريرة",
+            "حديث توجيهي"
+          ],
+          "keywords_en": [
+            "hadith on imitation",
+            "taqlid",
+            "blind imitation",
+            "Abu Hurayra"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "الاجتهاد (1) (حفظ وشرح)",
+          "title_en": "Ijtihad (1)",
+          "start_page": 7,
+          "end_page": 10,
+          "summary_ar": "حفظ حديث عن الاجتهاد وشرحه، والتعرف إلى أهمية الاجتهاد وضرورته وأجر المجتهد.",
+          "summary_en": "Memorising and explaining a hadith about ijtihad, its importance and necessity, and the reward of the one who exercises it.",
+          "key_ideas_ar": [
+            "حفظ الحديث والتعريف براويه",
+            "أهمية الاجتهاد وضرورته",
+            "أجر المجتهد إن أصاب أو أخطأ"
+          ],
+          "key_ideas_en": [
+            "Memorising the hadith and introducing its narrator",
+            "Importance and necessity of ijtihad",
+            "Reward of the mujtahid whether right or wrong"
+          ],
+          "keywords_ar": [
+            "حديث الاجتهاد",
+            "أجر المجتهد",
+            "الاجتهاد في الإسلام",
+            "حديث توجيهي"
+          ],
+          "keywords_en": [
+            "ijtihad hadith",
+            "reward of the mujtahid",
+            "independent reasoning",
+            "Islamic jurisprudence"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "الاجتهاد (2) (حفظ وشرح)",
+          "title_en": "Ijtihad (2)",
+          "start_page": 11,
+          "end_page": 14,
+          "summary_ar": "استكمال موضوع الاجتهاد: من يحق له الاجتهاد، وشروطه، وحكمه، ومراتبه المختلفة.",
+          "summary_en": "Continuing ijtihad: who is qualified to exercise it, its conditions, its ruling and its levels.",
+          "key_ideas_ar": [
+            "من يحق له الاجتهاد",
+            "شروط الاجتهاد",
+            "حكم الاجتهاد",
+            "المقارنة بين مراتب الاجتهاد"
+          ],
+          "key_ideas_en": [
+            "Who may exercise ijtihad",
+            "Conditions of ijtihad",
+            "Ruling on ijtihad",
+            "Comparing levels of ijtihad"
+          ],
+          "keywords_ar": [
+            "شروط الاجتهاد",
+            "مراتب الاجتهاد",
+            "حكم الاجتهاد",
+            "المجتهد"
+          ],
+          "keywords_en": [
+            "conditions of ijtihad",
+            "levels of ijtihad",
+            "mujtahid",
+            "ruling on ijtihad"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 6,
+          "title": "الساعي على الأرملة والمسكين (حفظ وشرح)",
+          "title_en": "One who strives for the widow and the poor",
+          "start_page": 15,
+          "end_page": 19,
+          "summary_ar": "حفظ حديث عن فضل السعي على الأرملة والمسكين وشرحه، ومعنى الأرملة لغة واصطلاحاً، وأهمية قضاء حوائجهم.",
+          "summary_en": "Memorising and explaining a hadith on the merit of caring for widows and the poor, the meaning of widow, and the importance of meeting their needs.",
+          "key_ideas_ar": [
+            "معنى الأرملة لغة واصطلاحاً",
+            "فضل السعي في حاجة الأرملة والمسكين",
+            "التكافل الاجتماعي في الإسلام"
+          ],
+          "key_ideas_en": [
+            "Meaning of widow linguistically and technically",
+            "Merit of helping widows and the poor",
+            "Social solidarity in Islam"
+          ],
+          "keywords_ar": [
+            "الساعي على الأرملة والمسكين",
+            "رعاية الأرامل",
+            "التكافل الاجتماعي",
+            "حديث المسكين"
+          ],
+          "keywords_en": [
+            "caring for widows",
+            "helping the poor",
+            "social solidarity",
+            "hadith on widows"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 7,
+          "title": "ذوو الاحتياجات الخاصة",
+          "title_en": "People with special needs",
+          "start_page": 20,
+          "end_page": 25,
+          "summary_ar": "حفظ حديث يتعلق بذوي الاحتياجات الخاصة، وبيان عناية الإسلام بهم ومظاهر اهتمامه وصور الإعانة في القرآن والسنة.",
+          "summary_en": "Memorising a hadith about people with special needs, and Islam's care for them, forms of concern and of support in the Quran and Sunnah.",
+          "key_ideas_ar": [
+            "عناية الإسلام بذوي الاحتياجات الخاصة",
+            "مظاهر اهتمام الإسلام بالمعاقين",
+            "صور الإعانة في القرآن والسنة"
+          ],
+          "key_ideas_en": [
+            "Islam's care for people with special needs",
+            "Ways Islam shows concern for people with disabilities",
+            "Forms of support in the Quran and Sunnah"
+          ],
+          "keywords_ar": [
+            "ذوو الاحتياجات الخاصة",
+            "المعاقين في الإسلام",
+            "رعاية ذوي الإعاقة",
+            "حديث"
+          ],
+          "keywords_en": [
+            "people with special needs",
+            "disability in Islam",
+            "caring for the disabled",
+            "hadith"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 10,
+          "title": "أمر المؤمن كله خير (حفظ وشرح)",
+          "title_en": "All of the believer's affairs are good",
+          "start_page": 26,
+          "end_page": 30,
+          "summary_ar": "حفظ حديث أن أمر المؤمن كله خير وشرحه، وبيان ثواب الصبر على الضراء والأمور المعينة عليه.",
+          "summary_en": "Memorising and explaining the hadith that all of a believer's affairs are good, the reward of patience in hardship and what helps one be patient.",
+          "key_ideas_ar": [
+            "الشكر عند السراء والصبر عند الضراء",
+            "ثواب الصبر على الضراء",
+            "الأمور التي تعين على الصبر"
+          ],
+          "key_ideas_en": [
+            "Gratitude in good times and patience in hardship",
+            "Reward of patience in hardship",
+            "Things that help one be patient"
+          ],
+          "keywords_ar": [
+            "أمر المؤمن كله خير",
+            "الصبر والشكر",
+            "الصبر على البلاء",
+            "حديث"
+          ],
+          "keywords_en": [
+            "all affairs of the believer are good",
+            "patience and gratitude",
+            "patience in hardship",
+            "hadith"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 11,
+          "title": "من غشنا فليس منا (حفظ وشرح)",
+          "title_en": "Whoever cheats us is not one of us",
+          "start_page": 31,
+          "end_page": 34,
+          "summary_ar": "حفظ حديث «من غشنا فليس منا» وشرحه، وبيان صور الغش وأضراره وسبب التحذير منه.",
+          "summary_en": "Memorising and explaining the hadith against cheating, the forms of cheating, its harms and why it is forbidden.",
+          "key_ideas_ar": [
+            "صور الغش في البيع وغيره",
+            "المساوئ المترتبة على الغش",
+            "سبب التحذير من الغش"
+          ],
+          "key_ideas_en": [
+            "Forms of cheating in trade and elsewhere",
+            "Harms resulting from cheating",
+            "Why cheating is warned against"
+          ],
+          "keywords_ar": [
+            "من غشنا فليس منا",
+            "الغش",
+            "تحريم الغش",
+            "الغش في البيع"
+          ],
+          "keywords_en": [
+            "cheating hadith",
+            "whoever cheats us",
+            "dishonesty",
+            "fraud in trade"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 14,
+          "title": "عظم ذنب الشرك (حفظ وشرح)",
+          "title_en": "The gravity of the sin of shirk",
+          "start_page": 35,
+          "end_page": 37,
+          "summary_ar": "حفظ حديث عن عظم ذنب الشرك وشرحه، والتعريف براويه أنس بن مالك، واستخلاص الدروس المستفادة.",
+          "summary_en": "Memorising and explaining a hadith on the gravity of associating partners with God (shirk), introducing its narrator Anas ibn Malik, and drawing lessons.",
+          "key_ideas_ar": [
+            "خطورة الشرك وعظم ذنبه",
+            "التعريف براوي الحديث أنس بن مالك",
+            "الدروس المستفادة من الحديث"
+          ],
+          "key_ideas_en": [
+            "Seriousness of shirk",
+            "Introducing the narrator Anas ibn Malik",
+            "Lessons drawn from the hadith"
+          ],
+          "keywords_ar": [
+            "عظم ذنب الشرك",
+            "الشرك بالله",
+            "أنس بن مالك",
+            "حديث"
+          ],
+          "keywords_en": [
+            "shirk",
+            "associating partners with God",
+            "Anas ibn Malik",
+            "hadith"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 15,
+          "title": "عدل الله تبارك وتعالى (حفظ وشرح)",
+          "title_en": "The justice of God",
+          "start_page": 38,
+          "end_page": 42,
+          "summary_ar": "حفظ حديث عن عدل الله تعالى وشرحه، وبيان أنواع الكفر وجزاء الكافر وحكم أعماله الصالحة في الدنيا.",
+          "summary_en": "Memorising and explaining a hadith on God's justice, types of disbelief, the recompense of the disbeliever and the status of his good deeds in this world.",
+          "key_ideas_ar": [
+            "عدل الله تعالى في الجزاء",
+            "أنواع الكفر",
+            "حكم الأعمال الصالحة للكافر في الدنيا"
+          ],
+          "key_ideas_en": [
+            "God's justice in reward and recompense",
+            "Types of disbelief",
+            "Status of a disbeliever's good deeds in this world"
+          ],
+          "keywords_ar": [
+            "عدل الله",
+            "جزاء الكافر",
+            "أنواع الكفر",
+            "حديث"
+          ],
+          "keywords_en": [
+            "God's justice",
+            "types of disbelief",
+            "recompense",
+            "hadith"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 17,
+          "title": "مثل المؤمن ومثل الكافر (حفظ وشرح)",
+          "title_en": "The parable of the believer and the disbeliever",
+          "start_page": 43,
+          "end_page": 46,
+          "summary_ar": "حفظ حديث فيه تشبيه للمؤمن والكافر وشرحه، وأسلوب النبي في ضرب الأمثال، والحكمة في الابتلاء والنعم.",
+          "summary_en": "Memorising and explaining a hadith comparing the believer and the disbeliever through a parable, the Prophet's style of teaching by example, and the wisdom of trials and blessings.",
+          "key_ideas_ar": [
+            "أسلوب ضرب المثل في مخاطبة الناس",
+            "الحكمة الربانية في الابتلاء والنعم",
+            "الفرق بين حال المؤمن والكافر"
+          ],
+          "key_ideas_en": [
+            "Teaching through parables",
+            "Divine wisdom behind trials and blessings",
+            "Contrast between believer and disbeliever"
+          ],
+          "keywords_ar": [
+            "مثل المؤمن والكافر",
+            "الابتلاء",
+            "ضرب الأمثال",
+            "حديث"
+          ],
+          "keywords_en": [
+            "parable of the believer",
+            "trials and blessings",
+            "hadith parables",
+            "hadith"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 46
+    },
+    {
+      "number": 2,
+      "title": "الحديث النبوي الشريف (شرح)",
+      "title_en": "Prophetic hadith (explanation)",
+      "start_page": 47,
+      "lessons": [
+        {
+          "number": 20,
+          "title": "سعة رحمة الله جل وعلا (شرح)",
+          "title_en": "The vastness of God's mercy",
+          "start_page": 47,
+          "end_page": 51,
+          "summary_ar": "قراءة حديث عن سعة رحمة الله وشرحه، وبيان قدرة الله وعظمته، وحكم تنفيذ الوصية.",
+          "summary_en": "Reading and explaining a hadith on the vastness of God's mercy, His power and greatness, and the ruling on carrying out a will.",
+          "key_ideas_ar": [
+            "قراءة الحديث قراءة متقنة",
+            "الموضوع الرئيس: سعة رحمة الله",
+            "قدرة الله وعظمته",
+            "حكم تنفيذ الوصية"
+          ],
+          "key_ideas_en": [
+            "Reading the hadith accurately",
+            "Main theme: the vastness of God's mercy",
+            "God's power and greatness",
+            "Ruling on executing a will"
+          ],
+          "keywords_ar": [
+            "سعة رحمة الله",
+            "رحمة الله",
+            "التوبة",
+            "حديث"
+          ],
+          "keywords_en": [
+            "God's mercy",
+            "vastness of mercy",
+            "repentance",
+            "hadith"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 23,
+          "title": "اجتناب الكبائر (1) (شرح)",
+          "title_en": "Avoiding major sins (1)",
+          "start_page": 52,
+          "end_page": 56,
+          "summary_ar": "شرح حديث عن اجتناب الكبائر، ومفهوم الكبيرة، والتفريق بين الشرك الأكبر والأصغر وخطرهما.",
+          "summary_en": "Explaining a hadith on avoiding major sins, the concept of a major sin, and the difference between major and minor shirk.",
+          "key_ideas_ar": [
+            "مفهوم الكبيرة",
+            "التفريق بين الشرك الأكبر والأصغر",
+            "سبب اقتصار الحديث على سبع مع كثرة الكبائر"
+          ],
+          "key_ideas_en": [
+            "Concept of a major sin",
+            "Major versus minor shirk",
+            "Why the hadith lists seven though major sins are many"
+          ],
+          "keywords_ar": [
+            "اجتناب الكبائر",
+            "السبع الموبقات",
+            "الكبائر",
+            "الشرك الأكبر والأصغر"
+          ],
+          "keywords_en": [
+            "major sins",
+            "seven destructive sins",
+            "avoiding major sins",
+            "shirk"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 24,
+          "title": "اجتناب الكبائر (2) (شرح)",
+          "title_en": "Avoiding major sins (2)",
+          "start_page": 57,
+          "end_page": 60,
+          "summary_ar": "استكمال شرح حديث الكبائر: حرمة قتل النفس، وعقوبة أكل مال اليتيم، وحالات التولي يوم الزحف.",
+          "summary_en": "Continuing the hadith on major sins: the sanctity of life, the punishment for consuming an orphan's wealth, and fleeing the battlefield.",
+          "key_ideas_ar": [
+            "الحالات التي يجوز فيها القتل بالحق",
+            "عقوبة أكل مال اليتيم",
+            "الحالات التي يجوز فيها التولي يوم الزحف"
+          ],
+          "key_ideas_en": [
+            "Cases where taking life is lawful by right",
+            "Punishment for consuming an orphan's wealth",
+            "Cases where withdrawing from battle is allowed"
+          ],
+          "keywords_ar": [
+            "الكبائر 2",
+            "مال اليتيم",
+            "التولي يوم الزحف",
+            "قتل النفس"
+          ],
+          "keywords_en": [
+            "major sins part 2",
+            "orphan's wealth",
+            "fleeing battle",
+            "sanctity of life"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 26,
+          "title": "أهمية حفظ اللسان (شرح)",
+          "title_en": "The importance of guarding one's tongue",
+          "start_page": 61,
+          "end_page": 63,
+          "summary_ar": "شرح حديث عن أهمية حفظ اللسان، وخطر إطلاقه دون ضوابط شرعية، وأثر الكلمة التي يقولها الإنسان دون اهتمام.",
+          "summary_en": "Explaining a hadith on guarding the tongue, the danger of careless speech, and the impact of words said without thought.",
+          "key_ideas_ar": [
+            "أهمية حفظ اللسان",
+            "خطر الكلام دون ضوابط شرعية",
+            "أثر الكلمة في الخير والشر"
+          ],
+          "key_ideas_en": [
+            "Importance of guarding the tongue",
+            "Danger of speech without religious limits",
+            "Effect of a single word for good or bad"
+          ],
+          "keywords_ar": [
+            "حفظ اللسان",
+            "آفات اللسان",
+            "الكلمة",
+            "حديث"
+          ],
+          "keywords_en": [
+            "guarding the tongue",
+            "careless speech",
+            "power of words",
+            "hadith"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 27,
+          "title": "النذر (شرح)",
+          "title_en": "Vows (nadhr)",
+          "start_page": 64,
+          "end_page": 67,
+          "summary_ar": "شرح حديث عن النذر وبيان حكم الوفاء به والدروس المستفادة منه.",
+          "summary_en": "Explaining a hadith about vows and the ruling on fulfilling them.",
+          "key_ideas_ar": [
+            "معنى النذر",
+            "حكم الوفاء بالنذر",
+            "النذر لا يغير القدر"
+          ],
+          "key_ideas_en": [
+            "Meaning of a vow",
+            "Ruling on fulfilling a vow",
+            "A vow does not change destiny"
+          ],
+          "keywords_ar": [
+            "النذر",
+            "الوفاء بالنذر",
+            "حكم النذر",
+            "حديث"
+          ],
+          "keywords_en": [
+            "vows",
+            "nadhr",
+            "fulfilling a vow",
+            "hadith"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 31,
+          "title": "أهمية الوصية (شرح)",
+          "title_en": "The importance of the will (wasiyya)",
+          "start_page": 68,
+          "end_page": 71,
+          "summary_ar": "شرح حديث عن أهمية الوصية وبيان حكمها في الإسلام والدروس المستفادة.",
+          "summary_en": "Explaining a hadith on the importance of writing a will and its ruling in Islam.",
+          "key_ideas_ar": [
+            "معنى الوصية",
+            "حكم الوصية في الإسلام",
+            "أهمية كتابة الوصية"
+          ],
+          "key_ideas_en": [
+            "Meaning of a will (wasiyya)",
+            "Ruling on wills in Islam",
+            "Importance of writing a will"
+          ],
+          "keywords_ar": [
+            "الوصية",
+            "حكم الوصية",
+            "أهمية الوصية",
+            "حديث"
+          ],
+          "keywords_en": [
+            "will",
+            "wasiyya",
+            "Islamic will",
+            "hadith"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 32,
+          "title": "مكارم الأخلاق (1) (شرح)",
+          "title_en": "Noble character (1)",
+          "start_page": 72,
+          "end_page": 76,
+          "summary_ar": "شرح حديث عن مكارم الأخلاق، واستشعار قيمة التحلي بها والدروس المستفادة.",
+          "summary_en": "Explaining a hadith about noble character and appreciating the value of good manners.",
+          "key_ideas_ar": [
+            "الموضوع الرئيس: مكارم الأخلاق",
+            "قيمة التحلي بالأخلاق الحسنة",
+            "الدروس المستفادة من الحديث"
+          ],
+          "key_ideas_en": [
+            "Main theme: noble character",
+            "Value of good manners",
+            "Lessons from the hadith"
+          ],
+          "keywords_ar": [
+            "مكارم الأخلاق",
+            "الأخلاق الحسنة",
+            "حسن الخلق",
+            "حديث"
+          ],
+          "keywords_en": [
+            "noble character",
+            "good manners",
+            "ethics in Islam",
+            "hadith"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 33,
+          "title": "مكارم الأخلاق (2) (شرح)",
+          "title_en": "Noble character (2)",
+          "start_page": 77,
+          "end_page": 80,
+          "summary_ar": "استكمال مكارم الأخلاق: شرح حديث يبين الأمور التي نهى عنها النبي في التعامل مع الناس.",
+          "summary_en": "Continuing noble character: a hadith on behaviours the Prophet forbade in dealing with people.",
+          "key_ideas_ar": [
+            "الأمور المنهي عنها في التعامل",
+            "الموضوع الرئيس للحديث",
+            "الدروس المستفادة"
+          ],
+          "key_ideas_en": [
+            "Behaviours forbidden in dealing with others",
+            "Main theme of the hadith",
+            "Lessons learned"
+          ],
+          "keywords_ar": [
+            "مكارم الأخلاق 2",
+            "الأخلاق المذمومة",
+            "المنهيات",
+            "حديث"
+          ],
+          "keywords_en": [
+            "noble character part 2",
+            "forbidden behaviours",
+            "ethics",
+            "hadith"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 80
+    }
+  ]
+}

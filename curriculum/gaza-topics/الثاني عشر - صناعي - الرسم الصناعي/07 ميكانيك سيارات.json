@@ -1,0 +1,343 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 12,
+  "track": "صناعي - الرسم الصناعي",
+  "section": "الثاني عشر - صناعي - الرسم الصناعي",
+  "subject": "ميكانيك سيارات",
+  "subject_en": "Industrial Drawing (Mechanics family) – Automotive Mechanics track",
+  "language": "ar",
+  "book_title": "الرسم الصناعي – عائلة الميكانيك – المسار المهني، الفرع الصناعي – الصف الثاني عشر",
+  "year": 2020,
+  "source_url": "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Industrial/Industrial_drawing/Car_mechanic.pdf",
+  "pdf": "gaza/الثاني عشر - صناعي - الرسم الصناعي/07 ميكانيك سيارات.pdf",
+  "page_count": 39,
+  "same_book_as": [],
+  "notes": "Condensed exercise-only package (39 pages): each unit contains only its drawing exercises (تمارين), e.g. drilling jig, pipe clamp, screw jack, shaft clamp, centering point, puller. Lesson list taken from the full book's TOC; the theory pages for these lessons are not included, so lesson start_page is null.",
+  "units": [
+    {
+      "number": 1,
+      "title": "استنتاج المسقط الثالث",
+      "title_en": "Deriving the Third Projection",
+      "start_page": 7,
+      "lessons": [
+        {
+          "number": null,
+          "title": "استنتاج المسقط الثالث",
+          "title_en": "Deriving the third view",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "يتعلم الطالب كيف يستنتج المسقط الثالث لقطعة ميكانيكية من المساقط المعطاة في الرسم الصناعي.",
+          "summary_en": "Students learn how to derive the third orthographic view of a mechanical part from the given views in technical drawing.",
+          "key_ideas_ar": [
+            "المساقط الثلاثة الأمامي والجانبي والأفقي",
+            "العلاقة بين أبعاد المساقط",
+            "استنتاج المسقط الناقص"
+          ],
+          "key_ideas_en": [
+            "The three views: front, side and top",
+            "How dimensions relate between views",
+            "Finding the missing view"
+          ],
+          "keywords_ar": [
+            "المسقط الثالث",
+            "استنتاج المسقط",
+            "المساقط",
+            "رسم صناعي"
+          ],
+          "keywords_en": [
+            "third view",
+            "orthographic projection",
+            "technical drawing",
+            "views"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": null,
+          "title": "استنتاج المسقط الثالث من مسقطين",
+          "title_en": "Deriving the third view from two views",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "يتدرب الطالب على رسم المسقط الثالث لقطع ميكانيكية عند معرفة مسقطين منها.",
+          "summary_en": "Students practise drawing the third view of mechanical parts when two views are given.",
+          "key_ideas_ar": [
+            "قراءة مسقطين معطيين",
+            "نقل الأبعاد بين المساقط",
+            "رسم المسقط الثالث بدقة"
+          ],
+          "key_ideas_en": [
+            "Reading two given views",
+            "Transferring dimensions between views",
+            "Drawing the third view accurately"
+          ],
+          "keywords_ar": [
+            "المسقط الثالث من مسقطين",
+            "استنتاج المساقط",
+            "رسم صناعي",
+            "ميكانيك السيارات"
+          ],
+          "keywords_en": [
+            "third view from two views",
+            "orthographic views",
+            "technical drawing",
+            "auto mechanics"
+          ],
+          "summary_low_confidence": true
+        }
+      ],
+      "end_page": 11
+    },
+    {
+      "number": 2,
+      "title": "القطاعات في المساقط",
+      "title_en": "Sections in Projections",
+      "start_page": 12,
+      "lessons": [
+        {
+          "number": null,
+          "title": "القطاعات في المساقط",
+          "title_en": "Sections in orthographic views",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "يتعرف الطالب على القطاعات في المساقط، وهي رسم القطعة كأنها مقطوعة لإظهار تفاصيلها الداخلية.",
+          "summary_en": "Students learn about sections in orthographic views: drawing a part as if cut open to show its internal details.",
+          "key_ideas_ar": [
+            "الغرض من القطاعات",
+            "مستوى القطع",
+            "التهشير في الرسم"
+          ],
+          "key_ideas_en": [
+            "Purpose of sectional views",
+            "The cutting plane",
+            "Hatching in drawings"
+          ],
+          "keywords_ar": [
+            "القطاعات",
+            "المقطع",
+            "التهشير",
+            "رسم صناعي"
+          ],
+          "keywords_en": [
+            "sectional views",
+            "sections",
+            "hatching",
+            "technical drawing"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": null,
+          "title": "أنواع القطاعات",
+          "title_en": "Types of sections",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "يتعرف الطالب على أنواع القطاعات المستخدمة في الرسم الصناعي ومتى يستخدم كل نوع.",
+          "summary_en": "Students learn the types of sectional views used in technical drawing and when each is used.",
+          "key_ideas_ar": [
+            "أنواع القطاعات",
+            "اختيار القطاع المناسب",
+            "رسم القطاع بشكل صحيح"
+          ],
+          "key_ideas_en": [
+            "Types of sections",
+            "Choosing the right section",
+            "Drawing a section correctly"
+          ],
+          "keywords_ar": [
+            "أنواع القطاعات",
+            "قطاع كامل",
+            "نصف قطاع",
+            "رسم صناعي"
+          ],
+          "keywords_en": [
+            "types of sections",
+            "full section",
+            "half section",
+            "technical drawing"
+          ],
+          "summary_low_confidence": true
+        }
+      ],
+      "end_page": 21
+    },
+    {
+      "number": 3,
+      "title": "الرسم التجميعي",
+      "title_en": "Assembly Drawing",
+      "start_page": 22,
+      "lessons": [
+        {
+          "number": null,
+          "title": "الرسم التجميعي",
+          "title_en": "Assembly drawing",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "يتعرف الطالب على الرسم التجميعي الذي يبين القطع الميكانيكية مركبة معًا في وضعها الصحيح.",
+          "summary_en": "Students learn assembly drawing, which shows mechanical parts fitted together in their correct positions.",
+          "key_ideas_ar": [
+            "مفهوم الرسم التجميعي",
+            "ترقيم القطع وجدول البيانات",
+            "قراءة الرسم التجميعي"
+          ],
+          "key_ideas_en": [
+            "What an assembly drawing is",
+            "Numbering parts and the parts list",
+            "Reading an assembly drawing"
+          ],
+          "keywords_ar": [
+            "الرسم التجميعي",
+            "تجميع القطع",
+            "رسم صناعي",
+            "ميكانيك"
+          ],
+          "keywords_en": [
+            "assembly drawing",
+            "assembling parts",
+            "technical drawing",
+            "mechanics"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": null,
+          "title": "وسائل الربط",
+          "title_en": "Fastening methods",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "يتعرف الطالب على وسائل الربط بين القطع الميكانيكية وطريقة تمثيلها في الرسم الصناعي.",
+          "summary_en": "Students learn the methods used to fasten mechanical parts together and how they are shown in technical drawing.",
+          "key_ideas_ar": [
+            "وسائل الربط المؤقتة والدائمة",
+            "تمثيل وسائل الربط في الرسم",
+            "اختيار وسيلة الربط المناسبة"
+          ],
+          "key_ideas_en": [
+            "Temporary and permanent fasteners",
+            "Showing fasteners in drawings",
+            "Choosing a suitable fastener"
+          ],
+          "keywords_ar": [
+            "وسائل الربط",
+            "البراغي والصواميل",
+            "رسم صناعي",
+            "تثبيت القطع"
+          ],
+          "keywords_en": [
+            "fastening methods",
+            "fasteners",
+            "bolts and nuts",
+            "technical drawing"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": null,
+          "title": "تجميع القطع الميكانيكية",
+          "title_en": "Assembling mechanical parts",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "يتدرب الطالب على رسم تجميع قطع ميكانيكية متعددة في رسم واحد.",
+          "summary_en": "Students practise drawing several mechanical parts assembled together in one drawing.",
+          "key_ideas_ar": [
+            "ترتيب القطع في الرسم التجميعي",
+            "إظهار وسائل الربط",
+            "قراءة رسومات القطع المنفردة"
+          ],
+          "key_ideas_en": [
+            "Arranging parts in an assembly drawing",
+            "Showing fasteners",
+            "Reading individual part drawings"
+          ],
+          "keywords_ar": [
+            "تجميع القطع الميكانيكية",
+            "الرسم التجميعي",
+            "رسم صناعي",
+            "ميكانيك السيارات"
+          ],
+          "keywords_en": [
+            "assembling mechanical parts",
+            "assembly drawing",
+            "technical drawing",
+            "auto mechanics"
+          ],
+          "summary_low_confidence": true
+        }
+      ],
+      "end_page": 29
+    },
+    {
+      "number": 4,
+      "title": "الرسم التفصيلي",
+      "title_en": "Detailed Drawing",
+      "start_page": 30,
+      "lessons": [
+        {
+          "number": null,
+          "title": "الرسم التفصيلي",
+          "title_en": "Detailed drawing",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "يتعرف الطالب على الرسم التفصيلي الذي يبين كل قطعة منفردة بأبعادها ومواصفاتها اللازمة لتصنيعها.",
+          "summary_en": "Students learn detail drawing, which shows each part separately with the dimensions and specifications needed to make it.",
+          "key_ideas_ar": [
+            "مفهوم الرسم التفصيلي",
+            "وضع الأبعاد والمواصفات",
+            "استخراج الرسم التفصيلي من الرسم التجميعي"
+          ],
+          "key_ideas_en": [
+            "What a detail drawing is",
+            "Adding dimensions and specifications",
+            "Extracting details from an assembly drawing"
+          ],
+          "keywords_ar": [
+            "الرسم التفصيلي",
+            "رسم القطع",
+            "الأبعاد",
+            "رسم صناعي"
+          ],
+          "keywords_en": [
+            "detail drawing",
+            "part drawing",
+            "dimensions",
+            "technical drawing"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": null,
+          "title": "الزنبركات",
+          "title_en": "Springs",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "يتعرف الطالب على الزنبركات وأنواعها وطريقة تمثيلها في الرسم الصناعي.",
+          "summary_en": "Students learn about springs, their types and how they are represented in technical drawing.",
+          "key_ideas_ar": [
+            "أنواع الزنبركات",
+            "تمثيل الزنبرك في الرسم",
+            "استخدامات الزنبركات في الآلات"
+          ],
+          "key_ideas_en": [
+            "Types of springs",
+            "Representing springs in drawings",
+            "Uses of springs in machines"
+          ],
+          "keywords_ar": [
+            "الزنبركات",
+            "النوابض",
+            "رسم الزنبرك",
+            "رسم صناعي"
+          ],
+          "keywords_en": [
+            "springs",
+            "coil springs",
+            "drawing springs",
+            "technical drawing"
+          ],
+          "summary_low_confidence": true
+        }
+      ],
+      "end_page": 39
+    }
+  ]
+}

@@ -1,0 +1,743 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 12,
+  "track": "علمي",
+  "section": "الثاني عشر- علمي",
+  "subject": "الكيمياء",
+  "subject_en": "Chemistry",
+  "language": "ar",
+  "book_title": "الكيمياء – الصف الثاني عشر العلمي والزراعي – الرزمة التعليمية",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/m/4059",
+  "pdf": "gaza/الثاني عشر- علمي/06 الكيمياء.pdf",
+  "page_count": 71,
+  "same_book_as": [],
+  "notes": "Units 1 and 3 have no own title; each has two chapters (فصل), whose titles are joined in the unit title: unit 1 = ch.1 lessons 1-3, ch.2 lessons 4-6; unit 3 = ch.1 organic lessons 1-5, ch.2 electrochemistry lessons 6-8. Chapter/unit question pages skipped. Printed page = PDF page - 2.",
+  "units": [
+    {
+      "number": 1,
+      "title": "البناء الإلكتروني للذرة / الصفات الدورية ونظرية رابطة التكافؤ",
+      "title_en": "Electronic Structure of the Atom / Periodic Properties and Valence Bond Theory",
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "نظرية الميكانيك الكمي (الموجي)",
+          "title_en": "Quantum (wave) mechanical theory",
+          "start_page": 4,
+          "end_page": 8,
+          "summary_ar": "نظرية الميكانيك الكمي (الموجي) لبنية الذرة: الطبيعة الموجية للإلكترون، والأفلاك ومستويات الطاقة وأعداد الكم.",
+          "summary_en": "Quantum (wave) mechanical theory of the atom: the wave nature of the electron, orbitals, energy levels and quantum numbers.",
+          "key_ideas_ar": [
+            "فرضية دي برولي للطبيعة الموجية",
+            "مفهوم الفلك ومستويات الطاقة الرئيسة والفرعية",
+            "أعداد الكم الأربعة",
+            "أشكال الأفلاك s وp"
+          ],
+          "key_ideas_en": [
+            "De Broglie's wave hypothesis",
+            "Orbitals, main levels and sublevels",
+            "The four quantum numbers",
+            "Shapes of s and p orbitals"
+          ],
+          "keywords_ar": [
+            "الميكانيك الكمي",
+            "أعداد الكم",
+            "الأفلاك",
+            "مستويات الطاقة",
+            "كيمياء توجيهي"
+          ],
+          "keywords_en": [
+            "quantum mechanics",
+            "quantum numbers",
+            "orbitals",
+            "energy levels"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "قواعد التركيب الإلكتروني",
+          "title_en": "Rules of electron configuration",
+          "start_page": 9,
+          "end_page": 12,
+          "summary_ar": "قواعد كتابة التركيب الإلكتروني للذرات: مبدأ باولي، ومبدأ البناء التصاعدي (أوفباو)، وقاعدة هوند.",
+          "summary_en": "Rules for writing electron configurations: Pauli exclusion principle, the Aufbau principle and Hund's rule.",
+          "key_ideas_ar": [
+            "مبدأ الاستبعاد لباولي",
+            "مبدأ أوفباو وترتيب ملء المستويات",
+            "قاعدة هوند والتمثيل الفلكي",
+            "الإلكترونات المفردة والصفة البارامغناطيسية"
+          ],
+          "key_ideas_en": [
+            "Pauli exclusion principle",
+            "Aufbau principle and filling order",
+            "Hund's rule and orbital diagrams",
+            "Unpaired electrons and paramagnetism"
+          ],
+          "keywords_ar": [
+            "التركيب الإلكتروني",
+            "قاعدة هوند",
+            "مبدأ باولي",
+            "أوفباو"
+          ],
+          "keywords_en": [
+            "electron configuration",
+            "Hund's rule",
+            "Pauli principle",
+            "Aufbau"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "العدد الذري وإلكترونات التكافؤ",
+          "title_en": "Atomic number and valence electrons",
+          "start_page": 13,
+          "end_page": 15,
+          "summary_ar": "العدد الذري وإلكترونات التكافؤ وعلاقتها بالخصائص الكيميائية للعنصر وتحديدها من التركيب الإلكتروني.",
+          "summary_en": "Atomic number and valence electrons, how they relate to an element's chemical properties, and finding them from the electron configuration.",
+          "key_ideas_ar": [
+            "العدد الذري = عدد البروتونات",
+            "إلكترونات التكافؤ",
+            "علاقة التركيب الإلكتروني بالخصائص"
+          ],
+          "key_ideas_en": [
+            "Atomic number = number of protons",
+            "Valence electrons",
+            "How configuration links to properties"
+          ],
+          "keywords_ar": [
+            "العدد الذري",
+            "إلكترونات التكافؤ",
+            "التركيب الإلكتروني",
+            "كيمياء"
+          ],
+          "keywords_en": [
+            "atomic number",
+            "valence electrons",
+            "electron configuration",
+            "chemistry"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "الجدول الدوري الحديث",
+          "title_en": "The modern periodic table",
+          "start_page": 16,
+          "end_page": 18,
+          "summary_ar": "الجدول الدوري الحديث: تطوره من مندليف إلى الترتيب حسب العدد الذري، وتقسيمه إلى دورات ومجموعات وقطع s وp وd وf.",
+          "summary_en": "The modern periodic table: from Mendeleev to arranging by atomic number, and its periods, groups and s, p, d and f blocks.",
+          "key_ideas_ar": [
+            "محاولات تنظيم العناصر حسب الكتلة الذرية",
+            "الترتيب الحديث حسب العدد الذري",
+            "القطع s وp وd وf",
+            "تحديد موقع العنصر من تركيبه"
+          ],
+          "key_ideas_en": [
+            "Early arrangements by atomic mass",
+            "Modern order by atomic number",
+            "s, p, d and f blocks",
+            "Locating an element from its configuration"
+          ],
+          "keywords_ar": [
+            "الجدول الدوري",
+            "مندليف",
+            "قطع الجدول الدوري",
+            "الدورات والمجموعات"
+          ],
+          "keywords_en": [
+            "periodic table",
+            "Mendeleev",
+            "s p d f blocks",
+            "groups and periods"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "الخصائص الدورية للعناصر",
+          "title_en": "Periodic properties of elements",
+          "start_page": 19,
+          "end_page": 22,
+          "summary_ar": "الخصائص الدورية للعناصر وتدرجها في الجدول الدوري، مثل نصف القطر الذري وطاقة التأين.",
+          "summary_en": "Periodic properties of elements and how they change across the table, such as atomic radius and ionisation energy.",
+          "key_ideas_ar": [
+            "تدرج نصف القطر الذري",
+            "طاقة التأين الأولى وتدرجها",
+            "تفسير التدرج بالشحنة النووية والمستويات"
+          ],
+          "key_ideas_en": [
+            "Trend in atomic radius",
+            "First ionisation energy and its trend",
+            "Explaining trends by nuclear charge and shells"
+          ],
+          "keywords_ar": [
+            "الخصائص الدورية",
+            "نصف القطر الذري",
+            "طاقة التأين",
+            "تدرج الخواص"
+          ],
+          "keywords_en": [
+            "periodic trends",
+            "atomic radius",
+            "ionization energy",
+            "periodicity"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 6,
+          "title": "العناصر الانتقالية في الدورة الرابعة من الجدول الدوري",
+          "title_en": "Transition elements of period 4",
+          "start_page": 23,
+          "end_page": 27,
+          "summary_ar": "العناصر الانتقالية في الدورة الرابعة: تركيبها الإلكتروني وخصائصها مثل تعدد أعداد التأكسد والألوان والصفات المغناطيسية.",
+          "summary_en": "Transition elements of period 4: their electron configurations and properties such as variable oxidation states, colour and magnetism.",
+          "key_ideas_ar": [
+            "تعريف العنصر الانتقالي",
+            "التركيب الإلكتروني لعناصر الدورة الرابعة",
+            "تعدد أعداد التأكسد",
+            "الألوان والصفات المغناطيسية"
+          ],
+          "key_ideas_en": [
+            "Definition of a transition element",
+            "Configurations of period 4 elements",
+            "Variable oxidation states",
+            "Colour and magnetic properties"
+          ],
+          "keywords_ar": [
+            "العناصر الانتقالية",
+            "الدورة الرابعة",
+            "أعداد التأكسد",
+            "المستوى d"
+          ],
+          "keywords_en": [
+            "transition elements",
+            "period 4",
+            "oxidation states",
+            "d-block"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 27
+    },
+    {
+      "number": 2,
+      "title": "الحموض والقواعد",
+      "title_en": "Acids and Bases",
+      "start_page": 28,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "الخواص العامة للحموض والقواعد",
+          "title_en": "General properties of acids and bases",
+          "start_page": 28,
+          "end_page": 28,
+          "summary_ar": "الخواص العامة للحموض والقواعد من خلال نشاط عملي باستخدام الكواشف وتفاعلها مع الفلزات.",
+          "summary_en": "General properties of acids and bases through a practical activity using indicators and reactions with metals.",
+          "key_ideas_ar": [
+            "أثر الحموض والقواعد على الكواشف",
+            "تفاعل الحموض مع الفلزات",
+            "التوصيل الكهربائي لمحاليلها"
+          ],
+          "key_ideas_en": [
+            "Effect on indicators",
+            "Reaction of acids with metals",
+            "Electrical conductivity of solutions"
+          ],
+          "keywords_ar": [
+            "خواص الحموض والقواعد",
+            "الكواشف",
+            "فينولفثالين",
+            "حموض وقواعد"
+          ],
+          "keywords_en": [
+            "properties of acids and bases",
+            "indicators",
+            "phenolphthalein",
+            "acids bases"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "تطور مفهومي الحمض والقاعدة",
+          "title_en": "Development of acid-base concepts",
+          "start_page": 29,
+          "end_page": 31,
+          "summary_ar": "تطور مفهومي الحمض والقاعدة: مفهوم أرهينيوس ومفهوم برونستد-لوري ومفهوم لويس.",
+          "summary_en": "Development of acid–base concepts: Arrhenius, Brønsted–Lowry and Lewis definitions.",
+          "key_ideas_ar": [
+            "مفهوم أرهينيوس",
+            "مفهوم برونستد-لوري والأزواج المترافقة",
+            "مفهوم لويس بالأزواج الإلكترونية",
+            "الحموض القوية والضعيفة"
+          ],
+          "key_ideas_en": [
+            "Arrhenius concept",
+            "Brønsted–Lowry and conjugate pairs",
+            "Lewis concept with electron pairs",
+            "Strong and weak acids"
+          ],
+          "keywords_ar": [
+            "أرهينيوس",
+            "برونستد لوري",
+            "حمض لويس",
+            "الأزواج المترافقة"
+          ],
+          "keywords_en": [
+            "Arrhenius",
+            "Bronsted-Lowry",
+            "Lewis acid",
+            "conjugate acid base"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "التأين الذاتي للماء والرقم الهيدروجيني",
+          "title_en": "Self-ionization of water and pH",
+          "start_page": 32,
+          "end_page": 36,
+          "summary_ar": "التأين الذاتي للماء وثابت تأينه، والرقم الهيدروجيني pH وحسابه.",
+          "summary_en": "Self-ionisation of water and its ionisation constant, and pH and how to calculate it.",
+          "key_ideas_ar": [
+            "ثابت تأين الماء Kw",
+            "العلاقة بين تركيز H3O+ وOH-",
+            "حساب pH وpOH",
+            "المحاليل الحمضية والقاعدية والمتعادلة"
+          ],
+          "key_ideas_en": [
+            "Water ionisation constant Kw",
+            "Relation between [H3O+] and [OH-]",
+            "Calculating pH and pOH",
+            "Acidic, basic and neutral solutions"
+          ],
+          "keywords_ar": [
+            "الرقم الهيدروجيني",
+            "pH",
+            "التأين الذاتي للماء",
+            "حساب pH"
+          ],
+          "keywords_en": [
+            "pH",
+            "self-ionization of water",
+            "Kw",
+            "pH calculation"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "الاتزان في محاليل الحموض والقواعد الضعيفة",
+          "title_en": "Equilibrium in weak acid and base solutions",
+          "start_page": 37,
+          "end_page": 41,
+          "summary_ar": "الاتزان في محاليل الحموض والقواعد الضعيفة وحساب ثوابت التأين Ka وKb والتراكيز وpH.",
+          "summary_en": "Equilibrium in weak acid and base solutions, and calculating ionisation constants Ka and Kb, concentrations and pH.",
+          "key_ideas_ar": [
+            "الحموض الضعيفة تتأين جزئياً",
+            "ثابت تأين الحمض Ka والقاعدة Kb",
+            "حساب تركيز H3O+ وpH لمحلول ضعيف"
+          ],
+          "key_ideas_en": [
+            "Weak acids ionise partially",
+            "Acid constant Ka and base constant Kb",
+            "Calculating [H3O+] and pH for weak solutions"
+          ],
+          "keywords_ar": [
+            "الحموض الضعيفة",
+            "ثابت التأين Ka",
+            "الاتزان",
+            "القواعد الضعيفة"
+          ],
+          "keywords_en": [
+            "weak acids",
+            "Ka Kb",
+            "acid equilibrium",
+            "weak bases"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "الخواص الحمضية والقاعدية لمحاليل الأملاح",
+          "title_en": "Acid-base properties of salt solutions",
+          "start_page": 42,
+          "end_page": 42,
+          "summary_ar": "الخواص الحمضية والقاعدية لمحاليل الأملاح وتميّه الأملاح، وتصنيفها إلى متعادلة وحمضية وقاعدية.",
+          "summary_en": "Acid–base properties of salt solutions and salt hydrolysis, classifying salts as neutral, acidic or basic.",
+          "key_ideas_ar": [
+            "مفهوم التميّه",
+            "أصل الملح من حمض وقاعدة",
+            "تصنيف الأملاح حسب سلوكها"
+          ],
+          "key_ideas_en": [
+            "What hydrolysis is",
+            "Salts come from an acid and a base",
+            "Classifying salts by behaviour"
+          ],
+          "keywords_ar": [
+            "تميه الأملاح",
+            "الأملاح الحمضية والقاعدية",
+            "محاليل الأملاح",
+            "كيمياء"
+          ],
+          "keywords_en": [
+            "salt hydrolysis",
+            "acidic and basic salts",
+            "salt solutions",
+            "chemistry"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 6,
+          "title": "الأيون المشترك والمحلول المنظم",
+          "title_en": "Common ion and buffer solutions",
+          "start_page": 43,
+          "end_page": 44,
+          "summary_ar": "تأثير الأيون المشترك على الاتزان، والمحلول المنظم ودوره في مقاومة تغير pH.",
+          "summary_en": "The common-ion effect on equilibrium, and buffer solutions and how they resist pH change.",
+          "key_ideas_ar": [
+            "أثر الأيون المشترك",
+            "مكونات المحلول المنظم",
+            "آلية عمل المحلول المنظم",
+            "أهميته في الجسم والصناعة"
+          ],
+          "key_ideas_en": [
+            "Common-ion effect",
+            "Buffer components",
+            "How a buffer works",
+            "Importance in the body and industry"
+          ],
+          "keywords_ar": [
+            "الأيون المشترك",
+            "المحلول المنظم",
+            "البفر",
+            "الاتزان"
+          ],
+          "keywords_en": [
+            "common ion effect",
+            "buffer solution",
+            "buffer",
+            "equilibrium"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 7,
+          "title": "المعايرة بين الحموض والقواعد",
+          "title_en": "Acid-base titration",
+          "start_page": 45,
+          "end_page": 49,
+          "summary_ar": "المعايرة بين الحموض والقواعد لتحديد تركيز محلول مجهول، ومنحنيات المعايرة.",
+          "summary_en": "Acid–base titration to find the concentration of an unknown solution, and titration curves.",
+          "key_ideas_ar": [
+            "مفهوم المعايرة ونقطة التعادل",
+            "حسابات التعادل بين حمض قوي وقاعدة قوية",
+            "اختيار الكاشف ومنحنى المعايرة"
+          ],
+          "key_ideas_en": [
+            "Titration and the equivalence point",
+            "Neutralisation calculations for strong acid and strong base",
+            "Choosing an indicator and titration curve"
+          ],
+          "keywords_ar": [
+            "المعايرة",
+            "التعادل",
+            "منحنى المعايرة",
+            "حساب التركيز"
+          ],
+          "keywords_en": [
+            "titration",
+            "neutralization",
+            "titration curve",
+            "concentration"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 49
+    },
+    {
+      "number": 3,
+      "title": "الكيمياء العضوية / الخلايا الكهروكيميائية",
+      "title_en": "Organic Chemistry / Electrochemical Cells",
+      "start_page": 50,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "المركبات العضوية",
+          "title_en": "Organic compounds",
+          "start_page": 50,
+          "end_page": 50,
+          "summary_ar": "المركبات العضوية: نشأة الكيمياء العضوية وتحضير اليوريا، ومراجعة المجموعات الوظيفية.",
+          "summary_en": "Organic compounds: the beginnings of organic chemistry and the synthesis of urea, and a review of functional groups.",
+          "key_ideas_ar": [
+            "تحضير فوهلر لليوريا",
+            "تنوع المركبات العضوية",
+            "المجموعات الوظيفية"
+          ],
+          "key_ideas_en": [
+            "Wöhler's urea synthesis",
+            "Variety of organic compounds",
+            "Functional groups"
+          ],
+          "keywords_ar": [
+            "المركبات العضوية",
+            "الكيمياء العضوية",
+            "المجموعات الوظيفية",
+            "فوهلر"
+          ],
+          "keywords_en": [
+            "organic compounds",
+            "organic chemistry",
+            "functional groups",
+            "Wohler"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "هاليدات الألكيل",
+          "title_en": "Alkyl halides",
+          "start_page": 51,
+          "end_page": 52,
+          "summary_ar": "هاليدات الألكيل: صيغتها العامة R–X وتصنيفها إلى أولية وثانوية وثالثية وتسميتها.",
+          "summary_en": "Alkyl halides: general formula R–X, classification as primary, secondary and tertiary, and naming.",
+          "key_ideas_ar": [
+            "الصيغة العامة R-X",
+            "هاليد الميثيل والأولي والثانوي والثالثي",
+            "التسمية النظامية"
+          ],
+          "key_ideas_en": [
+            "General formula R-X",
+            "Methyl, primary, secondary and tertiary halides",
+            "Systematic naming"
+          ],
+          "keywords_ar": [
+            "هاليدات الألكيل",
+            "R-X",
+            "التسمية",
+            "كيمياء عضوية"
+          ],
+          "keywords_en": [
+            "alkyl halides",
+            "haloalkanes",
+            "R-X",
+            "organic naming"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "الكحولات",
+          "title_en": "Alcohols",
+          "start_page": 53,
+          "end_page": 57,
+          "summary_ar": "الكحولات: تحضيرها من هاليدات الألكيل وتصنيفها وتفاعلاتها مثل الأكسدة ونزع الماء.",
+          "summary_en": "Alcohols: preparing them from alkyl halides, classifying them, and their reactions such as oxidation and dehydration.",
+          "key_ideas_ar": [
+            "تفاعل هاليد الألكيل مع هيدروكسيد مائي أو كحولي",
+            "تصنيف الكحولات",
+            "أكسدة الكحولات",
+            "تفاعلات أخرى للكحولات"
+          ],
+          "key_ideas_en": [
+            "Alkyl halide with aqueous or alcoholic hydroxide",
+            "Classifying alcohols",
+            "Oxidation of alcohols",
+            "Other alcohol reactions"
+          ],
+          "keywords_ar": [
+            "الكحولات",
+            "أكسدة الكحولات",
+            "تحضير الكحول",
+            "كيمياء عضوية"
+          ],
+          "keywords_en": [
+            "alcohols",
+            "oxidation of alcohols",
+            "preparing alcohols",
+            "organic chemistry"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "الألدهيدات والكيتونات",
+          "title_en": "Aldehydes and ketones",
+          "start_page": 58,
+          "end_page": 59,
+          "summary_ar": "الألدهيدات والكيتونات: مجموعة الكربونيل وصيغها العامة وتسميتها وتحضيرها.",
+          "summary_en": "Aldehydes and ketones: the carbonyl group, their general formulas, naming and preparation.",
+          "key_ideas_ar": [
+            "مجموعة الكربونيل C=O",
+            "الفرق بين الألدهيد والكيتون",
+            "تحضيرهما من الكحولات",
+            "التسمية"
+          ],
+          "key_ideas_en": [
+            "The carbonyl group C=O",
+            "Aldehyde vs ketone",
+            "Preparation from alcohols",
+            "Naming"
+          ],
+          "keywords_ar": [
+            "الألدهيدات",
+            "الكيتونات",
+            "مجموعة الكربونيل",
+            "كيمياء عضوية"
+          ],
+          "keywords_en": [
+            "aldehydes",
+            "ketones",
+            "carbonyl group",
+            "organic chemistry"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "الحموض الكربوكسيلية",
+          "title_en": "Carboxylic acids",
+          "start_page": 60,
+          "end_page": 63,
+          "summary_ar": "الحموض الكربوكسيلية: مجموعة الكربوكسيل وطرق تحضيرها بأكسدة الكحولات والألدهيدات وتفاعلاتها.",
+          "summary_en": "Carboxylic acids: the carboxyl group, preparation by oxidising alcohols and aldehydes, and their reactions.",
+          "key_ideas_ar": [
+            "مجموعة الكربوكسيل COOH",
+            "التحضير بالأكسدة",
+            "الخواص الحمضية",
+            "تفاعلاتها مثل تكوين الإسترات"
+          ],
+          "key_ideas_en": [
+            "The carboxyl group COOH",
+            "Preparation by oxidation",
+            "Acidic properties",
+            "Reactions such as forming esters"
+          ],
+          "keywords_ar": [
+            "الحموض الكربوكسيلية",
+            "COOH",
+            "الإسترات",
+            "كيمياء عضوية"
+          ],
+          "keywords_en": [
+            "carboxylic acids",
+            "COOH",
+            "esters",
+            "organic chemistry"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 6,
+          "title": "الخلايا الجلفانية",
+          "title_en": "Galvanic cells",
+          "start_page": 64,
+          "end_page": 64,
+          "summary_ar": "الخلايا الجلفانية: إنتاج تيار كهربائي من تفاعلات التأكسد والاختزال بفصل نصفي التفاعل.",
+          "summary_en": "Galvanic cells: producing electric current from redox reactions by separating the two half-reactions.",
+          "key_ideas_ar": [
+            "مبدأ عمل الخلية الجلفانية",
+            "المصعد والمهبط",
+            "دور الجسر الملحي",
+            "اتجاه سريان الإلكترونات"
+          ],
+          "key_ideas_en": [
+            "How a galvanic cell works",
+            "Anode and cathode",
+            "Role of the salt bridge",
+            "Direction of electron flow"
+          ],
+          "keywords_ar": [
+            "الخلية الجلفانية",
+            "المصعد والمهبط",
+            "الجسر الملحي",
+            "الكيمياء الكهربائية"
+          ],
+          "keywords_en": [
+            "galvanic cell",
+            "anode cathode",
+            "salt bridge",
+            "electrochemistry"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 7,
+          "title": "جهد القطب القياسي",
+          "title_en": "Standard electrode potential",
+          "start_page": 65,
+          "end_page": 66,
+          "summary_ar": "جهد القطب القياسي وقطب الهيدروجين القياسي، وتفسير قراءة الفولتميتر في خلية خارصين-نحاس.",
+          "summary_en": "Standard electrode potential and the standard hydrogen electrode, and explaining the voltmeter reading in a zinc–copper cell.",
+          "key_ideas_ar": [
+            "قطب الهيدروجين القياسي كمرجع",
+            "جهود الاختزال القياسية",
+            "أنصاف تفاعلات التأكسد والاختزال"
+          ],
+          "key_ideas_en": [
+            "Standard hydrogen electrode as reference",
+            "Standard reduction potentials",
+            "Oxidation and reduction half-reactions"
+          ],
+          "keywords_ar": [
+            "جهد القطب القياسي",
+            "قطب الهيدروجين",
+            "جهود الاختزال",
+            "الكيمياء الكهربائية"
+          ],
+          "keywords_en": [
+            "standard electrode potential",
+            "hydrogen electrode",
+            "reduction potential",
+            "electrochemistry"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 8,
+          "title": "حساب جهد الخلايا الجلفانية",
+          "title_en": "Calculating galvanic cell potential",
+          "start_page": 67,
+          "end_page": 71,
+          "summary_ar": "حساب جهد الخلية الجلفانية من جهود الاختزال القياسية، والتنبؤ بتلقائية التفاعل.",
+          "summary_en": "Calculating galvanic cell potential from standard reduction potentials, and predicting whether a reaction is spontaneous.",
+          "key_ideas_ar": [
+            "جهد الخلية = جهد المهبط - جهد المصعد",
+            "كتابة المعادلة الكلية للخلية",
+            "التنبؤ بحدوث التفاعل تلقائياً",
+            "رسم الخلية وتحديد أجزائها"
+          ],
+          "key_ideas_en": [
+            "E°cell = E°cathode − E°anode",
+            "Writing the overall cell equation",
+            "Predicting spontaneity",
+            "Drawing and labelling a cell"
+          ],
+          "keywords_ar": [
+            "حساب جهد الخلية",
+            "الخلية الجلفانية",
+            "التفاعل التلقائي",
+            "الفولتية"
+          ],
+          "keywords_en": [
+            "cell potential",
+            "galvanic cell calculation",
+            "spontaneous reaction",
+            "emf"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 71
+    }
+  ]
+}

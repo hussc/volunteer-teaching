@@ -1,0 +1,646 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 2,
+  "track": null,
+  "section": "الصف الثاني",
+  "subject": "التربية الوطنية",
+  "subject_en": "National and Life Education",
+  "language": "ar",
+  "book_title": "التربية الوطنية والحياتية - الصف الثاني - كراس الطالب (الرزمة التعليمية)",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/storage/app/gaza/subjects/%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9%20%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9%20%D9%88%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D8%AA%D9%8A%D8%A9%20%D9%A2%20%D8%AC%D9%85%D9%8A%D8%B9%20%D8%A7%D9%84%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9%20%D8%BA%D8%B2%D8%A9.pdf",
+  "pdf": "gaza/الصف الثاني/01 التربية الوطنية.pdf",
+  "page_count": 84,
+  "same_book_as": [],
+  "notes": "Lessons only, no units. TOC printed page numbers equal PDF page indices.",
+  "units": [
+    {
+      "number": null,
+      "title": null,
+      "title_en": null,
+      "start_page": 3,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "أغني لفلسطين",
+          "title_en": "I sing for Palestine",
+          "start_page": 3,
+          "end_page": 4,
+          "summary_ar": "التعرف إلى رموز من فلسطين مثل الزيتون والزعتر وخبز الطابون والتعبير عن حب الوطن بالأناشيد.",
+          "summary_en": "Getting to know symbols of Palestine such as olives, thyme and taboon bread, and expressing love for the homeland through songs.",
+          "key_ideas_ar": [
+            "التعرف إلى منتجات وأطعمة فلسطينية",
+            "ربط الكلمة بالصورة",
+            "حب الوطن"
+          ],
+          "key_ideas_en": [
+            "Palestinian foods and products",
+            "Matching words to pictures",
+            "Love of the homeland"
+          ],
+          "keywords_ar": [
+            "فلسطين",
+            "أغني لفلسطين",
+            "الزيتون",
+            "التربية الوطنية"
+          ],
+          "keywords_en": [
+            "Palestine",
+            "national songs",
+            "olives",
+            "national education"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "أرسم بلادي",
+          "title_en": "I draw my country",
+          "start_page": 5,
+          "end_page": 8,
+          "summary_ar": "التعرف إلى خريطة فلسطين وتلوينها، وتمييز مظاهر سطحها كالجبال والسهول والبحر.",
+          "summary_en": "Learning the map of Palestine, colouring it, and identifying landforms such as mountains, plains and the sea.",
+          "key_ideas_ar": [
+            "رسم خريطة فلسطين",
+            "مظاهر السطح",
+            "ألوان الخريطة ودلالاتها"
+          ],
+          "key_ideas_en": [
+            "Drawing the map of Palestine",
+            "Landforms",
+            "Map colours and their meaning"
+          ],
+          "keywords_ar": [
+            "خريطة فلسطين",
+            "مظاهر السطح",
+            "جبال وسهول"
+          ],
+          "keywords_en": [
+            "map of Palestine",
+            "landforms",
+            "mountains and plains"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "الألعاب الشعبية",
+          "title_en": "Folk games",
+          "start_page": 9,
+          "end_page": 11,
+          "summary_ar": "التعرف إلى الحركة بالدفع والسحب من خلال الألعاب الشعبية، وجذب المغناطيس لبعض المواد، وقوة الجاذبية الأرضية.",
+          "summary_en": "Learning about motion by pushing and pulling through folk games, which materials a magnet attracts, and Earth's gravity.",
+          "key_ideas_ar": [
+            "تحريك الأجسام بالدفع",
+            "تحريك الأجسام بالسحب",
+            "المواد التي يجذبها المغناطيس",
+            "الجاذبية الأرضية"
+          ],
+          "key_ideas_en": [
+            "Moving objects by pushing",
+            "Moving objects by pulling",
+            "Materials a magnet attracts",
+            "Earth's gravity"
+          ],
+          "keywords_ar": [
+            "الدفع والسحب",
+            "المغناطيس",
+            "الجاذبية",
+            "الألعاب الشعبية"
+          ],
+          "keywords_en": [
+            "push and pull",
+            "magnet",
+            "gravity",
+            "folk games"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "تراث فلسطيني",
+          "title_en": "Palestinian heritage",
+          "start_page": 12,
+          "end_page": 16,
+          "summary_ar": "التعرف إلى أدوات من التراث الفلسطيني مثل الهاون والطاحونة والبابور واستخداماتها.",
+          "summary_en": "Getting to know tools from Palestinian heritage such as the mortar, hand mill and kerosene stove, and their uses.",
+          "key_ideas_ar": [
+            "أدوات التراث الفلسطيني",
+            "استخدامات الأدوات القديمة",
+            "المحافظة على التراث"
+          ],
+          "key_ideas_en": [
+            "Palestinian heritage tools",
+            "Uses of old tools",
+            "Preserving heritage"
+          ],
+          "keywords_ar": [
+            "التراث الفلسطيني",
+            "أدوات تراثية",
+            "الطابون"
+          ],
+          "keywords_en": [
+            "Palestinian heritage",
+            "traditional tools",
+            "heritage"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "خيرات بلادي",
+          "title_en": "The bounties of my country",
+          "start_page": 17,
+          "end_page": 21,
+          "summary_ar": "التعرف إلى مدن فلسطين وما تشتهر به من خيرات ومنتجات زراعية مثل عنب الخليل.",
+          "summary_en": "Learning about Palestinian cities and the produce they are famous for, such as Hebron's grapes.",
+          "key_ideas_ar": [
+            "مدن فلسطين",
+            "المنتجات التي تشتهر بها المدن",
+            "خيرات الوطن"
+          ],
+          "key_ideas_en": [
+            "Cities of Palestine",
+            "Products each city is known for",
+            "The country's resources"
+          ],
+          "keywords_ar": [
+            "خيرات بلادي",
+            "مدن فلسطين",
+            "الخليل",
+            "منتجات زراعية"
+          ],
+          "keywords_en": [
+            "bounties of my country",
+            "Palestinian cities",
+            "Hebron",
+            "farm produce"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 6,
+          "title": "معاً نقطف الزيتون",
+          "title_en": "Together we pick olives",
+          "start_page": 22,
+          "end_page": 24,
+          "summary_ar": "موسم قطف الزيتون في فلسطين وزراعته في المناطق الجبلية والسهلية وأهميته.",
+          "summary_en": "The olive-picking season in Palestine, where olives grow in hilly and plain areas, and their importance.",
+          "key_ideas_ar": [
+            "مناطق زراعة الزيتون",
+            "موسم قطف الزيتون",
+            "فوائد الزيتون وزيته"
+          ],
+          "key_ideas_en": [
+            "Where olives grow",
+            "Olive-picking season",
+            "Benefits of olives and olive oil"
+          ],
+          "keywords_ar": [
+            "الزيتون",
+            "قطف الزيتون",
+            "زيت الزيتون"
+          ],
+          "keywords_en": [
+            "olives",
+            "olive harvest",
+            "olive oil"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 7,
+          "title": "خبز أمي",
+          "title_en": "My mother's bread",
+          "start_page": 25,
+          "end_page": 26,
+          "summary_ar": "مراحل الخبز من حبة القمح إلى السنبلة الخضراء ثم الصفراء ثم الطحين والخبز.",
+          "summary_en": "The stages of bread from a wheat grain to a green ear, a yellow ear, flour and then bread.",
+          "key_ideas_ar": [
+            "نمو حبة القمح",
+            "حصاد القمح",
+            "طحن القمح وصنع الخبز"
+          ],
+          "key_ideas_en": [
+            "How a wheat grain grows",
+            "Harvesting wheat",
+            "Milling wheat and making bread"
+          ],
+          "keywords_ar": [
+            "خبز",
+            "القمح",
+            "الطحين",
+            "سنبلة"
+          ],
+          "keywords_en": [
+            "bread",
+            "wheat",
+            "flour",
+            "ear of wheat"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 8,
+          "title": "أعتني بأرضي",
+          "title_en": "I take care of my land",
+          "start_page": 27,
+          "end_page": 28,
+          "summary_ar": "حب الأرض والاعتناء بها والمحافظة عليها من خلال نشيد شعبي وأنشطة.",
+          "summary_en": "Loving the land and taking care of it, through a folk song and activities.",
+          "key_ideas_ar": [
+            "قيمة الأرض",
+            "طرق العناية بالأرض",
+            "الانتماء للوطن"
+          ],
+          "key_ideas_en": [
+            "Value of the land",
+            "Ways to care for the land",
+            "Belonging to the homeland"
+          ],
+          "keywords_ar": [
+            "أعتني بأرضي",
+            "الأرض",
+            "دلعونا"
+          ],
+          "keywords_en": [
+            "caring for land",
+            "land",
+            "homeland"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 9,
+          "title": "بالماء نحيا",
+          "title_en": "We live by water",
+          "start_page": 29,
+          "end_page": 31,
+          "summary_ar": "أهمية الماء للحياة وحالات المادة الثلاث: الصلبة والسائلة والغازية.",
+          "summary_en": "Why water is vital for life, and the three states of matter: solid, liquid and gas.",
+          "key_ideas_ar": [
+            "حالات المادة",
+            "تصنيف المواد حسب حالتها",
+            "أهمية الماء للكائنات الحية"
+          ],
+          "key_ideas_en": [
+            "States of matter",
+            "Classifying materials by state",
+            "Water is essential for living things"
+          ],
+          "keywords_ar": [
+            "الماء",
+            "حالات المادة",
+            "صلب سائل غاز"
+          ],
+          "keywords_en": [
+            "water",
+            "states of matter",
+            "solid liquid gas"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 10,
+          "title": "أحافظ على الماء",
+          "title_en": "I conserve water",
+          "start_page": 32,
+          "end_page": 33,
+          "summary_ar": "استخدامات الماء في حياتنا وطرق المحافظة عليه وعدم الإسراف فيه.",
+          "summary_en": "How we use water in daily life and ways to conserve it and avoid waste.",
+          "key_ideas_ar": [
+            "استخدامات الماء",
+            "عدم الإسراف في الماء",
+            "طرق ترشيد الاستهلاك"
+          ],
+          "key_ideas_en": [
+            "Uses of water",
+            "Not wasting water",
+            "Ways to save water"
+          ],
+          "keywords_ar": [
+            "المحافظة على الماء",
+            "ترشيد الماء",
+            "الإسراف"
+          ],
+          "keywords_en": [
+            "saving water",
+            "water conservation",
+            "water waste"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 11,
+          "title": "مياه بلادي",
+          "title_en": "Waters of my country",
+          "start_page": 34,
+          "end_page": 41,
+          "summary_ar": "مصادر المياه في فلسطين مثل مياه الأمطار والينابيع والآبار.",
+          "summary_en": "Water sources in Palestine such as rain, springs and wells.",
+          "key_ideas_ar": [
+            "مياه الأمطار",
+            "الينابيع والآبار",
+            "أهمية المطر للزراعة"
+          ],
+          "key_ideas_en": [
+            "Rainwater",
+            "Springs and wells",
+            "Rain for farming"
+          ],
+          "keywords_ar": [
+            "مياه بلادي",
+            "مصادر المياه",
+            "الأمطار",
+            "الينابيع"
+          ],
+          "keywords_en": [
+            "water sources",
+            "rain",
+            "springs",
+            "wells"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 12,
+          "title": "أجزاء النبات",
+          "title_en": "Parts of a plant",
+          "start_page": 42,
+          "end_page": 46,
+          "summary_ar": "أجزاء النبات: الجذر والساق والورقة والزهرة ووظيفة كل جزء.",
+          "summary_en": "Parts of a plant: root, stem, leaf and flower, and what each part does.",
+          "key_ideas_ar": [
+            "أجزاء النبات",
+            "وظيفة الجذر والساق",
+            "وظيفة الورقة والزهرة"
+          ],
+          "key_ideas_en": [
+            "Parts of a plant",
+            "Role of root and stem",
+            "Role of leaf and flower"
+          ],
+          "keywords_ar": [
+            "أجزاء النبات",
+            "الجذر",
+            "الساق",
+            "الورقة",
+            "الزهرة"
+          ],
+          "keywords_en": [
+            "parts of a plant",
+            "root",
+            "stem",
+            "leaf",
+            "flower"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 13,
+          "title": "نمو النباتات",
+          "title_en": "Plant growth",
+          "start_page": 47,
+          "end_page": 50,
+          "summary_ar": "كيف تنمو النباتات ويزداد طولها وعدد أوراقها، وما تحتاجه للنمو.",
+          "summary_en": "How plants grow taller and gain more leaves, and what they need to grow.",
+          "key_ideas_ar": [
+            "مراحل نمو النبات",
+            "احتياجات النبات للنمو",
+            "ملاحظة نمو النبات"
+          ],
+          "key_ideas_en": [
+            "Stages of plant growth",
+            "What plants need",
+            "Observing growth"
+          ],
+          "keywords_ar": [
+            "نمو النباتات",
+            "احتياجات النبات",
+            "بذرة"
+          ],
+          "keywords_en": [
+            "plant growth",
+            "plant needs",
+            "seed"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 14,
+          "title": "أنواع النباتات",
+          "title_en": "Types of plants",
+          "start_page": 51,
+          "end_page": 53,
+          "summary_ar": "أنواع النباتات: النباتات المعمرة كالزيتون والنخيل، والنباتات الموسمية كالفراولة.",
+          "summary_en": "Types of plants: perennials such as olive and palm, and seasonal plants such as strawberry.",
+          "key_ideas_ar": [
+            "النباتات المعمرة",
+            "النباتات الموسمية",
+            "أمثلة من البيئة الفلسطينية"
+          ],
+          "key_ideas_en": [
+            "Perennial plants",
+            "Seasonal plants",
+            "Examples from Palestine"
+          ],
+          "keywords_ar": [
+            "أنواع النباتات",
+            "نباتات معمرة",
+            "نباتات موسمية"
+          ],
+          "keywords_en": [
+            "types of plants",
+            "perennial plants",
+            "seasonal plants"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 15,
+          "title": "الحيوانات تتغذى وتنمو",
+          "title_en": "Animals feed and grow",
+          "start_page": 54,
+          "end_page": 63,
+          "summary_ar": "كيف تتغذى الحيوانات وتنمو، وأسماء صغار الحيوانات مثل المهر والجرو والعجل.",
+          "summary_en": "How animals feed and grow, and names of young animals such as foal, puppy and calf.",
+          "key_ideas_ar": [
+            "أسماء صغار الحيوانات",
+            "غذاء الحيوانات",
+            "نمو الحيوانات"
+          ],
+          "key_ideas_en": [
+            "Names of baby animals",
+            "What animals eat",
+            "How animals grow"
+          ],
+          "keywords_ar": [
+            "الحيوانات",
+            "صغار الحيوانات",
+            "غذاء الحيوان"
+          ],
+          "keywords_en": [
+            "animals",
+            "baby animals",
+            "animal food"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 16,
+          "title": "الحيوانات تتكاثر",
+          "title_en": "Animals reproduce",
+          "start_page": 64,
+          "end_page": 68,
+          "summary_ar": "طرق تكاثر الحيوانات والعلاقة بين الحيوان وصغيره.",
+          "summary_en": "How animals reproduce and matching animals with their young.",
+          "key_ideas_ar": [
+            "تكاثر الحيوانات",
+            "الحيوانات التي تلد والتي تبيض",
+            "ربط الحيوان بصغيره"
+          ],
+          "key_ideas_en": [
+            "Animal reproduction",
+            "Animals that give birth or lay eggs",
+            "Matching animals and their young"
+          ],
+          "keywords_ar": [
+            "تكاثر الحيوانات",
+            "بيض",
+            "ولادة"
+          ],
+          "keywords_en": [
+            "animal reproduction",
+            "eggs",
+            "live birth"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 17,
+          "title": "الحيوانات تعيش في جماعات",
+          "title_en": "Animals live in groups",
+          "start_page": 69,
+          "end_page": 70,
+          "summary_ar": "الحيوانات التي تعيش في جماعات مثل القطيع والسرب وجماعة النحل وفوائد العيش الجماعي.",
+          "summary_en": "Animals that live in groups such as herds, flocks, swarms and bee colonies, and the benefits of group living.",
+          "key_ideas_ar": [
+            "أسماء جماعات الحيوانات",
+            "فوائد العيش في جماعات",
+            "أمثلة من الطبيعة"
+          ],
+          "key_ideas_en": [
+            "Names of animal groups",
+            "Benefits of living in groups",
+            "Examples from nature"
+          ],
+          "keywords_ar": [
+            "جماعات الحيوانات",
+            "قطيع",
+            "سرب",
+            "النحل"
+          ],
+          "keywords_en": [
+            "animal groups",
+            "herd",
+            "flock",
+            "bees"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 18,
+          "title": "الشمس",
+          "title_en": "The Sun",
+          "start_page": 71,
+          "end_page": 73,
+          "summary_ar": "الشمس وأثرها في حياتنا وأوقات اليوم: الصباح والظهر والمساء.",
+          "summary_en": "The Sun, its effect on our lives, and times of day: morning, noon and evening.",
+          "key_ideas_ar": [
+            "الشمس مصدر الضوء والحرارة",
+            "أوقات اليوم",
+            "فوائد الشمس"
+          ],
+          "key_ideas_en": [
+            "The Sun gives light and heat",
+            "Times of day",
+            "Benefits of the Sun"
+          ],
+          "keywords_ar": [
+            "الشمس",
+            "أوقات اليوم",
+            "الضوء والحرارة"
+          ],
+          "keywords_en": [
+            "the Sun",
+            "times of day",
+            "light and heat"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 19,
+          "title": "القمر",
+          "title_en": "The Moon",
+          "start_page": 74,
+          "end_page": 76,
+          "summary_ar": "القمر وأشهر السنة القمرية (الهجرية) وأسماؤها.",
+          "summary_en": "The Moon and the months of the lunar (Hijri) year and their names.",
+          "key_ideas_ar": [
+            "القمر",
+            "أشهر السنة القمرية",
+            "ترتيب الأشهر"
+          ],
+          "key_ideas_en": [
+            "The Moon",
+            "Months of the lunar year",
+            "Order of the months"
+          ],
+          "keywords_ar": [
+            "القمر",
+            "الأشهر الهجرية",
+            "السنة القمرية"
+          ],
+          "keywords_en": [
+            "the Moon",
+            "Hijri months",
+            "lunar calendar"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 20,
+          "title": "الجهات الأربع",
+          "title_en": "The four directions",
+          "start_page": 77,
+          "end_page": 84,
+          "summary_ar": "الجهات الأربع ومفاهيم الموقع مثل فوق وتحت وأمام وخلف وتحديد الاتجاهات.",
+          "summary_en": "The four directions and position words such as above, below, in front and behind, and finding directions.",
+          "key_ideas_ar": [
+            "مفاهيم الموقع",
+            "الجهات الأربع: شمال وجنوب وشرق وغرب",
+            "تحديد الاتجاهات"
+          ],
+          "key_ideas_en": [
+            "Position words",
+            "North, south, east and west",
+            "Finding directions"
+          ],
+          "keywords_ar": [
+            "الجهات الأربع",
+            "الاتجاهات",
+            "شمال جنوب شرق غرب"
+          ],
+          "keywords_en": [
+            "four directions",
+            "directions",
+            "north south east west"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 84
+    }
+  ]
+}

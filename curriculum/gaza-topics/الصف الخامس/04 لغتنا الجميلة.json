@@ -1,0 +1,1544 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 5,
+  "track": null,
+  "section": "الصف الخامس",
+  "subject": "لغتنا الجميلة",
+  "subject_en": "Arabic Language (Our Beautiful Language)",
+  "language": "ar",
+  "book_title": "اللغة العربية ٥ - الرزمة التعليمية",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/m/4073",
+  "pdf": "gaza/الصف الخامس/04 لغتنا الجميلة.pdf",
+  "page_count": 109,
+  "same_book_as": [],
+  "notes": "Grade 5. Units have no titles; unit title = its reading text. TOC is scrambled, so lessons were built from body headings. Lessons are the branches of each unit (reading, poem, grammar, dictation, handwriting, composition), unnumbered. Unit assessments (تقويم الوحدة) at pages 26-28, 50-51, 78-81, 107-109. Cover says 'اللغة العربية' (series: لغتنا الجميلة).",
+  "units": [
+    {
+      "number": 1,
+      "title": "من نعم الخالق (سبحانه وتعالى)",
+      "title_en": "Among the Creator's Blessings",
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": null,
+          "title": "القراءة: من نعم الخالق (سبحانه وتعالى)",
+          "title_en": "Reading: Among the Creator's Blessings",
+          "start_page": 4,
+          "end_page": 6,
+          "summary_ar": "نص يعرض بعض نعم الله على الإنسان كما وردت في آيات من سورة النحل، ويدعو إلى شكر هذه النعم.",
+          "summary_en": "A text presenting some of God's blessings to people as mentioned in verses from Surat an-Nahl, and calling for gratitude.",
+          "key_ideas_ar": [
+            "فهم المقروء والإجابة عن الأسئلة",
+            "تعداد نعم الخالق على الإنسان",
+            "شكر النعم والمحافظة عليها"
+          ],
+          "key_ideas_en": [
+            "Reading comprehension and answering questions",
+            "Blessings given to people",
+            "Being grateful for blessings"
+          ],
+          "keywords_ar": [
+            "من نعم الخالق",
+            "نعم الله",
+            "سورة النحل",
+            "قراءة"
+          ],
+          "keywords_en": [
+            "Creator's blessings",
+            "blessings of God",
+            "Surat an-Nahl",
+            "reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "النص الشعري: أناديكم",
+          "title_en": "Poem: I Call Upon You",
+          "start_page": 7,
+          "end_page": 8,
+          "summary_ar": "قصيدة وطنية يخاطب فيها الشاعر أبناء شعبه ويعبر عن التمسك بالوطن والصمود فيه.",
+          "summary_en": "A patriotic poem in which the poet calls on his people and expresses holding on to the homeland and steadfastness.",
+          "key_ideas_ar": [
+            "فهم معاني الأبيات",
+            "حب الوطن والتضحية من أجله",
+            "حفظ الأبيات وإلقاؤها"
+          ],
+          "key_ideas_en": [
+            "Understanding the verses",
+            "Love of and sacrifice for the homeland",
+            "Memorising and reciting the poem"
+          ],
+          "keywords_ar": [
+            "أناديكم",
+            "قصيدة أناديكم",
+            "شعر وطني",
+            "نص شعري",
+            "محفوظات"
+          ],
+          "keywords_en": [
+            "I call upon you",
+            "Unadikum poem",
+            "patriotic poem",
+            "poem",
+            "recitation"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد اللغوية: الكلمة وأقسامها",
+          "title_en": "Grammar: The Word and Its Types",
+          "start_page": 9,
+          "end_page": 9,
+          "summary_ar": "أقسام الكلمة في اللغة العربية: الاسم والفعل والحرف، وكيفية التمييز بينها.",
+          "summary_en": "Types of words in Arabic: noun, verb and particle, and how to tell them apart.",
+          "key_ideas_ar": [
+            "الكلمة اسم أو فعل أو حرف",
+            "علامات الاسم",
+            "التمييز بين أقسام الكلمة"
+          ],
+          "key_ideas_en": [
+            "A word is a noun, verb or particle",
+            "Signs of a noun",
+            "Telling word types apart"
+          ],
+          "keywords_ar": [
+            "أقسام الكلمة",
+            "اسم فعل حرف",
+            "قواعد اللغة العربية",
+            "نحو"
+          ],
+          "keywords_en": [
+            "parts of speech",
+            "noun verb particle",
+            "Arabic grammar"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد اللغوية: أنواع الاسم (العلم والضمير)",
+          "title_en": "Grammar: Types of Nouns (Proper Nouns and Pronouns)",
+          "start_page": 10,
+          "end_page": 11,
+          "summary_ar": "أنواع الاسم: اسم العلم الذي يدل على شخص أو مكان بعينه، والضمير الذي يحل محل الاسم.",
+          "summary_en": "Types of nouns: proper nouns naming a specific person or place, and pronouns that replace nouns.",
+          "key_ideas_ar": [
+            "تعريف اسم العلم",
+            "تعريف الضمير",
+            "استخراج العلم والضمير من النص"
+          ],
+          "key_ideas_en": [
+            "What a proper noun is",
+            "What a pronoun is",
+            "Finding them in a text"
+          ],
+          "keywords_ar": [
+            "اسم العلم",
+            "الضمير",
+            "أنواع الاسم",
+            "قواعد"
+          ],
+          "keywords_en": [
+            "proper noun",
+            "pronoun",
+            "types of nouns",
+            "Arabic grammar"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الإملاء: اللام القمرية واللام الشمسية",
+          "title_en": "Dictation: Moon and Sun Lam",
+          "start_page": 12,
+          "end_page": 12,
+          "summary_ar": "التمييز بين اللام القمرية التي تلفظ واللام الشمسية التي تكتب ولا تلفظ ويشدد الحرف بعدها.",
+          "summary_en": "Telling apart the moon lam, which is pronounced, and the sun lam, which is written but not pronounced and doubles the next letter.",
+          "key_ideas_ar": [
+            "اللام القمرية",
+            "اللام الشمسية",
+            "تشديد الحرف بعد اللام الشمسية"
+          ],
+          "key_ideas_en": [
+            "The moon lam",
+            "The sun lam",
+            "Doubling after the sun lam"
+          ],
+          "keywords_ar": [
+            "اللام الشمسية",
+            "اللام القمرية",
+            "إملاء"
+          ],
+          "keywords_en": [
+            "sun letters",
+            "moon letters",
+            "Arabic dictation"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الخط: كتابة نص بخط النسخ",
+          "title_en": "Handwriting: Writing a Text in Naskh Script",
+          "start_page": 13,
+          "end_page": 13,
+          "summary_ar": "التدرب على كتابة نص بخط النسخ مع مراعاة أشكال الحروف واتصالها والمسافات بين الكلمات.",
+          "summary_en": "Practising writing a text in Naskh script, paying attention to letter shapes, joins and spacing between words.",
+          "key_ideas_ar": [
+            "كتابة الحروف بخط النسخ",
+            "اتصال الحروف ومواضعها على السطر",
+            "تنظيم المسافات بين الكلمات"
+          ],
+          "key_ideas_en": [
+            "Writing letters in Naskh script",
+            "Letter joins and position on the line",
+            "Spacing between words"
+          ],
+          "keywords_ar": [
+            "خط النسخ",
+            "الخط العربي",
+            "تحسين الخط"
+          ],
+          "keywords_en": [
+            "Naskh script",
+            "Arabic handwriting",
+            "calligraphy"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "التعبير: ملء الفراغات بالكلمات المناسبة",
+          "title_en": "Composition: Filling Blanks with Suitable Words",
+          "start_page": 14,
+          "end_page": 14,
+          "summary_ar": "تكملة نص بملء الفراغات بالكلمات المناسبة من قائمة معطاة، واختيار عنوان مناسب للنص.",
+          "summary_en": "Completing a text by filling blanks with suitable words from a given list, and choosing a title for it.",
+          "key_ideas_ar": [
+            "اختيار الكلمة المناسبة للسياق",
+            "فهم ترابط النص",
+            "وضع عنوان للنص"
+          ],
+          "key_ideas_en": [
+            "Choosing the right word for the context",
+            "Understanding text flow",
+            "Giving the text a title"
+          ],
+          "keywords_ar": [
+            "تعبير",
+            "ملء الفراغ",
+            "كتابة"
+          ],
+          "keywords_en": [
+            "composition",
+            "fill in the blanks",
+            "writing"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 14
+    },
+    {
+      "number": 2,
+      "title": "أحب قريتي",
+      "title_en": "I Love My Village",
+      "start_page": 15,
+      "lessons": [
+        {
+          "number": null,
+          "title": "القراءة: أحب قريتي",
+          "title_en": "Reading: I Love My Village",
+          "start_page": 15,
+          "end_page": 17,
+          "summary_ar": "نص عن حب الإنسان لقريته التي ولد ونشأ فيها والحنين إليها وما فيها من أهل وذكريات.",
+          "summary_en": "A text about loving the village where one was born and raised, longing for it, and its people and memories.",
+          "key_ideas_ar": [
+            "فهم المقروء والإجابة عن الأسئلة",
+            "الحنين إلى مكان النشأة",
+            "وصف القرية وأهلها"
+          ],
+          "key_ideas_en": [
+            "Reading comprehension and answering questions",
+            "Longing for one's birthplace",
+            "Describing the village and its people"
+          ],
+          "keywords_ar": [
+            "أحب قريتي",
+            "القرية",
+            "الحنين",
+            "قراءة"
+          ],
+          "keywords_en": [
+            "I love my village",
+            "village",
+            "nostalgia",
+            "reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "النص الشعري: لست أنسى قريتي",
+          "title_en": "Poem: I Do Not Forget My Village",
+          "start_page": 18,
+          "end_page": 18,
+          "summary_ar": "قصيدة يعبر فيها الشاعر عن حبه لقريته وحنينه إلى حقولها ونخيلها وطيورها.",
+          "summary_en": "A poem in which the poet expresses love for his village and longing for its fields, palms and birds.",
+          "key_ideas_ar": [
+            "فهم معاني الأبيات",
+            "وصف جمال القرية",
+            "حفظ الأبيات وإلقاؤها"
+          ],
+          "key_ideas_en": [
+            "Understanding the verses",
+            "Describing the village's beauty",
+            "Memorising and reciting the poem"
+          ],
+          "keywords_ar": [
+            "لست أنسى قريتي",
+            "قصيدة القرية",
+            "نص شعري",
+            "محفوظات"
+          ],
+          "keywords_en": [
+            "I do not forget my village",
+            "village poem",
+            "poem",
+            "recitation"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد اللغوية: الضمائر المنفصلة",
+          "title_en": "Grammar: Detached Pronouns",
+          "start_page": 19,
+          "end_page": 20,
+          "summary_ar": "الضمائر المنفصلة: ضمائر المتكلم والمخاطب والغائب واستخدامها في الجمل.",
+          "summary_en": "Detached pronouns: first, second and third person pronouns and using them in sentences.",
+          "key_ideas_ar": [
+            "ضمائر المتكلم: أنا ونحن",
+            "ضمائر المخاطب",
+            "ضمائر الغائب"
+          ],
+          "key_ideas_en": [
+            "First-person pronouns",
+            "Second-person pronouns",
+            "Third-person pronouns"
+          ],
+          "keywords_ar": [
+            "الضمائر المنفصلة",
+            "الضمائر",
+            "قواعد"
+          ],
+          "keywords_en": [
+            "detached pronouns",
+            "pronouns",
+            "Arabic grammar"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد اللغوية: الضمائر المتصلة",
+          "title_en": "Grammar: Attached Pronouns",
+          "start_page": 21,
+          "end_page": 22,
+          "summary_ar": "الضمائر المتصلة التي تتصل بالأسماء والأفعال والحروف، مثل ياء المتكلم وكاف المخاطب وهاء الغائب.",
+          "summary_en": "Attached pronouns joined to nouns, verbs and particles, such as the first-person ya', second-person kaf and third-person ha'.",
+          "key_ideas_ar": [
+            "مفهوم الضمير المتصل",
+            "اتصال الضمير بالاسم والفعل والحرف",
+            "التمييز بين المتصل والمنفصل"
+          ],
+          "key_ideas_en": [
+            "What an attached pronoun is",
+            "Attaching to nouns, verbs and particles",
+            "Attached vs detached"
+          ],
+          "keywords_ar": [
+            "الضمائر المتصلة",
+            "الضمائر",
+            "قواعد"
+          ],
+          "keywords_en": [
+            "attached pronouns",
+            "pronoun suffixes",
+            "Arabic grammar"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الإملاء: التاء المربوطة والتاء المفتوحة (المبسوطة)",
+          "title_en": "Dictation: Taa Marbuta and Open Taa",
+          "start_page": 23,
+          "end_page": 23,
+          "summary_ar": "التمييز بين التاء المربوطة التي تلفظ هاء عند الوقف والتاء المفتوحة (المبسوطة) التي تلفظ تاء دائما.",
+          "summary_en": "Telling apart taa marbuta, pronounced as haa when pausing, and open taa, always pronounced as taa.",
+          "key_ideas_ar": [
+            "التاء المربوطة",
+            "التاء المفتوحة",
+            "طريقة التمييز بالوقف"
+          ],
+          "key_ideas_en": [
+            "Taa marbuta",
+            "Open taa",
+            "Telling them apart by pausing"
+          ],
+          "keywords_ar": [
+            "التاء المربوطة",
+            "التاء المفتوحة",
+            "إملاء"
+          ],
+          "keywords_en": [
+            "taa marbuta",
+            "open taa",
+            "Arabic dictation"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الخط: كتابة نص بخط النسخ",
+          "title_en": "Handwriting: Writing a Text in Naskh Script",
+          "start_page": 24,
+          "end_page": 24,
+          "summary_ar": "التدرب على كتابة نص بخط النسخ مع مراعاة أشكال الحروف واتصالها والمسافات بين الكلمات.",
+          "summary_en": "Practising writing a text in Naskh script, paying attention to letter shapes, joins and spacing between words.",
+          "key_ideas_ar": [
+            "كتابة الحروف بخط النسخ",
+            "اتصال الحروف ومواضعها على السطر",
+            "تنظيم المسافات بين الكلمات"
+          ],
+          "key_ideas_en": [
+            "Writing letters in Naskh script",
+            "Letter joins and position on the line",
+            "Spacing between words"
+          ],
+          "keywords_ar": [
+            "خط النسخ",
+            "الخط العربي",
+            "تحسين الخط"
+          ],
+          "keywords_en": [
+            "Naskh script",
+            "Arabic handwriting",
+            "calligraphy"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "التعبير: إعادة الكلمات الساقطة إلى مكانها في النص",
+          "title_en": "Composition: Restoring Missing Words to a Text",
+          "start_page": 25,
+          "end_page": 28,
+          "summary_ar": "إعادة كلمات سقطت من نص إلى أماكنها الصحيحة اعتمادا على المعنى.",
+          "summary_en": "Putting missing words back in their correct places in a text based on meaning.",
+          "key_ideas_ar": [
+            "قراءة النص وفهم معناه",
+            "تحديد موضع الكلمة المناسب",
+            "إعادة كتابة النص كاملا"
+          ],
+          "key_ideas_en": [
+            "Reading and understanding the text",
+            "Finding where each word fits",
+            "Rewriting the full text"
+          ],
+          "keywords_ar": [
+            "تعبير",
+            "الكلمات الساقطة",
+            "كتابة"
+          ],
+          "keywords_en": [
+            "composition",
+            "missing words",
+            "writing"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 28
+    },
+    {
+      "number": 3,
+      "title": "ندم حصان",
+      "title_en": "A Horse's Regret",
+      "start_page": 29,
+      "lessons": [
+        {
+          "number": null,
+          "title": "القراءة: ندم حصان",
+          "title_en": "Reading: A Horse's Regret",
+          "start_page": 29,
+          "end_page": 32,
+          "summary_ar": "قصة للأديب زكريا تامر عن حصان كان يعيش حرا في البراري، وتدعو إلى التفكير في عواقب القرارات وتقدير الحرية والكرامة.",
+          "summary_en": "A story by Zakaria Tamer about a horse that lived free in the wild, encouraging us to think about consequences and value freedom and dignity.",
+          "key_ideas_ar": [
+            "فهم المقروء والإجابة عن الأسئلة",
+            "قيمة الحرية والكرامة",
+            "التفكير في العواقب قبل اتخاذ القرار"
+          ],
+          "key_ideas_en": [
+            "Reading comprehension and answering questions",
+            "Value of freedom and dignity",
+            "Thinking of consequences before deciding"
+          ],
+          "keywords_ar": [
+            "ندم حصان",
+            "زكريا تامر",
+            "قصة الحصان",
+            "قراءة"
+          ],
+          "keywords_en": [
+            "a horse's regret",
+            "Zakaria Tamer",
+            "horse story",
+            "reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "النص الشعري: الممرضة",
+          "title_en": "Poem: The Nurse",
+          "start_page": 33,
+          "end_page": 34,
+          "summary_ar": "قصيدة تصف الممرضة ورعايتها للمرضى ولطفها معهم.",
+          "summary_en": "A poem describing the nurse, her care for patients and her kindness.",
+          "key_ideas_ar": [
+            "فهم معاني الأبيات",
+            "تقدير مهنة التمريض",
+            "حفظ الأبيات وإلقاؤها"
+          ],
+          "key_ideas_en": [
+            "Understanding the verses",
+            "Appreciating the nursing profession",
+            "Memorising and reciting the poem"
+          ],
+          "keywords_ar": [
+            "الممرضة",
+            "قصيدة الممرضة",
+            "نص شعري",
+            "محفوظات"
+          ],
+          "keywords_en": [
+            "the nurse",
+            "nurse poem",
+            "poem",
+            "recitation"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد اللغوية: الأفعال: الماضي والمضارع والأمر",
+          "title_en": "Grammar: Verbs - Past, Present and Imperative",
+          "start_page": 35,
+          "end_page": 36,
+          "summary_ar": "أنواع الفعل حسب الزمن: الماضي والمضارع والأمر وعلامات كل منها.",
+          "summary_en": "Types of verbs by tense: past, present and imperative, and the signs of each.",
+          "key_ideas_ar": [
+            "الفعل الماضي",
+            "الفعل المضارع",
+            "فعل الأمر",
+            "تصنيف الأفعال"
+          ],
+          "key_ideas_en": [
+            "Past tense verb",
+            "Present tense verb",
+            "Imperative verb",
+            "Classifying verbs"
+          ],
+          "keywords_ar": [
+            "الفعل الماضي",
+            "الفعل المضارع",
+            "فعل الأمر",
+            "أنواع الفعل"
+          ],
+          "keywords_en": [
+            "past tense",
+            "present tense",
+            "imperative",
+            "Arabic verbs"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الإملاء: التاء المربوطة والهاء",
+          "title_en": "Dictation: Taa Marbuta and Haa",
+          "start_page": 37,
+          "end_page": 38,
+          "summary_ar": "التمييز في الكتابة بين التاء المربوطة والهاء في آخر الكلمة.",
+          "summary_en": "Telling apart taa marbuta and haa at the end of a word when writing.",
+          "key_ideas_ar": [
+            "التاء المربوطة في آخر الكلمة",
+            "الهاء في آخر الكلمة",
+            "طريقة التمييز بينهما"
+          ],
+          "key_ideas_en": [
+            "Taa marbuta at the end of words",
+            "Haa at the end of words",
+            "How to tell them apart"
+          ],
+          "keywords_ar": [
+            "التاء المربوطة والهاء",
+            "إملاء",
+            "الهاء"
+          ],
+          "keywords_en": [
+            "taa marbuta and haa",
+            "Arabic dictation",
+            "spelling"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الخط: كتابة نص بخط النسخ",
+          "title_en": "Handwriting: Writing a Text in Naskh Script",
+          "start_page": 39,
+          "end_page": 39,
+          "summary_ar": "التدرب على كتابة نص بخط النسخ مع مراعاة أشكال الحروف واتصالها والمسافات بين الكلمات.",
+          "summary_en": "Practising writing a text in Naskh script, paying attention to letter shapes, joins and spacing between words.",
+          "key_ideas_ar": [
+            "كتابة الحروف بخط النسخ",
+            "اتصال الحروف ومواضعها على السطر",
+            "تنظيم المسافات بين الكلمات"
+          ],
+          "key_ideas_en": [
+            "Writing letters in Naskh script",
+            "Letter joins and position on the line",
+            "Spacing between words"
+          ],
+          "keywords_ar": [
+            "خط النسخ",
+            "الخط العربي",
+            "تحسين الخط"
+          ],
+          "keywords_en": [
+            "Naskh script",
+            "Arabic handwriting",
+            "calligraphy"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "التعبير: اكتشاف الكلمات الزائدة وحذفها",
+          "title_en": "Composition: Finding and Deleting Extra Words",
+          "start_page": 39,
+          "end_page": 39,
+          "summary_ar": "اكتشاف الكلمات الزائدة في نص وحذفها ليستقيم المعنى.",
+          "summary_en": "Spotting extra words in a text and deleting them so the meaning is correct.",
+          "key_ideas_ar": [
+            "قراءة النص بتمعن",
+            "تحديد الكلمات الزائدة",
+            "إعادة كتابة النص سليما"
+          ],
+          "key_ideas_en": [
+            "Reading the text carefully",
+            "Finding extra words",
+            "Rewriting the corrected text"
+          ],
+          "keywords_ar": [
+            "تعبير",
+            "الكلمات الزائدة",
+            "كتابة"
+          ],
+          "keywords_en": [
+            "composition",
+            "extra words",
+            "writing"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 39
+    },
+    {
+      "number": 4,
+      "title": "الذكرى التي لن تموت",
+      "title_en": "The Memory That Will Not Die",
+      "start_page": 40,
+      "lessons": [
+        {
+          "number": null,
+          "title": "القراءة: الذكرى التي لن تموت",
+          "title_en": "Reading: The Memory That Will Not Die",
+          "start_page": 40,
+          "end_page": 42,
+          "summary_ar": "نص عن نكبة عام 1948 وما سببته للشعب الفلسطيني من تهجير وهدم للمدن والقرى، وأنها ذكرى لا تنسى.",
+          "summary_en": "A text about the 1948 Nakba and the displacement and destruction it caused Palestinians, a memory that will not be forgotten.",
+          "key_ideas_ar": [
+            "فهم المقروء والإجابة عن الأسئلة",
+            "أحداث النكبة ونتائجها",
+            "التمسك بالذاكرة والحق"
+          ],
+          "key_ideas_en": [
+            "Reading comprehension and answering questions",
+            "Events and results of the Nakba",
+            "Keeping memory and rights alive"
+          ],
+          "keywords_ar": [
+            "الذكرى التي لن تموت",
+            "النكبة",
+            "1948",
+            "قراءة"
+          ],
+          "keywords_en": [
+            "the memory that will not die",
+            "Nakba",
+            "1948",
+            "reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "النص الشعري: صرخة لاجئ",
+          "title_en": "Poem: A Refugee's Cry",
+          "start_page": 43,
+          "end_page": 44,
+          "summary_ar": "قصيدة على لسان لاجئ يرفض أن يعيش مشردا ويؤكد حقه وعودته إلى وطنه.",
+          "summary_en": "A poem in a refugee's voice, refusing to live displaced and affirming his right and return to his homeland.",
+          "key_ideas_ar": [
+            "فهم معاني الأبيات",
+            "التمسك بحق العودة",
+            "حفظ الأبيات وإلقاؤها"
+          ],
+          "key_ideas_en": [
+            "Understanding the verses",
+            "Holding to the right of return",
+            "Memorising and reciting the poem"
+          ],
+          "keywords_ar": [
+            "صرخة لاجئ",
+            "اللاجئ",
+            "حق العودة",
+            "نص شعري",
+            "محفوظات"
+          ],
+          "keywords_en": [
+            "a refugee's cry",
+            "refugee",
+            "right of return",
+            "poem",
+            "recitation"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد اللغوية: أحرف الجر وأحرف العطف",
+          "title_en": "Grammar: Prepositions and Conjunctions",
+          "start_page": 45,
+          "end_page": 47,
+          "summary_ar": "أحرف الجر مثل من وإلى وعن وعلى وفي، وأحرف العطف مثل الواو والفاء وثم، واستخدامها في الجمل.",
+          "summary_en": "Prepositions such as min, ila, an, ala and fi, and conjunctions such as wa, fa and thumma, and using them in sentences.",
+          "key_ideas_ar": [
+            "أحرف الجر",
+            "الاسم بعد حرف الجر مجرور",
+            "أحرف العطف ووظيفتها"
+          ],
+          "key_ideas_en": [
+            "Prepositions",
+            "Noun after a preposition is genitive",
+            "Conjunctions and their role"
+          ],
+          "keywords_ar": [
+            "أحرف الجر",
+            "حروف العطف",
+            "قواعد"
+          ],
+          "keywords_en": [
+            "prepositions",
+            "conjunctions",
+            "Arabic grammar"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الإملاء: مراجعة",
+          "title_en": "Dictation: Review",
+          "start_page": 48,
+          "end_page": 48,
+          "summary_ar": "مراجعة مهارات الإملاء السابقة مثل اللام الشمسية والقمرية والتاء المربوطة والمفتوحة والهاء.",
+          "summary_en": "Reviewing earlier dictation skills such as sun and moon lam, taa marbuta, open taa and haa.",
+          "key_ideas_ar": [
+            "تصنيف الكلمات حسب القاعدة الإملائية",
+            "الكتابة الصحيحة للكلمات"
+          ],
+          "key_ideas_en": [
+            "Classifying words by spelling rule",
+            "Writing words correctly"
+          ],
+          "keywords_ar": [
+            "مراجعة إملاء",
+            "إملاء",
+            "التاء المربوطة"
+          ],
+          "keywords_en": [
+            "dictation review",
+            "spelling",
+            "Arabic dictation"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الخط: كتابة نص بخط النسخ",
+          "title_en": "Handwriting: Writing a Text in Naskh Script",
+          "start_page": 49,
+          "end_page": 51,
+          "summary_ar": "التدرب على كتابة نص بخط النسخ مع مراعاة أشكال الحروف واتصالها والمسافات بين الكلمات.",
+          "summary_en": "Practising writing a text in Naskh script, paying attention to letter shapes, joins and spacing between words.",
+          "key_ideas_ar": [
+            "كتابة الحروف بخط النسخ",
+            "اتصال الحروف ومواضعها على السطر",
+            "تنظيم المسافات بين الكلمات"
+          ],
+          "key_ideas_en": [
+            "Writing letters in Naskh script",
+            "Letter joins and position on the line",
+            "Spacing between words"
+          ],
+          "keywords_ar": [
+            "خط النسخ",
+            "الخط العربي",
+            "تحسين الخط"
+          ],
+          "keywords_en": [
+            "Naskh script",
+            "Arabic handwriting",
+            "calligraphy"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "التعبير: اكتشاف الكلمات الشاذة واستبدالها بكلمات مناسبة",
+          "title_en": "Composition: Replacing Odd Words with Suitable Ones",
+          "start_page": 49,
+          "end_page": 51,
+          "summary_ar": "اكتشاف الكلمات الشاذة في نص واستبدالها بكلمات مناسبة للمعنى.",
+          "summary_en": "Finding odd words in a text and replacing them with words that fit the meaning.",
+          "key_ideas_ar": [
+            "تحديد الكلمة التي لا تناسب السياق",
+            "اختيار البديل المناسب"
+          ],
+          "key_ideas_en": [
+            "Spotting words that don't fit",
+            "Choosing a suitable replacement"
+          ],
+          "keywords_ar": [
+            "تعبير",
+            "الكلمات الشاذة",
+            "كتابة"
+          ],
+          "keywords_en": [
+            "composition",
+            "odd words",
+            "writing"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 51
+    },
+    {
+      "number": 5,
+      "title": "مسالك الخير",
+      "title_en": "Paths of Goodness",
+      "start_page": 52,
+      "lessons": [
+        {
+          "number": null,
+          "title": "القراءة: مسالك الخير",
+          "title_en": "Reading: Paths of Goodness",
+          "start_page": 52,
+          "end_page": 55,
+          "summary_ar": "أحاديث نبوية تبين أن مسالك الخير كثيرة ويسيرة مثل حسن الخلق والصدقة ومساعدة المحتاج.",
+          "summary_en": "Prophetic hadiths showing that the paths of goodness are many and easy, such as good manners, charity and helping the needy.",
+          "key_ideas_ar": [
+            "فهم المقروء والإجابة عن الأسئلة",
+            "مفهوم الخير",
+            "أبواب الخير المتنوعة"
+          ],
+          "key_ideas_en": [
+            "Reading comprehension and answering questions",
+            "What goodness means",
+            "Many ways to do good"
+          ],
+          "keywords_ar": [
+            "مسالك الخير",
+            "فعل الخير",
+            "أحاديث نبوية",
+            "قراءة"
+          ],
+          "keywords_en": [
+            "paths of goodness",
+            "doing good",
+            "hadith",
+            "reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد اللغوية: علامات الإعراب الأصلية (الضمة، الفتحة)",
+          "title_en": "Grammar: Primary Case Markers (Damma, Fatha)",
+          "start_page": 56,
+          "end_page": 59,
+          "summary_ar": "علامات الإعراب الأصلية: الضمة علامة الرفع والفتحة علامة النصب.",
+          "summary_en": "Primary case markers: damma for the nominative case and fatha for the accusative case.",
+          "key_ideas_ar": [
+            "الضمة علامة الرفع الأصلية",
+            "الفتحة علامة النصب الأصلية",
+            "استخراج المرفوع والمنصوب"
+          ],
+          "key_ideas_en": [
+            "Damma marks the nominative",
+            "Fatha marks the accusative",
+            "Finding nominative and accusative words"
+          ],
+          "keywords_ar": [
+            "علامات الإعراب",
+            "الضمة",
+            "الفتحة",
+            "إعراب"
+          ],
+          "keywords_en": [
+            "case markers",
+            "damma",
+            "fatha",
+            "i'rab"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الإملاء: النون والتنوين",
+          "title_en": "Dictation: Noon and Tanween",
+          "start_page": 60,
+          "end_page": 62,
+          "summary_ar": "التمييز بين النون الأصلية في آخر الكلمة والتنوين الذي يلفظ نونا ولا يكتب.",
+          "summary_en": "Telling apart a real noon at the end of a word and tanween, which is pronounced as noon but not written.",
+          "key_ideas_ar": [
+            "النون الأصلية",
+            "التنوين بأنواعه",
+            "الكتابة الصحيحة"
+          ],
+          "key_ideas_en": [
+            "The real noon",
+            "Types of tanween",
+            "Correct spelling"
+          ],
+          "keywords_ar": [
+            "النون والتنوين",
+            "التنوين",
+            "إملاء"
+          ],
+          "keywords_en": [
+            "noon and tanween",
+            "tanween",
+            "Arabic dictation"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "التعبير: ترتيب عبارات قصة",
+          "title_en": "Composition: Ordering Sentences of a Story",
+          "start_page": 63,
+          "end_page": 63,
+          "summary_ar": "ترتيب عبارات قصة مبعثرة لتكوين قصة مترابطة.",
+          "summary_en": "Ordering jumbled sentences to build a coherent story.",
+          "key_ideas_ar": [
+            "تسلسل الأحداث",
+            "ترابط العبارات",
+            "كتابة القصة مرتبة"
+          ],
+          "key_ideas_en": [
+            "Sequence of events",
+            "Linking sentences",
+            "Writing the story in order"
+          ],
+          "keywords_ar": [
+            "ترتيب القصة",
+            "تعبير",
+            "قصة"
+          ],
+          "keywords_en": [
+            "story ordering",
+            "composition",
+            "story"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 63
+    },
+    {
+      "number": 6,
+      "title": "دلال المغربي",
+      "title_en": "Dalal Al-Mughrabi",
+      "start_page": 64,
+      "lessons": [
+        {
+          "number": null,
+          "title": "القراءة: دلال المغربي",
+          "title_en": "Reading: Dalal Al-Mughrabi",
+          "start_page": 64,
+          "end_page": 67,
+          "summary_ar": "نص عن الشهيدة دلال المغربي التي ولدت في مخيم صبرا في بيروت بعد النكبة، ومسيرة نضالها.",
+          "summary_en": "A text about the martyr Dalal al-Mughrabi, born in Sabra camp in Beirut after the Nakba, and her struggle.",
+          "key_ideas_ar": [
+            "فهم المقروء والإجابة عن الأسئلة",
+            "سيرة دلال المغربي",
+            "التضحية من أجل الوطن"
+          ],
+          "key_ideas_en": [
+            "Reading comprehension and answering questions",
+            "Life of Dalal al-Mughrabi",
+            "Sacrifice for the homeland"
+          ],
+          "keywords_ar": [
+            "دلال المغربي",
+            "الشهداء",
+            "مخيم صبرا",
+            "قراءة"
+          ],
+          "keywords_en": [
+            "Dalal al-Mughrabi",
+            "martyrs",
+            "Sabra camp",
+            "reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "النص الشعري: يا دير ياسين",
+          "title_en": "Poem: O Deir Yassin",
+          "start_page": 68,
+          "end_page": 69,
+          "summary_ar": "قصيدة عن قرية دير ياسين يعبر فيها الشاعر عن الشوق إلى القرية وذكرياتها رغم مرور السنين.",
+          "summary_en": "A poem about the village of Deir Yassin, expressing longing for the village and its memories despite the years.",
+          "key_ideas_ar": [
+            "فهم معاني الأبيات",
+            "الحنين إلى القرى المهجرة",
+            "حفظ الأبيات وإلقاؤها"
+          ],
+          "key_ideas_en": [
+            "Understanding the verses",
+            "Longing for depopulated villages",
+            "Memorising and reciting the poem"
+          ],
+          "keywords_ar": [
+            "يا دير ياسين",
+            "دير ياسين",
+            "نص شعري",
+            "محفوظات"
+          ],
+          "keywords_en": [
+            "O Deir Yassin",
+            "Deir Yassin",
+            "poem",
+            "recitation"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد اللغوية: علامات الإعراب الأصلية (الكسرة، السكون)",
+          "title_en": "Grammar: Primary Case Markers (Kasra, Sukun)",
+          "start_page": 70,
+          "end_page": 74,
+          "summary_ar": "علامات الإعراب الأصلية: الكسرة علامة الجر والسكون علامة الجزم.",
+          "summary_en": "Primary case markers: kasra for the genitive and sukun for the jussive.",
+          "key_ideas_ar": [
+            "الكسرة علامة الجر الأصلية",
+            "السكون علامة الجزم الأصلية",
+            "استخراج المجرور والمجزوم"
+          ],
+          "key_ideas_en": [
+            "Kasra marks the genitive",
+            "Sukun marks the jussive",
+            "Finding genitive and jussive words"
+          ],
+          "keywords_ar": [
+            "علامات الإعراب",
+            "الكسرة",
+            "السكون",
+            "إعراب"
+          ],
+          "keywords_en": [
+            "case markers",
+            "kasra",
+            "sukun",
+            "i'rab"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الإملاء: ألف المد في أول الكلمة",
+          "title_en": "Dictation: Alif Madd at the Start of a Word",
+          "start_page": 75,
+          "end_page": 76,
+          "summary_ar": "كتابة ألف المد (آ) في أول الكلمة.",
+          "summary_en": "Writing alif madd (آ) at the start of a word.",
+          "key_ideas_ar": [
+            "مفهوم ألف المد",
+            "كتابة آ في أول الكلمة",
+            "أمثلة على كلمات تبدأ بألف المد"
+          ],
+          "key_ideas_en": [
+            "What alif madd is",
+            "Writing آ at the start",
+            "Example words"
+          ],
+          "keywords_ar": [
+            "ألف المد",
+            "المدة",
+            "إملاء"
+          ],
+          "keywords_en": [
+            "alif madd",
+            "madda",
+            "Arabic dictation"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الخط: كتابة نص بخط النسخ",
+          "title_en": "Handwriting: Writing a Text in Naskh Script",
+          "start_page": 77,
+          "end_page": 81,
+          "summary_ar": "التدرب على كتابة نص بخط النسخ مع مراعاة أشكال الحروف واتصالها والمسافات بين الكلمات.",
+          "summary_en": "Practising writing a text in Naskh script, paying attention to letter shapes, joins and spacing between words.",
+          "key_ideas_ar": [
+            "كتابة الحروف بخط النسخ",
+            "اتصال الحروف ومواضعها على السطر",
+            "تنظيم المسافات بين الكلمات"
+          ],
+          "key_ideas_en": [
+            "Writing letters in Naskh script",
+            "Letter joins and position on the line",
+            "Spacing between words"
+          ],
+          "keywords_ar": [
+            "خط النسخ",
+            "الخط العربي",
+            "تحسين الخط"
+          ],
+          "keywords_en": [
+            "Naskh script",
+            "Arabic handwriting",
+            "calligraphy"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "التعبير: كتابة فقرة عن صور",
+          "title_en": "Composition: Writing a Paragraph About Pictures",
+          "start_page": 77,
+          "end_page": 81,
+          "summary_ar": "كتابة فقرة تعبر عن مجموعة من الصور.",
+          "summary_en": "Writing a paragraph describing a set of pictures.",
+          "key_ideas_ar": [
+            "تأمل الصور ووصفها",
+            "ترتيب الأفكار",
+            "كتابة فقرة مترابطة"
+          ],
+          "key_ideas_en": [
+            "Looking at and describing pictures",
+            "Ordering ideas",
+            "Writing a connected paragraph"
+          ],
+          "keywords_ar": [
+            "كتابة فقرة",
+            "تعبير عن صور",
+            "تعبير"
+          ],
+          "keywords_en": [
+            "paragraph writing",
+            "describing pictures",
+            "composition"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 81
+    },
+    {
+      "number": 7,
+      "title": "أوقد شمعة",
+      "title_en": "Light a Candle",
+      "start_page": 82,
+      "lessons": [
+        {
+          "number": null,
+          "title": "القراءة: أوقد شمعة",
+          "title_en": "Reading: Light a Candle",
+          "start_page": 82,
+          "end_page": 85,
+          "summary_ar": "نص للكاتب عائض القرني يدعو إلى علو الهمة والإرادة والعزيمة لتحقيق الأهداف والابتعاد عن الكسل.",
+          "summary_en": "A text by Aidh al-Qarni urging ambition, willpower and determination to reach goals and avoid laziness.",
+          "key_ideas_ar": [
+            "فهم المقروء والإجابة عن الأسئلة",
+            "الإرادة والعزيمة",
+            "السعي لتحقيق الأهداف"
+          ],
+          "key_ideas_en": [
+            "Reading comprehension and answering questions",
+            "Willpower and determination",
+            "Working towards goals"
+          ],
+          "keywords_ar": [
+            "أوقد شمعة",
+            "الإرادة",
+            "الطموح",
+            "قراءة"
+          ],
+          "keywords_en": [
+            "light a candle",
+            "willpower",
+            "ambition",
+            "reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "النص الشعري: مع الكتاب",
+          "title_en": "Poem: With the Book",
+          "start_page": 86,
+          "end_page": 87,
+          "summary_ar": "قصيدة عن الكتاب رفيق الإنسان الذي يأخذه إلى التاريخ ويحدثه عن الأبطال وأمجاد الأمة.",
+          "summary_en": "A poem about the book as a companion that takes the reader through history and tells of heroes and the nation's glories.",
+          "key_ideas_ar": [
+            "فهم معاني الأبيات",
+            "فوائد القراءة والكتاب",
+            "حفظ الأبيات وإلقاؤها"
+          ],
+          "key_ideas_en": [
+            "Understanding the verses",
+            "Benefits of reading and books",
+            "Memorising and reciting the poem"
+          ],
+          "keywords_ar": [
+            "مع الكتاب",
+            "القراءة",
+            "الكتاب",
+            "نص شعري",
+            "محفوظات"
+          ],
+          "keywords_en": [
+            "with the book",
+            "reading",
+            "books",
+            "poem",
+            "recitation"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد اللغوية: الجملة الاسمية",
+          "title_en": "Grammar: The Nominal Sentence",
+          "start_page": 88,
+          "end_page": 89,
+          "summary_ar": "الجملة الاسمية التي تبدأ باسم، وركناها المبتدأ والخبر.",
+          "summary_en": "The nominal sentence, which begins with a noun, and its two parts: subject (mubtada') and predicate (khabar).",
+          "key_ideas_ar": [
+            "تعريف الجملة الاسمية",
+            "المبتدأ",
+            "الخبر"
+          ],
+          "key_ideas_en": [
+            "What a nominal sentence is",
+            "The mubtada'",
+            "The khabar"
+          ],
+          "keywords_ar": [
+            "الجملة الاسمية",
+            "المبتدأ والخبر",
+            "قواعد"
+          ],
+          "keywords_en": [
+            "nominal sentence",
+            "subject and predicate",
+            "Arabic grammar"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الإملاء: دخول اللام على الاسم المعرف بـ (الـ)",
+          "title_en": "Dictation: Lam Before Nouns with Al-",
+          "start_page": 90,
+          "end_page": 91,
+          "summary_ar": "كتابة الاسم المعرف بأل عند دخول لام الجر عليه، مثل حذف ألف أل.",
+          "summary_en": "Writing a noun with al- when the preposition lam is added to it, including dropping the alif of al-.",
+          "key_ideas_ar": [
+            "دخول اللام على الاسم المعرف بأل",
+            "حذف همزة الوصل",
+            "الكتابة الصحيحة"
+          ],
+          "key_ideas_en": [
+            "Lam before nouns with al-",
+            "Dropping the connecting alif",
+            "Correct spelling"
+          ],
+          "keywords_ar": [
+            "اللام على أل",
+            "همزة الوصل",
+            "إملاء"
+          ],
+          "keywords_en": [
+            "lam with al-",
+            "spelling",
+            "Arabic dictation"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "التعبير: كتابة نص بعنوان (المكتبة العامة)",
+          "title_en": "Composition: Writing a Text Titled 'The Public Library'",
+          "start_page": 92,
+          "end_page": 92,
+          "summary_ar": "كتابة نص بعنوان المكتبة العامة يصف أهميتها وفوائدها.",
+          "summary_en": "Writing a text titled 'The Public Library' describing its importance and benefits.",
+          "key_ideas_ar": [
+            "جمع الأفكار حول الموضوع",
+            "تنظيم النص في فقرات",
+            "استخدام لغة سليمة"
+          ],
+          "key_ideas_en": [
+            "Gathering ideas on the topic",
+            "Organising the text into paragraphs",
+            "Using correct language"
+          ],
+          "keywords_ar": [
+            "المكتبة العامة",
+            "تعبير كتابي",
+            "موضوع تعبير"
+          ],
+          "keywords_en": [
+            "public library",
+            "essay writing",
+            "composition"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 92
+    },
+    {
+      "number": 8,
+      "title": "معركة القسطل",
+      "title_en": "The Battle of Al-Qastal",
+      "start_page": 93,
+      "lessons": [
+        {
+          "number": null,
+          "title": "القراءة: معركة القسطل",
+          "title_en": "Reading: The Battle of Al-Qastal",
+          "start_page": 93,
+          "end_page": 95,
+          "summary_ar": "نص عن معركة القسطل التي استشهد فيها القائد عبد القادر الحسيني دفاعا عن القدس.",
+          "summary_en": "A text about the Battle of al-Qastal, in which commander Abd al-Qadir al-Husseini was martyred defending Jerusalem.",
+          "key_ideas_ar": [
+            "فهم المقروء والإجابة عن الأسئلة",
+            "أحداث معركة القسطل",
+            "بطولة عبد القادر الحسيني"
+          ],
+          "key_ideas_en": [
+            "Reading comprehension and answering questions",
+            "Events of the Battle of al-Qastal",
+            "Heroism of Abd al-Qadir al-Husseini"
+          ],
+          "keywords_ar": [
+            "معركة القسطل",
+            "عبد القادر الحسيني",
+            "القسطل",
+            "قراءة"
+          ],
+          "keywords_en": [
+            "Battle of al-Qastal",
+            "Abd al-Qadir al-Husseini",
+            "Qastal",
+            "reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "النص الشعري: حمامة القسطل",
+          "title_en": "Poem: The Dove of Al-Qastal",
+          "start_page": 96,
+          "end_page": 97,
+          "summary_ar": "قصيدة على لسان حمامة تبكي فوق زيتونة في القسطل، تعبر عن الحزن على الديار والشهداء.",
+          "summary_en": "A poem in which a dove weeps on an olive tree at al-Qastal, expressing grief for the homes and the martyrs.",
+          "key_ideas_ar": [
+            "فهم معاني الأبيات",
+            "الحزن على الديار المحتلة",
+            "حفظ الأبيات وإلقاؤها"
+          ],
+          "key_ideas_en": [
+            "Understanding the verses",
+            "Grief for the occupied homes",
+            "Memorising and reciting the poem"
+          ],
+          "keywords_ar": [
+            "حمامة القسطل",
+            "القسطل",
+            "نص شعري",
+            "محفوظات"
+          ],
+          "keywords_en": [
+            "dove of al-Qastal",
+            "Qastal poem",
+            "poem",
+            "recitation"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد اللغوية: الجملة الفعلية (الفعل والفاعل)",
+          "title_en": "Grammar: The Verbal Sentence (Verb and Subject)",
+          "start_page": 98,
+          "end_page": 101,
+          "summary_ar": "الجملة الفعلية التي تبدأ بفعل، وركناها الفعل والفاعل.",
+          "summary_en": "The verbal sentence, which begins with a verb, and its two parts: verb and subject (fa'il).",
+          "key_ideas_ar": [
+            "تعريف الجملة الفعلية",
+            "الفاعل وعلامته",
+            "التمييز بين الجملة الاسمية والفعلية"
+          ],
+          "key_ideas_en": [
+            "What a verbal sentence is",
+            "The subject and its marker",
+            "Nominal vs verbal sentences"
+          ],
+          "keywords_ar": [
+            "الجملة الفعلية",
+            "الفعل والفاعل",
+            "قواعد"
+          ],
+          "keywords_en": [
+            "verbal sentence",
+            "verb and subject",
+            "Arabic grammar"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الإملاء: دخول الباء والكاف على الاسم المعرف بـ (الـ)",
+          "title_en": "Dictation: Baa and Kaf Before Nouns with Al-",
+          "start_page": 102,
+          "end_page": 103,
+          "summary_ar": "كتابة الاسم المعرف بأل عند دخول الباء والكاف عليه.",
+          "summary_en": "Writing a noun with al- when the letters ba' and kaf are added before it.",
+          "key_ideas_ar": [
+            "دخول الباء على أل",
+            "دخول الكاف على أل",
+            "بقاء ألف أل في الكتابة"
+          ],
+          "key_ideas_en": [
+            "Ba' before al-",
+            "Kaf before al-",
+            "Keeping the alif of al-"
+          ],
+          "keywords_ar": [
+            "الباء والكاف",
+            "أل التعريف",
+            "إملاء"
+          ],
+          "keywords_en": [
+            "ba and kaf with al-",
+            "definite article",
+            "Arabic dictation"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الإملاء: دخول الفاء والواو على الاسم المعرف بـ (الـ)",
+          "title_en": "Dictation: Faa and Waw Before Nouns with Al-",
+          "start_page": 104,
+          "end_page": 105,
+          "summary_ar": "كتابة الاسم المعرف بأل عند دخول الفاء والواو عليه.",
+          "summary_en": "Writing a noun with al- when the letters fa' and waw are added before it.",
+          "key_ideas_ar": [
+            "دخول الفاء على أل",
+            "دخول الواو على أل",
+            "الكتابة الصحيحة"
+          ],
+          "key_ideas_en": [
+            "Fa' before al-",
+            "Waw before al-",
+            "Correct spelling"
+          ],
+          "keywords_ar": [
+            "الفاء والواو",
+            "أل التعريف",
+            "إملاء"
+          ],
+          "keywords_en": [
+            "fa and waw with al-",
+            "definite article",
+            "Arabic dictation"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "التعبير: كتابة فقرة في حدود خمسة أسطر",
+          "title_en": "Composition: Writing a Five-Line Paragraph",
+          "start_page": 106,
+          "end_page": 109,
+          "summary_ar": "كتابة فقرة قصيرة في حدود خمسة أسطر حول موضوع محدد.",
+          "summary_en": "Writing a short paragraph of about five lines on a given topic.",
+          "key_ideas_ar": [
+            "تحديد الفكرة الرئيسة",
+            "كتابة جمل مترابطة",
+            "الالتزام بطول الفقرة"
+          ],
+          "key_ideas_en": [
+            "Choosing the main idea",
+            "Writing connected sentences",
+            "Keeping to the length"
+          ],
+          "keywords_ar": [
+            "كتابة فقرة",
+            "تعبير",
+            "فقرة قصيرة"
+          ],
+          "keywords_en": [
+            "paragraph writing",
+            "composition",
+            "short paragraph"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 109
+    }
+  ]
+}

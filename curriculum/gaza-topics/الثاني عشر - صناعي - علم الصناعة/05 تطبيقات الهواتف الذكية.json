@@ -1,0 +1,594 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 12,
+  "track": "صناعي - علم الصناعة",
+  "section": "الثاني عشر - صناعي - علم الصناعة",
+  "subject": "تطبيقات الهواتف الذكية",
+  "subject_en": "Smartphone Applications (Industrial Science)",
+  "language": "ar",
+  "book_title": "تطبيقات الهواتف الذكية (عملي ونظري) - المسار المهني - الفرع الصناعي",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Industrial/Industrial_science/%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D8%A7%D8%AA%20%D8%A7%D9%84%D9%87%D9%88%D8%A7%D8%AA%D9%81%20%D8%A7%D9%84%D8%B0%D9%83%D9%8A%D8%A9.pdf",
+  "pdf": "gaza/الثاني عشر - صناعي - علم الصناعة/05 تطبيقات الهواتف الذكية.pdf",
+  "page_count": 130,
+  "same_book_as": [],
+  "notes": "Android app development (practical and theoretical). Condensed package: lessons with null start_page are listed in the TOC but omitted from this package (printed pages 23-28, 49-63, 72-87, 153-160, and all of unit 5, printed 170-218). The book labels lessons 'lesson-unit' (e.g. 2-3 = lesson 2 of unit 3). Each unit ends with unit questions and a unit project.",
+  "units": [
+    {
+      "number": 1,
+      "title": "واجهات التطبيق وعناصرها (Views)",
+      "title_en": "Application Interfaces and Their Elements (Views)",
+      "start_page": 6,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "قوائم البيانات العادية والمخصصة (list view / grid view)",
+          "title_en": "Standard and Custom Data Lists (list view / grid view)",
+          "start_page": 9,
+          "end_page": 26,
+          "summary_ar": "عرض البيانات في تطبيق أندرويد على شكل قوائم عادية ومخصصة باستخدام list view و grid view، مثل قائمة بأسماء المحافظات ومعلومات عنها.",
+          "summary_en": "Displaying data in an Android app as standard and custom lists using list view and grid view, such as a list of governorates with details.",
+          "key_ideas_ar": [
+            "إنشاء قائمة بيانات باستخدام list view",
+            "عرض العناصر في شبكة grid view",
+            "تخصيص شكل عناصر القائمة",
+            "عرض معلومات عند اختيار عنصر"
+          ],
+          "key_ideas_en": [
+            "Building a data list with list view",
+            "Showing items in a grid view",
+            "Customising list item layout",
+            "Showing details when an item is selected"
+          ],
+          "keywords_ar": [
+            "قائمة list view",
+            "grid view",
+            "أندرويد",
+            "تطبيقات الهاتف",
+            "قوائم مخصصة"
+          ],
+          "keywords_en": [
+            "list view",
+            "grid view",
+            "android",
+            "custom list",
+            "mobile app"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "مستعرض إنترنت (web view)",
+          "title_en": "Web Browser (web view)",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "استخدام عنصر web view لعرض صفحات الإنترنت داخل تطبيق أندرويد.",
+          "summary_en": "Using the web view element to display web pages inside an Android app.",
+          "key_ideas_ar": [
+            "مفهوم عنصر web view",
+            "عرض صفحة ويب داخل التطبيق"
+          ],
+          "key_ideas_en": [
+            "What the web view element is",
+            "Showing a web page inside the app"
+          ],
+          "keywords_ar": [
+            "web view",
+            "مستعرض إنترنت",
+            "أندرويد",
+            "عرض صفحة ويب"
+          ],
+          "keywords_en": [
+            "web view",
+            "in-app browser",
+            "android",
+            "webview"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": 3,
+          "title": "الوسائط المتعددة",
+          "title_en": "Multimedia",
+          "start_page": 27,
+          "end_page": 35,
+          "summary_ar": "إضافة الوسائط المتعددة مثل الفيديو إلى تطبيق أندرويد، كتطبيق يعرض فيديو عن نشاطات المدرسة.",
+          "summary_en": "Adding multimedia such as video to an Android app, e.g. an app showing a video of school activities.",
+          "key_ideas_ar": [
+            "تشغيل الفيديو داخل التطبيق",
+            "التعامل مع ملفات الوسائط المتعددة",
+            "تصميم واجهة لعرض الوسائط"
+          ],
+          "key_ideas_en": [
+            "Playing video inside the app",
+            "Working with multimedia files",
+            "Designing an interface to show media"
+          ],
+          "keywords_ar": [
+            "الوسائط المتعددة",
+            "فيديو",
+            "multimedia",
+            "أندرويد"
+          ],
+          "keywords_en": [
+            "multimedia",
+            "video",
+            "video view",
+            "android"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "مُمرِّر الصفحات (scroll view)",
+          "title_en": "Page Scroller (scroll view)",
+          "start_page": 36,
+          "end_page": 43,
+          "summary_ar": "استخدام scroll view لعرض محتوى طويل يمكن تمريره في تطبيق أندرويد، مثل تطبيق يعرض ديوانا شعريا.",
+          "summary_en": "Using scroll view to show long scrollable content in an Android app, such as an app displaying a poetry collection.",
+          "key_ideas_ar": [
+            "مفهوم ممرر الصفحات scroll view",
+            "عرض محتوى طويل في واجهة واحدة",
+            "تصميم واجهة قابلة للتمرير"
+          ],
+          "key_ideas_en": [
+            "What scroll view is",
+            "Showing long content on one screen",
+            "Designing a scrollable layout"
+          ],
+          "keywords_ar": [
+            "scroll view",
+            "ممرر الصفحات",
+            "تمرير",
+            "أندرويد"
+          ],
+          "keywords_en": [
+            "scroll view",
+            "scrolling",
+            "android layout",
+            "long content"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 43
+    },
+    {
+      "number": 2,
+      "title": "مواضيع خاصة بالأندرويد",
+      "title_en": "Android-Specific Topics",
+      "start_page": 44,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "إنشاء الأجزاء (fragments)",
+          "title_en": "Creating Fragments",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "إنشاء الأجزاء fragments في تطبيقات أندرويد لتقسيم الواجهة إلى أجزاء قابلة لإعادة الاستخدام.",
+          "summary_en": "Creating fragments in Android apps to split the interface into reusable parts.",
+          "key_ideas_ar": [
+            "مفهوم الأجزاء fragments",
+            "إضافة جزء إلى النشاط"
+          ],
+          "key_ideas_en": [
+            "What fragments are",
+            "Adding a fragment to an activity"
+          ],
+          "keywords_ar": [
+            "fragments",
+            "الأجزاء",
+            "أندرويد",
+            "واجهة التطبيق"
+          ],
+          "keywords_en": [
+            "fragments",
+            "android fragment",
+            "activity",
+            "app interface"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": 2,
+          "title": "مربع الحوار (dialog)",
+          "title_en": "Dialog Box",
+          "start_page": 47,
+          "end_page": 56,
+          "summary_ar": "استخدام مربع الحوار dialog في تطبيق أندرويد لإدخال البيانات وعرضها، مثل تطبيق لإضافة مرضى وعرضهم في قائمة.",
+          "summary_en": "Using a dialog box in an Android app to enter and show data, such as an app that adds patients and lists them.",
+          "key_ideas_ar": [
+            "إنشاء مربع حوار dialog",
+            "إدخال بيانات من خلال مربع الحوار",
+            "تخزين البيانات مؤقتا وعرضها في قائمة"
+          ],
+          "key_ideas_en": [
+            "Creating a dialog",
+            "Entering data through a dialog",
+            "Storing data temporarily and listing it"
+          ],
+          "keywords_ar": [
+            "مربع الحوار",
+            "dialog",
+            "أندرويد",
+            "نافذة منبثقة"
+          ],
+          "keywords_en": [
+            "dialog box",
+            "alert dialog",
+            "android",
+            "popup"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "الإشعارات",
+          "title_en": "Notifications",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "إرسال الإشعارات notifications من تطبيق أندرويد إلى المستخدم.",
+          "summary_en": "Sending notifications from an Android app to the user.",
+          "key_ideas_ar": [
+            "مفهوم الإشعارات في أندرويد",
+            "إنشاء إشعار وعرضه"
+          ],
+          "key_ideas_en": [
+            "What Android notifications are",
+            "Creating and showing a notification"
+          ],
+          "keywords_ar": [
+            "الإشعارات",
+            "notifications",
+            "أندرويد",
+            "تنبيهات"
+          ],
+          "keywords_en": [
+            "notifications",
+            "android notification",
+            "alerts",
+            "push"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": 4,
+          "title": "التعامل مع الأخطاء",
+          "title_en": "Error Handling",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "التعامل مع الأخطاء في تطبيقات أندرويد لمنع توقف التطبيق.",
+          "summary_en": "Handling errors in Android apps to prevent the app from crashing.",
+          "key_ideas_ar": [
+            "مفهوم الأخطاء والاستثناءات",
+            "معالجة الأخطاء في الكود"
+          ],
+          "key_ideas_en": [
+            "Errors and exceptions",
+            "Handling errors in code"
+          ],
+          "keywords_ar": [
+            "التعامل مع الأخطاء",
+            "الاستثناءات",
+            "try catch",
+            "أندرويد"
+          ],
+          "keywords_en": [
+            "error handling",
+            "exceptions",
+            "try catch",
+            "android"
+          ],
+          "summary_low_confidence": true
+        }
+      ],
+      "end_page": 56
+    },
+    {
+      "number": 3,
+      "title": "قواعد بيانات SQLite في تطبيقات الهاتف المحمول",
+      "title_en": "SQLite Databases in Mobile Applications",
+      "start_page": 57,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "مفهوم قواعد البيانات العلائقية وعناصرها المختلفة",
+          "title_en": "Relational Database Concepts and Elements",
+          "start_page": 60,
+          "end_page": 75,
+          "summary_ar": "مفهوم قواعد البيانات العلائقية وعناصرها المختلفة كالجداول والحقول والسجلات والعلاقات.",
+          "summary_en": "The concept of relational databases and their elements such as tables, fields, records and relationships.",
+          "key_ideas_ar": [
+            "مفهوم قاعدة البيانات العلائقية",
+            "الجداول والحقول والسجلات",
+            "العلاقات بين الجداول"
+          ],
+          "key_ideas_en": [
+            "What a relational database is",
+            "Tables, fields and records",
+            "Relationships between tables"
+          ],
+          "keywords_ar": [
+            "قواعد البيانات العلائقية",
+            "جداول",
+            "مفتاح أساسي",
+            "قاعدة بيانات"
+          ],
+          "keywords_en": [
+            "relational database",
+            "tables",
+            "primary key",
+            "database"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "بناء قواعد البيانات ومعالجتها باستخدام نظام SQLite",
+          "title_en": "Building and Processing Databases with SQLite",
+          "start_page": 76,
+          "end_page": 92,
+          "summary_ar": "بناء قاعدة بيانات SQLite في تطبيق أندرويد ومعالجة بياناتها بالإضافة والتعديل والحذف والاستعلام، مثل تطبيق لتتبع مخزون المنتجات.",
+          "summary_en": "Building an SQLite database in an Android app and processing its data (insert, update, delete, query), such as an inventory-tracking app.",
+          "key_ideas_ar": [
+            "إنشاء قاعدة بيانات SQLite",
+            "إضافة البيانات وتعديلها وحذفها",
+            "الاستعلام عن البيانات وعرضها"
+          ],
+          "key_ideas_en": [
+            "Creating an SQLite database",
+            "Inserting, updating and deleting data",
+            "Querying and displaying data"
+          ],
+          "keywords_ar": [
+            "SQLite",
+            "قاعدة بيانات",
+            "أندرويد",
+            "تطبيق مخزون"
+          ],
+          "keywords_en": [
+            "SQLite",
+            "database",
+            "android",
+            "CRUD"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 92
+    },
+    {
+      "number": 4,
+      "title": "تنسيق التطبيق",
+      "title_en": "Application Styling",
+      "start_page": 93,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "تعديل أيقونة التطبيق",
+          "title_en": "Changing the App Icon",
+          "start_page": 96,
+          "end_page": 106,
+          "summary_ar": "تعديل أيقونة تطبيق أندرويد وتجهيزها بالأحجام المناسبة.",
+          "summary_en": "Changing an Android app's icon and preparing it in suitable sizes.",
+          "key_ideas_ar": [
+            "تصميم أيقونة التطبيق",
+            "استبدال الأيقونة الافتراضية",
+            "أحجام الأيقونات المختلفة"
+          ],
+          "key_ideas_en": [
+            "Designing the app icon",
+            "Replacing the default icon",
+            "Different icon sizes"
+          ],
+          "keywords_ar": [
+            "أيقونة التطبيق",
+            "تغيير الأيقونة",
+            "أندرويد",
+            "app icon"
+          ],
+          "keywords_en": [
+            "app icon",
+            "change icon",
+            "android",
+            "launcher icon"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "إعداد التطبيق بأكثر من لغة",
+          "title_en": "Multi-language App Setup",
+          "start_page": 107,
+          "end_page": 119,
+          "summary_ar": "جعل تطبيق أندرويد يدعم عدة لغات عن طريق ملفات النصوص الخاصة بكل لغة.",
+          "summary_en": "Making an Android app support several languages using per-language string resources.",
+          "key_ideas_ar": [
+            "دعم تعدد اللغات في التطبيق",
+            "ملفات النصوص strings لكل لغة",
+            "التبديل بين العربية والإنجليزية"
+          ],
+          "key_ideas_en": [
+            "Multi-language support",
+            "String resource files per language",
+            "Switching between Arabic and English"
+          ],
+          "keywords_ar": [
+            "تعدد اللغات",
+            "ترجمة التطبيق",
+            "strings",
+            "أندرويد"
+          ],
+          "keywords_en": [
+            "multi-language",
+            "localization",
+            "strings.xml",
+            "android"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "تحسين نمط التطبيق (style)",
+          "title_en": "Improving App Style",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "تحسين نمط ومظهر تطبيق أندرويد باستخدام الأنماط style.",
+          "summary_en": "Improving the look of an Android app using styles.",
+          "key_ideas_ar": [
+            "مفهوم النمط style",
+            "تطبيق نمط موحد على عناصر الواجهة"
+          ],
+          "key_ideas_en": [
+            "What a style is",
+            "Applying a consistent style to UI elements"
+          ],
+          "keywords_ar": [
+            "style",
+            "نمط التطبيق",
+            "تصميم الواجهة",
+            "أندرويد"
+          ],
+          "keywords_en": [
+            "style",
+            "theme",
+            "app design",
+            "android"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": 4,
+          "title": "إعداد التطبيق للعمل على أجهزة الأندرويد المختلفة",
+          "title_en": "Supporting Different Android Devices",
+          "start_page": 120,
+          "end_page": 130,
+          "summary_ar": "إعداد تطبيق أندرويد ليعمل بشكل سليم على أجهزة مختلفة الأحجام والدقة.",
+          "summary_en": "Preparing an Android app to work properly on devices of different sizes and resolutions.",
+          "key_ideas_ar": [
+            "دعم أحجام الشاشات المختلفة",
+            "تصميم واجهات مرنة",
+            "اختبار التطبيق على أجهزة متعددة"
+          ],
+          "key_ideas_en": [
+            "Supporting different screen sizes",
+            "Designing flexible layouts",
+            "Testing on multiple devices"
+          ],
+          "keywords_ar": [
+            "أحجام الشاشات",
+            "أجهزة أندرويد",
+            "تصميم متجاوب",
+            "دقة الشاشة"
+          ],
+          "keywords_en": [
+            "screen sizes",
+            "android devices",
+            "responsive layout",
+            "screen density"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 130
+    },
+    {
+      "number": 5,
+      "title": "إخراج التطبيق إلى النور",
+      "title_en": "Releasing the App",
+      "start_page": null,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "تجهيز التطبيق للنشر على المتاجر الإلكترونية",
+          "title_en": "Preparing the App for App Stores",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "تجهيز تطبيق أندرويد للنشر على المتاجر الإلكترونية.",
+          "summary_en": "Preparing an Android app for publishing on app stores.",
+          "key_ideas_ar": [
+            "متطلبات نشر التطبيق",
+            "تجهيز نسخة النشر من التطبيق"
+          ],
+          "key_ideas_en": [
+            "Requirements for publishing an app",
+            "Preparing the release build"
+          ],
+          "keywords_ar": [
+            "نشر التطبيق",
+            "متجر التطبيقات",
+            "جوجل بلاي",
+            "نسخة النشر"
+          ],
+          "keywords_en": [
+            "app release",
+            "app store",
+            "google play",
+            "release build"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": 2,
+          "title": "نشر التطبيق",
+          "title_en": "Publishing the App",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "خطوات نشر تطبيق أندرويد على متجر التطبيقات.",
+          "summary_en": "Steps to publish an Android app on an app store.",
+          "key_ideas_ar": [
+            "خطوات النشر على المتجر",
+            "إعداد صفحة التطبيق في المتجر"
+          ],
+          "key_ideas_en": [
+            "Publishing steps on the store",
+            "Setting up the app's store page"
+          ],
+          "keywords_ar": [
+            "نشر التطبيق",
+            "جوجل بلاي",
+            "متجر التطبيقات"
+          ],
+          "keywords_en": [
+            "publish app",
+            "google play",
+            "app store"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": 3,
+          "title": "إضافة دعايات AdMob للتطبيق",
+          "title_en": "Adding AdMob Ads to the App",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "إضافة إعلانات AdMob إلى تطبيق أندرويد.",
+          "summary_en": "Adding AdMob ads to an Android app.",
+          "key_ideas_ar": [
+            "مفهوم إعلانات AdMob",
+            "إضافة إعلان إلى واجهة التطبيق"
+          ],
+          "key_ideas_en": [
+            "What AdMob ads are",
+            "Adding an ad to the app interface"
+          ],
+          "keywords_ar": [
+            "AdMob",
+            "إعلانات التطبيق",
+            "أندرويد",
+            "ربح من التطبيق"
+          ],
+          "keywords_en": [
+            "AdMob",
+            "in-app ads",
+            "android",
+            "app monetization"
+          ],
+          "summary_low_confidence": true
+        }
+      ],
+      "end_page": null
+    }
+  ]
+}

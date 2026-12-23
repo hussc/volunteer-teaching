@@ -1,0 +1,753 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 11,
+  "track": "العلوم الإنسانية",
+  "section": "الحادي عشر - العلوم الإنسانية",
+  "subject": "اللغة العربية- المطالعة والقواعد والعروض والتعبير",
+  "subject_en": "Arabic Language (1): Reading, Grammar, Prosody and Composition",
+  "language": "ar",
+  "book_title": "اللغة العربية (1) - المطالعة والقواعد والعروض والتعبير - المسار الأكاديمي - الرزمة التعليمية",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/m/4111",
+  "pdf": "gaza/الحادي عشر - العلوم الإنسانية/03 اللغة العربية- المطالعة والقواعد والعروض والتعبير.pdf",
+  "page_count": 92,
+  "same_book_as": [
+    "gaza/الحادي عشر - علمي/02 اللغة العربية.pdf",
+    "gaza/الحادي عشر - ريادة الأعمال/02 اللغة العربية.pdf",
+    "gaza/الحادي عشر - صناعي/02 اللغة العربية.pdf"
+  ],
+  "notes": "Grade 11 (academic track), 2024 learning package. Printed page = PDF page. Units have no separate title; unit title = its first text. Lessons are the unit's sections (reading, poem, grammar, prosody, composition). Formative tests (اختبار تقويمي) on pp22, 43, 69, 91 are not listed.",
+  "units": [
+    {
+      "number": 1,
+      "title": "مظاهر عظمة الخالق",
+      "title_en": "Signs of the Creator's greatness",
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": null,
+          "title": "المطالعة: مظاهر عظمة الخالق",
+          "title_en": "Reading: Signs of the Creator's greatness (Surat al-Ra'd)",
+          "start_page": 4,
+          "end_page": 6,
+          "summary_ar": "نص مطالعة يتأمل مظاهر عظمة الخالق في الكون كما وردت في سورة الرعد: السماوات والشمس والقمر والأرض وأنهارها وزروعها، مع فهم المعاني والمفردات.",
+          "summary_en": "A reading text reflecting on signs of the Creator's greatness in the universe as described in Surat al-Ra'd: the skies, sun, moon, earth, rivers and crops, with vocabulary and comprehension.",
+          "key_ideas_ar": [
+            "فهم الفكرة العامة للنص والأفكار الجزئية",
+            "مظاهر الإبداع في الكون",
+            "شرح المفردات الجديدة"
+          ],
+          "key_ideas_en": [
+            "Main idea and supporting ideas of the text",
+            "Signs of creation in the universe",
+            "Explaining new vocabulary"
+          ],
+          "keywords_ar": [
+            "مظاهر عظمة الخالق",
+            "سورة الرعد",
+            "مطالعة",
+            "لغة عربية حادي عشر"
+          ],
+          "keywords_en": [
+            "signs of the Creator's greatness",
+            "Surat al-Ra'd",
+            "reading",
+            "grade 11 Arabic"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد: التوابع (النعت)",
+          "title_en": "Grammar: appositives - the adjective (na't)",
+          "start_page": 7,
+          "end_page": 11,
+          "summary_ar": "يتعرف الطالب على التوابع وأولها النعت (الصفة): تبعيته للمنعوت في الإعراب والتعريف والتنكير والعدد والنوع، وأنواعه وإعرابه.",
+          "summary_en": "Students learn the followers (tawabi'), starting with the adjective (na't): how it agrees with the noun it describes in case, definiteness, number and gender, its types and parsing.",
+          "key_ideas_ar": [
+            "مفهوم التوابع: النعت والعطف والتوكيد والبدل",
+            "مطابقة النعت للمنعوت",
+            "أنواع النعت: مفرد وجملة وشبه جملة",
+            "إعراب النعت"
+          ],
+          "key_ideas_en": [
+            "The followers: adjective, conjunction, emphasis, apposition",
+            "Agreement of adjective with the noun",
+            "Types of na't: single word, sentence, semi-sentence",
+            "Parsing the adjective"
+          ],
+          "keywords_ar": [
+            "النعت",
+            "الصفة",
+            "التوابع",
+            "إعراب النعت",
+            "قواعد"
+          ],
+          "keywords_en": [
+            "adjective",
+            "na't",
+            "followers tawabi",
+            "parsing",
+            "Arabic grammar"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "العروض: البحر المتقارب",
+          "title_en": "Prosody: the mutaqarib metre",
+          "start_page": 12,
+          "end_page": 13,
+          "summary_ar": "يتعلم الطالب بحر المتقارب في العروض: تقطيع أبياته تقطيعًا عروضيًا، وتفعيلته الأصلية (فعولن) وصورها، وتمييزه من غيره من البحور.",
+          "summary_en": "Students learn the mutaqarib metre in prosody: scanning its verses, its basic foot (fa'ulun) and variants, and telling it apart from other metres.",
+          "key_ideas_ar": [
+            "التقطيع العروضي للبيت",
+            "تفعيلة بحر المتقارب وعددها",
+            "صور العروض والضرب في المتقارب"
+          ],
+          "key_ideas_en": [
+            "Prosodic scansion of a verse",
+            "The foot of mutaqarib and how many per line",
+            "Variants of the final feet"
+          ],
+          "keywords_ar": [
+            "بحر المتقارب",
+            "العروض",
+            "التقطيع العروضي",
+            "فعولن",
+            "تفعيلات"
+          ],
+          "keywords_en": [
+            "mutaqarib metre",
+            "prosody",
+            "scansion",
+            "arud",
+            "poetic metre"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "التعبير",
+          "title_en": "Writing (composition)",
+          "start_page": 14,
+          "end_page": 15,
+          "summary_ar": "تدريبات على بحر المتقارب، وكتابة موضوع تعبير في ست فقرات حول إتقان العمل، مع ورقة عمل في تقطيع الأبيات.",
+          "summary_en": "Practice on the mutaqarib metre, writing a six-paragraph composition on doing work with excellence (itqan), and a worksheet on scanning verses.",
+          "key_ideas_ar": [
+            "اختيار الكلمة المناسبة للوزن والمعنى",
+            "كتابة موضوع في ست فقرات",
+            "تطبيق التقطيع على بحر المتقارب"
+          ],
+          "key_ideas_en": [
+            "Choosing words that fit metre and meaning",
+            "Writing a six-paragraph essay",
+            "Applying scansion to mutaqarib"
+          ],
+          "keywords_ar": [
+            "تعبير",
+            "موضوع إنشاء",
+            "إتقان العمل",
+            "بحر المتقارب"
+          ],
+          "keywords_en": [
+            "composition",
+            "essay writing",
+            "doing work well",
+            "mutaqarib"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 15
+    },
+    {
+      "number": 2,
+      "title": "رسالة أسير: لا تقل لأمي",
+      "title_en": "A prisoner's letter: Don't tell my mother",
+      "start_page": 16,
+      "lessons": [
+        {
+          "number": null,
+          "title": "المطالعة: رسالة أسير: لا تقل لأمي",
+          "title_en": "Reading: A prisoner's letter: Don't tell my mother",
+          "start_page": 16,
+          "end_page": 24,
+          "summary_ar": "نص مطالعة للكاتب عيسى قراقع يصور معاناة أسير فلسطيني فقد بصره في سجون الاحتلال ويوصي ألا تُخبر أمه بحاله.",
+          "summary_en": "A reading text by Issa Qaraqe portraying a Palestinian prisoner who lost his sight in occupation prisons and asks that his mother not be told.",
+          "key_ideas_ar": [
+            "التعريف بالكاتب عيسى قراقع",
+            "معاناة الأسرى وأثر الاعتقال",
+            "العاطفة والصور الفنية في النص"
+          ],
+          "key_ideas_en": [
+            "About the author Issa Qaraqe",
+            "Prisoners' suffering and effects of detention",
+            "Emotion and imagery in the text"
+          ],
+          "keywords_ar": [
+            "لا تقل لأمي",
+            "رسالة أسير",
+            "عيسى قراقع",
+            "الأسرى",
+            "مطالعة"
+          ],
+          "keywords_en": [
+            "don't tell my mother",
+            "prisoner's letter",
+            "Issa Qaraqe",
+            "prisoners",
+            "reading"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 24
+    },
+    {
+      "number": 3,
+      "title": "واحر قلباه",
+      "title_en": "Oh, the burning of my heart",
+      "start_page": 25,
+      "lessons": [
+        {
+          "number": null,
+          "title": "النص الشعري: واحر قلباه",
+          "title_en": "Poem: Oh, the burning of my heart (al-Mutanabbi)",
+          "start_page": 25,
+          "end_page": 27,
+          "summary_ar": "قصيدة للمتنبي يعاتب فيها سيف الدولة الحمداني بعد فتور العلاقة بينهما، مع التعريف بالشاعر وشرح الأبيات وتحليل العاطفة والصور.",
+          "summary_en": "A poem by al-Mutanabbi reproaching Sayf al-Dawla al-Hamdani after their relationship cooled, with the poet's biography, explanation of verses and analysis of feeling and imagery.",
+          "key_ideas_ar": [
+            "التعريف بالمتنبي وعلاقته بسيف الدولة",
+            "فن العتاب في الشعر",
+            "شرح الأبيات وتحليل الصور الفنية"
+          ],
+          "key_ideas_en": [
+            "Al-Mutanabbi and his relation with Sayf al-Dawla",
+            "Reproach (itab) in poetry",
+            "Explaining verses and analysing imagery"
+          ],
+          "keywords_ar": [
+            "واحر قلباه",
+            "المتنبي",
+            "سيف الدولة",
+            "العتاب",
+            "نص شعري"
+          ],
+          "keywords_en": [
+            "wa harra qalbah",
+            "al-Mutanabbi",
+            "Sayf al-Dawla",
+            "reproach poem",
+            "poetry"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد: العطف",
+          "title_en": "Grammar: conjunction (atf)",
+          "start_page": 28,
+          "end_page": 31,
+          "summary_ar": "يتعلم الطالب العطف بوصفه من التوابع: حروف العطف ومعانيها (الواو، الفاء، ثم، أو، أم، لا، بل...) وإعراب المعطوف تبعًا للمعطوف عليه.",
+          "summary_en": "Students learn conjunction ('atf) as a follower: conjunction particles and their meanings (wa, fa, thumma, aw, am, la, bal...) and parsing the conjoined word.",
+          "key_ideas_ar": [
+            "حروف العطف ومعانيها",
+            "تبعية المعطوف للمعطوف عليه في الإعراب",
+            "إعراب المعطوف"
+          ],
+          "key_ideas_en": [
+            "Conjunction particles and meanings",
+            "Conjoined word follows the first in case",
+            "Parsing the conjoined word"
+          ],
+          "keywords_ar": [
+            "العطف",
+            "حروف العطف",
+            "المعطوف",
+            "التوابع",
+            "إعراب"
+          ],
+          "keywords_en": [
+            "conjunction",
+            "atf",
+            "conjunction particles",
+            "followers",
+            "parsing"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 31
+    },
+    {
+      "number": 4,
+      "title": "من سيرة جبرا",
+      "title_en": "From the biography of Jabra",
+      "start_page": 32,
+      "lessons": [
+        {
+          "number": null,
+          "title": "المطالعة: من سيرة جبرا",
+          "title_en": "Reading: From the biography of Jabra",
+          "start_page": 32,
+          "end_page": 37,
+          "summary_ar": "مقطع من السيرة الذاتية لجبرا إبراهيم جبرا (البئر الأولى) يصور طفولته في بيت لحم وحياة الفلسطينيين البسيطة زمن الانتداب البريطاني.",
+          "summary_en": "An excerpt from Jabra Ibrahim Jabra's autobiography (The First Well) depicting his childhood in Bethlehem and simple Palestinian life under the British Mandate.",
+          "key_ideas_ar": [
+            "التعريف بجبرا إبراهيم جبرا",
+            "فن السيرة الذاتية",
+            "صورة الحياة الاجتماعية في فلسطين قديمًا"
+          ],
+          "key_ideas_en": [
+            "About Jabra Ibrahim Jabra",
+            "Autobiography as a genre",
+            "Social life in old Palestine"
+          ],
+          "keywords_ar": [
+            "سيرة جبرا",
+            "البئر الأولى",
+            "جبرا إبراهيم جبرا",
+            "السيرة الذاتية",
+            "بيت لحم"
+          ],
+          "keywords_en": [
+            "Jabra biography",
+            "The First Well",
+            "Jabra Ibrahim Jabra",
+            "autobiography",
+            "Bethlehem"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "النص الشعري: شهداء الانتفاضة",
+          "title_en": "Poem: Martyrs of the Intifada",
+          "start_page": 38,
+          "end_page": 44,
+          "summary_ar": "قصيدة للشاعرة فدوى طوقان عن الانتفاضة وشهدائها، مع التعريف بالشاعرة وشرح الأبيات وتحليل العاطفة والصور الفنية.",
+          "summary_en": "A poem by Fadwa Tuqan about the Intifada and its martyrs, with the poet's biography, explanation and analysis of feeling and imagery.",
+          "key_ideas_ar": [
+            "التعريف بفدوى طوقان",
+            "موضوع القصيدة وأفكارها",
+            "العاطفة والصور الفنية"
+          ],
+          "key_ideas_en": [
+            "About Fadwa Tuqan",
+            "Theme and ideas of the poem",
+            "Emotion and imagery"
+          ],
+          "keywords_ar": [
+            "شهداء الانتفاضة",
+            "فدوى طوقان",
+            "الانتفاضة",
+            "نص شعري"
+          ],
+          "keywords_en": [
+            "martyrs of the Intifada",
+            "Fadwa Tuqan",
+            "Intifada",
+            "poem"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 44
+    },
+    {
+      "number": 5,
+      "title": "دعائم بناء المجتمع الراقي",
+      "title_en": "Pillars of building an advanced society",
+      "start_page": 45,
+      "lessons": [
+        {
+          "number": null,
+          "title": "المطالعة: دعائم بناء المجتمع الراقي",
+          "title_en": "Reading: Pillars of building an advanced society",
+          "start_page": 45,
+          "end_page": 47,
+          "summary_ar": "نص مطالعة عن الأسس التي يقوم عليها المجتمع الراقي مثل الوحدة وتحمل المسؤولية والعمل المثمر والعدل والمحافظة على المال العام، مع حديثين نبويين في الموضوع.",
+          "summary_en": "A reading text on the foundations of an advanced society such as unity, responsibility, productive work, justice and protecting public money, with two related hadiths.",
+          "key_ideas_ar": [
+            "أسس بناء المجتمع الراقي",
+            "قيم الوحدة والعدل والمسؤولية",
+            "الفكرة العامة والأفكار الجزئية"
+          ],
+          "key_ideas_en": [
+            "Foundations of an advanced society",
+            "Values of unity, justice and responsibility",
+            "Main and supporting ideas"
+          ],
+          "keywords_ar": [
+            "دعائم المجتمع",
+            "المجتمع الراقي",
+            "مطالعة",
+            "قيم اجتماعية"
+          ],
+          "keywords_en": [
+            "pillars of society",
+            "advanced society",
+            "reading",
+            "social values"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "النص الشعري: بطيبة",
+          "title_en": "Poem: In Taybah (Medina)",
+          "start_page": 48,
+          "end_page": 51,
+          "summary_ar": "قصيدة لحسان بن ثابت في رثاء النبي محمد صلى الله عليه وسلم وذكر المدينة (طيبة)، مع التعريف بالشاعر المخضرم وشرح الأبيات.",
+          "summary_en": "A poem by Hassan ibn Thabit lamenting the Prophet Muhammad and recalling Medina (Taybah), with the biography of this mukhadram poet and explanation of verses.",
+          "key_ideas_ar": [
+            "التعريف بحسان بن ثابت والشعراء المخضرمين",
+            "فن الرثاء",
+            "شرح الأبيات والعاطفة"
+          ],
+          "key_ideas_en": [
+            "About Hassan ibn Thabit and mukhadram poets",
+            "Elegy (ritha') in poetry",
+            "Explaining verses and emotion"
+          ],
+          "keywords_ar": [
+            "بطيبة",
+            "حسان بن ثابت",
+            "الرثاء",
+            "نص شعري"
+          ],
+          "keywords_en": [
+            "bi-Taybah",
+            "Hassan ibn Thabit",
+            "elegy",
+            "poem"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد: أسلوب الشرط",
+          "title_en": "Grammar: conditional sentences",
+          "start_page": 52,
+          "end_page": 54,
+          "summary_ar": "يتعلم الطالب أسلوب الشرط: أدوات الشرط الجازمة وغير الجازمة، وفعل الشرط وجوابه، وإعرابهما.",
+          "summary_en": "Students learn conditional sentences: jussive and non-jussive conditional particles, the condition and its answer, and how to parse them.",
+          "key_ideas_ar": [
+            "أدوات الشرط الجازمة (إن، من، ما، أينما...)",
+            "أدوات الشرط غير الجازمة (إذا، لو، لولا...)",
+            "فعل الشرط وجوابه وإعرابهما"
+          ],
+          "key_ideas_en": [
+            "Jussive conditional particles (in, man, ma, aynama...)",
+            "Non-jussive particles (idha, law, lawla...)",
+            "Condition and answer clauses and their parsing"
+          ],
+          "keywords_ar": [
+            "أسلوب الشرط",
+            "أدوات الشرط",
+            "جواب الشرط",
+            "الجزم",
+            "قواعد"
+          ],
+          "keywords_en": [
+            "conditional sentences",
+            "conditional particles",
+            "answer of condition",
+            "jussive mood",
+            "grammar"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "التعبير",
+          "title_en": "Writing (composition)",
+          "start_page": 55,
+          "end_page": 56,
+          "summary_ar": "تدريبات على أسلوب الشرط وإعرابه، وكتابة موضوع تعبير في ست فقرات عن مسؤولية الحاكم تجاه رعيته، مع ورقة عمل.",
+          "summary_en": "Exercises on conditional sentences and parsing, a six-paragraph composition on a ruler's responsibility toward the people, and a worksheet.",
+          "key_ideas_ar": [
+            "تحديد فعل الشرط وجوابه",
+            "إعراب جمل الشرط",
+            "كتابة موضوع إنشائي"
+          ],
+          "key_ideas_en": [
+            "Identifying condition and answer",
+            "Parsing conditional sentences",
+            "Writing a composition"
+          ],
+          "keywords_ar": [
+            "تعبير",
+            "أسلوب الشرط",
+            "موضوع إنشاء",
+            "ورقة عمل"
+          ],
+          "keywords_en": [
+            "composition",
+            "conditional sentences",
+            "essay",
+            "worksheet"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 56
+    },
+    {
+      "number": 6,
+      "title": "الثلاثاء الحمراء",
+      "title_en": "Red Tuesday",
+      "start_page": 57,
+      "lessons": [
+        {
+          "number": null,
+          "title": "النص الشعري: الثلاثاء الحمراء",
+          "title_en": "Poem: Red Tuesday",
+          "start_page": 57,
+          "end_page": 61,
+          "summary_ar": "قصيدة الثلاثاء الحمراء لإبراهيم طوقان يخلد فيها الشهداء الثلاثة فؤاد حجازي ومحمد جمجوم وعطا الزير، مع التعريف بالشاعر وتحليل القصيدة.",
+          "summary_en": "Ibrahim Tuqan's poem \"Red Tuesday\" commemorating the three martyrs Fuad Hijazi, Muhammad Jamjoum and Ata al-Zir, with the poet's biography and analysis.",
+          "key_ideas_ar": [
+            "التعريف بإبراهيم طوقان",
+            "مناسبة القصيدة وأفكارها",
+            "العاطفة الوطنية والصور الفنية"
+          ],
+          "key_ideas_en": [
+            "About Ibrahim Tuqan",
+            "Occasion and ideas of the poem",
+            "Patriotic emotion and imagery"
+          ],
+          "keywords_ar": [
+            "الثلاثاء الحمراء",
+            "إبراهيم طوقان",
+            "شهداء",
+            "نص شعري"
+          ],
+          "keywords_en": [
+            "Red Tuesday",
+            "Ibrahim Tuqan",
+            "martyrs",
+            "poem"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "العروض: بحر الرمل",
+          "title_en": "Prosody: the ramal metre",
+          "start_page": 62,
+          "end_page": 71,
+          "summary_ar": "يتعلم الطالب بحر الرمل: تقطيع أبياته عروضيًا وتفعيلته (فاعلاتن) وعددها وصورها، مع تدريبات.",
+          "summary_en": "Students learn the ramal metre: scanning its verses, its foot (fa'ilatun), the number of feet and variants, with practice.",
+          "key_ideas_ar": [
+            "التقطيع العروضي",
+            "تفعيلة بحر الرمل (فاعلاتن)",
+            "صور بحر الرمل",
+            "تمييز الرمل من غيره"
+          ],
+          "key_ideas_en": [
+            "Prosodic scansion",
+            "The ramal foot (fa'ilatun)",
+            "Variants of ramal",
+            "Distinguishing ramal from other metres"
+          ],
+          "keywords_ar": [
+            "بحر الرمل",
+            "العروض",
+            "فاعلاتن",
+            "التقطيع العروضي"
+          ],
+          "keywords_en": [
+            "ramal metre",
+            "prosody",
+            "fa'ilatun",
+            "scansion"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 71
+    },
+    {
+      "number": 7,
+      "title": "رسالة عبد الحميد الكاتب إلى الكتاب",
+      "title_en": "Abd al-Hamid al-Katib's letter to the scribes",
+      "start_page": 72,
+      "lessons": [
+        {
+          "number": null,
+          "title": "المطالعة: رسالة عبد الحميد الكاتب إلى الكتاب",
+          "title_en": "Reading: Abd al-Hamid al-Katib's letter to the scribes",
+          "start_page": 72,
+          "end_page": 76,
+          "summary_ar": "نص مطالعة من رسالة عبد الحميد الكاتب إلى الكتّاب، رائد الكتابة في العصر الأموي، يبين فيها مكانة الكتّاب وآداب مهنة الكتابة.",
+          "summary_en": "A reading from the letter of Abd al-Hamid al-Katib, pioneer of Umayyad prose, to the scribes, on their status and the ethics of the writing profession.",
+          "key_ideas_ar": [
+            "التعريف بعبد الحميد الكاتب",
+            "فن الرسائل الديوانية",
+            "آداب الكتّاب وصفاتهم"
+          ],
+          "key_ideas_en": [
+            "About Abd al-Hamid al-Katib",
+            "Official epistolary prose",
+            "Ethics and qualities of scribes"
+          ],
+          "keywords_ar": [
+            "عبد الحميد الكاتب",
+            "رسالة إلى الكتاب",
+            "فن الرسائل",
+            "العصر الأموي"
+          ],
+          "keywords_en": [
+            "Abd al-Hamid al-Katib",
+            "letter to the scribes",
+            "epistle",
+            "Umayyad prose"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "النص الشعري: هذي البلاد لنا",
+          "title_en": "Poem: This land is ours",
+          "start_page": 77,
+          "end_page": 80,
+          "summary_ar": "قصيدة للشاعر سعيد يعقوب عن القدس والمسجد الأقصى ومكانتهما وتاريخهما، والاستبشار بتحرر الشعب الفلسطيني.",
+          "summary_en": "A poem by Saeed Yaqoub about Jerusalem and al-Aqsa Mosque, their status and history, and hope for Palestinian liberation.",
+          "key_ideas_ar": [
+            "التعريف بالشاعر سعيد يعقوب",
+            "مكانة القدس في النص",
+            "شرح الأبيات والعاطفة"
+          ],
+          "key_ideas_en": [
+            "About the poet Saeed Yaqoub",
+            "Jerusalem's place in the poem",
+            "Explaining verses and emotion"
+          ],
+          "keywords_ar": [
+            "هذي البلاد لنا",
+            "سعيد يعقوب",
+            "القدس",
+            "نص شعري"
+          ],
+          "keywords_en": [
+            "this land is ours",
+            "Saeed Yaqoub",
+            "Jerusalem",
+            "poem"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد: الاسم المقصور",
+          "title_en": "Grammar: the maqsur noun",
+          "start_page": 81,
+          "end_page": 82,
+          "summary_ar": "يتعلم الطالب الاسم المقصور: الاسم المعرب المنتهي بألف لازمة، وكيفية إعرابه بحركات مقدرة للتعذر.",
+          "summary_en": "Students learn the maqsur noun: a declinable noun ending in a fixed alef, parsed with implied vowels.",
+          "key_ideas_ar": [
+            "تعريف الاسم المقصور",
+            "إعرابه بحركات مقدرة على الألف",
+            "التمييز بين المقصور وغيره"
+          ],
+          "key_ideas_en": [
+            "Definition of the maqsur noun",
+            "Parsing with implied vowels on the alef",
+            "Telling it apart from other nouns"
+          ],
+          "keywords_ar": [
+            "الاسم المقصور",
+            "الألف المقصورة",
+            "الإعراب المقدر",
+            "قواعد"
+          ],
+          "keywords_en": [
+            "maqsur noun",
+            "alef maqsura",
+            "implied case marks",
+            "grammar"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "التعبير",
+          "title_en": "Writing (composition)",
+          "start_page": 83,
+          "end_page": 85,
+          "summary_ar": "تدريبات على الاسم المقصور وإعرابه، وكتابة موضوع تعبير عن أهمية الماء وطرق المحافظة عليه، مع ورقة عمل.",
+          "summary_en": "Exercises on the maqsur noun and its parsing, a composition on the importance of water and how to conserve it, and a worksheet.",
+          "key_ideas_ar": [
+            "علامات إعراب الاسم المقصور",
+            "كتابة موضوع في ست فقرات",
+            "المحافظة على الماء"
+          ],
+          "key_ideas_en": [
+            "Case marks of the maqsur noun",
+            "Writing a six-paragraph essay",
+            "Water conservation"
+          ],
+          "keywords_ar": [
+            "تعبير",
+            "أهمية الماء",
+            "الاسم المقصور",
+            "ورقة عمل"
+          ],
+          "keywords_en": [
+            "composition",
+            "importance of water",
+            "maqsur noun",
+            "worksheet"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 85
+    },
+    {
+      "number": 8,
+      "title": "رسالة من المعتقل",
+      "title_en": "A letter from detention",
+      "start_page": 86,
+      "lessons": [
+        {
+          "number": null,
+          "title": "النص الشعري: رسالة من المعتقل",
+          "title_en": "Poem: A letter from detention",
+          "start_page": 86,
+          "end_page": 92,
+          "summary_ar": "قصيدة رسالة من المعتقل لسميح القاسم يصور فيها تجربة الاعتقال وصمود الأسير، مع التعريف بالشاعر وتحليل القصيدة.",
+          "summary_en": "Samih al-Qasim's poem \"A Letter from Detention\" depicting imprisonment and the prisoner's steadfastness, with the poet's biography and analysis.",
+          "key_ideas_ar": [
+            "التعريف بسميح القاسم",
+            "تجربة الاعتقال في الشعر",
+            "العاطفة والصور الفنية"
+          ],
+          "key_ideas_en": [
+            "About Samih al-Qasim",
+            "Imprisonment in poetry",
+            "Emotion and imagery"
+          ],
+          "keywords_ar": [
+            "رسالة من المعتقل",
+            "سميح القاسم",
+            "الأسرى",
+            "نص شعري"
+          ],
+          "keywords_en": [
+            "letter from detention",
+            "Samih al-Qasim",
+            "prisoners",
+            "poem"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 92
+    }
+  ]
+}

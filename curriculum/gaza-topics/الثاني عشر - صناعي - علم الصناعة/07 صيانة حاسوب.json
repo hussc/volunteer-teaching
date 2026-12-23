@@ -1,0 +1,576 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 12,
+  "track": "صناعي - علم الصناعة",
+  "section": "الثاني عشر - صناعي - علم الصناعة",
+  "subject": "صيانة حاسوب",
+  "subject_en": "Industrial Science – Computer Maintenance",
+  "language": "ar",
+  "book_title": "علم الصناعة - صيانة الحاسوب",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Industrial/Industrial_science/%D8%B5%D9%8A%D8%A7%D9%86%D8%A9%20%D8%AD%D8%A7%D8%B3%D9%88%D8%A8.pdf",
+  "pdf": "gaza/الثاني عشر - صناعي - علم الصناعة/07 صيانة حاسوب.pdf",
+  "page_count": 180,
+  "same_book_as": [],
+  "notes": "Grade 12 industrial branch, Computer Maintenance specialization; TOC is marked 'modified for the Gaza package' (some original learning situations, e.g. data-transfer and logic instructions in unit 1, are omitted). Lessons are learning situations (المواقف التعليمية التعلمية). The TOC wrongly labels unit 3 situations as 'writing an assembly program'; titles here come from the body headings. Book first approved for 2020/2021; year 2024 reflects the Gaza-package TOC (no year printed on the package).",
+  "units": [
+    {
+      "number": 1,
+      "title": "لغة أسمبلي",
+      "title_en": "Assembly language",
+      "start_page": 6,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "كتابة برنامج باستخدام لغة أسمبلي",
+          "title_en": "Writing a program in assembly language",
+          "start_page": 10,
+          "end_page": 19,
+          "summary_ar": "كتابة برنامج بسيط بلغة أسمبلي وتنفيذه على الحاسوب، مثل تخزين قيمة في المسجل AL.",
+          "summary_en": "Writing and running a simple assembly-language program on a computer, such as storing a value in the AL register.",
+          "key_ideas_ar": [
+            "بنية برنامج أسمبلي",
+            "المسجلات مثل AL",
+            "تجميع البرنامج وتنفيذه"
+          ],
+          "key_ideas_en": [
+            "Structure of an assembly program",
+            "Registers such as AL",
+            "Assembling and running the program"
+          ],
+          "keywords_ar": [
+            "لغة أسمبلي",
+            "لغة التجميع",
+            "المسجلات",
+            "MOV"
+          ],
+          "keywords_en": [
+            "assembly language",
+            "registers",
+            "MOV instruction",
+            "assembler"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "استخدام طرق العنونة المختلفة في كتابة البرامج",
+          "title_en": "Using addressing modes in programs",
+          "start_page": 20,
+          "end_page": 24,
+          "summary_ar": "طرق العنونة المختلفة في لغة التجميع وكيف يتعامل المعالج مع البيانات حسب مصدرها ووجهتها.",
+          "summary_en": "Addressing modes in assembly language and how the processor handles data depending on its source and destination.",
+          "key_ideas_ar": [
+            "مفهوم طرق العنونة",
+            "العنونة الفورية وبالمسجلات وبالذاكرة",
+            "اختيار طريقة العنونة المناسبة في البرنامج"
+          ],
+          "key_ideas_en": [
+            "What addressing modes are",
+            "Immediate, register and memory addressing",
+            "Choosing an addressing mode in a program"
+          ],
+          "keywords_ar": [
+            "طرق العنونة",
+            "أسمبلي",
+            "لغة التجميع",
+            "الذاكرة"
+          ],
+          "keywords_en": [
+            "addressing modes",
+            "assembly",
+            "memory addressing",
+            "registers"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "استخدام التعليمات الحسابية في كتابة البرامج",
+          "title_en": "Using arithmetic instructions in programs",
+          "start_page": 25,
+          "end_page": 34,
+          "summary_ar": "استخدام التعليمات الحسابية في لغة أسمبلي (الجمع والطرح والضرب والقسمة) لحل معادلة رياضية في برنامج.",
+          "summary_en": "Using arithmetic instructions in assembly (add, subtract, multiply, divide) to evaluate a mathematical expression in a program.",
+          "key_ideas_ar": [
+            "تعليمات الجمع والطرح",
+            "تعليمات الضرب والقسمة",
+            "ترتيب العمليات لحساب معادلة"
+          ],
+          "key_ideas_en": [
+            "Add and subtract instructions",
+            "Multiply and divide instructions",
+            "Ordering operations to compute an expression"
+          ],
+          "keywords_ar": [
+            "التعليمات الحسابية",
+            "ADD",
+            "MUL",
+            "DIV",
+            "أسمبلي"
+          ],
+          "keywords_en": [
+            "arithmetic instructions",
+            "ADD",
+            "MUL",
+            "DIV",
+            "assembly"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "استخدام تعليمات التحكم في كتابة البرامج",
+          "title_en": "Using control instructions in programs",
+          "start_page": 35,
+          "end_page": 41,
+          "summary_ar": "استخدام تعليمات المقارنة ونقل التحكم (القفز) في لغة أسمبلي لتنفيذ أوامر مختلفة حسب نتيجة مقارنة مسجلين.",
+          "summary_en": "Using compare and jump (control transfer) instructions in assembly to run different code depending on comparing two registers.",
+          "key_ideas_ar": [
+            "تعليمة المقارنة CMP",
+            "تعليمات القفز المشروط وغير المشروط",
+            "تنفيذ عمليات مختلفة حسب النتيجة"
+          ],
+          "key_ideas_en": [
+            "The CMP instruction",
+            "Conditional and unconditional jumps",
+            "Branching based on the result"
+          ],
+          "keywords_ar": [
+            "تعليمات التحكم",
+            "القفز",
+            "CMP",
+            "JMP",
+            "أسمبلي"
+          ],
+          "keywords_en": [
+            "control instructions",
+            "jump",
+            "CMP",
+            "JMP",
+            "assembly"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 41
+    },
+    {
+      "number": 2,
+      "title": "مقدمة إلى لغة جافا (JAVA)",
+      "title_en": "Introduction to Java",
+      "start_page": 42,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "التعامل مع البرامج المستخدمة لكتابة البرامج بلغة جافا",
+          "title_en": "Working with Java development tools",
+          "start_page": 46,
+          "end_page": 53,
+          "summary_ar": "التعامل مع البرامج المستخدمة لكتابة برامج جافا وتشغيلها، وكتابة برنامج يعرض جملة ترحيبية على الشاشة.",
+          "summary_en": "Using the tools for writing and running Java programs, and writing a program that prints a welcome message.",
+          "key_ideas_ar": [
+            "بيئة تطوير برامج جافا",
+            "بنية برنامج جافا البسيط",
+            "طباعة نص على الشاشة"
+          ],
+          "key_ideas_en": [
+            "Java development environment",
+            "Structure of a simple Java program",
+            "Printing text to the screen"
+          ],
+          "keywords_ar": [
+            "لغة جافا",
+            "برمجة جافا",
+            "أول برنامج",
+            "Java"
+          ],
+          "keywords_en": [
+            "Java",
+            "Java IDE",
+            "hello world",
+            "programming"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "التعامل مع المتغيرات والتعابير في لغة جافا",
+          "title_en": "Variables and expressions in Java",
+          "start_page": 54,
+          "end_page": 63,
+          "summary_ar": "المتغيرات وأنواع البيانات والتعابير في لغة جافا، وكتابة برنامج يحسب أرباح الاستيراد والتصدير ويقارن بينها.",
+          "summary_en": "Variables, data types and expressions in Java, and writing a program that computes and compares import and export profits.",
+          "key_ideas_ar": [
+            "تعريف المتغيرات وأنواع البيانات",
+            "العمليات والتعابير الحسابية",
+            "إدخال الأعداد من المستخدم"
+          ],
+          "key_ideas_en": [
+            "Declaring variables and data types",
+            "Operators and arithmetic expressions",
+            "Reading numbers from the user"
+          ],
+          "keywords_ar": [
+            "المتغيرات",
+            "أنواع البيانات",
+            "التعابير",
+            "جافا"
+          ],
+          "keywords_en": [
+            "variables",
+            "data types",
+            "expressions",
+            "Java"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "التعامل مع الدوال أو الاقترانات",
+          "title_en": "Working with functions (methods)",
+          "start_page": 64,
+          "end_page": 72,
+          "summary_ar": "استخدام الدوال الجاهزة وكتابة دوال خاصة في جافا، مثل برنامج يجد مجموع أرباح الفروع وأكبرها وأقلها.",
+          "summary_en": "Using built-in functions and writing your own methods in Java, e.g. a program that finds total branch profits and the highest and lowest.",
+          "key_ideas_ar": [
+            "الدوال الجاهزة في مكتبات جافا",
+            "تعريف دالة واستدعاؤها",
+            "تمرير المعاملات وإرجاع القيم"
+          ],
+          "key_ideas_en": [
+            "Built-in Java library functions",
+            "Defining and calling a method",
+            "Passing parameters and returning values"
+          ],
+          "keywords_ar": [
+            "الدوال",
+            "الاقترانات",
+            "methods",
+            "جافا"
+          ],
+          "keywords_en": [
+            "methods",
+            "functions",
+            "parameters",
+            "Java"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "التعامل مع الجمل الشرطية في لغة جافا",
+          "title_en": "Conditional statements in Java",
+          "start_page": 73,
+          "end_page": 80,
+          "summary_ar": "الجمل الشرطية في جافا لاتخاذ قرارات في البرنامج، مثل تحديد الموظفين الذين تقل مبيعاتهم عن قيمة معينة.",
+          "summary_en": "Conditional statements in Java to make decisions, e.g. finding employees whose sales are below a given value.",
+          "key_ideas_ar": [
+            "جملة if و if-else",
+            "الشروط المتداخلة",
+            "عوامل المقارنة والعوامل المنطقية"
+          ],
+          "key_ideas_en": [
+            "if and if-else statements",
+            "Nested conditions",
+            "Comparison and logical operators"
+          ],
+          "keywords_ar": [
+            "الجمل الشرطية",
+            "if",
+            "switch",
+            "جافا"
+          ],
+          "keywords_en": [
+            "if statement",
+            "conditionals",
+            "switch",
+            "Java"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "التعامل مع حلقات التكرار",
+          "title_en": "Loops",
+          "start_page": 81,
+          "end_page": 89,
+          "summary_ar": "حلقات التكرار في جافا وكتابة برنامج يحسب مضروب عدد مدخل.",
+          "summary_en": "Loops in Java and writing a program that calculates the factorial of an entered number.",
+          "key_ideas_ar": [
+            "حلقة for",
+            "حلقتا while و do-while",
+            "حساب المضروب بالتكرار"
+          ],
+          "key_ideas_en": [
+            "The for loop",
+            "while and do-while loops",
+            "Computing a factorial with a loop"
+          ],
+          "keywords_ar": [
+            "حلقات التكرار",
+            "for",
+            "while",
+            "المضروب",
+            "جافا"
+          ],
+          "keywords_en": [
+            "loops",
+            "for loop",
+            "while loop",
+            "factorial",
+            "Java"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 89
+    },
+    {
+      "number": 3,
+      "title": "إدارة الشبكات المحلية",
+      "title_en": "Local area network administration",
+      "start_page": 90,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "التعامل مع أنظمة عنونة الشبكات",
+          "title_en": "Network addressing systems (IP addressing and subnetting)",
+          "start_page": 94,
+          "end_page": 103,
+          "summary_ar": "أنظمة عنونة الشبكات وضبط إعدادات الشبكة للحواسيب: عناوين IP وأقسامها وتقسيم الشبكات الفرعية.",
+          "summary_en": "Network addressing and configuring computers' network settings: IP addresses, their classes and subnetting.",
+          "key_ideas_ar": [
+            "عنوان IP وأجزاؤه",
+            "فئات العناوين وقناع الشبكة",
+            "تقسيم الشبكة إلى شبكات فرعية",
+            "ضبط إعدادات الشبكة على الأجهزة"
+          ],
+          "key_ideas_en": [
+            "IP address structure",
+            "Address classes and subnet mask",
+            "Subnetting a network",
+            "Configuring network settings on PCs"
+          ],
+          "keywords_ar": [
+            "عنوان IP",
+            "الشبكات الفرعية",
+            "subnet",
+            "قناع الشبكة"
+          ],
+          "keywords_en": [
+            "IP address",
+            "subnetting",
+            "subnet mask",
+            "network settings"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "التعامل مع بروتوكولات الشبكة",
+          "title_en": "Network protocols",
+          "start_page": 104,
+          "end_page": 108,
+          "summary_ar": "بروتوكولات الشبكة ودورها في الاتصال، وحل مشكلة أجهزة لا تتصل بالشبكة رغم توصيل الكوابل.",
+          "summary_en": "Network protocols and their role in communication, and fixing devices that cannot connect despite cables being connected.",
+          "key_ideas_ar": [
+            "مفهوم بروتوكولات الشبكة",
+            "أهم بروتوكولات الشبكات المحلية",
+            "تشخيص مشكلة اتصال الأجهزة"
+          ],
+          "key_ideas_en": [
+            "What network protocols are",
+            "Common LAN protocols",
+            "Diagnosing connection problems"
+          ],
+          "keywords_ar": [
+            "بروتوكولات الشبكة",
+            "TCP/IP",
+            "DHCP",
+            "مشكلة اتصال"
+          ],
+          "keywords_en": [
+            "network protocols",
+            "TCP/IP",
+            "DHCP",
+            "connection problem"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "استخدام أوامر فحص الشبكة",
+          "title_en": "Network diagnostic commands",
+          "start_page": 109,
+          "end_page": 117,
+          "summary_ar": "استخدام أوامر فحص الشبكة مثل Ping لتشخيص مشكلات شبكة الحاسوب.",
+          "summary_en": "Using network diagnostic commands such as ping to troubleshoot a computer network.",
+          "key_ideas_ar": [
+            "وظيفة أوامر فحص الشبكة",
+            "الأمر Ping وصيغته واستخداماته",
+            "أوامر أخرى لفحص الشبكة"
+          ],
+          "key_ideas_en": [
+            "Purpose of network diagnostic commands",
+            "The ping command and its syntax",
+            "Other network test commands"
+          ],
+          "keywords_ar": [
+            "أوامر فحص الشبكة",
+            "ping",
+            "ipconfig",
+            "tracert"
+          ],
+          "keywords_en": [
+            "network commands",
+            "ping",
+            "ipconfig",
+            "tracert"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 117
+    },
+    {
+      "number": 4,
+      "title": "شبكات مجال العمل",
+      "title_en": "Domain networks",
+      "start_page": 118,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "إعداد مجال العمل وخدمة الدليل النشط",
+          "title_en": "Setting up a domain and Active Directory",
+          "start_page": 122,
+          "end_page": 137,
+          "summary_ar": "إعداد مجال عمل Domain وتثبيت خدمة الدليل النشط Active Directory في شبكة مدرسة أو مؤسسة.",
+          "summary_en": "Setting up a domain and installing Active Directory for a school or organisation network.",
+          "key_ideas_ar": [
+            "مفهوم مجال العمل Domain",
+            "تثبيت خدمة الدليل النشط",
+            "ربط الأجهزة بالمجال"
+          ],
+          "key_ideas_en": [
+            "What a domain is",
+            "Installing Active Directory",
+            "Joining computers to the domain"
+          ],
+          "keywords_ar": [
+            "الدليل النشط",
+            "Active Directory",
+            "Domain",
+            "مجال العمل",
+            "ويندوز سيرفر"
+          ],
+          "keywords_en": [
+            "Active Directory",
+            "domain",
+            "Windows Server",
+            "domain controller"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "إعداد نظام تحليل أسماء المجالات (DNS)",
+          "title_en": "Setting up DNS",
+          "start_page": 138,
+          "end_page": 150,
+          "summary_ar": "إعداد نظام تحليل أسماء المجالات DNS لتسهيل وصول المستخدمين إلى الأجهزة والمجلدات المشتركة رغم تغير عناوينها.",
+          "summary_en": "Setting up DNS so users can reach shared computers and folders by name even when IP addresses change.",
+          "key_ideas_ar": [
+            "وظيفة نظام DNS",
+            "إعداد خادم DNS",
+            "ربط الأسماء بالعناوين"
+          ],
+          "key_ideas_en": [
+            "What DNS does",
+            "Configuring a DNS server",
+            "Mapping names to addresses"
+          ],
+          "keywords_ar": [
+            "DNS",
+            "أسماء المجالات",
+            "خادم DNS",
+            "شبكات"
+          ],
+          "keywords_en": [
+            "DNS",
+            "domain names",
+            "DNS server",
+            "name resolution"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "إدارة المستخدمين وتوزيع الصلاحيات",
+          "title_en": "Managing users and permissions",
+          "start_page": 151,
+          "end_page": 166,
+          "summary_ar": "إنشاء حسابات المستخدمين في شبكة المجال وإدارتها وتوزيع الصلاحيات للوصول إلى موارد الشبكة.",
+          "summary_en": "Creating and managing user accounts on a domain network and assigning permissions to network resources.",
+          "key_ideas_ar": [
+            "إنشاء حساب مستخدم جديد",
+            "المجموعات وتوزيع الصلاحيات",
+            "التحكم في الوصول إلى الموارد"
+          ],
+          "key_ideas_en": [
+            "Creating a new user account",
+            "Groups and permissions",
+            "Controlling access to resources"
+          ],
+          "keywords_ar": [
+            "إدارة المستخدمين",
+            "الصلاحيات",
+            "حسابات المستخدمين",
+            "Active Directory"
+          ],
+          "keywords_en": [
+            "user management",
+            "permissions",
+            "user accounts",
+            "Active Directory"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "إنشاء الوحدات التنظيمية وإدارتها",
+          "title_en": "Creating and managing organizational units",
+          "start_page": 167,
+          "end_page": 180,
+          "summary_ar": "إنشاء الوحدات التنظيمية OU في الدليل النشط وإدارتها للتحكم في إعدادات مجموعة من الأجهزة والمستخدمين.",
+          "summary_en": "Creating and managing organizational units (OUs) in Active Directory to control settings for groups of computers and users.",
+          "key_ideas_ar": [
+            "مفهوم الوحدة التنظيمية",
+            "إنشاء وحدة تنظيمية ونقل الحسابات إليها",
+            "تفويض الإدارة لمستخدمين محددين"
+          ],
+          "key_ideas_en": [
+            "What an organizational unit is",
+            "Creating an OU and moving accounts into it",
+            "Delegating control to specific users"
+          ],
+          "keywords_ar": [
+            "الوحدات التنظيمية",
+            "OU",
+            "الدليل النشط",
+            "Group Policy"
+          ],
+          "keywords_en": [
+            "organizational units",
+            "OU",
+            "Active Directory",
+            "delegation"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 180
+    }
+  ]
+}

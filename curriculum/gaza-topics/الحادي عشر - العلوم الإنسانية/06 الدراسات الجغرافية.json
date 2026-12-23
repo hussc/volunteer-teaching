@@ -1,0 +1,491 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 11,
+  "track": "العلوم الإنسانية",
+  "section": "الحادي عشر - العلوم الإنسانية",
+  "subject": "الدراسات الجغرافية",
+  "subject_en": "Geographical Studies",
+  "language": "ar",
+  "book_title": "الدراسات الجغرافية ١١ - الرزمة التعليمية",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/m/4114",
+  "pdf": "gaza/الحادي عشر - العلوم الإنسانية/06 الدراسات الجغرافية.pdf",
+  "page_count": 92,
+  "same_book_as": [],
+  "notes": "Grade 11 humanities stream. TOC printed page + 2 = PDF page. Each lesson ends with a self-assessment (أقيم تعلمي / تقييم). Covers physical geography (universe, Earth, Moon, continents), maps and remote sensing, population, food security (incl. Palestine), and rural/urban settlement in Palestine.",
+  "units": [
+    {
+      "number": 1,
+      "title": "علم الجغرافيا",
+      "title_en": "The Science of Geography",
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "الجغرافيا عبر العصور",
+          "title_en": "Geography Through the Ages",
+          "start_page": 5,
+          "end_page": 10,
+          "summary_ar": "تعريف علم الجغرافيا وأقسامه وتطوره التاريخي، ودور العرب والمسلمين فيه، ومجالاته الحديثة.",
+          "summary_en": "What geography is, its branches and historical development, the contribution of Arabs and Muslims, and its modern fields.",
+          "key_ideas_ar": [
+            "تعريف الجغرافيا وأقسامها",
+            "التطور التاريخي لعلم الجغرافيا",
+            "إسهامات العرب والمسلمين في الجغرافيا",
+            "مجالات الجغرافيا الحديثة"
+          ],
+          "key_ideas_en": [
+            "Definition and branches of geography",
+            "Historical development of geography",
+            "Arab and Muslim contributions",
+            "Modern fields of geography"
+          ],
+          "keywords_ar": [
+            "علم الجغرافيا",
+            "تاريخ الجغرافيا",
+            "أقسام الجغرافيا",
+            "الجغرافيون العرب"
+          ],
+          "keywords_en": [
+            "geography",
+            "history of geography",
+            "branches of geography",
+            "Arab geographers"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 10
+    },
+    {
+      "number": 2,
+      "title": "الكون والمجموعة الشمسية",
+      "title_en": "The Universe and the Solar System",
+      "start_page": 11,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "نشأة الكون والمجموعة الشمسية",
+          "title_en": "Origin of the Universe and the Solar System",
+          "start_page": 12,
+          "end_page": 20,
+          "summary_ar": "نشأة الكون والمجموعة الشمسية وفق نظرية الانفجار الكبير، وخصائص الشمس ومكوناتها والكواكب والكويكبات والمذنبات.",
+          "summary_en": "The origin of the universe and solar system by the Big Bang theory, the Sun's features and the planets, asteroids and comets.",
+          "key_ideas_ar": [
+            "نظرية الانفجار الكبير",
+            "خصائص الشمس ومكوناتها",
+            "الكواكب الداخلية والخارجية",
+            "الكويكبات والمذنبات والشهب"
+          ],
+          "key_ideas_en": [
+            "Big Bang theory",
+            "Features and layers of the Sun",
+            "Inner and outer planets",
+            "Asteroids, comets and meteors"
+          ],
+          "keywords_ar": [
+            "نشأة الكون",
+            "المجموعة الشمسية",
+            "الانفجار الكبير",
+            "الكواكب"
+          ],
+          "keywords_en": [
+            "origin of the universe",
+            "solar system",
+            "Big Bang",
+            "planets"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "كوكب الأرض",
+          "title_en": "Planet Earth",
+          "start_page": 21,
+          "end_page": 30,
+          "summary_ar": "خصائص كوكب الأرض وشكلها وأبعادها وأدلة كرويتها، وخطوط الطول ودوائر العرض، وحركتا الأرض ونتائجهما.",
+          "summary_en": "Earth's features, shape and dimensions, evidence it is round, longitude and latitude, and Earth's rotation and revolution.",
+          "key_ideas_ar": [
+            "أدلة كروية الأرض",
+            "خطوط الطول ودوائر العرض وأهميتها",
+            "الحركة المحورية وتعاقب الليل والنهار",
+            "الحركة الانتقالية وتعاقب الفصول"
+          ],
+          "key_ideas_en": [
+            "Evidence for a spherical Earth",
+            "Longitude and latitude lines",
+            "Rotation and day/night",
+            "Revolution and the seasons"
+          ],
+          "keywords_ar": [
+            "كوكب الأرض",
+            "حركة الأرض",
+            "خطوط الطول ودوائر العرض",
+            "الفصول الأربعة"
+          ],
+          "keywords_en": [
+            "planet Earth",
+            "Earth rotation",
+            "longitude latitude",
+            "seasons"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "القمر",
+          "title_en": "The Moon",
+          "start_page": 31,
+          "end_page": 38,
+          "summary_ar": "خصائص القمر ومداره وحركته ومنازله، والظواهر المرتبطة به كالخسوف والكسوف والمد والجزر.",
+          "summary_en": "The Moon's features, orbit, motion and phases, and related phenomena like eclipses and tides.",
+          "key_ideas_ar": [
+            "الخصائص العامة للقمر",
+            "منازل (أطوار) القمر",
+            "الخسوف والكسوف",
+            "ظاهرة المد والجزر وأهميتها"
+          ],
+          "key_ideas_en": [
+            "General features of the Moon",
+            "Phases of the Moon",
+            "Lunar and solar eclipses",
+            "Tides and their importance"
+          ],
+          "keywords_ar": [
+            "القمر",
+            "منازل القمر",
+            "الخسوف والكسوف",
+            "المد والجزر"
+          ],
+          "keywords_en": [
+            "the Moon",
+            "moon phases",
+            "eclipse",
+            "tides"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 38
+    },
+    {
+      "number": 3,
+      "title": "سطح الأرض",
+      "title_en": "The Earth's Surface",
+      "start_page": 39,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "نشأة القارات",
+          "title_en": "Formation of the Continents",
+          "start_page": 40,
+          "end_page": 44,
+          "summary_ar": "نشأة القارات وفق نظرية زحزحة القارات، وتركيب جوف الأرض وخصائص طبقاته.",
+          "summary_en": "How continents formed according to continental drift theory, and the structure of Earth's interior.",
+          "key_ideas_ar": [
+            "نظرية زحزحة القارات",
+            "أدلة الزحزحة",
+            "طبقات الأرض: القشرة والوشاح واللب"
+          ],
+          "key_ideas_en": [
+            "Continental drift theory",
+            "Evidence for drift",
+            "Earth's layers: crust, mantle, core"
+          ],
+          "keywords_ar": [
+            "نشأة القارات",
+            "زحزحة القارات",
+            "طبقات الأرض",
+            "جوف الأرض"
+          ],
+          "keywords_en": [
+            "formation of continents",
+            "continental drift",
+            "Earth layers",
+            "Earth interior"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 44
+    },
+    {
+      "number": 4,
+      "title": "الخرائط",
+      "title_en": "Maps",
+      "start_page": 45,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "الخريطة وعناصرها",
+          "title_en": "The Map and Its Elements",
+          "start_page": 46,
+          "end_page": 56,
+          "summary_ar": "الخريطة وعناصرها: العنوان والمفتاح ومقياس الرسم والاتجاه، وحساب المسافات، وأنواع الخرائط.",
+          "summary_en": "The map and its elements: title, key, scale and direction, calculating distances, and types of maps.",
+          "key_ideas_ar": [
+            "مفهوم الخريطة",
+            "دور مفتاح الخريطة",
+            "مقياس الرسم وحساب المسافات",
+            "أنواع الخرائط"
+          ],
+          "key_ideas_en": [
+            "What a map is",
+            "Role of the map key",
+            "Scale and distance calculation",
+            "Types of maps"
+          ],
+          "keywords_ar": [
+            "الخريطة",
+            "عناصر الخريطة",
+            "مقياس الرسم",
+            "أنواع الخرائط"
+          ],
+          "keywords_en": [
+            "map",
+            "map elements",
+            "map scale",
+            "types of maps"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 56
+    },
+    {
+      "number": 5,
+      "title": "التقنيات الجغرافية الحديثة",
+      "title_en": "Modern Geographic Technologies",
+      "start_page": 57,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "الاستشعار عن بعد",
+          "title_en": "Remote Sensing",
+          "start_page": 58,
+          "end_page": 63,
+          "summary_ar": "الاستشعار عن بعد: مفهومه وأهميته ومبدأ عمله، والصور الجوية والفضائية وطرق تحليلها.",
+          "summary_en": "Remote sensing: its meaning, importance and principle, and aerial and satellite images and how to analyse them.",
+          "key_ideas_ar": [
+            "مفهوم الاستشعار عن بعد وأهميته",
+            "مبدأ عمل الاستشعار",
+            "الصور الجوية والفضائية",
+            "التحليل البصري والرقمي للصور"
+          ],
+          "key_ideas_en": [
+            "Meaning and importance of remote sensing",
+            "How remote sensing works",
+            "Aerial and satellite images",
+            "Visual and digital image analysis"
+          ],
+          "keywords_ar": [
+            "الاستشعار عن بعد",
+            "الصور الفضائية",
+            "الصور الجوية",
+            "الأقمار الصناعية"
+          ],
+          "keywords_en": [
+            "remote sensing",
+            "satellite images",
+            "aerial photos",
+            "satellites"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 63
+    },
+    {
+      "number": 6,
+      "title": "سكان العالم",
+      "title_en": "World Population",
+      "start_page": 64,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "النمو السكاني في العالم",
+          "title_en": "Population Growth in the World",
+          "start_page": 65,
+          "end_page": 66,
+          "summary_ar": "النمو السكاني في العالم: مفهومه وعلاقته بالمواليد والوفيات والهجرة، ومراحل نظرية النمو السكاني.",
+          "summary_en": "World population growth: its meaning, link to births, deaths and migration, and the stages of population growth theory.",
+          "key_ideas_ar": [
+            "مفهوم النمو السكاني",
+            "معدلات المواليد والوفيات",
+            "مراحل نظرية التحول السكاني"
+          ],
+          "key_ideas_en": [
+            "Meaning of population growth",
+            "Birth and death rates",
+            "Stages of the demographic transition"
+          ],
+          "keywords_ar": [
+            "النمو السكاني",
+            "سكان العالم",
+            "المواليد والوفيات",
+            "التحول الديموغرافي"
+          ],
+          "keywords_en": [
+            "population growth",
+            "world population",
+            "birth and death rates",
+            "demographic transition"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "التركيب السكاني في العالم",
+          "title_en": "Population Structure in the World",
+          "start_page": 67,
+          "end_page": 72,
+          "summary_ar": "التركيب السكاني النوعي والعمري والاقتصادي والاجتماعي، وأهمية دراسته والعوامل المؤثرة فيه، والهرم السكاني.",
+          "summary_en": "Population structure by sex, age, economic and social characteristics, why it matters, influencing factors and the population pyramid.",
+          "key_ideas_ar": [
+            "التركيب النوعي والعمري",
+            "التركيب الاقتصادي والاجتماعي",
+            "الهرم السكاني",
+            "العوامل المؤثرة في التركيب السكاني"
+          ],
+          "key_ideas_en": [
+            "Sex and age structure",
+            "Economic and social structure",
+            "Population pyramid",
+            "Factors affecting structure"
+          ],
+          "keywords_ar": [
+            "التركيب السكاني",
+            "الهرم السكاني",
+            "التركيب العمري",
+            "التركيب النوعي"
+          ],
+          "keywords_en": [
+            "population structure",
+            "population pyramid",
+            "age structure",
+            "sex ratio"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 72
+    },
+    {
+      "number": 7,
+      "title": "أزمة الغذاء في العالم",
+      "title_en": "The World Food Crisis",
+      "start_page": 73,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "الأمن الغذائي",
+          "title_en": "Food Security",
+          "start_page": 74,
+          "end_page": 81,
+          "summary_ar": "الأمن الغذائي: مفهومه وأسسه، ودور الزراعة والثروة الحيوانية في تحقيقه، وواقعه في فلسطين.",
+          "summary_en": "Food security: its meaning and foundations, the role of agriculture and livestock, and its situation in Palestine.",
+          "key_ideas_ar": [
+            "مفهوم الأمن الغذائي وأسسه",
+            "دور الزراعة في الأمن الغذائي",
+            "دور الثروة الحيوانية",
+            "واقع الأمن الغذائي في فلسطين"
+          ],
+          "key_ideas_en": [
+            "Meaning and foundations of food security",
+            "Role of agriculture",
+            "Role of livestock",
+            "Food security in Palestine"
+          ],
+          "keywords_ar": [
+            "الأمن الغذائي",
+            "أزمة الغذاء",
+            "الزراعة",
+            "الغذاء في فلسطين"
+          ],
+          "keywords_en": [
+            "food security",
+            "food crisis",
+            "agriculture",
+            "food in Palestine"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 81
+    },
+    {
+      "number": 8,
+      "title": "التطور العمراني",
+      "title_en": "Urban Development",
+      "start_page": 82,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "العمران الريفي",
+          "title_en": "Rural Settlement",
+          "start_page": 83,
+          "end_page": 87,
+          "summary_ar": "العمران الريفي: أقسام التجمعات العمرانية وأنماط القرى، وأثر الاحتلال على التجمعات الفلسطينية.",
+          "summary_en": "Rural settlement: types of settlements and village patterns, and the occupation's impact on Palestinian communities.",
+          "key_ideas_ar": [
+            "أقسام التجمعات العمرانية",
+            "أنماط التجمعات الريفية",
+            "أثر الاحتلال على العمران الفلسطيني"
+          ],
+          "key_ideas_en": [
+            "Types of settlements",
+            "Patterns of rural settlements",
+            "Impact of occupation on Palestinian settlements"
+          ],
+          "keywords_ar": [
+            "العمران الريفي",
+            "القرية",
+            "أنماط القرى",
+            "التجمعات العمرانية"
+          ],
+          "keywords_en": [
+            "rural settlement",
+            "village",
+            "settlement patterns",
+            "rural areas"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "العمران الحضري (المدن)",
+          "title_en": "Urban Settlement (Cities)",
+          "start_page": 88,
+          "end_page": 92,
+          "summary_ar": "العمران الحضري: العوامل الطبيعية والبشرية المؤثرة في نشوء المدن ووظائفها.",
+          "summary_en": "Urban settlement: natural and human factors behind the growth of cities, and city functions.",
+          "key_ideas_ar": [
+            "العوامل الطبيعية لنشوء المدن",
+            "العوامل البشرية لنشوء المدن",
+            "وظائف المدن"
+          ],
+          "key_ideas_en": [
+            "Natural factors in city growth",
+            "Human factors in city growth",
+            "Functions of cities"
+          ],
+          "keywords_ar": [
+            "العمران الحضري",
+            "المدن",
+            "نشوء المدن",
+            "وظائف المدن"
+          ],
+          "keywords_en": [
+            "urban settlement",
+            "cities",
+            "city growth",
+            "urban functions"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 92
+    }
+  ]
+}

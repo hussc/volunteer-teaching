@@ -1,0 +1,1122 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 2,
+  "track": null,
+  "section": "الصف الثاني",
+  "subject": "الرياضيات",
+  "subject_en": "Mathematics",
+  "language": "ar",
+  "book_title": "الرياضيات - الصف الثاني - الرزمة التعليمية",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/storage/app/gaza/subjects/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA%20%D9%A2%20%D8%AC%D9%85%D9%8A%D8%B9%20%D8%A7%D9%84%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9%20%D8%BA%D8%B2%D8%A9.pdf",
+  "pdf": "gaza/الصف الثاني/03 الرياضيات.pdf",
+  "page_count": 84,
+  "same_book_as": [],
+  "notes": "No units: the package is a single sequence of 49 numbered lessons (TOC on page 2; printed page = PDF page). Worksheet lessons (ورقة عمل: 6, 13, 19, 22, 25, 35, 39, 42, 46, 49) are omitted. The multiplication-facts-for-10 lesson has no visible heading in the text; its page comes from the TOC and its number is unclear (lessons 32-34 are not visible).",
+  "units": [
+    {
+      "number": null,
+      "title": null,
+      "title_en": null,
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "المقارنة بين عددين ضمن 99",
+          "title_en": "Comparing two numbers up to 99",
+          "start_page": 4,
+          "end_page": 5,
+          "summary_ar": "مقارنة عددين حتى 99 بالنظر إلى العشرات أولاً ثم الآحاد واستخدام إشارات أكبر وأصغر ويساوي.",
+          "summary_en": "Comparing two numbers up to 99 by looking at tens first, then ones, using greater than, less than and equal signs.",
+          "key_ideas_ar": [
+            "مقارنة العشرات ثم الآحاد",
+            "استخدام الإشارات > و< و="
+          ],
+          "key_ideas_en": [
+            "Compare tens first, then ones",
+            "Using >, < and = signs"
+          ],
+          "keywords_ar": [
+            "مقارنة الأعداد",
+            "أكبر من أصغر من",
+            "العشرات والآحاد"
+          ],
+          "keywords_en": [
+            "comparing numbers",
+            "greater than less than",
+            "tens and ones"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "ترتيب الأعداد ضمن 99",
+          "title_en": "Ordering numbers up to 99",
+          "start_page": 6,
+          "end_page": 7,
+          "summary_ar": "ترتيب الأعداد حتى 99 تصاعدياً وتنازلياً، ومعرفة العدد السابق والتالي.",
+          "summary_en": "Ordering numbers up to 99 from smallest to largest and largest to smallest, and finding the number before and after.",
+          "key_ideas_ar": [
+            "العدد السابق والعدد التالي",
+            "الترتيب التصاعدي والتنازلي",
+            "إكمال الأعداد الناقصة"
+          ],
+          "key_ideas_en": [
+            "Number before and after",
+            "Ascending and descending order",
+            "Filling in missing numbers"
+          ],
+          "keywords_ar": [
+            "ترتيب الأعداد",
+            "تصاعدي وتنازلي",
+            "العدد السابق والتالي"
+          ],
+          "keywords_en": [
+            "ordering numbers",
+            "ascending descending",
+            "number before after"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "العدد الزوجي والعدد الفردي",
+          "title_en": "Even and odd numbers",
+          "start_page": 8,
+          "end_page": 9,
+          "summary_ar": "التمييز بين العدد الزوجي والعدد الفردي بالعد اثنين اثنين.",
+          "summary_en": "Telling even numbers from odd numbers by counting in twos.",
+          "key_ideas_ar": [
+            "العد اثنين اثنين",
+            "العدد الزوجي",
+            "العدد الفردي"
+          ],
+          "key_ideas_en": [
+            "Counting in twos",
+            "Even numbers",
+            "Odd numbers"
+          ],
+          "keywords_ar": [
+            "العدد الزوجي",
+            "العدد الفردي",
+            "زوجي وفردي"
+          ],
+          "keywords_en": [
+            "even numbers",
+            "odd numbers",
+            "even and odd"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "الجمع دون حمل ضمن 99",
+          "title_en": "Addition without regrouping up to 99",
+          "start_page": 10,
+          "end_page": 12,
+          "summary_ar": "جمع عددين ضمن 99 دون حمل بجمع الآحاد مع الآحاد والعشرات مع العشرات.",
+          "summary_en": "Adding two numbers up to 99 without regrouping: ones with ones, tens with tens.",
+          "key_ideas_ar": [
+            "جمع الآحاد ثم العشرات",
+            "الجمع العمودي",
+            "حل مسائل جمع كلامية"
+          ],
+          "key_ideas_en": [
+            "Add ones then tens",
+            "Column addition",
+            "Word problems"
+          ],
+          "keywords_ar": [
+            "الجمع دون حمل",
+            "جمع الأعداد",
+            "الجمع العمودي"
+          ],
+          "keywords_en": [
+            "addition without regrouping",
+            "adding numbers",
+            "column addition"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "طرح عددين ضمن 99 دون استلاف",
+          "title_en": "Subtraction without regrouping up to 99",
+          "start_page": 13,
+          "end_page": 15,
+          "summary_ar": "طرح عددين ضمن 99 دون استلاف، والعلاقة بين الجمع والطرح.",
+          "summary_en": "Subtracting two numbers up to 99 without regrouping, and how addition and subtraction are related.",
+          "key_ideas_ar": [
+            "طرح الآحاد ثم العشرات",
+            "العلاقة بين الجمع والطرح",
+            "مسائل طرح كلامية"
+          ],
+          "key_ideas_en": [
+            "Subtract ones then tens",
+            "Link between addition and subtraction",
+            "Word problems"
+          ],
+          "keywords_ar": [
+            "الطرح دون استلاف",
+            "طرح الأعداد",
+            "الطرح العمودي"
+          ],
+          "keywords_en": [
+            "subtraction without regrouping",
+            "subtracting numbers",
+            "column subtraction"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 7,
+          "title": "الأعداد ضمن 199",
+          "title_en": "Numbers up to 199",
+          "start_page": 16,
+          "end_page": 17,
+          "summary_ar": "قراءة وكتابة وتمثيل الأعداد حتى 199 بالمئات والعشرات والآحاد.",
+          "summary_en": "Reading, writing and modelling numbers up to 199 with hundreds, tens and ones.",
+          "key_ideas_ar": [
+            "المئة الأولى",
+            "تمثيل الأعداد بالأجسام الحسابية",
+            "قراءة وكتابة الأعداد حتى 199"
+          ],
+          "key_ideas_en": [
+            "The first hundred",
+            "Modelling numbers with base-ten blocks",
+            "Reading and writing numbers to 199"
+          ],
+          "keywords_ar": [
+            "الأعداد حتى 199",
+            "المئات",
+            "قراءة الأعداد"
+          ],
+          "keywords_en": [
+            "numbers to 199",
+            "hundreds",
+            "reading numbers"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 8,
+          "title": "الأعداد ضمن 999",
+          "title_en": "Numbers up to 999",
+          "start_page": 18,
+          "end_page": 19,
+          "summary_ar": "قراءة وكتابة الأعداد حتى 999 وتمثيلها بالأجسام الحسابية.",
+          "summary_en": "Reading and writing numbers up to 999 and modelling them with base-ten blocks.",
+          "key_ideas_ar": [
+            "المئات والعشرات والآحاد",
+            "تمثيل الأعداد الثلاثية",
+            "قراءة الأعداد بالكلمات"
+          ],
+          "key_ideas_en": [
+            "Hundreds, tens and ones",
+            "Modelling 3-digit numbers",
+            "Reading numbers in words"
+          ],
+          "keywords_ar": [
+            "الأعداد حتى 999",
+            "الأعداد الثلاثية",
+            "المئات"
+          ],
+          "keywords_en": [
+            "numbers to 999",
+            "three-digit numbers",
+            "hundreds"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 9,
+          "title": "القيمة المنزلية للأعداد ضمن 999",
+          "title_en": "Place value of numbers up to 999",
+          "start_page": 20,
+          "end_page": 21,
+          "summary_ar": "القيمة المنزلية لأرقام العدد حتى 999 وكتابته بالصورة الموسعة.",
+          "summary_en": "Place value of digits in numbers up to 999 and writing them in expanded form.",
+          "key_ideas_ar": [
+            "منزلة الآحاد والعشرات والمئات",
+            "قيمة الرقم حسب منزلته",
+            "الصورة الموسعة للعدد"
+          ],
+          "key_ideas_en": [
+            "Ones, tens and hundreds places",
+            "Value of a digit by its place",
+            "Expanded form"
+          ],
+          "keywords_ar": [
+            "القيمة المنزلية",
+            "المنازل",
+            "الصورة الموسعة"
+          ],
+          "keywords_en": [
+            "place value",
+            "digit value",
+            "expanded form"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 10,
+          "title": "مقارنة الأعداد ضمن 999",
+          "title_en": "Comparing numbers up to 999",
+          "start_page": 22,
+          "end_page": 22,
+          "summary_ar": "مقارنة الأعداد حتى 999 بدءاً من منزلة المئات.",
+          "summary_en": "Comparing numbers up to 999 starting with the hundreds place.",
+          "key_ideas_ar": [
+            "المقارنة بدءاً بالمئات",
+            "استخدام إشارات المقارنة"
+          ],
+          "key_ideas_en": [
+            "Compare starting from hundreds",
+            "Using comparison signs"
+          ],
+          "keywords_ar": [
+            "مقارنة الأعداد",
+            "الأعداد حتى 999",
+            "أكبر وأصغر"
+          ],
+          "keywords_en": [
+            "comparing numbers",
+            "numbers to 999",
+            "greater less"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 11,
+          "title": "ترتيب الأعداد ضمن 999",
+          "title_en": "Ordering numbers up to 999",
+          "start_page": 23,
+          "end_page": 23,
+          "summary_ar": "ترتيب الأعداد حتى 999 تصاعدياً وتنازلياً.",
+          "summary_en": "Ordering numbers up to 999 in ascending and descending order.",
+          "key_ideas_ar": [
+            "الترتيب التصاعدي",
+            "الترتيب التنازلي",
+            "المقارنة قبل الترتيب"
+          ],
+          "key_ideas_en": [
+            "Ascending order",
+            "Descending order",
+            "Compare before ordering"
+          ],
+          "keywords_ar": [
+            "ترتيب الأعداد",
+            "تصاعدي",
+            "تنازلي"
+          ],
+          "keywords_en": [
+            "ordering numbers",
+            "ascending",
+            "descending"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 12,
+          "title": "الأعداد الزوجية والفردية ضمن 999",
+          "title_en": "Even and odd numbers up to 999",
+          "start_page": 24,
+          "end_page": 25,
+          "summary_ar": "تمييز الأعداد الزوجية والفردية حتى 999 من رقم الآحاد.",
+          "summary_en": "Identifying even and odd numbers up to 999 by the ones digit.",
+          "key_ideas_ar": [
+            "رقم الآحاد يحدد الزوجي والفردي",
+            "أمثلة على أعداد زوجية وفردية"
+          ],
+          "key_ideas_en": [
+            "The ones digit decides even or odd",
+            "Examples of even and odd numbers"
+          ],
+          "keywords_ar": [
+            "الأعداد الزوجية",
+            "الأعداد الفردية",
+            "رقم الآحاد"
+          ],
+          "keywords_en": [
+            "even numbers",
+            "odd numbers",
+            "ones digit"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 14,
+          "title": "القطعة المستقيمة والخط المنحني",
+          "title_en": "Line segments and curves",
+          "start_page": 26,
+          "end_page": 27,
+          "summary_ar": "التمييز بين القطعة المستقيمة والخط المنحني ورسمهما.",
+          "summary_en": "Telling straight line segments from curved lines and drawing them.",
+          "key_ideas_ar": [
+            "القطعة المستقيمة",
+            "الخط المنحني",
+            "أمثلة من الحياة"
+          ],
+          "key_ideas_en": [
+            "Line segment",
+            "Curved line",
+            "Everyday examples"
+          ],
+          "keywords_ar": [
+            "القطعة المستقيمة",
+            "الخط المنحني",
+            "الخطوط"
+          ],
+          "keywords_en": [
+            "line segment",
+            "curved line",
+            "lines"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 15,
+          "title": "المربع",
+          "title_en": "The square",
+          "start_page": 28,
+          "end_page": 29,
+          "summary_ar": "المربع: عدد أضلاعه ورؤوسه وتساوي أضلاعه، وأمثلة من الحياة.",
+          "summary_en": "The square: its sides and corners, equal sides, and everyday examples.",
+          "key_ideas_ar": [
+            "للمربع 4 أضلاع متساوية",
+            "للمربع 4 رؤوس",
+            "رسم المربع"
+          ],
+          "key_ideas_en": [
+            "A square has 4 equal sides",
+            "A square has 4 corners",
+            "Drawing a square"
+          ],
+          "keywords_ar": [
+            "المربع",
+            "أضلاع المربع",
+            "الأشكال الهندسية"
+          ],
+          "keywords_en": [
+            "square",
+            "sides of a square",
+            "shapes"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 16,
+          "title": "المستطيل",
+          "title_en": "The rectangle",
+          "start_page": 30,
+          "end_page": 31,
+          "summary_ar": "المستطيل: أضلاعه ورؤوسه وكل ضلعين متقابلين متساويان.",
+          "summary_en": "The rectangle: its sides and corners, with opposite sides equal.",
+          "key_ideas_ar": [
+            "للمستطيل 4 أضلاع و4 رؤوس",
+            "الأضلاع المتقابلة متساوية",
+            "الفرق بين المربع والمستطيل"
+          ],
+          "key_ideas_en": [
+            "4 sides and 4 corners",
+            "Opposite sides are equal",
+            "Square vs rectangle"
+          ],
+          "keywords_ar": [
+            "المستطيل",
+            "أضلاع المستطيل",
+            "الأشكال الهندسية"
+          ],
+          "keywords_en": [
+            "rectangle",
+            "sides of a rectangle",
+            "shapes"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 17,
+          "title": "المثلث",
+          "title_en": "The triangle",
+          "start_page": 32,
+          "end_page": 33,
+          "summary_ar": "المثلث: أضلاعه الثلاثة ورؤوسه الثلاثة وأمثلة عليه من الحياة.",
+          "summary_en": "The triangle: its three sides and three corners, and examples from life.",
+          "key_ideas_ar": [
+            "للمثلث 3 أضلاع",
+            "للمثلث 3 رؤوس",
+            "التعرف على المثلث في الأشياء"
+          ],
+          "key_ideas_en": [
+            "A triangle has 3 sides",
+            "A triangle has 3 corners",
+            "Spotting triangles around us"
+          ],
+          "keywords_ar": [
+            "المثلث",
+            "أضلاع المثلث",
+            "الأشكال الهندسية"
+          ],
+          "keywords_en": [
+            "triangle",
+            "sides of a triangle",
+            "shapes"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 18,
+          "title": "الدائرة",
+          "title_en": "The circle",
+          "start_page": 34,
+          "end_page": 37,
+          "summary_ar": "الدائرة وتمييزها عن الأشكال الأخرى وأمثلة عليها من الحياة.",
+          "summary_en": "The circle, telling it apart from other shapes, and examples from life.",
+          "key_ideas_ar": [
+            "شكل الدائرة",
+            "الدائرة ليس لها أضلاع ولا رؤوس",
+            "أمثلة على أشياء دائرية"
+          ],
+          "key_ideas_en": [
+            "Shape of a circle",
+            "No sides or corners",
+            "Round objects around us"
+          ],
+          "keywords_ar": [
+            "الدائرة",
+            "الأشكال الهندسية",
+            "شكل دائري"
+          ],
+          "keywords_en": [
+            "circle",
+            "shapes",
+            "round shape"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 20,
+          "title": "البيانات",
+          "title_en": "Data",
+          "start_page": 38,
+          "end_page": 38,
+          "summary_ar": "قراءة البيانات من جدول بسيط والإجابة عن أسئلة حولها.",
+          "summary_en": "Reading data from a simple table and answering questions about it.",
+          "key_ideas_ar": [
+            "قراءة الجدول",
+            "عدّ وتسجيل البيانات",
+            "الإجابة عن أسئلة من الجدول"
+          ],
+          "key_ideas_en": [
+            "Reading a table",
+            "Counting and recording data",
+            "Answering questions from a table"
+          ],
+          "keywords_ar": [
+            "البيانات",
+            "الجدول",
+            "قراءة البيانات"
+          ],
+          "keywords_en": [
+            "data",
+            "table",
+            "reading data"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 21,
+          "title": "تمثيل البيانات بالصور",
+          "title_en": "Pictographs",
+          "start_page": 39,
+          "end_page": 41,
+          "summary_ar": "تمثيل البيانات بالصور وقراءة التمثيل بالصور.",
+          "summary_en": "Showing data with pictures (pictographs) and reading them.",
+          "key_ideas_ar": [
+            "التمثيل بالصور",
+            "قراءة التمثيل بالصور",
+            "المقارنة بين الفئات"
+          ],
+          "key_ideas_en": [
+            "Making a pictograph",
+            "Reading a pictograph",
+            "Comparing categories"
+          ],
+          "keywords_ar": [
+            "التمثيل بالصور",
+            "البيانات",
+            "الرسم بالصور"
+          ],
+          "keywords_en": [
+            "pictograph",
+            "picture graph",
+            "data"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 23,
+          "title": "جمع عددين مع الحمل",
+          "title_en": "Addition with regrouping",
+          "start_page": 42,
+          "end_page": 43,
+          "summary_ar": "جمع عددين مع الحمل (إعادة التجميع) ضمن 99 وما فوقها.",
+          "summary_en": "Adding two numbers with regrouping (carrying).",
+          "key_ideas_ar": [
+            "جمع الآحاد وتكوين عشرة",
+            "حمل العشرة إلى منزلة العشرات",
+            "الجمع العمودي مع الحمل"
+          ],
+          "key_ideas_en": [
+            "Adding ones to make a ten",
+            "Carrying the ten",
+            "Column addition with carrying"
+          ],
+          "keywords_ar": [
+            "الجمع مع الحمل",
+            "جمع بالحمل",
+            "إعادة التجميع"
+          ],
+          "keywords_en": [
+            "addition with regrouping",
+            "carrying",
+            "adding with carry"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 24,
+          "title": "طرح عددين مع الاستلاف",
+          "title_en": "Subtraction with regrouping",
+          "start_page": 44,
+          "end_page": 46,
+          "summary_ar": "طرح عددين مع الاستلاف من منزلة العشرات.",
+          "summary_en": "Subtracting two numbers with regrouping (borrowing) from the tens.",
+          "key_ideas_ar": [
+            "متى نحتاج إلى الاستلاف",
+            "استلاف عشرة من العشرات",
+            "الطرح العمودي مع الاستلاف"
+          ],
+          "key_ideas_en": [
+            "When to borrow",
+            "Borrowing a ten",
+            "Column subtraction with borrowing"
+          ],
+          "keywords_ar": [
+            "الطرح مع الاستلاف",
+            "الاستلاف",
+            "طرح بالاستلاف"
+          ],
+          "keywords_en": [
+            "subtraction with regrouping",
+            "borrowing",
+            "subtract with borrow"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 26,
+          "title": "العد القفزي",
+          "title_en": "Skip counting",
+          "start_page": 47,
+          "end_page": 47,
+          "summary_ar": "العد القفزي بالاثنينات والخمسات والعشرات على خط الأعداد.",
+          "summary_en": "Skip counting by 2s, 5s and 10s on a number line.",
+          "key_ideas_ar": [
+            "العد القفزي على خط الأعداد",
+            "العد بالاثنينات والخمسات والعشرات"
+          ],
+          "key_ideas_en": [
+            "Skip counting on a number line",
+            "Counting by 2s, 5s and 10s"
+          ],
+          "keywords_ar": [
+            "العد القفزي",
+            "خط الأعداد",
+            "العد بالخمسات"
+          ],
+          "keywords_en": [
+            "skip counting",
+            "number line",
+            "count by fives"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 27,
+          "title": "مفهوم الضرب",
+          "title_en": "The concept of multiplication",
+          "start_page": 48,
+          "end_page": 49,
+          "summary_ar": "مفهوم الضرب كجمع متكرر لمجموعات متساوية.",
+          "summary_en": "Multiplication as repeated addition of equal groups.",
+          "key_ideas_ar": [
+            "المجموعات المتساوية",
+            "الضرب جمع متكرر",
+            "كتابة جملة الضرب"
+          ],
+          "key_ideas_en": [
+            "Equal groups",
+            "Multiplication as repeated addition",
+            "Writing a multiplication sentence"
+          ],
+          "keywords_ar": [
+            "مفهوم الضرب",
+            "الجمع المتكرر",
+            "جملة الضرب"
+          ],
+          "keywords_en": [
+            "multiplication",
+            "repeated addition",
+            "multiplication sentence"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 28,
+          "title": "حقائق الضرب للعدد (2)",
+          "title_en": "Multiplication facts for 2",
+          "start_page": 50,
+          "end_page": 50,
+          "summary_ar": "حقائق الضرب للعدد 2 باستخدام المجموعات والرسم.",
+          "summary_en": "Multiplication facts for 2 using groups and drawings.",
+          "key_ideas_ar": [
+            "جدول ضرب 2",
+            "التعبير عن الجمع المتكرر بالضرب"
+          ],
+          "key_ideas_en": [
+            "Times table of 2",
+            "Writing repeated addition as multiplication"
+          ],
+          "keywords_ar": [
+            "جدول الضرب 2",
+            "حقائق الضرب",
+            "ضرب العدد 2"
+          ],
+          "keywords_en": [
+            "2 times table",
+            "multiplication facts",
+            "multiply by 2"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 29,
+          "title": "حقائق الضرب للعدد (3)",
+          "title_en": "Multiplication facts for 3",
+          "start_page": 51,
+          "end_page": 52,
+          "summary_ar": "حقائق الضرب للعدد 3 من خلال مواقف حياتية.",
+          "summary_en": "Multiplication facts for 3 through real-life situations.",
+          "key_ideas_ar": [
+            "جدول ضرب 3",
+            "حل مسائل ضرب بسيطة"
+          ],
+          "key_ideas_en": [
+            "Times table of 3",
+            "Simple multiplication problems"
+          ],
+          "keywords_ar": [
+            "جدول الضرب 3",
+            "حقائق الضرب",
+            "ضرب العدد 3"
+          ],
+          "keywords_en": [
+            "3 times table",
+            "multiplication facts",
+            "multiply by 3"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 30,
+          "title": "حقائق الضرب للعدد (4)",
+          "title_en": "Multiplication facts for 4",
+          "start_page": 53,
+          "end_page": 54,
+          "summary_ar": "حقائق الضرب للعدد 4 من خلال مواقف مثل عجلات السيارات.",
+          "summary_en": "Multiplication facts for 4 through situations like counting car wheels.",
+          "key_ideas_ar": [
+            "جدول ضرب 4",
+            "الربط بين الجمع المتكرر والضرب"
+          ],
+          "key_ideas_en": [
+            "Times table of 4",
+            "Linking repeated addition to multiplication"
+          ],
+          "keywords_ar": [
+            "جدول الضرب 4",
+            "حقائق الضرب",
+            "ضرب العدد 4"
+          ],
+          "keywords_en": [
+            "4 times table",
+            "multiplication facts",
+            "multiply by 4"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 31,
+          "title": "حقائق الضرب للعدد (5)",
+          "title_en": "Multiplication facts for 5",
+          "start_page": 55,
+          "end_page": 56,
+          "summary_ar": "حقائق الضرب للعدد 5 وملاحظة نمط النواتج.",
+          "summary_en": "Multiplication facts for 5 and noticing the pattern of answers.",
+          "key_ideas_ar": [
+            "جدول ضرب 5",
+            "نمط نواتج الضرب في 5"
+          ],
+          "key_ideas_en": [
+            "Times table of 5",
+            "Pattern in multiples of 5"
+          ],
+          "keywords_ar": [
+            "جدول الضرب 5",
+            "حقائق الضرب",
+            "ضرب العدد 5"
+          ],
+          "keywords_en": [
+            "5 times table",
+            "multiplication facts",
+            "multiply by 5"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "حقائق الضرب للعدد (10)",
+          "title_en": "Multiplication facts for 10",
+          "start_page": 57,
+          "end_page": 60,
+          "summary_ar": "حقائق الضرب للعدد 10 وملاحظة نمط النواتج.",
+          "summary_en": "Multiplication facts for 10 and the pattern of answers.",
+          "key_ideas_ar": [
+            "جدول ضرب 10",
+            "نمط الضرب في 10"
+          ],
+          "key_ideas_en": [
+            "Times table of 10",
+            "Pattern in multiples of 10"
+          ],
+          "keywords_ar": [
+            "جدول الضرب 10",
+            "حقائق الضرب",
+            "ضرب العدد 10"
+          ],
+          "keywords_en": [
+            "10 times table",
+            "multiplication facts",
+            "multiply by 10"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 36,
+          "title": "مفهوم القسمة",
+          "title_en": "The concept of division",
+          "start_page": 61,
+          "end_page": 63,
+          "summary_ar": "مفهوم القسمة كتوزيع بالتساوي على مجموعات، وعلاقتها بالضرب.",
+          "summary_en": "Division as sharing equally into groups, and its link to multiplication.",
+          "key_ideas_ar": [
+            "التوزيع بالتساوي",
+            "القسمة عكس الضرب",
+            "كتابة جملة القسمة"
+          ],
+          "key_ideas_en": [
+            "Sharing equally",
+            "Division as the inverse of multiplication",
+            "Writing a division sentence"
+          ],
+          "keywords_ar": [
+            "مفهوم القسمة",
+            "التوزيع بالتساوي",
+            "جملة القسمة"
+          ],
+          "keywords_en": [
+            "division",
+            "sharing equally",
+            "division sentence"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 37,
+          "title": "القسمة (1)",
+          "title_en": "Division (1)",
+          "start_page": 64,
+          "end_page": 65,
+          "summary_ar": "القسمة بتكوين مجموعات متساوية من الأشياء.",
+          "summary_en": "Division by making equal groups of objects.",
+          "key_ideas_ar": [
+            "تكوين مجموعات متساوية",
+            "إيجاد عدد المجموعات",
+            "استخدام حقائق الضرب في القسمة"
+          ],
+          "key_ideas_en": [
+            "Making equal groups",
+            "Finding the number of groups",
+            "Using multiplication facts to divide"
+          ],
+          "keywords_ar": [
+            "القسمة",
+            "المجموعات المتساوية",
+            "حقائق القسمة"
+          ],
+          "keywords_en": [
+            "division",
+            "equal groups",
+            "division facts"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 38,
+          "title": "القسمة (2)",
+          "title_en": "Division (2)",
+          "start_page": 66,
+          "end_page": 68,
+          "summary_ar": "حل مسائل قسمة كلامية من الحياة اليومية.",
+          "summary_en": "Solving division word problems from daily life.",
+          "key_ideas_ar": [
+            "حل مسائل قسمة كلامية",
+            "التحقق باستخدام الضرب"
+          ],
+          "key_ideas_en": [
+            "Solving division word problems",
+            "Checking with multiplication"
+          ],
+          "keywords_ar": [
+            "مسائل القسمة",
+            "القسمة",
+            "مسائل كلامية"
+          ],
+          "keywords_en": [
+            "division problems",
+            "division",
+            "word problems"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 40,
+          "title": "الكسور (1/2، 1/3، 1/4)",
+          "title_en": "Fractions (1/2, 1/3, 1/4)",
+          "start_page": 69,
+          "end_page": 70,
+          "summary_ar": "الكسور: النصف والثلث والربع من شكل أو مجموعة.",
+          "summary_en": "Fractions: one half, one third and one quarter of a shape or a group.",
+          "key_ideas_ar": [
+            "تقسيم الشكل إلى أجزاء متساوية",
+            "النصف 1/2",
+            "الثلث 1/3 والربع 1/4"
+          ],
+          "key_ideas_en": [
+            "Splitting a shape into equal parts",
+            "One half 1/2",
+            "One third 1/3 and one quarter 1/4"
+          ],
+          "keywords_ar": [
+            "الكسور",
+            "النصف",
+            "الربع",
+            "الثلث"
+          ],
+          "keywords_en": [
+            "fractions",
+            "half",
+            "quarter",
+            "third"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 41,
+          "title": "الكسور (1/5، 1/8)",
+          "title_en": "Fractions (1/5, 1/8)",
+          "start_page": 71,
+          "end_page": 74,
+          "summary_ar": "الكسور: الخمس والثمن من شكل أو مجموعة وقراءتهما وكتابتهما.",
+          "summary_en": "Fractions: one fifth and one eighth of a shape or group, reading and writing them.",
+          "key_ideas_ar": [
+            "الخمس 1/5",
+            "الثمن 1/8",
+            "الكسر من مجموعة"
+          ],
+          "key_ideas_en": [
+            "One fifth 1/5",
+            "One eighth 1/8",
+            "Fraction of a group"
+          ],
+          "keywords_ar": [
+            "الكسور",
+            "الخمس",
+            "الثمن"
+          ],
+          "keywords_en": [
+            "fractions",
+            "one fifth",
+            "one eighth"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 43,
+          "title": "وحدات الطول",
+          "title_en": "Units of length",
+          "start_page": 75,
+          "end_page": 76,
+          "summary_ar": "قياس الأطوال القصيرة بالسنتيمتر باستخدام المسطرة.",
+          "summary_en": "Measuring short lengths in centimetres with a ruler.",
+          "key_ideas_ar": [
+            "السنتيمتر وحدة قياس الطول",
+            "القياس بالمسطرة",
+            "مقارنة الأطوال"
+          ],
+          "key_ideas_en": [
+            "The centimetre",
+            "Measuring with a ruler",
+            "Comparing lengths"
+          ],
+          "keywords_ar": [
+            "وحدات الطول",
+            "السنتيمتر",
+            "قياس الطول",
+            "المسطرة"
+          ],
+          "keywords_en": [
+            "units of length",
+            "centimetre",
+            "measuring length",
+            "ruler"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 44,
+          "title": "قراءة الساعة",
+          "title_en": "Telling time",
+          "start_page": 77,
+          "end_page": 78,
+          "summary_ar": "قراءة الساعة بعقربيها القصير (الساعات) والطويل (الدقائق).",
+          "summary_en": "Telling time using the short (hour) and long (minute) hands.",
+          "key_ideas_ar": [
+            "عقرب الساعات القصير",
+            "عقرب الدقائق الطويل",
+            "قراءة الوقت"
+          ],
+          "key_ideas_en": [
+            "Short hour hand",
+            "Long minute hand",
+            "Reading the time"
+          ],
+          "keywords_ar": [
+            "قراءة الساعة",
+            "الوقت",
+            "عقارب الساعة"
+          ],
+          "keywords_en": [
+            "telling time",
+            "clock",
+            "clock hands"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 45,
+          "title": "المجسمات",
+          "title_en": "3D solids",
+          "start_page": 79,
+          "end_page": 80,
+          "summary_ar": "المجسمات مثل المكعب والأسطوانة والتعرف على أوجهها وأمثلة عليها.",
+          "summary_en": "3D solids such as the cube and cylinder, their faces, and examples.",
+          "key_ideas_ar": [
+            "المكعب",
+            "الأسطوانة",
+            "أوجه المجسم"
+          ],
+          "key_ideas_en": [
+            "Cube",
+            "Cylinder",
+            "Faces of a solid"
+          ],
+          "keywords_ar": [
+            "المجسمات",
+            "المكعب",
+            "الأسطوانة"
+          ],
+          "keywords_en": [
+            "3D shapes",
+            "cube",
+            "cylinder"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 47,
+          "title": "جمع البيانات البسيطة",
+          "title_en": "Collecting simple data",
+          "start_page": 81,
+          "end_page": 81,
+          "summary_ar": "جمع بيانات بسيطة بالسؤال والعد وتنظيمها في جدول.",
+          "summary_en": "Collecting simple data by asking and counting, and organising it in a table.",
+          "key_ideas_ar": [
+            "جمع البيانات بالسؤال",
+            "العد بإشارات الإحصاء",
+            "تنظيم البيانات في جدول"
+          ],
+          "key_ideas_en": [
+            "Collecting data by asking",
+            "Tally marks",
+            "Organising data in a table"
+          ],
+          "keywords_ar": [
+            "جمع البيانات",
+            "الجدول",
+            "الإحصاء"
+          ],
+          "keywords_en": [
+            "collecting data",
+            "tally",
+            "table"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 48,
+          "title": "التمثيلات البيانية",
+          "title_en": "Data representations (graphs)",
+          "start_page": 82,
+          "end_page": 84,
+          "summary_ar": "تمثيل البيانات بالأعمدة والصور وقراءتها والمقارنة بينها.",
+          "summary_en": "Showing data with bar graphs and pictures, reading and comparing them.",
+          "key_ideas_ar": [
+            "التمثيل بالأعمدة",
+            "قراءة التمثيل البياني",
+            "المقارنة بين القيم"
+          ],
+          "key_ideas_en": [
+            "Bar graphs",
+            "Reading a graph",
+            "Comparing values"
+          ],
+          "keywords_ar": [
+            "التمثيلات البيانية",
+            "الأعمدة البيانية",
+            "البيانات"
+          ],
+          "keywords_en": [
+            "graphs",
+            "bar graph",
+            "data"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 84
+    }
+  ]
+}

@@ -1,0 +1,1084 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 11,
+  "track": "علمي",
+  "section": "الحادي عشر - علمي",
+  "subject": "اللغة الإنجليزية",
+  "subject_en": "English",
+  "language": "en",
+  "book_title": "English for Palestine 11 - Pupil's Book (Learning Modules)",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/m/4103",
+  "pdf": "gaza/الحادي عشر - علمي/03 اللغة الإنجليزية.pdf",
+  "page_count": 66,
+  "same_book_as": [
+    "gaza/الحادي عشر - العلوم الإنسانية/04 اللغة الإنجليزية.pdf",
+    "gaza/الحادي عشر - ريادة الأعمال/03 اللغة الإنجليزية.pdf",
+    "gaza/الحادي عشر - صناعي/03 اللغة الإنجليزية.pdf"
+  ],
+  "notes": "TOC lists units only; the book is organised in unnumbered \"Periods\". Lessons here are the per-unit learning outcomes printed on page 3, mapped to the page where each first appears (null where no matching activity was found). Each unit ends with worksheet/assessment pages, several of which (e.g. 15-17, 24, 30-31, 49) have unreadable font encoding in the text extraction. PDF page = printed page + 2.",
+  "units": [
+    {
+      "number": 1,
+      "title": "Learning styles",
+      "title_en": "Learning styles",
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": null,
+          "title": "Different ways of learning",
+          "title_en": "Different ways of learning",
+          "start_page": 4,
+          "end_page": 5,
+          "summary_ar": "التعرّف على أساليب التعلّم المختلفة ومناقشة طريقة الدراسة المفضّلة لكل طالب، مع قراءة نص عن أنماط التعلّم.",
+          "summary_en": "Exploring different learning styles and discussing which ways of studying each student prefers, with a reading on how people learn.",
+          "key_ideas_ar": [
+            "أنماط التعلّم المختلفة",
+            "مقارنة طرق الدراسة مثل تدوين الملاحظات والاستماع",
+            "مناقشة التفضيلات في مجموعات"
+          ],
+          "key_ideas_en": [
+            "Different learning styles",
+            "Comparing study methods like note-taking and listening",
+            "Discussing preferences in groups"
+          ],
+          "keywords_ar": [
+            "أساليب التعلم",
+            "طرق الدراسة",
+            "learning styles بالعربي",
+            "كيف أتعلم"
+          ],
+          "keywords_en": [
+            "learning styles",
+            "ways of learning",
+            "study methods",
+            "how to study"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "Fixed expressions with make and do",
+          "title_en": "Fixed expressions with make and do",
+          "start_page": 6,
+          "end_page": 8,
+          "summary_ar": "استخدام التعبيرات الثابتة مع الفعلين make وdo مثل make an effort وdo your best.",
+          "summary_en": "Using fixed expressions with make and do, such as make an effort and do your best.",
+          "key_ideas_ar": [
+            "تعبيرات make مثل make a mistake وmake a decision",
+            "تعبيرات do مثل do someone a favour وdo your duty",
+            "التمييز بين make وdo"
+          ],
+          "key_ideas_en": [
+            "make expressions like make a mistake, make a decision",
+            "do expressions like do someone a favour, do your duty",
+            "Choosing make or do"
+          ],
+          "keywords_ar": [
+            "make و do",
+            "الفرق بين make و do",
+            "تعابير ثابتة",
+            "make a mistake"
+          ],
+          "keywords_en": [
+            "make or do",
+            "make and do expressions",
+            "collocations",
+            "make a decision"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "Both … and, either … or, neither … nor",
+          "title_en": "Both … and, either … or, neither … nor",
+          "start_page": 6,
+          "end_page": 8,
+          "summary_ar": "استخدام أدوات الربط المزدوجة both...and وeither...or وneither...nor لربط فكرتين.",
+          "summary_en": "Using the paired connectors both...and, either...or and neither...nor to join two ideas.",
+          "key_ideas_ar": [
+            "both...and للجمع بين أمرين",
+            "either...or للاختيار",
+            "neither...nor للنفي"
+          ],
+          "key_ideas_en": [
+            "both...and to include two things",
+            "either...or for choice",
+            "neither...nor for negation"
+          ],
+          "keywords_ar": [
+            "both and",
+            "either or",
+            "neither nor",
+            "أدوات الربط"
+          ],
+          "keywords_en": [
+            "both and",
+            "either or",
+            "neither nor",
+            "correlative conjunctions"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "Linking phrases with in",
+          "title_en": "Linking phrases with in",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "استخدام عبارات الربط التي تبدأ بـ in لربط الأفكار في الكتابة والكلام.",
+          "summary_en": "Using linking phrases that begin with \"in\" to connect ideas in writing and speaking.",
+          "key_ideas_ar": [
+            "عبارات ربط تبدأ بـ in",
+            "ربط الأفكار في فقرة",
+            "تحسين الكتابة"
+          ],
+          "key_ideas_en": [
+            "Linking phrases starting with \"in\"",
+            "Connecting ideas in a paragraph",
+            "Improving writing"
+          ],
+          "keywords_ar": [
+            "أدوات الربط",
+            "linking phrases",
+            "عبارات in",
+            "الكتابة"
+          ],
+          "keywords_en": [
+            "linking phrases",
+            "linking words with in",
+            "connectors",
+            "writing"
+          ],
+          "summary_low_confidence": true
+        }
+      ],
+      "end_page": 8
+    },
+    {
+      "number": 2,
+      "title": "Education for success",
+      "title_en": "Education for success",
+      "start_page": 9,
+      "lessons": [
+        {
+          "number": null,
+          "title": "School systems in different countries",
+          "title_en": "School systems in different countries",
+          "start_page": 9,
+          "end_page": 10,
+          "summary_ar": "قراءة ومناقشة أنظمة التعليم في دول مختلفة ناجحة تعليمياً ومقارنتها بمدارسنا.",
+          "summary_en": "Reading about and discussing school systems in different successful countries and comparing them with our own schools.",
+          "key_ideas_ar": [
+            "مقارنة أنظمة التعليم بين الدول",
+            "وصف الصفوف من الصور",
+            "مفردات التعليم"
+          ],
+          "key_ideas_en": [
+            "Comparing school systems across countries",
+            "Describing classrooms from pictures",
+            "Education vocabulary"
+          ],
+          "keywords_ar": [
+            "أنظمة التعليم",
+            "التعليم في فنلندا",
+            "مقارنة المدارس",
+            "التعليم الناجح"
+          ],
+          "keywords_en": [
+            "school systems",
+            "education in different countries",
+            "Finland education",
+            "education for success"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "Expressing hopes and wishes",
+          "title_en": "Expressing hopes and wishes",
+          "start_page": 11,
+          "end_page": 11,
+          "summary_ar": "التعبير عن الآمال والأمنيات باستخدام hope وwish وقواعد الأزمنة بعدهما.",
+          "summary_en": "Expressing hopes and wishes with hope and wish, and the verb tenses that follow them.",
+          "key_ideas_ar": [
+            "hope مع المضارع أو المستقبل",
+            "wish مع الماضي للتعبير عن أمنية غير واقعية",
+            "let's hope"
+          ],
+          "key_ideas_en": [
+            "hope + present/future",
+            "wish + past for unreal wishes",
+            "\"Let's hope...\""
+          ],
+          "keywords_ar": [
+            "hope و wish",
+            "الفرق بين hope و wish",
+            "أتمنى",
+            "الأمنيات"
+          ],
+          "keywords_en": [
+            "hope and wish",
+            "I wish",
+            "expressing hopes",
+            "wish + past"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "Words with prefixes (ex-, pre-, post-)",
+          "title_en": "Words with prefixes (ex-, pre-, post-)",
+          "start_page": 12,
+          "end_page": 17,
+          "summary_ar": "فهم معاني البادئات ex- وpre- وpost- واستخدامها في كلمات مثل pre-school وpostgraduate وex-teacher.",
+          "summary_en": "Understanding the prefixes ex-, pre- and post- and using them in words like pre-school, postgraduate and ex-teacher.",
+          "key_ideas_ar": [
+            "pre- بمعنى قبل",
+            "post- بمعنى بعد",
+            "ex- بمعنى سابق"
+          ],
+          "key_ideas_en": [
+            "pre- means before",
+            "post- means after",
+            "ex- means former"
+          ],
+          "keywords_ar": [
+            "البادئات",
+            "prefixes",
+            "pre post ex",
+            "معنى البادئة"
+          ],
+          "keywords_en": [
+            "prefixes",
+            "pre post ex",
+            "word formation",
+            "prefix meaning"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "Writing CVs",
+          "title_en": "Writing CVs",
+          "start_page": 12,
+          "end_page": 17,
+          "summary_ar": "كتابة سيرة ذاتية CV منظّمة تتضمن المعلومات الشخصية والتعليم والخبرات.",
+          "summary_en": "Writing a well-organised CV that includes personal details, education and experience.",
+          "key_ideas_ar": [
+            "أقسام السيرة الذاتية",
+            "ترتيب المعلومات بشكل واضح",
+            "مفردات التعليم والعمل"
+          ],
+          "key_ideas_en": [
+            "Sections of a CV",
+            "Presenting information clearly",
+            "Education and work vocabulary"
+          ],
+          "keywords_ar": [
+            "السيرة الذاتية",
+            "كتابة CV",
+            "سي في",
+            "السيرة الذاتية بالانجليزي"
+          ],
+          "keywords_en": [
+            "CV",
+            "writing a CV",
+            "curriculum vitae",
+            "resume"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 17
+    },
+    {
+      "number": 3,
+      "title": "Take care!",
+      "title_en": "Take care!",
+      "start_page": 18,
+      "lessons": [
+        {
+          "number": null,
+          "title": "Obligation and permission: have to, be allowed to",
+          "title_en": "Obligation and permission: have to, be allowed to",
+          "start_page": 20,
+          "end_page": 20,
+          "summary_ar": "التعبير عن الإلزام والسماح باستخدام have to وdon't have to وbe allowed to في الحاضر والماضي، في سياق قواعد السلامة.",
+          "summary_en": "Expressing obligation and permission with have to, don't have to and be allowed to in present and past, in the context of safety rules.",
+          "key_ideas_ar": [
+            "have to وhad to للإلزام",
+            "don't have to / didn't need to لعدم الضرورة",
+            "be allowed to وnot allowed to للسماح والمنع"
+          ],
+          "key_ideas_en": [
+            "have to / had to for obligation",
+            "don't have to / didn't need to for no necessity",
+            "be (not) allowed to for permission"
+          ],
+          "keywords_ar": [
+            "have to",
+            "allowed to",
+            "الإلزام والسماح",
+            "قوانين السلامة"
+          ],
+          "keywords_en": [
+            "have to",
+            "be allowed to",
+            "obligation and permission",
+            "safety rules"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "Fixed preposition + noun phrases",
+          "title_en": "Fixed preposition + noun phrases",
+          "start_page": 21,
+          "end_page": 22,
+          "summary_ar": "استخدام عبارات ثابتة من حرف جر واسم مثل on time وby mistake، مع مراجعة قوانين لبس الخوذة في دول مختلفة.",
+          "summary_en": "Using fixed preposition + noun phrases, while reviewing helmet laws for cyclists in different countries.",
+          "key_ideas_ar": [
+            "عبارات حرف جر + اسم",
+            "تكملة الجمل بالعبارة المناسبة",
+            "مراجعة have to وallowed to"
+          ],
+          "key_ideas_en": [
+            "Fixed preposition + noun phrases",
+            "Completing sentences with the right phrase",
+            "Reviewing have to and allowed to"
+          ],
+          "keywords_ar": [
+            "حرف جر واسم",
+            "عبارات ثابتة",
+            "prepositional phrases",
+            "خوذة الدراجة"
+          ],
+          "keywords_en": [
+            "preposition noun phrases",
+            "fixed phrases",
+            "prepositional phrases",
+            "helmet laws"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "Writing information from graphs and charts",
+          "title_en": "Writing information from graphs and charts",
+          "start_page": 23,
+          "end_page": 24,
+          "summary_ar": "كتابة فقرة تصف المعلومات في الرسوم البيانية، مثل معدلات معرفة القراءة والكتابة للرجال والنساء في فلسطين.",
+          "summary_en": "Writing a paragraph that describes information from graphs and charts, such as literacy rates for men and women in Palestine.",
+          "key_ideas_ar": [
+            "قراءة الرسم البياني",
+            "وصف الزيادة والنقصان والفجوة",
+            "كتابة ملخص للبيانات"
+          ],
+          "key_ideas_en": [
+            "Reading a graph",
+            "Describing increases, decreases and gaps",
+            "Writing a data summary"
+          ],
+          "keywords_ar": [
+            "وصف رسم بياني",
+            "كتابة تقرير",
+            "معدلات القراءة",
+            "الرسوم البيانية"
+          ],
+          "keywords_en": [
+            "describe a graph",
+            "charts",
+            "writing from data",
+            "literacy rates"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 24
+    },
+    {
+      "number": 4,
+      "title": "Going places",
+      "title_en": "Going places",
+      "start_page": 25,
+      "lessons": [
+        {
+          "number": null,
+          "title": "Being a tour guide",
+          "title_en": "Being a tour guide",
+          "start_page": 25,
+          "end_page": 26,
+          "summary_ar": "قراءة نص عن عمل المرشد السياحي ومناقشة مزايا هذه الوظيفة وما يريده السائحون.",
+          "summary_en": "Reading about working as a tour guide and discussing the job's advantages and what tourists want.",
+          "key_ideas_ar": [
+            "مهام المرشد السياحي",
+            "مزايا وعيوب الوظيفة",
+            "مفردات السياحة"
+          ],
+          "key_ideas_en": [
+            "Tasks of a tour guide",
+            "Advantages and disadvantages of the job",
+            "Tourism vocabulary"
+          ],
+          "keywords_ar": [
+            "مرشد سياحي",
+            "السياحة",
+            "وظيفة",
+            "tour guide"
+          ],
+          "keywords_en": [
+            "tour guide",
+            "tourism",
+            "going places",
+            "jobs"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "Expressing preferences with prefer and would rather",
+          "title_en": "Expressing preferences with prefer and would rather",
+          "start_page": 27,
+          "end_page": 28,
+          "summary_ar": "التعبير عن التفضيل باستخدام prefer...to وwould rather...than.",
+          "summary_en": "Expressing preferences with prefer...to and would rather...than.",
+          "key_ideas_ar": [
+            "prefer + اسم/فعل ing + to",
+            "would rather + فعل مجرد + than",
+            "المقارنة بين خيارين"
+          ],
+          "key_ideas_en": [
+            "prefer + noun/-ing + to",
+            "would rather + base verb + than",
+            "Comparing two options"
+          ],
+          "keywords_ar": [
+            "prefer",
+            "would rather",
+            "التفضيل",
+            "أفضل"
+          ],
+          "keywords_en": [
+            "prefer",
+            "would rather",
+            "expressing preferences",
+            "prefer to"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "Writing a job application form",
+          "title_en": "Writing a job application form",
+          "start_page": 29,
+          "end_page": 32,
+          "summary_ar": "تعبئة نموذج طلب وظيفة وكتابة رسالة مرافقة توضّح سبب التقدّم للعمل كمرشد سياحي.",
+          "summary_en": "Filling in a job application form and writing a covering letter explaining why you want to be a tour guide.",
+          "key_ideas_ar": [
+            "تعبئة نموذج طلب الوظيفة",
+            "كتابة رسالة مرافقة",
+            "عرض المهارات واللغات"
+          ],
+          "key_ideas_en": [
+            "Completing an application form",
+            "Writing a covering letter",
+            "Presenting skills and languages"
+          ],
+          "keywords_ar": [
+            "طلب وظيفة",
+            "نموذج طلب",
+            "رسالة تقديم",
+            "job application"
+          ],
+          "keywords_en": [
+            "job application form",
+            "covering letter",
+            "apply for a job"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 32
+    },
+    {
+      "number": 5,
+      "title": "The food on your table",
+      "title_en": "The food on your table",
+      "start_page": 33,
+      "lessons": [
+        {
+          "number": null,
+          "title": "The slow food movement",
+          "title_en": "The slow food movement",
+          "start_page": 33,
+          "end_page": 34,
+          "summary_ar": "قراءة نصوص عن حركة الطعام البطيء ومقارنة الطعام الطازج بالوجبات السريعة من حيث الطعم والصحة.",
+          "summary_en": "Reading texts about the slow food movement and comparing fresh food with fast food for taste and health.",
+          "key_ideas_ar": [
+            "فكرة حركة الطعام البطيء",
+            "المقارنة بين الطعام الصحي والسريع",
+            "قراءة نصوص متعددة بسرعة"
+          ],
+          "key_ideas_en": [
+            "The idea of the slow food movement",
+            "Healthy vs fast food",
+            "Skimming several texts"
+          ],
+          "keywords_ar": [
+            "الطعام البطيء",
+            "الوجبات السريعة",
+            "الأكل الصحي",
+            "slow food"
+          ],
+          "keywords_en": [
+            "slow food",
+            "fast food",
+            "healthy eating",
+            "food"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "Genetically modified crops",
+          "title_en": "Genetically modified crops",
+          "start_page": 35,
+          "end_page": 36,
+          "summary_ar": "قراءة نص عن المحاصيل المعدّلة وراثياً ومناقشة فوائدها ومخاوفها.",
+          "summary_en": "Reading a text about genetically modified crops and discussing their benefits and concerns.",
+          "key_ideas_ar": [
+            "معنى الجينات والتعديل الوراثي",
+            "مزايا ومخاوف المحاصيل المعدّلة",
+            "مفردات العلوم والزراعة"
+          ],
+          "key_ideas_en": [
+            "What genes and genetic modification are",
+            "Pros and cons of GM crops",
+            "Science and farming vocabulary"
+          ],
+          "keywords_ar": [
+            "المحاصيل المعدلة وراثيا",
+            "الهندسة الوراثية",
+            "GM food",
+            "الجينات"
+          ],
+          "keywords_en": [
+            "genetically modified crops",
+            "GM food",
+            "genes",
+            "GMO"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "Future continuous tense",
+          "title_en": "Future continuous tense",
+          "start_page": 37,
+          "end_page": 37,
+          "summary_ar": "زمن المستقبل المستمر will be + ing للحديث عن حدث سيكون جارياً في وقت محدّد في المستقبل.",
+          "summary_en": "The future continuous (will be + -ing) for an action that will be in progress at a set time in the future.",
+          "key_ideas_ar": [
+            "تكوين will be + فعل ing",
+            "حدث مستمر في وقت مستقبلي محدد",
+            "المقارنة مع المستقبل البسيط"
+          ],
+          "key_ideas_en": [
+            "Form: will be + -ing",
+            "Action in progress at a future time",
+            "Compared with future simple"
+          ],
+          "keywords_ar": [
+            "المستقبل المستمر",
+            "will be ing",
+            "future continuous",
+            "الأزمنة"
+          ],
+          "keywords_en": [
+            "future continuous",
+            "will be + ing",
+            "future tenses",
+            "grammar"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "Future perfect tense",
+          "title_en": "Future perfect tense",
+          "start_page": 38,
+          "end_page": 40,
+          "summary_ar": "زمن المستقبل التام will have + التصريف الثالث، وتكوين صفات مركبة من ظرف واسم مفعول مثل freshly cooked.",
+          "summary_en": "The future perfect (will have + past participle), and compound adjectives from adverb + past participle like freshly cooked.",
+          "key_ideas_ar": [
+            "تكوين will have + past participle",
+            "حدث سيكتمل قبل وقت محدد",
+            "صفات مثل well educated وbeautifully written"
+          ],
+          "key_ideas_en": [
+            "Form: will have + past participle",
+            "An action completed before a future time",
+            "Adjectives like well educated, beautifully written"
+          ],
+          "keywords_ar": [
+            "المستقبل التام",
+            "will have",
+            "future perfect",
+            "اسم المفعول"
+          ],
+          "keywords_en": [
+            "future perfect",
+            "will have done",
+            "past participle",
+            "compound adjectives"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "Writing recipes",
+          "title_en": "Writing recipes",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "كتابة وصفة طعام بخطوات واضحة ومرتّبة ومكوّنات محددة.",
+          "summary_en": "Writing a recipe with a clear ingredients list and ordered steps.",
+          "key_ideas_ar": [
+            "قائمة المكونات",
+            "خطوات مرتبة بأفعال الأمر",
+            "مفردات الطبخ"
+          ],
+          "key_ideas_en": [
+            "Ingredients list",
+            "Ordered steps using imperatives",
+            "Cooking vocabulary"
+          ],
+          "keywords_ar": [
+            "كتابة وصفة",
+            "وصفة طعام بالانجليزي",
+            "الطبخ"
+          ],
+          "keywords_en": [
+            "writing a recipe",
+            "recipe",
+            "cooking instructions"
+          ],
+          "summary_low_confidence": true
+        }
+      ],
+      "end_page": 40
+    },
+    {
+      "number": 6,
+      "title": "Amazing animals",
+      "title_en": "Amazing animals",
+      "start_page": 41,
+      "lessons": [
+        {
+          "number": null,
+          "title": "Animal habits",
+          "title_en": "Animal habits",
+          "start_page": 41,
+          "end_page": 42,
+          "summary_ar": "قراءة نص عن عادات وقدرات مدهشة لدى بعض الحيوانات.",
+          "summary_en": "Reading a text about the surprising habits and abilities of some animals.",
+          "key_ideas_ar": [
+            "قدرات الحيوانات المدهشة",
+            "عادات الحيوانات",
+            "مفردات الحيوانات والبيئات"
+          ],
+          "key_ideas_en": [
+            "Surprising animal abilities",
+            "Animal habits",
+            "Animal and habitat vocabulary"
+          ],
+          "keywords_ar": [
+            "حيوانات مدهشة",
+            "عادات الحيوانات",
+            "الحيوانات",
+            "amazing animals"
+          ],
+          "keywords_en": [
+            "amazing animals",
+            "animal habits",
+            "animal abilities",
+            "habitats"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "Endangered species",
+          "title_en": "Endangered species",
+          "start_page": 43,
+          "end_page": 44,
+          "summary_ar": "قراءة مدوّنة عن حيوان الباندا والحيوانات المهددة بالانقراض وأسباب تهديدها.",
+          "summary_en": "Reading a blog about pandas and endangered species and why they are threatened.",
+          "key_ideas_ar": [
+            "معنى الحيوانات المهددة بالانقراض",
+            "أسباب الانقراض مثل فقدان الموطن",
+            "قراءة مدونة"
+          ],
+          "key_ideas_en": [
+            "What endangered species are",
+            "Causes such as habitat loss",
+            "Reading a blog"
+          ],
+          "keywords_ar": [
+            "الحيوانات المهددة بالانقراض",
+            "الباندا",
+            "الانقراض",
+            "endangered"
+          ],
+          "keywords_en": [
+            "endangered species",
+            "pandas",
+            "extinction",
+            "habitat loss"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "Participle (-ing) phrases",
+          "title_en": "Participle (-ing) phrases",
+          "start_page": 45,
+          "end_page": 50,
+          "summary_ar": "استخدام العبارات التي تبدأ باسم الفاعل (-ing) لاختصار الجمل وربطها، مثل after losing their habitat.",
+          "summary_en": "Using participle (-ing) phrases to shorten and join sentences, e.g. \"after losing their habitat\".",
+          "key_ideas_ar": [
+            "اختصار الجملة بعبارة ing",
+            "الربط بعد after وbefore",
+            "دمج جملتين في جملة واحدة"
+          ],
+          "key_ideas_en": [
+            "Shortening clauses with -ing phrases",
+            "Using after/before + -ing",
+            "Combining two sentences"
+          ],
+          "keywords_ar": [
+            "عبارات ing",
+            "participle phrases",
+            "دمج الجمل",
+            "اسم الفاعل"
+          ],
+          "keywords_en": [
+            "participle phrases",
+            "-ing clauses",
+            "combining sentences",
+            "grammar"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "Prefixes and suffixes with en",
+          "title_en": "Prefixes and suffixes with en",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "استخدام البادئة واللاحقة en لتكوين أفعال من الصفات والأسماء.",
+          "summary_en": "Using en as a prefix and suffix to make verbs from adjectives and nouns.",
+          "key_ideas_ar": [
+            "البادئة en- لتكوين أفعال",
+            "اللاحقة -en لتكوين أفعال",
+            "تكوين الكلمات"
+          ],
+          "key_ideas_en": [
+            "Prefix en- to form verbs",
+            "Suffix -en to form verbs",
+            "Word formation"
+          ],
+          "keywords_ar": [
+            "البادئة en",
+            "اللاحقة en",
+            "تكوين الكلمات",
+            "prefix suffix"
+          ],
+          "keywords_en": [
+            "prefix en",
+            "suffix en",
+            "word formation",
+            "verbs from adjectives"
+          ],
+          "summary_low_confidence": true
+        }
+      ],
+      "end_page": 50
+    },
+    {
+      "number": 7,
+      "title": "Once upon a time",
+      "title_en": "Once upon a time",
+      "start_page": 51,
+      "lessons": [
+        {
+          "number": null,
+          "title": "Folk tales and fairy stories",
+          "title_en": "Folk tales and fairy stories",
+          "start_page": 51,
+          "end_page": 54,
+          "summary_ar": "قراءة مقدمة عن الحكايات الشعبية والخرافية ومناقشة أصولها وقِدمها.",
+          "summary_en": "Reading an introduction to folk tales and fairy stories and discussing where they come from and how old they are.",
+          "key_ideas_ar": [
+            "ما الحكايات الشعبية والخرافية",
+            "أصول القصص الشعبية",
+            "التنبؤ بمحتوى القصة من الصور"
+          ],
+          "key_ideas_en": [
+            "What folk tales and fairy stories are",
+            "Origins of folk stories",
+            "Predicting a story from pictures"
+          ],
+          "keywords_ar": [
+            "الحكايات الشعبية",
+            "القصص الخرافية",
+            "كان يا ما كان",
+            "folk tales"
+          ],
+          "keywords_en": [
+            "folk tales",
+            "fairy stories",
+            "once upon a time",
+            "stories"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "Defining and non-defining relative pronouns",
+          "title_en": "Defining and non-defining relative pronouns",
+          "start_page": 55,
+          "end_page": 55,
+          "summary_ar": "التمييز بين جمل الصلة المحددة وغير المحددة باستخدام who وwhich وthat.",
+          "summary_en": "Telling defining and non-defining relative clauses apart, using who, which and that.",
+          "key_ideas_ar": [
+            "جمل الصلة المحددة بدون فواصل",
+            "جمل الصلة غير المحددة بين فاصلتين",
+            "متى نستخدم that"
+          ],
+          "key_ideas_en": [
+            "Defining clauses have no commas",
+            "Non-defining clauses go between commas",
+            "When \"that\" can be used"
+          ],
+          "keywords_ar": [
+            "ضمائر الوصل",
+            "who which that",
+            "relative clauses",
+            "جمل الصلة"
+          ],
+          "keywords_en": [
+            "relative pronouns",
+            "defining relative clauses",
+            "non-defining",
+            "who which that"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "Using relative pronouns to add extra information",
+          "title_en": "Using relative pronouns to add extra information",
+          "start_page": 56,
+          "end_page": 57,
+          "summary_ar": "ربط جملتين قصيرتين بضمير وصل لإضافة معلومات، ومعرفة متى يمكن حذف that.",
+          "summary_en": "Joining two short sentences with a relative pronoun to add information, and knowing when \"that\" can be left out.",
+          "key_ideas_ar": [
+            "دمج جملتين بضمير وصل",
+            "حذف ضمير الوصل عندما يكون مفعولاً",
+            "إضافة معلومات إضافية"
+          ],
+          "key_ideas_en": [
+            "Combining two sentences with a relative pronoun",
+            "Omitting the pronoun when it is the object",
+            "Adding extra information"
+          ],
+          "keywords_ar": [
+            "دمج الجمل",
+            "حذف that",
+            "relative pronouns",
+            "ضمائر الوصل"
+          ],
+          "keywords_en": [
+            "joining sentences",
+            "omit that",
+            "relative pronouns",
+            "extra information"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "Telling and summarising stories",
+          "title_en": "Telling and summarising stories",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "رواية قصة وتلخيصها بترتيب الأحداث واستخدام أدوات الربط الزمنية.",
+          "summary_en": "Telling and summarising a story by ordering events and using time linkers.",
+          "key_ideas_ar": [
+            "ترتيب أحداث القصة",
+            "تلخيص القصة بإيجاز",
+            "أدوات الربط الزمنية"
+          ],
+          "key_ideas_en": [
+            "Ordering story events",
+            "Summarising a story briefly",
+            "Time linkers"
+          ],
+          "keywords_ar": [
+            "تلخيص قصة",
+            "رواية قصة",
+            "كتابة ملخص",
+            "summary"
+          ],
+          "keywords_en": [
+            "summarising a story",
+            "storytelling",
+            "story summary",
+            "sequence words"
+          ],
+          "summary_low_confidence": true
+        }
+      ],
+      "end_page": 57
+    },
+    {
+      "number": 8,
+      "title": "Political systems",
+      "title_en": "Political systems",
+      "start_page": 58,
+      "lessons": [
+        {
+          "number": null,
+          "title": "Describing systems of government",
+          "title_en": "Describing systems of government",
+          "start_page": 58,
+          "end_page": 59,
+          "summary_ar": "وصف أنظمة الحكم من خلال اختبار ومعلومات عن المملكة المتحدة ومقارنتها بدول أخرى.",
+          "summary_en": "Describing systems of government through a quiz and facts about the UK, compared with other countries.",
+          "key_ideas_ar": [
+            "مكونات المملكة المتحدة",
+            "مفردات الحكم مثل parliament وmonarchy",
+            "مقارنة أنظمة الحكم"
+          ],
+          "key_ideas_en": [
+            "Parts of the UK",
+            "Government words like parliament, monarchy",
+            "Comparing systems of government"
+          ],
+          "keywords_ar": [
+            "أنظمة الحكم",
+            "المملكة المتحدة",
+            "البرلمان",
+            "political systems"
+          ],
+          "keywords_en": [
+            "political systems",
+            "system of government",
+            "UK",
+            "parliament"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "Different tenses in the passive form",
+          "title_en": "Different tenses in the passive form",
+          "start_page": 60,
+          "end_page": 60,
+          "summary_ar": "المبني للمجهول في الأزمنة المختلفة: المضارع والمستمر والتام والماضي والمستقبل.",
+          "summary_en": "The passive voice in different tenses: present, continuous, perfect, past and future.",
+          "key_ideas_ar": [
+            "تكوين المبني للمجهول be + past participle",
+            "المبني للمجهول في كل زمن",
+            "متى نستخدمه"
+          ],
+          "key_ideas_en": [
+            "Form: be + past participle",
+            "Passive in each tense",
+            "When to use the passive"
+          ],
+          "keywords_ar": [
+            "المبني للمجهول",
+            "passive voice",
+            "الأزمنة",
+            "الجمل المبنية للمجهول"
+          ],
+          "keywords_en": [
+            "passive voice",
+            "passive tenses",
+            "be + past participle",
+            "grammar"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "Passive forms without tenses",
+          "title_en": "Passive forms without tenses",
+          "start_page": 61,
+          "end_page": 62,
+          "summary_ar": "استخدام المبني للمجهول بعد الأفعال الناقصة وفي صيغ دون زمن، وتكملة الجمل بالصيغة الصحيحة.",
+          "summary_en": "Using passive forms after modals and in forms without a tense, and completing sentences with the correct passive.",
+          "key_ideas_ar": [
+            "المبني للمجهول بعد can وmust وshould",
+            "صيغ مثل to be done وbeing done",
+            "اختيار الزمن الصحيح"
+          ],
+          "key_ideas_en": [
+            "Passive after modals like can, must, should",
+            "Forms like \"to be done\" and \"being done\"",
+            "Choosing the correct tense"
+          ],
+          "keywords_ar": [
+            "المبني للمجهول مع الأفعال الناقصة",
+            "passive",
+            "to be done",
+            "تمارين المبني للمجهول"
+          ],
+          "keywords_en": [
+            "passive with modals",
+            "passive infinitive",
+            "to be done",
+            "passive exercises"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "Describing the stages of a process",
+          "title_en": "Describing the stages of a process",
+          "start_page": 63,
+          "end_page": 66,
+          "summary_ar": "وصف مراحل عملية مثل صناعة القوانين، وكتابة فقرة مشابهة عن فلسطين.",
+          "summary_en": "Describing the stages of a process such as law-making, and writing a similar paragraph about Palestine.",
+          "key_ideas_ar": [
+            "أدوات الترتيب first وthen وfinally",
+            "استخدام المبني للمجهول في وصف العمليات",
+            "معلومات عن فلسطين"
+          ],
+          "key_ideas_en": [
+            "Sequence words first, then, finally",
+            "Using the passive to describe a process",
+            "Facts about Palestine"
+          ],
+          "keywords_ar": [
+            "مراحل عملية",
+            "صناعة القوانين",
+            "كتابة فقرة",
+            "فلسطين"
+          ],
+          "keywords_en": [
+            "stages of a process",
+            "law-making process",
+            "sequencing",
+            "Palestine"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 66
+    }
+  ]
+}

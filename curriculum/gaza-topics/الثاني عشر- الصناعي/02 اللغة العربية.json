@@ -1,0 +1,477 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 12,
+  "track": "الصناعي",
+  "section": "الثاني عشر- الصناعي",
+  "subject": "اللغة العربية",
+  "subject_en": "Arabic Language",
+  "language": "ar",
+  "book_title": "اللغة العربية - الثاني عشر - المسار المهني (الصناعي) - الرزمة التعليمية",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/storage/app/gaza/subjects/12v/%D8%B9%D8%B1%D8%A8%D9%8A%20%D9%85%D9%87%D9%86%D9%8A%20%D9%A1%D9%A2%20%D8%AC%D9%85%D9%8A%D8%B9%20%D8%A7%D9%84%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9%20%D8%BA%D8%B2%D8%A9.pdf",
+  "pdf": "gaza/الثاني عشر- الصناعي/02 اللغة العربية.pdf",
+  "page_count": 80,
+  "same_book_as": [],
+  "notes": "Units untitled; each unit is a set of branch sections (reading, grammar, poetry, writing) listed as lessons prefixed with the branch. TOC on page 2 gives printed pages, offset +2/+3 because of inserted worksheets, so start pages come from body headings. Worksheets (ورقة عمل) and end-of-unit tests (اختبار تقويمي) omitted.",
+  "units": [
+    {
+      "number": 1,
+      "title": null,
+      "title_en": "Unit 1",
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": null,
+          "title": "المطالعة: نعم سابغات",
+          "title_en": "Reading: Abundant blessings",
+          "start_page": 5,
+          "end_page": 7,
+          "summary_ar": "نص من الآيات القرآنية يتناول نعم الله التي لا تحصى والدعوة إلى التأمل في الكون للاستدلال على وحدانية الخالق.",
+          "summary_en": "A Quranic passage about God's countless blessings and the call to reflect on the universe as evidence of the Creator's oneness.",
+          "key_ideas_ar": [
+            "نعم الله الظاهرة والباطنة",
+            "التأمل في الكون",
+            "الأفكار الرئيسة في النص"
+          ],
+          "key_ideas_en": [
+            "Visible and hidden blessings",
+            "Reflecting on the universe",
+            "Main ideas of the text"
+          ],
+          "keywords_ar": [
+            "نعم سابغات",
+            "نعم الله",
+            "مطالعة توجيهي"
+          ],
+          "keywords_en": [
+            "abundant blessings",
+            "reading",
+            "reflection"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد: المبتدأ والخبر",
+          "title_en": "Grammar: Subject and predicate of the nominal sentence",
+          "start_page": 8,
+          "end_page": 13,
+          "summary_ar": "المبتدأ والخبر: أنواع الخبر (مفرد وجملة وشبه جملة)، ومواضع تقديم الخبر وحذف المبتدأ أو الخبر.",
+          "summary_en": "Subject and predicate: types of predicate (single word, clause, phrase), when the predicate comes first, and omission.",
+          "key_ideas_ar": [
+            "أنواع الخبر",
+            "تقديم الخبر على المبتدأ",
+            "إعراب المبتدأ والخبر"
+          ],
+          "key_ideas_en": [
+            "Types of predicate",
+            "Fronting the predicate",
+            "Parsing subject and predicate"
+          ],
+          "keywords_ar": [
+            "المبتدأ والخبر",
+            "الجملة الاسمية",
+            "أنواع الخبر"
+          ],
+          "keywords_en": [
+            "mubtada and khabar",
+            "nominal sentence",
+            "Arabic grammar"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "النص الشعري: رسالة إلى صديق قديم",
+          "title_en": "Poetry: A letter to an old friend",
+          "start_page": 14,
+          "end_page": 19,
+          "summary_ar": "قصيدة للشاعر الفلسطيني عبد اللطيف عقل يعاتب فيها صديقًا دعاه إلى الهجرة، ويؤكد تمسكه بأرضه.",
+          "summary_en": "A poem by Palestinian poet Abdul Latif Aqel reproaching a friend who urged him to emigrate, affirming his attachment to his land.",
+          "key_ideas_ar": [
+            "التعريف بالشاعر",
+            "فكرة التمسك بالأرض ورفض الهجرة",
+            "شرح الأبيات وصورها"
+          ],
+          "key_ideas_en": [
+            "About the poet",
+            "Holding on to the land, rejecting emigration",
+            "Explaining verses and imagery"
+          ],
+          "keywords_ar": [
+            "رسالة إلى صديق قديم",
+            "عبد اللطيف عقل",
+            "شعر فلسطيني"
+          ],
+          "keywords_en": [
+            "letter to an old friend",
+            "Abdul Latif Aqel",
+            "Palestinian poetry"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد: كان وأخواتها",
+          "title_en": "Grammar: Kana and its sisters",
+          "start_page": 20,
+          "end_page": 24,
+          "summary_ar": "كان وأخواتها: عملها في الجملة الاسمية ومعانيها، وتقديم الخبر على الاسم، وإعرابها.",
+          "summary_en": "Kana and its sisters: their effect on the nominal sentence, their meanings, fronting the predicate, and parsing.",
+          "key_ideas_ar": [
+            "عمل كان وأخواتها",
+            "معاني الأفعال الناسخة",
+            "تقديم الخبر وإعرابه"
+          ],
+          "key_ideas_en": [
+            "How kana and its sisters work",
+            "Meanings of these verbs",
+            "Fronting and parsing"
+          ],
+          "keywords_ar": [
+            "كان وأخواتها",
+            "الأفعال الناسخة",
+            "اسم كان وخبرها"
+          ],
+          "keywords_en": [
+            "kana and its sisters",
+            "copula verbs",
+            "Arabic grammar"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "التعبير: كتابة قصة",
+          "title_en": "Writing: A short story",
+          "start_page": 25,
+          "end_page": 30,
+          "summary_ar": "تدريبات على كان وأخواتها، وكتابة قصة قصيرة بعناصرها.",
+          "summary_en": "Exercises on kana and its sisters, and writing a short story with its elements.",
+          "key_ideas_ar": [
+            "عناصر القصة",
+            "كتابة قصة قصيرة",
+            "تدريبات نحوية"
+          ],
+          "key_ideas_en": [
+            "Story elements",
+            "Writing a short story",
+            "Grammar exercises"
+          ],
+          "keywords_ar": [
+            "كتابة قصة",
+            "تعبير",
+            "عناصر القصة"
+          ],
+          "keywords_en": [
+            "short story writing",
+            "composition",
+            "story elements"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 30
+    },
+    {
+      "number": 2,
+      "title": null,
+      "title_en": "Unit 2",
+      "start_page": 31,
+      "lessons": [
+        {
+          "number": null,
+          "title": "المطالعة: ورق العنب",
+          "title_en": "Reading: Vine leaves (short story)",
+          "start_page": 32,
+          "end_page": 37,
+          "summary_ar": "قصة \"ورق العنب\" للكاتب التونسي خير الدين جمعة عن طفل يحاول فهم عبارة يرددها أبوه عن فقدان البيت والذاكرة.",
+          "summary_en": "The short story \"Vine Leaves\" by Tunisian writer Khayr al-Din Jum'a about a child trying to understand a phrase his father repeats about losing home and memory.",
+          "key_ideas_ar": [
+            "أحداث القصة وشخصياتها",
+            "الفكرة والرمز",
+            "عناصر القصة"
+          ],
+          "key_ideas_en": [
+            "Plot and characters",
+            "Theme and symbolism",
+            "Story elements"
+          ],
+          "keywords_ar": [
+            "ورق العنب",
+            "قصة قصيرة",
+            "خير الدين جمعة"
+          ],
+          "keywords_en": [
+            "vine leaves",
+            "short story",
+            "reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "النص الشعري: بغداد",
+          "title_en": "Poetry: Baghdad",
+          "start_page": 38,
+          "end_page": 41,
+          "summary_ar": "قصيدة \"بغداد\" للشاعر العراقي محمد مهدي الجواهري كتبها من منفاه في دمشق، مع التعريف به وشرح الأبيات.",
+          "summary_en": "The poem \"Baghdad\" by Iraqi poet Muhammad Mahdi al-Jawahiri, written in exile in Damascus, with his biography and explanation.",
+          "key_ideas_ar": [
+            "التعريف بالجواهري",
+            "مناسبة القصيدة",
+            "شرح الأبيات وصورها"
+          ],
+          "key_ideas_en": [
+            "About al-Jawahiri",
+            "Occasion of the poem",
+            "Explaining verses and imagery"
+          ],
+          "keywords_ar": [
+            "قصيدة بغداد",
+            "الجواهري",
+            "شعر عراقي"
+          ],
+          "keywords_en": [
+            "Baghdad poem",
+            "al-Jawahiri",
+            "Arabic poetry"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد: إن وأخواتها",
+          "title_en": "Grammar: Inna and its sisters",
+          "start_page": 42,
+          "end_page": 46,
+          "summary_ar": "إن وأخواتها: عملها ومعانيها (التوكيد والتشبيه والاستدراك والتمني والترجي)، وأنواع خبرها وإعرابها.",
+          "summary_en": "Inna and its sisters: their effect and meanings (emphasis, simile, correction, wishing, hoping), types of predicate, and parsing.",
+          "key_ideas_ar": [
+            "عمل إن وأخواتها",
+            "معاني الحروف الناسخة",
+            "إعراب اسمها وخبرها"
+          ],
+          "key_ideas_en": [
+            "How inna and its sisters work",
+            "Meanings of these particles",
+            "Parsing their noun and predicate"
+          ],
+          "keywords_ar": [
+            "إن وأخواتها",
+            "الحروف الناسخة",
+            "اسم إن وخبرها"
+          ],
+          "keywords_en": [
+            "inna and its sisters",
+            "Arabic grammar",
+            "particles"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 46
+    },
+    {
+      "number": 3,
+      "title": null,
+      "title_en": "Unit 3",
+      "start_page": 47,
+      "lessons": [
+        {
+          "number": null,
+          "title": "المطالعة: مسرحية غروب الأندلس",
+          "title_en": "Reading: The play \"Sunset of Andalusia\"",
+          "start_page": 48,
+          "end_page": 54,
+          "summary_ar": "مشاهد من مسرحية \"غروب الأندلس\" الشعرية لعزيز أباظة تصور حال غرناطة المحاصرة في أيامها الأخيرة.",
+          "summary_en": "Scenes from Aziz Abaza's verse play \"Sunset of Andalusia\" showing besieged Granada in its last days.",
+          "key_ideas_ar": [
+            "المسرحية الشعرية",
+            "الشخصيات والحوار",
+            "سقوط الأندلس"
+          ],
+          "key_ideas_en": [
+            "Verse drama",
+            "Characters and dialogue",
+            "Fall of Andalusia"
+          ],
+          "keywords_ar": [
+            "غروب الأندلس",
+            "عزيز أباظة",
+            "مسرحية شعرية",
+            "الأندلس"
+          ],
+          "keywords_en": [
+            "Sunset of Andalusia",
+            "Aziz Abaza",
+            "verse play",
+            "Andalusia"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد: الفاعل",
+          "title_en": "Grammar: The agent (subject of a verbal sentence)",
+          "start_page": 55,
+          "end_page": 61,
+          "summary_ar": "الفاعل: تعريفه وصوره (اسم ظاهر وضمير ومصدر مؤول)، وأحكامه وإعرابه.",
+          "summary_en": "The agent (fa'il): its definition, forms (noun, pronoun, interpreted infinitive), rules and parsing.",
+          "key_ideas_ar": [
+            "تعريف الفاعل",
+            "صور الفاعل",
+            "تذكير الفعل وتأنيثه مع الفاعل"
+          ],
+          "key_ideas_en": [
+            "Definition of the agent",
+            "Forms of the agent",
+            "Verb agreement with the agent"
+          ],
+          "keywords_ar": [
+            "الفاعل",
+            "إعراب الفاعل",
+            "الجملة الفعلية"
+          ],
+          "keywords_en": [
+            "fa'il",
+            "agent",
+            "verbal sentence"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 61
+    },
+    {
+      "number": 4,
+      "title": null,
+      "title_en": "Unit 4",
+      "start_page": 62,
+      "lessons": [
+        {
+          "number": null,
+          "title": "المطالعة: أمرني خليلي",
+          "title_en": "Reading: My beloved friend commanded me (hadith)",
+          "start_page": 63,
+          "end_page": 65,
+          "summary_ar": "أحاديث نبوية في القيم والأخلاق كحرمة دم المسلم وحسن الخلق والنصح.",
+          "summary_en": "Prophetic hadiths on values and morals such as the sanctity of life, good character and giving sincere advice.",
+          "key_ideas_ar": [
+            "القيم الأخلاقية",
+            "حسن الخلق",
+            "النصح والإرشاد"
+          ],
+          "key_ideas_en": [
+            "Moral values",
+            "Good character",
+            "Sincere advice"
+          ],
+          "keywords_ar": [
+            "أمرني خليلي",
+            "أحاديث نبوية",
+            "الأخلاق"
+          ],
+          "keywords_en": [
+            "hadith",
+            "morals",
+            "good character"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد: المفعول به",
+          "title_en": "Grammar: The direct object",
+          "start_page": 66,
+          "end_page": 71,
+          "summary_ar": "المفعول به: تعريفه وصوره (اسم ظاهر وضمير وجملة)، وتقديمه وإعرابه.",
+          "summary_en": "The direct object: its definition, forms (noun, pronoun, clause), fronting and parsing.",
+          "key_ideas_ar": [
+            "تعريف المفعول به",
+            "صور المفعول به",
+            "تقديمه على الفعل والفاعل"
+          ],
+          "key_ideas_en": [
+            "Definition of the object",
+            "Forms of the object",
+            "Fronting the object"
+          ],
+          "keywords_ar": [
+            "المفعول به",
+            "إعراب المفعول به",
+            "الجملة الفعلية"
+          ],
+          "keywords_en": [
+            "direct object",
+            "maf'ul bihi",
+            "Arabic grammar"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد: نائب الفاعل",
+          "title_en": "Grammar: The passive subject",
+          "start_page": 72,
+          "end_page": 75,
+          "summary_ar": "نائب الفاعل: بناء الفعل للمجهول وما ينوب عن الفاعل وإعرابه.",
+          "summary_en": "The passive subject: forming the passive verb, what replaces the agent, and parsing.",
+          "key_ideas_ar": [
+            "بناء الفعل للمجهول",
+            "صور نائب الفاعل",
+            "إعرابه"
+          ],
+          "key_ideas_en": [
+            "Forming the passive verb",
+            "Forms of the passive subject",
+            "Parsing"
+          ],
+          "keywords_ar": [
+            "نائب الفاعل",
+            "المبني للمجهول",
+            "الفعل المبني للمجهول"
+          ],
+          "keywords_en": [
+            "passive subject",
+            "passive voice",
+            "Arabic grammar"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "التعبير: كتابة مقالة",
+          "title_en": "Writing: An essay",
+          "start_page": 76,
+          "end_page": 80,
+          "summary_ar": "كتابة مقالة مستمدة من بيت شعر لأحمد شوقي عن الأخلاق، مع ورقة عمل في المفعول به.",
+          "summary_en": "Writing an essay based on a line of poetry by Ahmad Shawqi about morals, with a worksheet on the direct object.",
+          "key_ideas_ar": [
+            "كتابة مقالة",
+            "عناصر المقالة",
+            "مراجعة المفعول به"
+          ],
+          "key_ideas_en": [
+            "Essay writing",
+            "Essay structure",
+            "Review of the direct object"
+          ],
+          "keywords_ar": [
+            "كتابة مقالة",
+            "تعبير",
+            "الأخلاق"
+          ],
+          "keywords_en": [
+            "essay writing",
+            "composition",
+            "morals"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 80
+    }
+  ]
+}

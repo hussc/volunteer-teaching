@@ -1,0 +1,566 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 12,
+  "track": "صناعي - علم الصناعة",
+  "section": "الثاني عشر - صناعي - علم الصناعة",
+  "subject": "النجارة والديكور",
+  "subject_en": "Carpentry and Decoration (Industrial Science)",
+  "language": "ar",
+  "book_title": "النجارة (نظري وعملي) - الصف الثاني عشر - الفرع الصناعي - رزمة تعليمية - غزة",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Industrial/Industrial_science/%D8%A7%D9%84%D9%86%D8%AC%D8%A7%D8%B1%D8%A9%20%D9%88%D8%A7%D9%84%D8%AF%D9%8A%D9%83%D9%88%D8%B1.pdf",
+  "pdf": "gaza/الثاني عشر - صناعي - علم الصناعة/04 النجارة والديكور.pdf",
+  "page_count": 71,
+  "same_book_as": [],
+  "notes": "Condensed Gaza learning package of the Grade 12 carpentry book. Page 2 holds the full book TOC (printed pages), but the package omits several learning situations (موقف تعليمي تعلمي): unit 2 sit. 2 (single bed, appears instead as a case study at the end of unit 1), unit 3 sit. 4, all four situations of unit 4 (only its machine-theory pages are kept), all of unit 5 (interior decoration, incl. CNC), and unit 6 sits. 2-3. Lessons are the learning situations, numbered as in the book. Year not printed; 2024 assumed from the learning-package series.",
+  "units": [
+    {
+      "number": 1,
+      "title": "غرفة النوم الرئيسة",
+      "title_en": "The master bedroom",
+      "start_page": 3,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "تنفيذ خزانة ملابس",
+          "title_en": "Making a wardrobe",
+          "start_page": 6,
+          "end_page": 10,
+          "summary_ar": "تنفيذ خزانة ملابس لغرفة نوم رئيسة وفق طلب الزبون: جمع البيانات عن الشكل والقياسات ونوع الخشب، ثم التخطيط والتنفيذ والتشطيب والتسليم.",
+          "summary_en": "Making a wardrobe for a master bedroom to a customer's order: collecting data on shape, dimensions and wood type, then planning, building, finishing and delivering.",
+          "key_ideas_ar": [
+            "جمع البيانات من الزبون عن الشكل والقياسات",
+            "اختيار نوع الخشب والقياسات المناسبة",
+            "تخطيط خطوات العمل والتنفيذ",
+            "التشطيب والتسليم"
+          ],
+          "key_ideas_en": [
+            "Collecting customer data on shape and size",
+            "Choosing wood type and dimensions",
+            "Planning and carrying out the work",
+            "Finishing and delivery"
+          ],
+          "keywords_ar": [
+            "خزانة ملابس",
+            "غرفة نوم",
+            "نجارة",
+            "منجرة"
+          ],
+          "keywords_en": [
+            "wardrobe",
+            "bedroom furniture",
+            "carpentry",
+            "woodwork"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "عمل سرير مزدوج",
+          "title_en": "Making a double bed",
+          "start_page": 11,
+          "end_page": 14,
+          "summary_ar": "تنفيذ سرير مزدوج لغرفة نوم رئيسة وفق طلب الزبون: جمع البيانات عن الشكل والقياسات ونوع الخشب، ثم التخطيط والتنفيذ والتشطيب والتسليم.",
+          "summary_en": "Making a double bed for a master bedroom to a customer's order: collecting data on shape, dimensions and wood type, then planning, building, finishing and delivering.",
+          "key_ideas_ar": [
+            "جمع البيانات من الزبون عن الشكل والقياسات",
+            "اختيار نوع الخشب والقياسات المناسبة",
+            "تخطيط خطوات العمل والتنفيذ",
+            "التشطيب والتسليم"
+          ],
+          "key_ideas_en": [
+            "Collecting customer data on shape and size",
+            "Choosing wood type and dimensions",
+            "Planning and carrying out the work",
+            "Finishing and delivery"
+          ],
+          "keywords_ar": [
+            "سرير مزدوج",
+            "تخت",
+            "نجارة",
+            "منجرة"
+          ],
+          "keywords_en": [
+            "double bed",
+            "bed frame",
+            "carpentry",
+            "woodwork"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "عمل كمودينات",
+          "title_en": "Making bedside tables",
+          "start_page": 15,
+          "end_page": 18,
+          "summary_ar": "تنفيذ زوج من الكمودينات للسرير المزدوج وفق طلب الزبون: جمع البيانات عن الشكل والقياسات ونوع الخشب، ثم التخطيط والتنفيذ والتشطيب والتسليم.",
+          "summary_en": "Making a pair of bedside tables for a double bed to a customer's order: collecting data on shape, dimensions and wood type, then planning, building, finishing and delivering.",
+          "key_ideas_ar": [
+            "جمع البيانات من الزبون عن الشكل والقياسات",
+            "اختيار نوع الخشب والقياسات المناسبة",
+            "تخطيط خطوات العمل والتنفيذ",
+            "التشطيب والتسليم"
+          ],
+          "key_ideas_en": [
+            "Collecting customer data on shape and size",
+            "Choosing wood type and dimensions",
+            "Planning and carrying out the work",
+            "Finishing and delivery"
+          ],
+          "keywords_ar": [
+            "كمودينا",
+            "كومودينو",
+            "نجارة",
+            "منجرة"
+          ],
+          "keywords_en": [
+            "bedside table",
+            "nightstand",
+            "carpentry",
+            "woodwork"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "تنفيذ تواليت وشمّاعة (علّاقة ملابس)",
+          "title_en": "Making a dressing table and clothes hanger",
+          "start_page": 19,
+          "end_page": 24,
+          "summary_ar": "تنفيذ تواليت وشماعة (علاقة ملابس) وفق طلب الزبون: جمع البيانات عن الشكل والقياسات ونوع الخشب، ثم التخطيط والتنفيذ والتشطيب والتسليم.",
+          "summary_en": "Making a dressing table and a clothes hanger to a customer's order: collecting data on shape, dimensions and wood type, then planning, building, finishing and delivering.",
+          "key_ideas_ar": [
+            "جمع البيانات من الزبون عن الشكل والقياسات",
+            "اختيار نوع الخشب والقياسات المناسبة",
+            "تخطيط خطوات العمل والتنفيذ",
+            "التشطيب والتسليم"
+          ],
+          "key_ideas_en": [
+            "Collecting customer data on shape and size",
+            "Choosing wood type and dimensions",
+            "Planning and carrying out the work",
+            "Finishing and delivery"
+          ],
+          "keywords_ar": [
+            "تواليت",
+            "شماعة",
+            "علاقة ملابس",
+            "نجارة",
+            "منجرة"
+          ],
+          "keywords_en": [
+            "dressing table",
+            "clothes hanger",
+            "carpentry",
+            "woodwork"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "دراسة حالة: عمل سرير مفرد",
+          "title_en": "Case study: making a single bed",
+          "start_page": 25,
+          "end_page": 25,
+          "summary_ar": "دراسة حالة لتطبيق خطوات العمل الكاملة في عمل سرير مفرد لغرف فندق، مع مشروع الوحدة لتنفيذ كمودينا بقياسات محددة.",
+          "summary_en": "A case study applying the full work steps to make single beds for hotel rooms, plus a unit project to build a bedside table to given dimensions.",
+          "key_ideas_ar": [
+            "تطبيق خطوات العمل الكاملة",
+            "تنفيذ سرير مفرد",
+            "مشروع كمودينا بجرار ودرفة"
+          ],
+          "key_ideas_en": [
+            "Applying the complete work steps",
+            "Making a single bed",
+            "Project: bedside table with drawer and door"
+          ],
+          "keywords_ar": [
+            "سرير مفرد",
+            "دراسة حالة",
+            "مشروع الوحدة",
+            "نجارة"
+          ],
+          "keywords_en": [
+            "single bed",
+            "case study",
+            "unit project",
+            "carpentry"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 25
+    },
+    {
+      "number": 2,
+      "title": "غرفة نوم الأطفال",
+      "title_en": "The children's bedroom",
+      "start_page": 26,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "تنفيذ خزانة ملابس أطفال",
+          "title_en": "Making a children's wardrobe",
+          "start_page": 27,
+          "end_page": 30,
+          "summary_ar": "تنفيذ خزانة ملابس لغرفة نوم أطفال وفق طلب الزبون: جمع البيانات عن الشكل والقياسات ونوع الخشب، ثم التخطيط والتنفيذ والتشطيب والتسليم.",
+          "summary_en": "Making a wardrobe for a children's bedroom to a customer's order: collecting data on shape, dimensions and wood type, then planning, building, finishing and delivering.",
+          "key_ideas_ar": [
+            "جمع البيانات من الزبون عن الشكل والقياسات",
+            "اختيار نوع الخشب والقياسات المناسبة",
+            "تخطيط خطوات العمل والتنفيذ",
+            "التشطيب والتسليم"
+          ],
+          "key_ideas_en": [
+            "Collecting customer data on shape and size",
+            "Choosing wood type and dimensions",
+            "Planning and carrying out the work",
+            "Finishing and delivery"
+          ],
+          "keywords_ar": [
+            "خزانة أطفال",
+            "غرفة أطفال",
+            "نجارة",
+            "منجرة"
+          ],
+          "keywords_en": [
+            "children's wardrobe",
+            "kids bedroom",
+            "carpentry",
+            "woodwork"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "تنفيذ مكتب مع مكتبة",
+          "title_en": "Making a desk with bookshelf",
+          "start_page": 31,
+          "end_page": 37,
+          "summary_ar": "تنفيذ مكتب مع مكتبة لغرفة نوم أطفال وفق طلب الزبون: جمع البيانات عن الشكل والقياسات ونوع الخشب، ثم التخطيط والتنفيذ والتشطيب والتسليم.",
+          "summary_en": "Making a desk with a bookshelf for a children's room to a customer's order: collecting data on shape, dimensions and wood type, then planning, building, finishing and delivering.",
+          "key_ideas_ar": [
+            "جمع البيانات من الزبون عن الشكل والقياسات",
+            "اختيار نوع الخشب والقياسات المناسبة",
+            "تخطيط خطوات العمل والتنفيذ",
+            "التشطيب والتسليم"
+          ],
+          "key_ideas_en": [
+            "Collecting customer data on shape and size",
+            "Choosing wood type and dimensions",
+            "Planning and carrying out the work",
+            "Finishing and delivery"
+          ],
+          "keywords_ar": [
+            "مكتب",
+            "مكتبة",
+            "رفوف كتب",
+            "نجارة",
+            "منجرة"
+          ],
+          "keywords_en": [
+            "desk",
+            "bookshelf",
+            "carpentry",
+            "woodwork"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 37
+    },
+    {
+      "number": 3,
+      "title": "المطابخ",
+      "title_en": "Kitchens",
+      "start_page": 38,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "عمل خزائن مطبخ سفلية",
+          "title_en": "Making lower kitchen cabinets",
+          "start_page": 40,
+          "end_page": 45,
+          "summary_ar": "تنفيذ خزائن مطبخ سفلية حسب الميزانية وفق طلب الزبون: جمع البيانات عن الشكل والقياسات ونوع الخشب، ثم التخطيط والتنفيذ والتشطيب والتسليم.",
+          "summary_en": "Making lower kitchen cabinets within a budget to a customer's order: collecting data on shape, dimensions and wood type, then planning, building, finishing and delivering.",
+          "key_ideas_ar": [
+            "جمع البيانات من الزبون عن الشكل والقياسات",
+            "اختيار نوع الخشب والقياسات المناسبة",
+            "تخطيط خطوات العمل والتنفيذ",
+            "التشطيب والتسليم"
+          ],
+          "key_ideas_en": [
+            "Collecting customer data on shape and size",
+            "Choosing wood type and dimensions",
+            "Planning and carrying out the work",
+            "Finishing and delivery"
+          ],
+          "keywords_ar": [
+            "خزائن مطبخ سفلية",
+            "مطبخ",
+            "نجارة",
+            "منجرة"
+          ],
+          "keywords_en": [
+            "lower kitchen cabinets",
+            "kitchen",
+            "carpentry",
+            "woodwork"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "تنفيذ خزائن مطبخ علوية",
+          "title_en": "Making upper kitchen cabinets",
+          "start_page": 46,
+          "end_page": 50,
+          "summary_ar": "تنفيذ خزائن مطبخ علوية حسب الميزانية وفق طلب الزبون: جمع البيانات عن الشكل والقياسات ونوع الخشب، ثم التخطيط والتنفيذ والتشطيب والتسليم.",
+          "summary_en": "Making upper kitchen cabinets within a budget to a customer's order: collecting data on shape, dimensions and wood type, then planning, building, finishing and delivering.",
+          "key_ideas_ar": [
+            "جمع البيانات من الزبون عن الشكل والقياسات",
+            "اختيار نوع الخشب والقياسات المناسبة",
+            "تخطيط خطوات العمل والتنفيذ",
+            "التشطيب والتسليم"
+          ],
+          "key_ideas_en": [
+            "Collecting customer data on shape and size",
+            "Choosing wood type and dimensions",
+            "Planning and carrying out the work",
+            "Finishing and delivery"
+          ],
+          "keywords_ar": [
+            "خزائن مطبخ علوية",
+            "مطبخ",
+            "نجارة",
+            "منجرة"
+          ],
+          "keywords_en": [
+            "upper kitchen cabinets",
+            "wall cabinets",
+            "carpentry",
+            "woodwork"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "عمل خزائن مطبخ جانبية",
+          "title_en": "Making side kitchen cabinets",
+          "start_page": 51,
+          "end_page": 53,
+          "summary_ar": "تنفيذ خزائن مطبخ جانبية حسب الميزانية وفق طلب الزبون: جمع البيانات عن الشكل والقياسات ونوع الخشب، ثم التخطيط والتنفيذ والتشطيب والتسليم.",
+          "summary_en": "Making side kitchen cabinets within a budget to a customer's order: collecting data on shape, dimensions and wood type, then planning, building, finishing and delivering.",
+          "key_ideas_ar": [
+            "جمع البيانات من الزبون عن الشكل والقياسات",
+            "اختيار نوع الخشب والقياسات المناسبة",
+            "تخطيط خطوات العمل والتنفيذ",
+            "التشطيب والتسليم"
+          ],
+          "key_ideas_en": [
+            "Collecting customer data on shape and size",
+            "Choosing wood type and dimensions",
+            "Planning and carrying out the work",
+            "Finishing and delivery"
+          ],
+          "keywords_ar": [
+            "خزائن مطبخ جانبية",
+            "مطبخ",
+            "نجارة",
+            "منجرة"
+          ],
+          "keywords_en": [
+            "side kitchen cabinets",
+            "tall cabinet",
+            "carpentry",
+            "woodwork"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "أعمال الصيانة",
+          "title_en": "Maintenance work",
+          "start_page": 54,
+          "end_page": 57,
+          "summary_ar": "أعمال صيانة المشغولات الخشبية وإصلاح الأجزاء التالفة، وأسباب تلفها مثل التعرض لتقلبات الجو دون دهان وتغير درجات الحرارة.",
+          "summary_en": "Maintaining wooden products and repairing damaged parts, and the causes of damage such as weather exposure without paint and temperature changes.",
+          "key_ideas_ar": [
+            "أهمية صيانة المشغولات الخشبية",
+            "أسباب تلف المشغولات",
+            "إصلاح الأجزاء التالفة"
+          ],
+          "key_ideas_en": [
+            "Why wooden products need maintenance",
+            "Causes of damage",
+            "Repairing damaged parts"
+          ],
+          "keywords_ar": [
+            "صيانة الأثاث",
+            "إصلاح الخشب",
+            "المشغولات الخشبية",
+            "نجارة"
+          ],
+          "keywords_en": [
+            "furniture maintenance",
+            "wood repair",
+            "wooden products",
+            "carpentry"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 57
+    },
+    {
+      "number": 4,
+      "title": "غرفة المعيشة (الجلوس) وغرفة السفرة",
+      "title_en": "The living room and dining room",
+      "start_page": 58,
+      "lessons": [
+        {
+          "number": null,
+          "title": "آلات الثقب (المقدح العمودي)",
+          "title_en": "Drilling machines (drill press)",
+          "start_page": 59,
+          "end_page": 60,
+          "summary_ar": "استخدام المقدح العمودي لعمل ثقوب رأسية أو مائلة: اختيار ريشة الثقب وتثبيت القطعة وتحديد العمق وإرشادات السلامة.",
+          "summary_en": "Using the drill press to make vertical or angled holes: choosing the drill bit, clamping the piece, setting depth and safety rules.",
+          "key_ideas_ar": [
+            "تحديد قطر الثقب واختيار الريشة",
+            "تثبيت القطع قبل الثقب",
+            "تحديد عمق الثقب والثقب على مراحل"
+          ],
+          "key_ideas_en": [
+            "Choosing hole diameter and bit",
+            "Clamping pieces before drilling",
+            "Setting depth and drilling in stages"
+          ],
+          "keywords_ar": [
+            "المقدح العمودي",
+            "آلة الثقب",
+            "ريشة ثقب",
+            "مثقب"
+          ],
+          "keywords_en": [
+            "drill press",
+            "drilling machine",
+            "drill bit",
+            "pillar drill"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "المنشار الشريطي",
+          "title_en": "The band saw",
+          "start_page": 61,
+          "end_page": 63,
+          "summary_ar": "المنشار الشريطي: أجزاؤه واستخدامه في نشر الخطوط المنحنية والأشكال غير المنتظمة والخطوط المستقيمة.",
+          "summary_en": "The band saw: its parts and how it is used to cut curves, irregular shapes and straight lines.",
+          "key_ideas_ar": [
+            "أجزاء المنشار الشريطي",
+            "نشر الخطوط المنحنية والمستقيمة",
+            "قياس المنشار حسب قطر الطارة"
+          ],
+          "key_ideas_en": [
+            "Parts of the band saw",
+            "Cutting curved and straight lines",
+            "Saw size by wheel diameter"
+          ],
+          "keywords_ar": [
+            "المنشار الشريطي",
+            "الشلة",
+            "نشر منحني",
+            "آلات النجارة"
+          ],
+          "keywords_en": [
+            "band saw",
+            "curved cutting",
+            "woodworking machines",
+            "saw blade"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "آلات البرداخ الثابتة",
+          "title_en": "Stationary sanding machines",
+          "start_page": 64,
+          "end_page": 65,
+          "summary_ar": "آلات البرداخ الثابتة وأنواعها كالبرداخ ذات السير وذات القرص والمزدوجة، واستخدامها في تنعيم الأسطح وعمل الشطفيات.",
+          "summary_en": "Stationary sanding machines and their types (belt, disc and combined belt-disc), used to smooth surfaces and make chamfers.",
+          "key_ideas_ar": [
+            "أهمية التشطيب الناعم",
+            "آلة البرداخ ذات السير",
+            "آلة البرداخ ذات القرص",
+            "الآلة المزدوجة"
+          ],
+          "key_ideas_en": [
+            "Importance of fine finishing",
+            "Belt sander",
+            "Disc sander",
+            "Combined belt and disc sander"
+          ],
+          "keywords_ar": [
+            "البرداخ",
+            "آلة صنفرة",
+            "تنعيم الخشب",
+            "آلات النجارة"
+          ],
+          "keywords_en": [
+            "sanding machine",
+            "belt sander",
+            "disc sander",
+            "wood finishing"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 65
+    },
+    {
+      "number": 6,
+      "title": "حساب التكاليف",
+      "title_en": "Cost calculation",
+      "start_page": 66,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "حساب تكاليف طاولة سفرة دائرية",
+          "title_en": "Costing a round dining table",
+          "start_page": 67,
+          "end_page": 71,
+          "summary_ar": "حساب تكاليف طاولة سفرة دائرية من الرسومات والقياسات: كميات الخشب ونوع الدهان أو الفورمايكا والتكلفة النهائية.",
+          "summary_en": "Calculating the cost of a round dining table from drawings and measurements: wood quantities, paint or Formica, and final cost.",
+          "key_ideas_ar": [
+            "حساب كميات الخشب من القياسات",
+            "تكلفة مواد التشطيب",
+            "حساب التكلفة الكلية للقطعة"
+          ],
+          "key_ideas_en": [
+            "Working out wood quantities from dimensions",
+            "Cost of finishing materials",
+            "Total cost of the piece"
+          ],
+          "keywords_ar": [
+            "حساب التكاليف",
+            "طاولة سفرة",
+            "تكلفة الخشب",
+            "تسعير"
+          ],
+          "keywords_en": [
+            "cost calculation",
+            "dining table",
+            "wood cost",
+            "pricing"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 71
+    }
+  ]
+}

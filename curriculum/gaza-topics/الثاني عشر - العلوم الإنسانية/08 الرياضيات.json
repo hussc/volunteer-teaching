@@ -1,0 +1,592 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 12,
+  "track": "العلوم الإنسانية",
+  "section": "الثاني عشر - العلوم الإنسانية",
+  "subject": "الرياضيات",
+  "subject_en": "Mathematics",
+  "language": "ar",
+  "book_title": "الرياضيات ١٢ - الأدبي والشرعي - الرزمة التعليمية",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/storage/app/gaza/subjects/12l/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA%20%D8%A3%D8%AF%D8%A8%D9%8A%20%D9%A1%D9%A2%20%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9.pdf",
+  "pdf": "gaza/الثاني عشر - العلوم الإنسانية/08 الرياضيات.pdf",
+  "page_count": 57,
+  "same_book_as": [],
+  "notes": "Grade 12 literary (humanities) and Sharia streams. Printed page + 2 = PDF page. The book labels lessons 'lesson-unit' (e.g. 3-2); numbering in unit 3 body headings is inconsistent with the TOC, TOC numbering used. Each unit ends with general exercises (تمارين عامة) and a self-test (اختبار ذاتي); worksheets at pages 13 and 49.",
+  "units": [
+    {
+      "number": 1,
+      "title": "التفاضل والتكامل",
+      "title_en": "Differentiation and Integration",
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "متوسط التغير",
+          "title_en": "Rate of Change",
+          "start_page": 4,
+          "end_page": 5,
+          "summary_ar": "يتعرف الطالب على التغير في قيمتي س وص (∆س و∆ص) لاقتران ما، وعلى متوسط التغير بينهما ويحسبه.",
+          "summary_en": "Students learn the change in x and y (Δx and Δy) for a function and calculate the average rate of change.",
+          "key_ideas_ar": [
+            "التغير في س: ∆س = س2 − س1",
+            "التغير في ص: ∆ص = ق(س2) − ق(س1)",
+            "متوسط التغير = ∆ص ÷ ∆س"
+          ],
+          "key_ideas_en": [
+            "Change in x: Δx = x2 − x1",
+            "Change in y: Δy = f(x2) − f(x1)",
+            "Average rate of change = Δy ÷ Δx"
+          ],
+          "keywords_ar": [
+            "متوسط التغير",
+            "معدل التغير",
+            "التفاضل",
+            "توجيهي علوم إنسانية"
+          ],
+          "keywords_en": [
+            "average rate of change",
+            "rate of change",
+            "calculus",
+            "tawjihi humanities"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "المشتقة الأولى",
+          "title_en": "First Derivative",
+          "start_page": 6,
+          "end_page": 7,
+          "summary_ar": "يتعرف الطالب على تعريف المشتقة الأولى للاقتران عند نقطة، وقواعد اشتقاق أساسية مثل مشتقة الثابت.",
+          "summary_en": "Students learn the definition of the first derivative of a function at a point and basic rules such as the derivative of a constant.",
+          "key_ideas_ar": [
+            "تعريف المشتقة الأولى باستخدام النهاية",
+            "الاقتران القابل للاشتقاق",
+            "مشتقة الاقتران الثابت تساوي صفرًا",
+            "مشتقة القوة"
+          ],
+          "key_ideas_en": [
+            "Definition of the first derivative using a limit",
+            "Differentiable functions",
+            "Derivative of a constant is zero",
+            "Power rule"
+          ],
+          "keywords_ar": [
+            "المشتقة الأولى",
+            "تعريف المشتقة",
+            "الاشتقاق",
+            "التفاضل"
+          ],
+          "keywords_en": [
+            "first derivative",
+            "definition of derivative",
+            "differentiation",
+            "calculus"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "قواعد الاشتقاق",
+          "title_en": "Derivative Rules",
+          "start_page": 8,
+          "end_page": 10,
+          "summary_ar": "يتعلم الطالب قواعد الاشتقاق مثل مشتقة مجموع اقترانين أو الفرق بينهما، ويطبقها على أمثلة.",
+          "summary_en": "Students learn differentiation rules such as the derivative of a sum or difference of two functions, and apply them.",
+          "key_ideas_ar": [
+            "مشتقة المجموع والفرق",
+            "مشتقة الثابت مضروبًا في اقتران",
+            "إيجاد قيمة المشتقة عند نقطة"
+          ],
+          "key_ideas_en": [
+            "Derivative of a sum and difference",
+            "Constant multiple rule",
+            "Evaluating a derivative at a point"
+          ],
+          "keywords_ar": [
+            "قواعد الاشتقاق",
+            "مشتقة المجموع",
+            "الاشتقاق",
+            "التفاضل"
+          ],
+          "keywords_en": [
+            "derivative rules",
+            "sum rule",
+            "differentiation",
+            "calculus"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "القيم القصوى للاقتران",
+          "title_en": "Extreme Values of a Function",
+          "start_page": 11,
+          "end_page": 13,
+          "summary_ar": "يتعرف الطالب على تزايد الاقتران وتناقصه على فترة، ويستخدم المشتقة لإيجاد القيم القصوى للاقتران.",
+          "summary_en": "Students learn when a function is increasing or decreasing on an interval and use the derivative to find its extreme values.",
+          "key_ideas_ar": [
+            "الاقتران المتزايد والمتناقص",
+            "إشارة المشتقة وفترات التزايد والتناقص",
+            "القيم العظمى والصغرى"
+          ],
+          "key_ideas_en": [
+            "Increasing and decreasing functions",
+            "Sign of the derivative and intervals",
+            "Maximum and minimum values"
+          ],
+          "keywords_ar": [
+            "القيم القصوى",
+            "التزايد والتناقص",
+            "القيمة العظمى والصغرى",
+            "تطبيقات المشتقة"
+          ],
+          "keywords_en": [
+            "extreme values",
+            "increasing and decreasing",
+            "maximum and minimum",
+            "applications of derivatives"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "التكامل غير المحدود",
+          "title_en": "Indefinite Integral",
+          "start_page": 14,
+          "end_page": 16,
+          "summary_ar": "يتعرف الطالب على التكامل غير المحدود بوصفه عكس الاشتقاق، وعلى الصورة العامة للاقتران الأصلي مع ثابت التكامل.",
+          "summary_en": "Students learn the indefinite integral as the reverse of differentiation, and the general form of the antiderivative with a constant of integration.",
+          "key_ideas_ar": [
+            "التكامل عكس الاشتقاق",
+            "ثابت التكامل ج",
+            "قواعد التكامل غير المحدود"
+          ],
+          "key_ideas_en": [
+            "Integration as reverse differentiation",
+            "The constant of integration C",
+            "Rules of indefinite integration"
+          ],
+          "keywords_ar": [
+            "التكامل غير المحدود",
+            "الاقتران الأصلي",
+            "ثابت التكامل",
+            "التكامل"
+          ],
+          "keywords_en": [
+            "indefinite integral",
+            "antiderivative",
+            "constant of integration",
+            "integration"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 6,
+          "title": "التكامل المحدود",
+          "title_en": "Definite Integral",
+          "start_page": 17,
+          "end_page": 24,
+          "summary_ar": "يتعرف الطالب على التكامل المحدود بين حدين ويحسب قيمته بإيجاد الفرق ق(ب) − ق(أ).",
+          "summary_en": "Students learn the definite integral between two limits and evaluate it as F(b) − F(a).",
+          "key_ideas_ar": [
+            "تعريف التكامل المحدود",
+            "الحد الأدنى والحد الأعلى",
+            "حساب التكامل المحدود ق(ب) − ق(أ)"
+          ],
+          "key_ideas_en": [
+            "Definition of the definite integral",
+            "Lower and upper limits",
+            "Evaluating F(b) − F(a)"
+          ],
+          "keywords_ar": [
+            "التكامل المحدود",
+            "حدود التكامل",
+            "حساب التكامل",
+            "التكامل"
+          ],
+          "keywords_en": [
+            "definite integral",
+            "limits of integration",
+            "evaluating integrals",
+            "integration"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 24
+    },
+    {
+      "number": 2,
+      "title": "المصفوفات",
+      "title_en": "Matrices",
+      "start_page": 25,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "المصفوفة",
+          "title_en": "The Matrix",
+          "start_page": 25,
+          "end_page": 27,
+          "summary_ar": "يتعرف الطالب على المصفوفة بوصفها ترتيبًا مستطيلًا لأعداد في صفوف وأعمدة، ورتبتها م × ن.",
+          "summary_en": "Students learn that a matrix is a rectangular arrangement of numbers in rows and columns, and its order m × n.",
+          "key_ideas_ar": [
+            "تعريف المصفوفة",
+            "رتبة المصفوفة م × ن",
+            "مدخلات المصفوفة وموقعها"
+          ],
+          "key_ideas_en": [
+            "Definition of a matrix",
+            "Order of a matrix m × n",
+            "Matrix entries and their positions"
+          ],
+          "keywords_ar": [
+            "المصفوفة",
+            "المصفوفات",
+            "رتبة المصفوفة",
+            "مدخلات المصفوفة"
+          ],
+          "keywords_en": [
+            "matrix",
+            "matrices",
+            "order of a matrix",
+            "matrix entries"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "العمليات على المصفوفات",
+          "title_en": "Matrix Operations",
+          "start_page": 28,
+          "end_page": 30,
+          "summary_ar": "يتعلم الطالب جمع المصفوفات وطرحها عندما تكون من الرتبة نفسها، بجمع المدخلات المتناظرة أو طرحها.",
+          "summary_en": "Students learn to add and subtract matrices of the same order by adding or subtracting corresponding entries.",
+          "key_ideas_ar": [
+            "شرط جمع المصفوفات وطرحها",
+            "جمع المدخلات المتناظرة",
+            "ضرب المصفوفة في عدد"
+          ],
+          "key_ideas_en": [
+            "Condition for adding and subtracting matrices",
+            "Adding corresponding entries",
+            "Multiplying a matrix by a number"
+          ],
+          "keywords_ar": [
+            "العمليات على المصفوفات",
+            "جمع المصفوفات",
+            "طرح المصفوفات",
+            "المصفوفات"
+          ],
+          "keywords_en": [
+            "matrix operations",
+            "adding matrices",
+            "subtracting matrices",
+            "matrices"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "ضرب المصفوفات",
+          "title_en": "Matrix Multiplication",
+          "start_page": 31,
+          "end_page": 32,
+          "summary_ar": "يتعلم الطالب ضرب مصفوفتين عندما يساوي عدد أعمدة الأولى عدد صفوف الثانية، ويعرف أن الضرب ليس تبديليًا.",
+          "summary_en": "Students learn to multiply two matrices when the columns of the first equal the rows of the second, and that matrix multiplication is not commutative.",
+          "key_ideas_ar": [
+            "شرط ضرب مصفوفتين",
+            "رتبة ناتج الضرب م × هـ",
+            "ضرب المصفوفات ليس تبديليًا"
+          ],
+          "key_ideas_en": [
+            "Condition for multiplying matrices",
+            "Order of the product m × p",
+            "Matrix multiplication is not commutative"
+          ],
+          "keywords_ar": [
+            "ضرب المصفوفات",
+            "ضرب مصفوفتين",
+            "المصفوفات",
+            "رتبة الناتج"
+          ],
+          "keywords_en": [
+            "matrix multiplication",
+            "multiplying matrices",
+            "matrices",
+            "order of product"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "النظير الضربي للمصفوفة المربعة من الرتبة الثانية",
+          "title_en": "Inverse of a 2x2 Matrix",
+          "start_page": 33,
+          "end_page": 35,
+          "summary_ar": "يتعرف الطالب على محدد المصفوفة المربعة من الرتبة الثانية ويستخدمه لإيجاد نظيرها الضربي.",
+          "summary_en": "Students learn the determinant of a 2×2 matrix and use it to find the matrix's multiplicative inverse.",
+          "key_ideas_ar": [
+            "حساب محدد مصفوفة 2×2",
+            "شرط وجود النظير الضربي",
+            "إيجاد النظير الضربي للمصفوفة"
+          ],
+          "key_ideas_en": [
+            "Calculating a 2×2 determinant",
+            "Condition for an inverse to exist",
+            "Finding the inverse matrix"
+          ],
+          "keywords_ar": [
+            "النظير الضربي للمصفوفة",
+            "المحددات",
+            "محدد المصفوفة",
+            "معكوس المصفوفة"
+          ],
+          "keywords_en": [
+            "inverse of a matrix",
+            "determinant",
+            "2x2 matrix",
+            "matrix inverse"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "حل نظام من معادلتين خطيتين باستخدام قاعدة كريمر",
+          "title_en": "Solving Two Linear Equations Using Cramer's Rule",
+          "start_page": 36,
+          "end_page": 41,
+          "summary_ar": "يحل الطالب نظامًا من معادلتين خطيتين بمتغيرين باستخدام قاعدة كريمر والمحددات.",
+          "summary_en": "Students solve a system of two linear equations in two variables using Cramer's rule and determinants.",
+          "key_ideas_ar": [
+            "كتابة النظام بالصورة المصفوفية",
+            "قاعدة كريمر: س = |أس| ÷ |أ|",
+            "شرط أن يكون محدد المعاملات لا يساوي صفرًا"
+          ],
+          "key_ideas_en": [
+            "Writing the system in matrix form",
+            "Cramer's rule: x = |Ax| ÷ |A|",
+            "The coefficient determinant must not be zero"
+          ],
+          "keywords_ar": [
+            "قاعدة كريمر",
+            "حل معادلتين خطيتين",
+            "المحددات",
+            "المصفوفات"
+          ],
+          "keywords_en": [
+            "Cramer's rule",
+            "solving linear equations",
+            "determinants",
+            "systems of equations"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 41
+    },
+    {
+      "number": 3,
+      "title": "المعادلات والمتسلسلات والإحصاء",
+      "title_en": "Equations, Series and Statistics",
+      "start_page": 42,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "المعادلات الأسية",
+          "title_en": "Exponential Equations",
+          "start_page": 42,
+          "end_page": 42,
+          "summary_ar": "يحل الطالب المعادلات الأسية بتوحيد الأساسات ومساواة الأسس، مستخدمًا قوانين الأسس.",
+          "summary_en": "Students solve exponential equations by writing both sides with the same base and equating exponents, using the laws of exponents.",
+          "key_ideas_ar": [
+            "قوانين الأسس",
+            "توحيد الأساسات",
+            "مساواة الأسس لحل المعادلة"
+          ],
+          "key_ideas_en": [
+            "Laws of exponents",
+            "Writing sides with the same base",
+            "Equating exponents to solve"
+          ],
+          "keywords_ar": [
+            "المعادلات الأسية",
+            "قوانين الأسس",
+            "حل معادلة أسية",
+            "الأسس"
+          ],
+          "keywords_en": [
+            "exponential equations",
+            "laws of exponents",
+            "solving exponential equations",
+            "exponents"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "المعادلات اللوغاريتمية",
+          "title_en": "Logarithmic Equations",
+          "start_page": 43,
+          "end_page": 43,
+          "summary_ar": "يحل الطالب المعادلات اللوغاريتمية بتحويلها إلى الصورة الأسية واستخدام خصائص اللوغاريتمات.",
+          "summary_en": "Students solve logarithmic equations by converting them to exponential form and using the properties of logarithms.",
+          "key_ideas_ar": [
+            "العلاقة بين الصورة اللوغاريتمية والأسية",
+            "خصائص اللوغاريتمات",
+            "حل المعادلات اللوغاريتمية"
+          ],
+          "key_ideas_en": [
+            "Link between logarithmic and exponential form",
+            "Properties of logarithms",
+            "Solving logarithmic equations"
+          ],
+          "keywords_ar": [
+            "المعادلات اللوغاريتمية",
+            "اللوغاريتمات",
+            "خصائص اللوغاريتم",
+            "لوغاريتم"
+          ],
+          "keywords_en": [
+            "logarithmic equations",
+            "logarithms",
+            "log properties",
+            "solving log equations"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "المتسلسلة الحسابية ومجموعها",
+          "title_en": "Arithmetic Series and Their Sum",
+          "start_page": 44,
+          "end_page": 46,
+          "summary_ar": "يتعرف الطالب على المتسلسلة الحسابية بوصفها مجموع حدود متتالية حسابية، ويجد مجموع عدد من حدودها.",
+          "summary_en": "Students learn that an arithmetic series is the sum of the terms of an arithmetic sequence and find the sum of its terms.",
+          "key_ideas_ar": [
+            "المتتالية الحسابية والحد العام حن = أ + (ن − 1)د",
+            "تعريف المتسلسلة الحسابية",
+            "قانون مجموع ن حدًا"
+          ],
+          "key_ideas_en": [
+            "Arithmetic sequence and general term a + (n − 1)d",
+            "Definition of an arithmetic series",
+            "Formula for the sum of n terms"
+          ],
+          "keywords_ar": [
+            "المتسلسلة الحسابية",
+            "مجموع المتسلسلة",
+            "المتتالية الحسابية",
+            "الحد العام"
+          ],
+          "keywords_en": [
+            "arithmetic series",
+            "sum of series",
+            "arithmetic sequence",
+            "general term"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "المتسلسلة الهندسية ومجموعها",
+          "title_en": "Geometric Series and Their Sum",
+          "start_page": 47,
+          "end_page": 49,
+          "summary_ar": "يتعرف الطالب على المتسلسلة الهندسية بوصفها مجموع حدود متتالية هندسية، ويميزها ويجد مجموعها.",
+          "summary_en": "Students learn that a geometric series is the sum of the terms of a geometric sequence, recognise it and find its sum.",
+          "key_ideas_ar": [
+            "المتتالية الهندسية والأساس الثابت",
+            "تمييز المتسلسلة الهندسية",
+            "قانون مجموع المتسلسلة الهندسية"
+          ],
+          "key_ideas_en": [
+            "Geometric sequence and common ratio",
+            "Recognising a geometric series",
+            "Formula for the sum"
+          ],
+          "keywords_ar": [
+            "المتسلسلة الهندسية",
+            "مجموع المتسلسلة الهندسية",
+            "المتتالية الهندسية",
+            "الأساس"
+          ],
+          "keywords_en": [
+            "geometric series",
+            "sum of geometric series",
+            "geometric sequence",
+            "common ratio"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "العلامة المعيارية",
+          "title_en": "Standard Score",
+          "start_page": 50,
+          "end_page": 51,
+          "summary_ar": "يحسب الطالب العلامة المعيارية التي تبين عدد الانحرافات المعيارية التي تبعدها قيمة عن الوسط الحسابي.",
+          "summary_en": "Students calculate the standard score (z-score), which shows how many standard deviations a value is from the mean.",
+          "key_ideas_ar": [
+            "تعريف العلامة المعيارية",
+            "القانون ع = (س − الوسط) ÷ الانحراف المعياري",
+            "المقارنة بين العلامات باستخدامها"
+          ],
+          "key_ideas_en": [
+            "Definition of the standard score",
+            "Formula z = (x − mean) ÷ standard deviation",
+            "Comparing scores with z-scores"
+          ],
+          "keywords_ar": [
+            "العلامة المعيارية",
+            "الانحراف المعياري",
+            "الوسط الحسابي",
+            "إحصاء"
+          ],
+          "keywords_en": [
+            "standard score",
+            "z-score",
+            "standard deviation",
+            "statistics"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 6,
+          "title": "التوزيع الطبيعي المعياري",
+          "title_en": "Standard Normal Distribution",
+          "start_page": 52,
+          "end_page": 57,
+          "summary_ar": "يتعرف الطالب على منحنى التوزيع الطبيعي المعياري (شكل الجرس) ذي الوسط صفر والانحراف المعياري واحد، وخصائصه.",
+          "summary_en": "Students learn the standard normal distribution curve (bell curve) with mean 0 and standard deviation 1, and its properties.",
+          "key_ideas_ar": [
+            "منحنى التوزيع الطبيعي المعياري",
+            "التماثل حول ع = 0",
+            "المساحة تحت المنحنى"
+          ],
+          "key_ideas_en": [
+            "Standard normal curve",
+            "Symmetry about z = 0",
+            "Area under the curve"
+          ],
+          "keywords_ar": [
+            "التوزيع الطبيعي المعياري",
+            "منحنى الجرس",
+            "العلامة المعيارية",
+            "إحصاء"
+          ],
+          "keywords_en": [
+            "standard normal distribution",
+            "bell curve",
+            "z-score",
+            "statistics"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 57
+    }
+  ]
+}

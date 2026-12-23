@@ -1,0 +1,854 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 6,
+  "track": null,
+  "section": "الصف السادس",
+  "subject": "الرياضيات",
+  "subject_en": "Mathematics",
+  "language": "ar",
+  "book_title": "الرياضيات - الصف السادس (الرزمة التعليمية)",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/m/4076",
+  "pdf": "gaza/الصف السادس/03 الرياضيات.pdf",
+  "page_count": 87,
+  "same_book_as": [],
+  "notes": "Lessons only, no units. Lesson numbers follow the headings in the body, which skip 22; the TOC instead skips 11 (numbers المتغير as 12 ... الارتفاع as 22). Start pages taken from body headings (TOC printed numbers are mostly printed+2 but slightly off for some). Self-tests (اختبار ذاتي) at PDF pages 31 and 64.",
+  "units": [
+    {
+      "number": null,
+      "title": null,
+      "title_en": null,
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "أولويات العمليات",
+          "title_en": "Order of operations",
+          "start_page": 4,
+          "end_page": 5,
+          "summary_ar": "ترتيب إجراء العمليات الحسابية: الأقواس ثم الضرب والقسمة ثم الجمع والطرح.",
+          "summary_en": "The order in which to do arithmetic operations: brackets, then multiplication and division, then addition and subtraction.",
+          "key_ideas_ar": [
+            "الأقواس أولا",
+            "الضرب والقسمة قبل الجمع والطرح",
+            "العمل من اليمين إلى اليسار عند تساوي الأولوية"
+          ],
+          "key_ideas_en": [
+            "Brackets first",
+            "Multiply and divide before add and subtract",
+            "Left to right for equal priority"
+          ],
+          "keywords_ar": [
+            "أولويات العمليات",
+            "ترتيب العمليات",
+            "الأقواس",
+            "رياضيات"
+          ],
+          "keywords_en": [
+            "order of operations",
+            "BODMAS",
+            "brackets",
+            "math"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "مبادئ الأسس",
+          "title_en": "Basics of exponents",
+          "start_page": 6,
+          "end_page": 7,
+          "summary_ar": "كتابة الضرب المتكرر للعدد نفسه على الصورة الأسية وتحديد الأساس والأس.",
+          "summary_en": "Writing repeated multiplication of the same number in exponent form and identifying the base and the exponent.",
+          "key_ideas_ar": [
+            "الصورة الأسية للعدد",
+            "الأساس والأس",
+            "إيجاد قيمة القوة"
+          ],
+          "key_ideas_en": [
+            "Exponent form",
+            "Base and exponent",
+            "Evaluating powers"
+          ],
+          "keywords_ar": [
+            "الأسس",
+            "القوى",
+            "الصورة الأسية",
+            "رياضيات"
+          ],
+          "keywords_en": [
+            "exponents",
+            "powers",
+            "index form",
+            "math"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "الجذر التربيعي",
+          "title_en": "Square root",
+          "start_page": 8,
+          "end_page": 9,
+          "summary_ar": "إيجاد الجذر التربيعي للمربعات الكاملة واستخدامه، مثل إيجاد طول ضلع مربع من مساحته.",
+          "summary_en": "Finding the square root of perfect squares and using it, e.g. finding a square's side from its area.",
+          "key_ideas_ar": [
+            "مفهوم الجذر التربيعي",
+            "المربعات الكاملة",
+            "إيجاد طول ضلع المربع من مساحته"
+          ],
+          "key_ideas_en": [
+            "What a square root is",
+            "Perfect squares",
+            "Side of a square from its area"
+          ],
+          "keywords_ar": [
+            "الجذر التربيعي",
+            "المربع الكامل",
+            "جذر",
+            "رياضيات"
+          ],
+          "keywords_en": [
+            "square root",
+            "perfect square",
+            "root",
+            "math"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "الجذر التكعيبي",
+          "title_en": "Cube root",
+          "start_page": 10,
+          "end_page": 11,
+          "summary_ar": "إيجاد الجذر التكعيبي للمكعبات الكاملة، مثل إيجاد طول حرف مكعب من حجمه.",
+          "summary_en": "Finding the cube root of perfect cubes, e.g. finding a cube's edge from its volume.",
+          "key_ideas_ar": [
+            "مفهوم الجذر التكعيبي",
+            "المكعبات الكاملة",
+            "إيجاد طول حرف المكعب من حجمه"
+          ],
+          "key_ideas_en": [
+            "What a cube root is",
+            "Perfect cubes",
+            "Edge of a cube from its volume"
+          ],
+          "keywords_ar": [
+            "الجذر التكعيبي",
+            "المكعب الكامل",
+            "حجم المكعب",
+            "رياضيات"
+          ],
+          "keywords_en": [
+            "cube root",
+            "perfect cube",
+            "volume of cube",
+            "math"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "خواص المثلث",
+          "title_en": "Properties of triangles",
+          "start_page": 12,
+          "end_page": 15,
+          "summary_ar": "تصنيف المثلثات حسب أضلاعها وزواياها والتعرف إلى خواصها.",
+          "summary_en": "Classifying triangles by their sides and angles and learning their properties.",
+          "key_ideas_ar": [
+            "تصنيف المثلثات حسب الأضلاع",
+            "تصنيف المثلثات حسب الزوايا",
+            "مجموع زوايا المثلث"
+          ],
+          "key_ideas_en": [
+            "Classifying by sides",
+            "Classifying by angles",
+            "Sum of angles in a triangle"
+          ],
+          "keywords_ar": [
+            "خواص المثلث",
+            "أنواع المثلثات",
+            "زوايا المثلث",
+            "رياضيات"
+          ],
+          "keywords_en": [
+            "triangle properties",
+            "types of triangles",
+            "triangle angles",
+            "math"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 6,
+          "title": "المثلث متساوي الساقين",
+          "title_en": "The isosceles triangle",
+          "start_page": 16,
+          "end_page": 17,
+          "summary_ar": "خصائص المثلث متساوي الساقين، مثل تساوي زاويتي القاعدة وأن العمود من الرأس ينصف القاعدة.",
+          "summary_en": "Properties of the isosceles triangle, such as equal base angles and the altitude from the apex bisecting the base.",
+          "key_ideas_ar": [
+            "تساوي الساقين",
+            "تساوي زاويتي القاعدة",
+            "العمود النازل من الرأس ينصف القاعدة"
+          ],
+          "key_ideas_en": [
+            "Two equal sides",
+            "Equal base angles",
+            "Altitude bisects the base"
+          ],
+          "keywords_ar": [
+            "المثلث متساوي الساقين",
+            "زوايا القاعدة",
+            "مثلث",
+            "رياضيات"
+          ],
+          "keywords_en": [
+            "isosceles triangle",
+            "base angles",
+            "triangle",
+            "math"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 7,
+          "title": "مساحة المثلث",
+          "title_en": "Area of a triangle",
+          "start_page": 18,
+          "end_page": 20,
+          "summary_ar": "قاعدة المثلث وارتفاعه وحساب مساحة المثلث.",
+          "summary_en": "The base and height of a triangle and calculating its area.",
+          "key_ideas_ar": [
+            "تحديد القاعدة والارتفاع",
+            "مساحة المثلث = ½ × القاعدة × الارتفاع",
+            "الارتفاع في المثلث القائم والمنفرج"
+          ],
+          "key_ideas_en": [
+            "Identifying base and height",
+            "Area = ½ × base × height",
+            "Height in right and obtuse triangles"
+          ],
+          "keywords_ar": [
+            "مساحة المثلث",
+            "قاعدة وارتفاع",
+            "مثلث",
+            "رياضيات"
+          ],
+          "keywords_en": [
+            "area of triangle",
+            "base and height",
+            "triangle",
+            "math"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 8,
+          "title": "شبه المنحرف",
+          "title_en": "The trapezoid",
+          "start_page": 21,
+          "end_page": 22,
+          "summary_ar": "تعريف شبه المنحرف بأنه شكل رباعي فيه ضلعان متقابلان متوازيان فقط.",
+          "summary_en": "Definition of a trapezoid as a quadrilateral with exactly one pair of parallel opposite sides.",
+          "key_ideas_ar": [
+            "تعريف شبه المنحرف",
+            "القاعدتان المتوازيتان والساقان",
+            "رسم شبه المنحرف"
+          ],
+          "key_ideas_en": [
+            "Definition of a trapezoid",
+            "Parallel bases and legs",
+            "Drawing a trapezoid"
+          ],
+          "keywords_ar": [
+            "شبه المنحرف",
+            "شكل رباعي",
+            "أضلاع متوازية",
+            "رياضيات"
+          ],
+          "keywords_en": [
+            "trapezoid",
+            "quadrilateral",
+            "parallel sides",
+            "math"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 9,
+          "title": "خصائص شبه المنحرف",
+          "title_en": "Properties of the trapezoid",
+          "start_page": 23,
+          "end_page": 25,
+          "summary_ar": "خصائص شبه المنحرف وأنواعه، مثل شبه المنحرف متساوي الساقين، باستخدام المسطرة والمنقلة.",
+          "summary_en": "Properties and types of trapezoids, such as the isosceles trapezoid, using a ruler and protractor.",
+          "key_ideas_ar": [
+            "قياس أطوال الساقين",
+            "قياس زوايا شبه المنحرف",
+            "شبه المنحرف متساوي الساقين"
+          ],
+          "key_ideas_en": [
+            "Measuring the legs",
+            "Measuring the angles",
+            "Isosceles trapezoid"
+          ],
+          "keywords_ar": [
+            "خصائص شبه المنحرف",
+            "شبه منحرف متساوي الساقين",
+            "رياضيات"
+          ],
+          "keywords_en": [
+            "trapezoid properties",
+            "isosceles trapezoid",
+            "math"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 10,
+          "title": "متوازي الأضلاع",
+          "title_en": "The parallelogram",
+          "start_page": 26,
+          "end_page": 33,
+          "summary_ar": "متوازي الأضلاع وخصائصه: كل ضلعين متقابلين متوازيان ومتساويان، والزوايا المتقابلة متساوية.",
+          "summary_en": "The parallelogram and its properties: opposite sides parallel and equal, opposite angles equal.",
+          "key_ideas_ar": [
+            "تعريف متوازي الأضلاع",
+            "تساوي الأضلاع والزوايا المتقابلة",
+            "حالات خاصة: المستطيل والمعين والمربع"
+          ],
+          "key_ideas_en": [
+            "Definition of a parallelogram",
+            "Equal opposite sides and angles",
+            "Special cases: rectangle, rhombus, square"
+          ],
+          "keywords_ar": [
+            "متوازي الأضلاع",
+            "خصائص متوازي الأضلاع",
+            "المعين",
+            "رياضيات"
+          ],
+          "keywords_en": [
+            "parallelogram",
+            "parallelogram properties",
+            "rhombus",
+            "math"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 11,
+          "title": "المتغير",
+          "title_en": "The variable",
+          "start_page": 34,
+          "end_page": 36,
+          "summary_ar": "استخدام الحروف مثل س وص للتعبير عن القيم المجهولة كمتغيرات.",
+          "summary_en": "Using letters such as x and y as variables to represent unknown values.",
+          "key_ideas_ar": [
+            "مفهوم المتغير",
+            "التعبير عن المجهول بحرف",
+            "إيجاد قيمة المتغير"
+          ],
+          "key_ideas_en": [
+            "What a variable is",
+            "Using a letter for an unknown",
+            "Finding the variable's value"
+          ],
+          "keywords_ar": [
+            "المتغير",
+            "المجهول",
+            "جبر",
+            "رياضيات"
+          ],
+          "keywords_en": [
+            "variable",
+            "unknown",
+            "algebra",
+            "math"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 12,
+          "title": "المقدار الجبري",
+          "title_en": "Algebraic expressions",
+          "start_page": 37,
+          "end_page": 39,
+          "summary_ar": "كتابة المقادير الجبرية من مواقف حياتية وإيجاد قيمتها عند قيمة معطاة للمتغير.",
+          "summary_en": "Writing algebraic expressions from real situations and evaluating them for a given value of the variable.",
+          "key_ideas_ar": [
+            "مفهوم المقدار الجبري",
+            "الحد الجبري والمعامل",
+            "التعويض لإيجاد قيمة المقدار"
+          ],
+          "key_ideas_en": [
+            "What an algebraic expression is",
+            "Terms and coefficients",
+            "Substituting to evaluate"
+          ],
+          "keywords_ar": [
+            "المقدار الجبري",
+            "الحدود الجبرية",
+            "التعويض",
+            "رياضيات"
+          ],
+          "keywords_en": [
+            "algebraic expression",
+            "algebraic terms",
+            "substitution",
+            "math"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 13,
+          "title": "جمع الحدود الجبرية وطرحها",
+          "title_en": "Adding and subtracting algebraic terms",
+          "start_page": 40,
+          "end_page": 41,
+          "summary_ar": "جمع الحدود الجبرية المتشابهة وطرحها وتبسيط المقادير.",
+          "summary_en": "Adding and subtracting like algebraic terms and simplifying expressions.",
+          "key_ideas_ar": [
+            "الحدود المتشابهة",
+            "جمع المعاملات وطرحها",
+            "تبسيط المقدار الجبري"
+          ],
+          "key_ideas_en": [
+            "Like terms",
+            "Adding and subtracting coefficients",
+            "Simplifying expressions"
+          ],
+          "keywords_ar": [
+            "جمع الحدود الجبرية",
+            "طرح الحدود الجبرية",
+            "حدود متشابهة",
+            "رياضيات"
+          ],
+          "keywords_en": [
+            "adding algebraic terms",
+            "like terms",
+            "simplifying",
+            "math"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 14,
+          "title": "ضرب الحدود والمقادير الجبرية",
+          "title_en": "Multiplying algebraic terms and expressions",
+          "start_page": 42,
+          "end_page": 47,
+          "summary_ar": "ضرب الحدود والمقادير الجبرية، وربطه بمساحة المستطيل.",
+          "summary_en": "Multiplying algebraic terms and expressions, linked to the area of a rectangle.",
+          "key_ideas_ar": [
+            "ضرب حد جبري في حد جبري",
+            "ضرب حد في مقدار (التوزيع)",
+            "التعبير عن المساحة جبريا"
+          ],
+          "key_ideas_en": [
+            "Multiplying terms",
+            "Multiplying a term by an expression (distribution)",
+            "Expressing area algebraically"
+          ],
+          "keywords_ar": [
+            "ضرب الحدود الجبرية",
+            "خاصية التوزيع",
+            "المقادير الجبرية",
+            "رياضيات"
+          ],
+          "keywords_en": [
+            "multiplying algebraic terms",
+            "distributive property",
+            "algebraic expressions",
+            "math"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 15,
+          "title": "النسبة",
+          "title_en": "Ratio",
+          "start_page": 48,
+          "end_page": 53,
+          "summary_ar": "مفهوم النسبة للمقارنة بين كميتين وكتابتها بأبسط صورة.",
+          "summary_en": "Ratio as a way to compare two quantities, and writing it in simplest form.",
+          "key_ideas_ar": [
+            "تعريف النسبة",
+            "طرق كتابة النسبة",
+            "تبسيط النسبة"
+          ],
+          "key_ideas_en": [
+            "What a ratio is",
+            "Ways to write a ratio",
+            "Simplifying a ratio"
+          ],
+          "keywords_ar": [
+            "النسبة",
+            "المقارنة",
+            "أبسط صورة",
+            "رياضيات"
+          ],
+          "keywords_en": [
+            "ratio",
+            "comparison",
+            "simplest form",
+            "math"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 16,
+          "title": "التناسب",
+          "title_en": "Proportion",
+          "start_page": 54,
+          "end_page": 55,
+          "summary_ar": "التناسب بين نسبتين متساويتين واستخدامه في المقارنة وحل المسائل.",
+          "summary_en": "Proportion as two equal ratios, and using it to compare and solve problems.",
+          "key_ideas_ar": [
+            "تعريف التناسب",
+            "التحقق من تساوي نسبتين",
+            "إيجاد الحد المجهول في التناسب"
+          ],
+          "key_ideas_en": [
+            "What a proportion is",
+            "Checking if two ratios are equal",
+            "Finding a missing term"
+          ],
+          "keywords_ar": [
+            "التناسب",
+            "نسب متساوية",
+            "الضرب التبادلي",
+            "رياضيات"
+          ],
+          "keywords_en": [
+            "proportion",
+            "equal ratios",
+            "cross multiplication",
+            "math"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 17,
+          "title": "مفهوم النسبة المئوية",
+          "title_en": "The concept of percentage",
+          "start_page": 56,
+          "end_page": 57,
+          "summary_ar": "مفهوم النسبة المئوية كنسبة مقامها 100.",
+          "summary_en": "Percentage as a ratio out of 100.",
+          "key_ideas_ar": [
+            "تعريف النسبة المئوية",
+            "كتابة النسبة بمقام 100",
+            "رمز النسبة المئوية %"
+          ],
+          "key_ideas_en": [
+            "What a percentage is",
+            "Writing a ratio over 100",
+            "The % symbol"
+          ],
+          "keywords_ar": [
+            "النسبة المئوية",
+            "بالمئة",
+            "%",
+            "رياضيات"
+          ],
+          "keywords_en": [
+            "percentage",
+            "percent",
+            "%",
+            "math"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 18,
+          "title": "تحويلات النسبة المئوية",
+          "title_en": "Percentage conversions",
+          "start_page": 58,
+          "end_page": 60,
+          "summary_ar": "التحويل بين النسبة المئوية والكسر العادي والكسر العشري.",
+          "summary_en": "Converting between percentages, fractions and decimals.",
+          "key_ideas_ar": [
+            "تحويل الكسر إلى نسبة مئوية",
+            "تحويل النسبة المئوية إلى كسر",
+            "التحويل إلى كسر عشري"
+          ],
+          "key_ideas_en": [
+            "Fraction to percentage",
+            "Percentage to fraction",
+            "Converting to decimals"
+          ],
+          "keywords_ar": [
+            "تحويلات النسبة المئوية",
+            "كسر عشري",
+            "كسر عادي",
+            "رياضيات"
+          ],
+          "keywords_en": [
+            "percentage conversion",
+            "decimals",
+            "fractions",
+            "math"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 19,
+          "title": "تطبيقات على النسبة المئوية",
+          "title_en": "Applications of percentages",
+          "start_page": 61,
+          "end_page": 65,
+          "summary_ar": "تطبيقات حياتية على النسبة المئوية، مثل إيجاد نسبة مئوية من عدد.",
+          "summary_en": "Real-life applications of percentages, such as finding a percentage of a number.",
+          "key_ideas_ar": [
+            "إيجاد نسبة مئوية من عدد",
+            "إيجاد النسبة المئوية لجزء من كل",
+            "حل مسائل حياتية"
+          ],
+          "key_ideas_en": [
+            "Finding a percentage of a number",
+            "What percentage a part is",
+            "Solving word problems"
+          ],
+          "keywords_ar": [
+            "تطبيقات النسبة المئوية",
+            "مسائل النسبة المئوية",
+            "رياضيات"
+          ],
+          "keywords_en": [
+            "percentage problems",
+            "percent of a number",
+            "math"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 20,
+          "title": "مساحة الأشكال الهندسية المستوية",
+          "title_en": "Area of plane geometric shapes",
+          "start_page": 66,
+          "end_page": 67,
+          "summary_ar": "حساب مساحات الأشكال الهندسية المستوية مثل المستطيل والمثلث والأشكال المركبة منها.",
+          "summary_en": "Calculating areas of plane shapes such as rectangles, triangles and shapes made from them.",
+          "key_ideas_ar": [
+            "مساحة المستطيل والمربع",
+            "مساحة المثلث",
+            "مساحة الأشكال المركبة"
+          ],
+          "key_ideas_en": [
+            "Area of rectangle and square",
+            "Area of triangle",
+            "Area of composite shapes"
+          ],
+          "keywords_ar": [
+            "مساحة الأشكال",
+            "المساحة",
+            "أشكال هندسية",
+            "رياضيات"
+          ],
+          "keywords_en": [
+            "area of shapes",
+            "area",
+            "plane shapes",
+            "math"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 21,
+          "title": "الارتفاع في الأشكال الهندسية",
+          "title_en": "Height in geometric shapes",
+          "start_page": 68,
+          "end_page": 72,
+          "summary_ar": "مفهوم الارتفاع في الأشكال الهندسية كبعد عمودي بين قاعدة ورأس أو ضلعين متوازيين، ورسمه.",
+          "summary_en": "Height in geometric shapes as the perpendicular distance from a base to a vertex or between parallel sides, and drawing it.",
+          "key_ideas_ar": [
+            "الارتفاع عمودي على القاعدة",
+            "رسم الارتفاع في المثلث",
+            "الارتفاع في متوازي الأضلاع وشبه المنحرف"
+          ],
+          "key_ideas_en": [
+            "Height is perpendicular to the base",
+            "Drawing a triangle's height",
+            "Height in parallelograms and trapezoids"
+          ],
+          "keywords_ar": [
+            "الارتفاع",
+            "العمود",
+            "أشكال هندسية",
+            "رياضيات"
+          ],
+          "keywords_en": [
+            "height",
+            "perpendicular",
+            "altitude",
+            "math"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 23,
+          "title": "مساحة متوازي الأضلاع",
+          "title_en": "Area of a parallelogram",
+          "start_page": 73,
+          "end_page": 75,
+          "summary_ar": "حساب مساحة متوازي الأضلاع بضرب طول القاعدة في الارتفاع.",
+          "summary_en": "Finding the area of a parallelogram by multiplying base length by height.",
+          "key_ideas_ar": [
+            "تقدير المساحة بشبكة المربعات",
+            "مساحة متوازي الأضلاع = القاعدة × الارتفاع",
+            "حل مسائل على المساحة"
+          ],
+          "key_ideas_en": [
+            "Estimating area with a grid",
+            "Area = base × height",
+            "Solving area problems"
+          ],
+          "keywords_ar": [
+            "مساحة متوازي الأضلاع",
+            "القاعدة والارتفاع",
+            "رياضيات"
+          ],
+          "keywords_en": [
+            "area of parallelogram",
+            "base times height",
+            "math"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 24,
+          "title": "مساحة شبه المنحرف",
+          "title_en": "Area of a trapezoid",
+          "start_page": 76,
+          "end_page": 77,
+          "summary_ar": "حساب مساحة شبه المنحرف من مجموع قاعدتيه وارتفاعه.",
+          "summary_en": "Finding the area of a trapezoid from its two bases and height.",
+          "key_ideas_ar": [
+            "مساحة شبه المنحرف = ½ × مجموع القاعدتين × الارتفاع",
+            "استنتاج القانون من متوازي الأضلاع",
+            "تطبيقات حياتية"
+          ],
+          "key_ideas_en": [
+            "Area = ½ × (sum of bases) × height",
+            "Deriving it from a parallelogram",
+            "Real-life uses"
+          ],
+          "keywords_ar": [
+            "مساحة شبه المنحرف",
+            "شبه منحرف",
+            "رياضيات"
+          ],
+          "keywords_en": [
+            "area of trapezoid",
+            "trapezoid",
+            "math"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 25,
+          "title": "الدائرة",
+          "title_en": "The circle",
+          "start_page": 78,
+          "end_page": 81,
+          "summary_ar": "الدائرة وعناصرها: المركز ونصف القطر والقطر والوتر.",
+          "summary_en": "The circle and its parts: centre, radius, diameter and chord.",
+          "key_ideas_ar": [
+            "مركز الدائرة",
+            "نصف القطر والقطر",
+            "القطر = 2 × نصف القطر",
+            "الوتر"
+          ],
+          "key_ideas_en": [
+            "Centre",
+            "Radius and diameter",
+            "Diameter = 2 × radius",
+            "Chord"
+          ],
+          "keywords_ar": [
+            "الدائرة",
+            "نصف القطر",
+            "القطر",
+            "رياضيات"
+          ],
+          "keywords_en": [
+            "circle",
+            "radius",
+            "diameter",
+            "math"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 26,
+          "title": "محيط الدائرة",
+          "title_en": "Circumference of a circle",
+          "start_page": 82,
+          "end_page": 84,
+          "summary_ar": "محيط الدائرة والنسبة الثابتة π بين المحيط والقطر.",
+          "summary_en": "The circumference of a circle and the constant π, the ratio of circumference to diameter.",
+          "key_ideas_ar": [
+            "النسبة π ≈ 3.14 أو 22/7",
+            "محيط الدائرة = π × القطر",
+            "قياس المحيط عمليا"
+          ],
+          "key_ideas_en": [
+            "π ≈ 3.14 or 22/7",
+            "Circumference = π × diameter",
+            "Measuring circumference"
+          ],
+          "keywords_ar": [
+            "محيط الدائرة",
+            "باي",
+            "π",
+            "رياضيات"
+          ],
+          "keywords_en": [
+            "circumference",
+            "pi",
+            "circle",
+            "math"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 27,
+          "title": "مساحة الدائرة",
+          "title_en": "Area of a circle",
+          "start_page": 85,
+          "end_page": 87,
+          "summary_ar": "حساب مساحة الدائرة باستخدام نصف القطر والعدد π.",
+          "summary_en": "Calculating the area of a circle using the radius and π.",
+          "key_ideas_ar": [
+            "مساحة الدائرة = π × نق²",
+            "المساحة من القطر",
+            "حل مسائل على مساحة الدائرة"
+          ],
+          "key_ideas_en": [
+            "Area = π r²",
+            "Area from the diameter",
+            "Solving area problems"
+          ],
+          "keywords_ar": [
+            "مساحة الدائرة",
+            "نصف القطر",
+            "π",
+            "رياضيات"
+          ],
+          "keywords_en": [
+            "area of circle",
+            "radius",
+            "pi",
+            "math"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 87
+    }
+  ]
+}

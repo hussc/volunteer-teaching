@@ -1,0 +1,941 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 12,
+  "track": "ريادة الأعمال",
+  "section": "الثاني عشر - ريادة الأعمال",
+  "subject": "مباحث التخصص",
+  "subject_en": "Entrepreneurship track – specialization subjects (study scope)",
+  "language": "ar",
+  "book_title": "مباحث التخصص - الثاني عشر - ريادة الأعمال (توزيع المقرر)",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/m/4148",
+  "pdf": "gaza/الثاني عشر - ريادة الأعمال/01 مباحث التخصص.pdf",
+  "page_count": 4,
+  "same_book_as": [],
+  "notes": "Not a textbook: a 4-page scope sheet listing which units/lessons (by textbook page range) of the Grade 12 Entrepreneurship specialization books are required for Gaza - p1 Accounting, p2 Projects, p3-4 Management and Economics (1) and (2). No lesson titles are given (only lesson numbers and textbook page ranges, shown in title_en); start_page is the sheet page. Omitted units are not studied (e.g. Accounting units 1 and 4; lesson 1 of M&E units 2-3). Required end-of-unit questions are listed: Accounting unit questions pp152-154 (Q1 items 1,4,5,6,7; Q2; Q3a; Q4; Q7; Q8); M&E unit 1 questions p23 (Q3, Q4, Q5, Q8, Q9 items 1,3); unit 2 p54 (Q2, Q3, Q6, Q7, Q8 items 1,3,5,6,7,8); unit 3 p90 (Q2, Q4, Q5, Q8, Q10 item 3). The textbooks themselves are not in this file.",
+  "units": [
+    {
+      "number": 2,
+      "title": "مبحث المحاسبة - الوحدة الثانية",
+      "title_en": "Accounting - Unit 2",
+      "start_page": 1,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "الدرس الأول",
+          "title_en": "Lesson 1 (textbook pp. 28-39)",
+          "start_page": 1,
+          "end_page": 1,
+          "summary_ar": "الدرس الأول من الوحدة الثانية في مبحث المحاسبة للصف الثاني عشر، وهو جزء من المقرر المطلوب (صفحات الكتاب 28-39).",
+          "summary_en": "Lesson 1 of Unit 2 in Grade 12 Accounting, part of the required exam scope (textbook pages 28-39).",
+          "key_ideas_ar": [
+            "مراجعة محتوى الدرس الأول في الوحدة الثانية",
+            "تحديد الصفحات المقررة 28-39",
+            "التدرب على أسئلة الوحدة المطلوبة"
+          ],
+          "key_ideas_en": [
+            "Review the content of Lesson 1, Unit 2",
+            "Required textbook pages 28-39",
+            "Practise the required unit questions"
+          ],
+          "keywords_ar": [
+            "المحاسبة",
+            "المحاسبة الوحدة الثانية",
+            "المقرر المطلوب",
+            "توجيهي"
+          ],
+          "keywords_en": [
+            "Accounting",
+            "Accounting Unit 2",
+            "exam scope",
+            "tawjihi"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": 2,
+          "title": "الدرس الثاني",
+          "title_en": "Lesson 2 (textbook pp. 40-54)",
+          "start_page": 1,
+          "end_page": 1,
+          "summary_ar": "الدرس الثاني من الوحدة الثانية في مبحث المحاسبة للصف الثاني عشر، وهو جزء من المقرر المطلوب (صفحات الكتاب 40-54).",
+          "summary_en": "Lesson 2 of Unit 2 in Grade 12 Accounting, part of the required exam scope (textbook pages 40-54).",
+          "key_ideas_ar": [
+            "مراجعة محتوى الدرس الثاني في الوحدة الثانية",
+            "تحديد الصفحات المقررة 40-54",
+            "التدرب على أسئلة الوحدة المطلوبة"
+          ],
+          "key_ideas_en": [
+            "Review the content of Lesson 2, Unit 2",
+            "Required textbook pages 40-54",
+            "Practise the required unit questions"
+          ],
+          "keywords_ar": [
+            "المحاسبة",
+            "المحاسبة الوحدة الثانية",
+            "المقرر المطلوب",
+            "توجيهي"
+          ],
+          "keywords_en": [
+            "Accounting",
+            "Accounting Unit 2",
+            "exam scope",
+            "tawjihi"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": 3,
+          "title": "الدرس الثالث",
+          "title_en": "Lesson 3 (textbook pp. 55-67)",
+          "start_page": 1,
+          "end_page": 1,
+          "summary_ar": "الدرس الثالث من الوحدة الثانية في مبحث المحاسبة للصف الثاني عشر، وهو جزء من المقرر المطلوب (صفحات الكتاب 55-67).",
+          "summary_en": "Lesson 3 of Unit 2 in Grade 12 Accounting, part of the required exam scope (textbook pages 55-67).",
+          "key_ideas_ar": [
+            "مراجعة محتوى الدرس الثالث في الوحدة الثانية",
+            "تحديد الصفحات المقررة 55-67",
+            "التدرب على أسئلة الوحدة المطلوبة"
+          ],
+          "key_ideas_en": [
+            "Review the content of Lesson 3, Unit 2",
+            "Required textbook pages 55-67",
+            "Practise the required unit questions"
+          ],
+          "keywords_ar": [
+            "المحاسبة",
+            "المحاسبة الوحدة الثانية",
+            "المقرر المطلوب",
+            "توجيهي"
+          ],
+          "keywords_en": [
+            "Accounting",
+            "Accounting Unit 2",
+            "exam scope",
+            "tawjihi"
+          ],
+          "summary_low_confidence": true
+        }
+      ],
+      "end_page": 1
+    },
+    {
+      "number": 3,
+      "title": "مبحث المحاسبة - الوحدة الثالثة",
+      "title_en": "Accounting - Unit 3",
+      "start_page": 1,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "الدرس الأول",
+          "title_en": "Lesson 1 (textbook pp. 70-78)",
+          "start_page": 1,
+          "end_page": 1,
+          "summary_ar": "الدرس الأول من الوحدة الثالثة في مبحث المحاسبة للصف الثاني عشر، وهو جزء من المقرر المطلوب (صفحات الكتاب 70-78).",
+          "summary_en": "Lesson 1 of Unit 3 in Grade 12 Accounting, part of the required exam scope (textbook pages 70-78).",
+          "key_ideas_ar": [
+            "مراجعة محتوى الدرس الأول في الوحدة الثالثة",
+            "تحديد الصفحات المقررة 70-78",
+            "التدرب على أسئلة الوحدة المطلوبة"
+          ],
+          "key_ideas_en": [
+            "Review the content of Lesson 1, Unit 3",
+            "Required textbook pages 70-78",
+            "Practise the required unit questions"
+          ],
+          "keywords_ar": [
+            "المحاسبة",
+            "المحاسبة الوحدة الثالثة",
+            "المقرر المطلوب",
+            "توجيهي"
+          ],
+          "keywords_en": [
+            "Accounting",
+            "Accounting Unit 3",
+            "exam scope",
+            "tawjihi"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": 2,
+          "title": "الدرس الثاني",
+          "title_en": "Lesson 2 (textbook pp. 79-88)",
+          "start_page": 1,
+          "end_page": 1,
+          "summary_ar": "الدرس الثاني من الوحدة الثالثة في مبحث المحاسبة للصف الثاني عشر، وهو جزء من المقرر المطلوب (صفحات الكتاب 79-88).",
+          "summary_en": "Lesson 2 of Unit 3 in Grade 12 Accounting, part of the required exam scope (textbook pages 79-88).",
+          "key_ideas_ar": [
+            "مراجعة محتوى الدرس الثاني في الوحدة الثالثة",
+            "تحديد الصفحات المقررة 79-88",
+            "التدرب على أسئلة الوحدة المطلوبة"
+          ],
+          "key_ideas_en": [
+            "Review the content of Lesson 2, Unit 3",
+            "Required textbook pages 79-88",
+            "Practise the required unit questions"
+          ],
+          "keywords_ar": [
+            "المحاسبة",
+            "المحاسبة الوحدة الثالثة",
+            "المقرر المطلوب",
+            "توجيهي"
+          ],
+          "keywords_en": [
+            "Accounting",
+            "Accounting Unit 3",
+            "exam scope",
+            "tawjihi"
+          ],
+          "summary_low_confidence": true
+        }
+      ],
+      "end_page": 1
+    },
+    {
+      "number": 5,
+      "title": "مبحث المحاسبة - الوحدة الخامسة",
+      "title_en": "Accounting - Unit 5",
+      "start_page": 1,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "الدرس الأول",
+          "title_en": "Lesson 1 (textbook pp. 116-124)",
+          "start_page": 1,
+          "end_page": 1,
+          "summary_ar": "الدرس الأول من الوحدة الخامسة في مبحث المحاسبة للصف الثاني عشر، وهو جزء من المقرر المطلوب (صفحات الكتاب 116-124).",
+          "summary_en": "Lesson 1 of Unit 5 in Grade 12 Accounting, part of the required exam scope (textbook pages 116-124).",
+          "key_ideas_ar": [
+            "مراجعة محتوى الدرس الأول في الوحدة الخامسة",
+            "تحديد الصفحات المقررة 116-124",
+            "التدرب على أسئلة الوحدة المطلوبة"
+          ],
+          "key_ideas_en": [
+            "Review the content of Lesson 1, Unit 5",
+            "Required textbook pages 116-124",
+            "Practise the required unit questions"
+          ],
+          "keywords_ar": [
+            "المحاسبة",
+            "المحاسبة الوحدة الخامسة",
+            "المقرر المطلوب",
+            "توجيهي"
+          ],
+          "keywords_en": [
+            "Accounting",
+            "Accounting Unit 5",
+            "exam scope",
+            "tawjihi"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": 2,
+          "title": "الدرس الثاني",
+          "title_en": "Lesson 2 (textbook pp. 126-131)",
+          "start_page": 1,
+          "end_page": 1,
+          "summary_ar": "الدرس الثاني من الوحدة الخامسة في مبحث المحاسبة للصف الثاني عشر، وهو جزء من المقرر المطلوب (صفحات الكتاب 126-131).",
+          "summary_en": "Lesson 2 of Unit 5 in Grade 12 Accounting, part of the required exam scope (textbook pages 126-131).",
+          "key_ideas_ar": [
+            "مراجعة محتوى الدرس الثاني في الوحدة الخامسة",
+            "تحديد الصفحات المقررة 126-131",
+            "التدرب على أسئلة الوحدة المطلوبة"
+          ],
+          "key_ideas_en": [
+            "Review the content of Lesson 2, Unit 5",
+            "Required textbook pages 126-131",
+            "Practise the required unit questions"
+          ],
+          "keywords_ar": [
+            "المحاسبة",
+            "المحاسبة الوحدة الخامسة",
+            "المقرر المطلوب",
+            "توجيهي"
+          ],
+          "keywords_en": [
+            "Accounting",
+            "Accounting Unit 5",
+            "exam scope",
+            "tawjihi"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": 3,
+          "title": "الدرس الثالث",
+          "title_en": "Lesson 3 (textbook pp. 132-139)",
+          "start_page": 1,
+          "end_page": 1,
+          "summary_ar": "الدرس الثالث من الوحدة الخامسة في مبحث المحاسبة للصف الثاني عشر، وهو جزء من المقرر المطلوب (صفحات الكتاب 132-139).",
+          "summary_en": "Lesson 3 of Unit 5 in Grade 12 Accounting, part of the required exam scope (textbook pages 132-139).",
+          "key_ideas_ar": [
+            "مراجعة محتوى الدرس الثالث في الوحدة الخامسة",
+            "تحديد الصفحات المقررة 132-139",
+            "التدرب على أسئلة الوحدة المطلوبة"
+          ],
+          "key_ideas_en": [
+            "Review the content of Lesson 3, Unit 5",
+            "Required textbook pages 132-139",
+            "Practise the required unit questions"
+          ],
+          "keywords_ar": [
+            "المحاسبة",
+            "المحاسبة الوحدة الخامسة",
+            "المقرر المطلوب",
+            "توجيهي"
+          ],
+          "keywords_en": [
+            "Accounting",
+            "Accounting Unit 5",
+            "exam scope",
+            "tawjihi"
+          ],
+          "summary_low_confidence": true
+        }
+      ],
+      "end_page": 1
+    },
+    {
+      "number": 1,
+      "title": "مبحث المشاريع - الوحدة الأولى",
+      "title_en": "Projects - Unit 1",
+      "start_page": 2,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "الدرس الأول",
+          "title_en": "Lesson 1 (textbook pp. 4-14)",
+          "start_page": 2,
+          "end_page": 2,
+          "summary_ar": "الدرس الأول من الوحدة الأولى في مبحث المشاريع للصف الثاني عشر، وهو جزء من المقرر المطلوب (صفحات الكتاب 4-14).",
+          "summary_en": "Lesson 1 of Unit 1 in Grade 12 Projects, part of the required exam scope (textbook pages 4-14).",
+          "key_ideas_ar": [
+            "مراجعة محتوى الدرس الأول في الوحدة الأولى",
+            "تحديد الصفحات المقررة 4-14",
+            "التدرب على أسئلة الوحدة المطلوبة"
+          ],
+          "key_ideas_en": [
+            "Review the content of Lesson 1, Unit 1",
+            "Required textbook pages 4-14",
+            "Practise the required unit questions"
+          ],
+          "keywords_ar": [
+            "المشاريع",
+            "المشاريع الوحدة الأولى",
+            "المقرر المطلوب",
+            "توجيهي"
+          ],
+          "keywords_en": [
+            "Projects",
+            "Projects Unit 1",
+            "exam scope",
+            "tawjihi"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": 2,
+          "title": "الدرس الثاني",
+          "title_en": "Lesson 2 (textbook pp. 15-27)",
+          "start_page": 2,
+          "end_page": 2,
+          "summary_ar": "الدرس الثاني من الوحدة الأولى في مبحث المشاريع للصف الثاني عشر، وهو جزء من المقرر المطلوب (صفحات الكتاب 15-27).",
+          "summary_en": "Lesson 2 of Unit 1 in Grade 12 Projects, part of the required exam scope (textbook pages 15-27).",
+          "key_ideas_ar": [
+            "مراجعة محتوى الدرس الثاني في الوحدة الأولى",
+            "تحديد الصفحات المقررة 15-27",
+            "التدرب على أسئلة الوحدة المطلوبة"
+          ],
+          "key_ideas_en": [
+            "Review the content of Lesson 2, Unit 1",
+            "Required textbook pages 15-27",
+            "Practise the required unit questions"
+          ],
+          "keywords_ar": [
+            "المشاريع",
+            "المشاريع الوحدة الأولى",
+            "المقرر المطلوب",
+            "توجيهي"
+          ],
+          "keywords_en": [
+            "Projects",
+            "Projects Unit 1",
+            "exam scope",
+            "tawjihi"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": 3,
+          "title": "الدرس الثالث",
+          "title_en": "Lesson 3 (textbook pp. 28-41)",
+          "start_page": 2,
+          "end_page": 2,
+          "summary_ar": "الدرس الثالث من الوحدة الأولى في مبحث المشاريع للصف الثاني عشر، وهو جزء من المقرر المطلوب (صفحات الكتاب 28-41).",
+          "summary_en": "Lesson 3 of Unit 1 in Grade 12 Projects, part of the required exam scope (textbook pages 28-41).",
+          "key_ideas_ar": [
+            "مراجعة محتوى الدرس الثالث في الوحدة الأولى",
+            "تحديد الصفحات المقررة 28-41",
+            "التدرب على أسئلة الوحدة المطلوبة"
+          ],
+          "key_ideas_en": [
+            "Review the content of Lesson 3, Unit 1",
+            "Required textbook pages 28-41",
+            "Practise the required unit questions"
+          ],
+          "keywords_ar": [
+            "المشاريع",
+            "المشاريع الوحدة الأولى",
+            "المقرر المطلوب",
+            "توجيهي"
+          ],
+          "keywords_en": [
+            "Projects",
+            "Projects Unit 1",
+            "exam scope",
+            "tawjihi"
+          ],
+          "summary_low_confidence": true
+        }
+      ],
+      "end_page": 2
+    },
+    {
+      "number": 2,
+      "title": "مبحث المشاريع - الوحدة الثانية",
+      "title_en": "Projects - Unit 2",
+      "start_page": 2,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "الدرس الأول",
+          "title_en": "Lesson 1 (textbook pp. 46-52)",
+          "start_page": 2,
+          "end_page": 2,
+          "summary_ar": "الدرس الأول من الوحدة الثانية في مبحث المشاريع للصف الثاني عشر، وهو جزء من المقرر المطلوب (صفحات الكتاب 46-52).",
+          "summary_en": "Lesson 1 of Unit 2 in Grade 12 Projects, part of the required exam scope (textbook pages 46-52).",
+          "key_ideas_ar": [
+            "مراجعة محتوى الدرس الأول في الوحدة الثانية",
+            "تحديد الصفحات المقررة 46-52",
+            "التدرب على أسئلة الوحدة المطلوبة"
+          ],
+          "key_ideas_en": [
+            "Review the content of Lesson 1, Unit 2",
+            "Required textbook pages 46-52",
+            "Practise the required unit questions"
+          ],
+          "keywords_ar": [
+            "المشاريع",
+            "المشاريع الوحدة الثانية",
+            "المقرر المطلوب",
+            "توجيهي"
+          ],
+          "keywords_en": [
+            "Projects",
+            "Projects Unit 2",
+            "exam scope",
+            "tawjihi"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": 2,
+          "title": "الدرس الثاني",
+          "title_en": "Lesson 2 (textbook pp. 53-65)",
+          "start_page": 2,
+          "end_page": 2,
+          "summary_ar": "الدرس الثاني من الوحدة الثانية في مبحث المشاريع للصف الثاني عشر، وهو جزء من المقرر المطلوب (صفحات الكتاب 53-65).",
+          "summary_en": "Lesson 2 of Unit 2 in Grade 12 Projects, part of the required exam scope (textbook pages 53-65).",
+          "key_ideas_ar": [
+            "مراجعة محتوى الدرس الثاني في الوحدة الثانية",
+            "تحديد الصفحات المقررة 53-65",
+            "التدرب على أسئلة الوحدة المطلوبة"
+          ],
+          "key_ideas_en": [
+            "Review the content of Lesson 2, Unit 2",
+            "Required textbook pages 53-65",
+            "Practise the required unit questions"
+          ],
+          "keywords_ar": [
+            "المشاريع",
+            "المشاريع الوحدة الثانية",
+            "المقرر المطلوب",
+            "توجيهي"
+          ],
+          "keywords_en": [
+            "Projects",
+            "Projects Unit 2",
+            "exam scope",
+            "tawjihi"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": 3,
+          "title": "الدرس الثالث",
+          "title_en": "Lesson 3 (textbook pp. 66-75)",
+          "start_page": 2,
+          "end_page": 2,
+          "summary_ar": "الدرس الثالث من الوحدة الثانية في مبحث المشاريع للصف الثاني عشر، وهو جزء من المقرر المطلوب (صفحات الكتاب 66-75).",
+          "summary_en": "Lesson 3 of Unit 2 in Grade 12 Projects, part of the required exam scope (textbook pages 66-75).",
+          "key_ideas_ar": [
+            "مراجعة محتوى الدرس الثالث في الوحدة الثانية",
+            "تحديد الصفحات المقررة 66-75",
+            "التدرب على أسئلة الوحدة المطلوبة"
+          ],
+          "key_ideas_en": [
+            "Review the content of Lesson 3, Unit 2",
+            "Required textbook pages 66-75",
+            "Practise the required unit questions"
+          ],
+          "keywords_ar": [
+            "المشاريع",
+            "المشاريع الوحدة الثانية",
+            "المقرر المطلوب",
+            "توجيهي"
+          ],
+          "keywords_en": [
+            "Projects",
+            "Projects Unit 2",
+            "exam scope",
+            "tawjihi"
+          ],
+          "summary_low_confidence": true
+        }
+      ],
+      "end_page": 2
+    },
+    {
+      "number": 1,
+      "title": "مبحث الإدارة والاقتصاد (1) - الوحدة الأولى",
+      "title_en": "Management and Economics (1) - Unit 1",
+      "start_page": 3,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "الدرس الأول",
+          "title_en": "Lesson 1 (textbook pp. 4-10)",
+          "start_page": 3,
+          "end_page": 3,
+          "summary_ar": "الدرس الأول من الوحدة الأولى في مبحث الإدارة والاقتصاد (1) للصف الثاني عشر، وهو جزء من المقرر المطلوب (صفحات الكتاب 4-10).",
+          "summary_en": "Lesson 1 of Unit 1 in Grade 12 Management and Economics (1), part of the required exam scope (textbook pages 4-10).",
+          "key_ideas_ar": [
+            "مراجعة محتوى الدرس الأول في الوحدة الأولى",
+            "تحديد الصفحات المقررة 4-10",
+            "التدرب على أسئلة الوحدة المطلوبة"
+          ],
+          "key_ideas_en": [
+            "Review the content of Lesson 1, Unit 1",
+            "Required textbook pages 4-10",
+            "Practise the required unit questions"
+          ],
+          "keywords_ar": [
+            "الإدارة والاقتصاد (1)",
+            "الإدارة والاقتصاد (1) الوحدة الأولى",
+            "المقرر المطلوب",
+            "توجيهي"
+          ],
+          "keywords_en": [
+            "Management and Economics (1)",
+            "Management and Economics (1) Unit 1",
+            "exam scope",
+            "tawjihi"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": 2,
+          "title": "الدرس الثاني",
+          "title_en": "Lesson 2 (textbook pp. 11-16)",
+          "start_page": 3,
+          "end_page": 3,
+          "summary_ar": "الدرس الثاني من الوحدة الأولى في مبحث الإدارة والاقتصاد (1) للصف الثاني عشر، وهو جزء من المقرر المطلوب (صفحات الكتاب 11-16).",
+          "summary_en": "Lesson 2 of Unit 1 in Grade 12 Management and Economics (1), part of the required exam scope (textbook pages 11-16).",
+          "key_ideas_ar": [
+            "مراجعة محتوى الدرس الثاني في الوحدة الأولى",
+            "تحديد الصفحات المقررة 11-16",
+            "التدرب على أسئلة الوحدة المطلوبة"
+          ],
+          "key_ideas_en": [
+            "Review the content of Lesson 2, Unit 1",
+            "Required textbook pages 11-16",
+            "Practise the required unit questions"
+          ],
+          "keywords_ar": [
+            "الإدارة والاقتصاد (1)",
+            "الإدارة والاقتصاد (1) الوحدة الأولى",
+            "المقرر المطلوب",
+            "توجيهي"
+          ],
+          "keywords_en": [
+            "Management and Economics (1)",
+            "Management and Economics (1) Unit 1",
+            "exam scope",
+            "tawjihi"
+          ],
+          "summary_low_confidence": true
+        }
+      ],
+      "end_page": 3
+    },
+    {
+      "number": 2,
+      "title": "مبحث الإدارة والاقتصاد (1) - الوحدة الثانية",
+      "title_en": "Management and Economics (1) - Unit 2",
+      "start_page": 3,
+      "lessons": [
+        {
+          "number": 2,
+          "title": "الدرس الثاني",
+          "title_en": "Lesson 2 (textbook pp. 35-42)",
+          "start_page": 3,
+          "end_page": 3,
+          "summary_ar": "الدرس الثاني من الوحدة الثانية في مبحث الإدارة والاقتصاد (1) للصف الثاني عشر، وهو جزء من المقرر المطلوب (صفحات الكتاب 35-42).",
+          "summary_en": "Lesson 2 of Unit 2 in Grade 12 Management and Economics (1), part of the required exam scope (textbook pages 35-42).",
+          "key_ideas_ar": [
+            "مراجعة محتوى الدرس الثاني في الوحدة الثانية",
+            "تحديد الصفحات المقررة 35-42",
+            "التدرب على أسئلة الوحدة المطلوبة"
+          ],
+          "key_ideas_en": [
+            "Review the content of Lesson 2, Unit 2",
+            "Required textbook pages 35-42",
+            "Practise the required unit questions"
+          ],
+          "keywords_ar": [
+            "الإدارة والاقتصاد (1)",
+            "الإدارة والاقتصاد (1) الوحدة الثانية",
+            "المقرر المطلوب",
+            "توجيهي"
+          ],
+          "keywords_en": [
+            "Management and Economics (1)",
+            "Management and Economics (1) Unit 2",
+            "exam scope",
+            "tawjihi"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": 3,
+          "title": "الدرس الثالث",
+          "title_en": "Lesson 3 (textbook pp. 43-47)",
+          "start_page": 3,
+          "end_page": 3,
+          "summary_ar": "الدرس الثالث من الوحدة الثانية في مبحث الإدارة والاقتصاد (1) للصف الثاني عشر، وهو جزء من المقرر المطلوب (صفحات الكتاب 43-47).",
+          "summary_en": "Lesson 3 of Unit 2 in Grade 12 Management and Economics (1), part of the required exam scope (textbook pages 43-47).",
+          "key_ideas_ar": [
+            "مراجعة محتوى الدرس الثالث في الوحدة الثانية",
+            "تحديد الصفحات المقررة 43-47",
+            "التدرب على أسئلة الوحدة المطلوبة"
+          ],
+          "key_ideas_en": [
+            "Review the content of Lesson 3, Unit 2",
+            "Required textbook pages 43-47",
+            "Practise the required unit questions"
+          ],
+          "keywords_ar": [
+            "الإدارة والاقتصاد (1)",
+            "الإدارة والاقتصاد (1) الوحدة الثانية",
+            "المقرر المطلوب",
+            "توجيهي"
+          ],
+          "keywords_en": [
+            "Management and Economics (1)",
+            "Management and Economics (1) Unit 2",
+            "exam scope",
+            "tawjihi"
+          ],
+          "summary_low_confidence": true
+        }
+      ],
+      "end_page": 3
+    },
+    {
+      "number": 3,
+      "title": "مبحث الإدارة والاقتصاد (1) - الوحدة الثالثة",
+      "title_en": "Management and Economics (1) - Unit 3",
+      "start_page": 3,
+      "lessons": [
+        {
+          "number": 2,
+          "title": "الدرس الثاني",
+          "title_en": "Lesson 2 (textbook pp. 65-73)",
+          "start_page": 3,
+          "end_page": 3,
+          "summary_ar": "الدرس الثاني من الوحدة الثالثة في مبحث الإدارة والاقتصاد (1) للصف الثاني عشر، وهو جزء من المقرر المطلوب (صفحات الكتاب 65-73).",
+          "summary_en": "Lesson 2 of Unit 3 in Grade 12 Management and Economics (1), part of the required exam scope (textbook pages 65-73).",
+          "key_ideas_ar": [
+            "مراجعة محتوى الدرس الثاني في الوحدة الثالثة",
+            "تحديد الصفحات المقررة 65-73",
+            "التدرب على أسئلة الوحدة المطلوبة"
+          ],
+          "key_ideas_en": [
+            "Review the content of Lesson 2, Unit 3",
+            "Required textbook pages 65-73",
+            "Practise the required unit questions"
+          ],
+          "keywords_ar": [
+            "الإدارة والاقتصاد (1)",
+            "الإدارة والاقتصاد (1) الوحدة الثالثة",
+            "المقرر المطلوب",
+            "توجيهي"
+          ],
+          "keywords_en": [
+            "Management and Economics (1)",
+            "Management and Economics (1) Unit 3",
+            "exam scope",
+            "tawjihi"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": 3,
+          "title": "الدرس الثالث",
+          "title_en": "Lesson 3 (textbook pp. 74-80)",
+          "start_page": 3,
+          "end_page": 3,
+          "summary_ar": "الدرس الثالث من الوحدة الثالثة في مبحث الإدارة والاقتصاد (1) للصف الثاني عشر، وهو جزء من المقرر المطلوب (صفحات الكتاب 74-80).",
+          "summary_en": "Lesson 3 of Unit 3 in Grade 12 Management and Economics (1), part of the required exam scope (textbook pages 74-80).",
+          "key_ideas_ar": [
+            "مراجعة محتوى الدرس الثالث في الوحدة الثالثة",
+            "تحديد الصفحات المقررة 74-80",
+            "التدرب على أسئلة الوحدة المطلوبة"
+          ],
+          "key_ideas_en": [
+            "Review the content of Lesson 3, Unit 3",
+            "Required textbook pages 74-80",
+            "Practise the required unit questions"
+          ],
+          "keywords_ar": [
+            "الإدارة والاقتصاد (1)",
+            "الإدارة والاقتصاد (1) الوحدة الثالثة",
+            "المقرر المطلوب",
+            "توجيهي"
+          ],
+          "keywords_en": [
+            "Management and Economics (1)",
+            "Management and Economics (1) Unit 3",
+            "exam scope",
+            "tawjihi"
+          ],
+          "summary_low_confidence": true
+        }
+      ],
+      "end_page": 3
+    },
+    {
+      "number": 4,
+      "title": "مبحث الإدارة والاقتصاد (2) - الوحدة الرابعة",
+      "title_en": "Management and Economics (2) - Unit 4",
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "الدرس الأول",
+          "title_en": "Lesson 1 (textbook pp. 95-100)",
+          "start_page": 4,
+          "end_page": 4,
+          "summary_ar": "الدرس الأول من الوحدة الرابعة في مبحث الإدارة والاقتصاد (2) للصف الثاني عشر، وهو جزء من المقرر المطلوب (صفحات الكتاب 95-100).",
+          "summary_en": "Lesson 1 of Unit 4 in Grade 12 Management and Economics (2), part of the required exam scope (textbook pages 95-100).",
+          "key_ideas_ar": [
+            "مراجعة محتوى الدرس الأول في الوحدة الرابعة",
+            "تحديد الصفحات المقررة 95-100",
+            "التدرب على أسئلة الوحدة المطلوبة"
+          ],
+          "key_ideas_en": [
+            "Review the content of Lesson 1, Unit 4",
+            "Required textbook pages 95-100",
+            "Practise the required unit questions"
+          ],
+          "keywords_ar": [
+            "الإدارة والاقتصاد (2)",
+            "الإدارة والاقتصاد (2) الوحدة الرابعة",
+            "المقرر المطلوب",
+            "توجيهي"
+          ],
+          "keywords_en": [
+            "Management and Economics (2)",
+            "Management and Economics (2) Unit 4",
+            "exam scope",
+            "tawjihi"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": 2,
+          "title": "الدرس الثاني",
+          "title_en": "Lesson 2 (textbook pp. 101-108)",
+          "start_page": 4,
+          "end_page": 4,
+          "summary_ar": "الدرس الثاني من الوحدة الرابعة في مبحث الإدارة والاقتصاد (2) للصف الثاني عشر، وهو جزء من المقرر المطلوب (صفحات الكتاب 101-108).",
+          "summary_en": "Lesson 2 of Unit 4 in Grade 12 Management and Economics (2), part of the required exam scope (textbook pages 101-108).",
+          "key_ideas_ar": [
+            "مراجعة محتوى الدرس الثاني في الوحدة الرابعة",
+            "تحديد الصفحات المقررة 101-108",
+            "التدرب على أسئلة الوحدة المطلوبة"
+          ],
+          "key_ideas_en": [
+            "Review the content of Lesson 2, Unit 4",
+            "Required textbook pages 101-108",
+            "Practise the required unit questions"
+          ],
+          "keywords_ar": [
+            "الإدارة والاقتصاد (2)",
+            "الإدارة والاقتصاد (2) الوحدة الرابعة",
+            "المقرر المطلوب",
+            "توجيهي"
+          ],
+          "keywords_en": [
+            "Management and Economics (2)",
+            "Management and Economics (2) Unit 4",
+            "exam scope",
+            "tawjihi"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": 3,
+          "title": "الدرس الثالث",
+          "title_en": "Lesson 3 (textbook pp. 109-118)",
+          "start_page": 4,
+          "end_page": 4,
+          "summary_ar": "الدرس الثالث من الوحدة الرابعة في مبحث الإدارة والاقتصاد (2) للصف الثاني عشر، وهو جزء من المقرر المطلوب (صفحات الكتاب 109-118).",
+          "summary_en": "Lesson 3 of Unit 4 in Grade 12 Management and Economics (2), part of the required exam scope (textbook pages 109-118).",
+          "key_ideas_ar": [
+            "مراجعة محتوى الدرس الثالث في الوحدة الرابعة",
+            "تحديد الصفحات المقررة 109-118",
+            "التدرب على أسئلة الوحدة المطلوبة"
+          ],
+          "key_ideas_en": [
+            "Review the content of Lesson 3, Unit 4",
+            "Required textbook pages 109-118",
+            "Practise the required unit questions"
+          ],
+          "keywords_ar": [
+            "الإدارة والاقتصاد (2)",
+            "الإدارة والاقتصاد (2) الوحدة الرابعة",
+            "المقرر المطلوب",
+            "توجيهي"
+          ],
+          "keywords_en": [
+            "Management and Economics (2)",
+            "Management and Economics (2) Unit 4",
+            "exam scope",
+            "tawjihi"
+          ],
+          "summary_low_confidence": true
+        }
+      ],
+      "end_page": 4
+    },
+    {
+      "number": 5,
+      "title": "مبحث الإدارة والاقتصاد (2) - الوحدة الخامسة",
+      "title_en": "Management and Economics (2) - Unit 5",
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "الدرس الأول",
+          "title_en": "Lesson 1 (textbook pp. 122-131)",
+          "start_page": 4,
+          "end_page": 4,
+          "summary_ar": "الدرس الأول من الوحدة الخامسة في مبحث الإدارة والاقتصاد (2) للصف الثاني عشر، وهو جزء من المقرر المطلوب (صفحات الكتاب 122-131).",
+          "summary_en": "Lesson 1 of Unit 5 in Grade 12 Management and Economics (2), part of the required exam scope (textbook pages 122-131).",
+          "key_ideas_ar": [
+            "مراجعة محتوى الدرس الأول في الوحدة الخامسة",
+            "تحديد الصفحات المقررة 122-131",
+            "التدرب على أسئلة الوحدة المطلوبة"
+          ],
+          "key_ideas_en": [
+            "Review the content of Lesson 1, Unit 5",
+            "Required textbook pages 122-131",
+            "Practise the required unit questions"
+          ],
+          "keywords_ar": [
+            "الإدارة والاقتصاد (2)",
+            "الإدارة والاقتصاد (2) الوحدة الخامسة",
+            "المقرر المطلوب",
+            "توجيهي"
+          ],
+          "keywords_en": [
+            "Management and Economics (2)",
+            "Management and Economics (2) Unit 5",
+            "exam scope",
+            "tawjihi"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": 2,
+          "title": "الدرس الثاني",
+          "title_en": "Lesson 2 (textbook pp. 132-138)",
+          "start_page": 4,
+          "end_page": 4,
+          "summary_ar": "الدرس الثاني من الوحدة الخامسة في مبحث الإدارة والاقتصاد (2) للصف الثاني عشر، وهو جزء من المقرر المطلوب (صفحات الكتاب 132-138).",
+          "summary_en": "Lesson 2 of Unit 5 in Grade 12 Management and Economics (2), part of the required exam scope (textbook pages 132-138).",
+          "key_ideas_ar": [
+            "مراجعة محتوى الدرس الثاني في الوحدة الخامسة",
+            "تحديد الصفحات المقررة 132-138",
+            "التدرب على أسئلة الوحدة المطلوبة"
+          ],
+          "key_ideas_en": [
+            "Review the content of Lesson 2, Unit 5",
+            "Required textbook pages 132-138",
+            "Practise the required unit questions"
+          ],
+          "keywords_ar": [
+            "الإدارة والاقتصاد (2)",
+            "الإدارة والاقتصاد (2) الوحدة الخامسة",
+            "المقرر المطلوب",
+            "توجيهي"
+          ],
+          "keywords_en": [
+            "Management and Economics (2)",
+            "Management and Economics (2) Unit 5",
+            "exam scope",
+            "tawjihi"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": 3,
+          "title": "الدرس الثالث",
+          "title_en": "Lesson 3 (textbook pp. 139-164)",
+          "start_page": 4,
+          "end_page": 4,
+          "summary_ar": "الدرس الثالث من الوحدة الخامسة في مبحث الإدارة والاقتصاد (2) للصف الثاني عشر، وهو جزء من المقرر المطلوب (صفحات الكتاب 139-164).",
+          "summary_en": "Lesson 3 of Unit 5 in Grade 12 Management and Economics (2), part of the required exam scope (textbook pages 139-164).",
+          "key_ideas_ar": [
+            "مراجعة محتوى الدرس الثالث في الوحدة الخامسة",
+            "تحديد الصفحات المقررة 139-164",
+            "التدرب على أسئلة الوحدة المطلوبة"
+          ],
+          "key_ideas_en": [
+            "Review the content of Lesson 3, Unit 5",
+            "Required textbook pages 139-164",
+            "Practise the required unit questions"
+          ],
+          "keywords_ar": [
+            "الإدارة والاقتصاد (2)",
+            "الإدارة والاقتصاد (2) الوحدة الخامسة",
+            "المقرر المطلوب",
+            "توجيهي"
+          ],
+          "keywords_en": [
+            "Management and Economics (2)",
+            "Management and Economics (2) Unit 5",
+            "exam scope",
+            "tawjihi"
+          ],
+          "summary_low_confidence": true
+        }
+      ],
+      "end_page": 4
+    }
+  ]
+}

@@ -1,0 +1,1023 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 12,
+  "track": "شرعي",
+  "section": "الثاني عشر- شرعي",
+  "subject": "القرآن الكريم وعلومه",
+  "subject_en": "The Holy Quran and its Sciences (Sharia stream)",
+  "language": "ar",
+  "book_title": "القرآن الكريم وعلومه - الصف الثاني عشر - فرع التعليم الشرعي",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/m/4152",
+  "pdf": "gaza/الثاني عشر- شرعي/03 القرآن الكريم وعلومه.pdf",
+  "page_count": 117,
+  "same_book_as": [],
+  "notes": "Grade 12 Sharia stream. Text layer uses a legacy font encoding (garbled, reversed); titles were decoded by hand from lesson headings and page footers, so minor wording uncertainty is possible (lesson 16 title in particular). The PDF is incomplete: printed pages 65-84 (all of unit 4, lessons 17-20; title unknown) and printed pages 98-107 (lessons 24-25 and the start of unit 6) are missing; unit 6 start_page is its first available lesson. Printed page = PDF page up to p64, then +20 (pp65-77), then +29 (p79 onward). No TOC page in the file; structure built from headings. Lesson numbering is continuous across the book (1-34).",
+  "units": [
+    {
+      "number": 1,
+      "title": "النسخ في القرآن الكريم",
+      "title_en": "Abrogation in the Holy Quran",
+      "start_page": 2,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "الناسخ والمنسوخ",
+          "title_en": "The abrogating and the abrogated",
+          "start_page": 2,
+          "end_page": 3,
+          "summary_ar": "تعريف النسخ لغة واصطلاحاً، وشروط تحققه في الشريعة الإسلامية، والأمور التي يقع فيها النسخ.",
+          "summary_en": "Defining abrogation (naskh) linguistically and technically, the conditions for it in Islamic law, and the matters it applies to.",
+          "key_ideas_ar": [
+            "تعريف النسخ لغة واصطلاحاً",
+            "شروط تحقق النسخ",
+            "الأمور التي يقع فيها النسخ والتي لا يقع فيها"
+          ],
+          "key_ideas_en": [
+            "Definition of abrogation",
+            "Conditions for abrogation",
+            "Matters subject to abrogation and those not"
+          ],
+          "keywords_ar": [
+            "الناسخ والمنسوخ",
+            "تعريف النسخ",
+            "شروط النسخ",
+            "علوم القرآن توجيهي"
+          ],
+          "keywords_en": [
+            "abrogation",
+            "naskh",
+            "abrogating and abrogated",
+            "Quranic sciences"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "النسخ بين المجيزين والمانعين",
+          "title_en": "Abrogation between its supporters and opponents",
+          "start_page": 4,
+          "end_page": 6,
+          "summary_ar": "آراء العلماء في وقوع النسخ بين المجيزين والمانعين، وأدلة الجمهور، وموقف أبي مسلم الأصفهاني، وسبب إنكار اليهود للنسخ.",
+          "summary_en": "Scholars' views on whether abrogation occurs, the majority's evidence, Abu Muslim al-Isfahani's position, and why the Jews rejected abrogation.",
+          "key_ideas_ar": [
+            "الآراء في وقوع النسخ",
+            "أدلة الجمهور على وقوع النسخ",
+            "موقف أبي مسلم الأصفهاني",
+            "تعليل إنكار اليهود للنسخ"
+          ],
+          "key_ideas_en": [
+            "Views on whether abrogation occurs",
+            "Majority's evidence",
+            "Position of Abu Muslim al-Isfahani",
+            "Why the Jews rejected abrogation"
+          ],
+          "keywords_ar": [
+            "النسخ بين المجيزين والمانعين",
+            "أدلة النسخ",
+            "أبو مسلم الأصفهاني",
+            "وقوع النسخ"
+          ],
+          "keywords_en": [
+            "abrogation debate",
+            "supporters and opponents of naskh",
+            "Abu Muslim al-Isfahani",
+            "evidence for abrogation"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "أقسام النسخ في القرآن الكريم",
+          "title_en": "Types of abrogation in the Holy Quran",
+          "start_page": 7,
+          "end_page": 9,
+          "summary_ar": "طرق معرفة النسخ وأقسامه، والتفريق بين أنواع النسخ في القرآن الكريم.",
+          "summary_en": "Ways of identifying abrogation, its categories, and distinguishing the types of abrogation in the Quran.",
+          "key_ideas_ar": [
+            "طرق معرفة النسخ",
+            "أقسام النسخ",
+            "التفريق بين أنواع النسخ في القرآن"
+          ],
+          "key_ideas_en": [
+            "Ways to identify abrogation",
+            "Categories of abrogation",
+            "Distinguishing types of abrogation in the Quran"
+          ],
+          "keywords_ar": [
+            "أقسام النسخ",
+            "أنواع النسخ",
+            "طرق معرفة النسخ",
+            "علوم القرآن"
+          ],
+          "keywords_en": [
+            "types of abrogation",
+            "categories of naskh",
+            "identifying abrogation",
+            "Quranic sciences"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "أهمية العلم بالناسخ والمنسوخ",
+          "title_en": "The importance of knowing the abrogating and abrogated",
+          "start_page": 10,
+          "end_page": 13,
+          "summary_ar": "أهمية العلم بالناسخ والمنسوخ في التفسير والاستنباط، والحكمة من النسخ، وإزالة التعارض الظاهري بين الآيات.",
+          "summary_en": "Why knowing abrogation matters for interpretation and deriving rulings, the wisdom behind it, and resolving apparent contradictions between verses.",
+          "key_ideas_ar": [
+            "أهمية العلم بالناسخ والمنسوخ",
+            "الحكمة من النسخ مع التمثيل",
+            "إزالة التعارض الظاهري بين الآيات"
+          ],
+          "key_ideas_en": [
+            "Importance of knowing abrogation",
+            "Wisdom of abrogation with examples",
+            "Resolving apparent contradictions between verses"
+          ],
+          "keywords_ar": [
+            "أهمية الناسخ والمنسوخ",
+            "حكمة النسخ",
+            "التعارض بين الآيات",
+            "علوم القرآن"
+          ],
+          "keywords_en": [
+            "importance of abrogation",
+            "wisdom of naskh",
+            "apparent contradiction",
+            "Quranic sciences"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 13
+    },
+    {
+      "number": 2,
+      "title": "الإعجاز في القرآن الكريم",
+      "title_en": "Inimitability (i'jaz) in the Holy Quran",
+      "start_page": 14,
+      "lessons": [
+        {
+          "number": 5,
+          "title": "إعجاز القرآن الكريم",
+          "title_en": "The inimitability of the Holy Quran",
+          "start_page": 14,
+          "end_page": 17,
+          "summary_ar": "مفهوم الإعجاز وشروط المعجزة، وإثبات معجزة القرآن بالأدلة، وسبب كون معجزة النبي محمد عقلية، والقدر المعجز من القرآن.",
+          "summary_en": "The concept of inimitability, conditions of a miracle, proving the Quran's miraculous nature, why the Prophet's miracle is intellectual, and how much of the Quran is inimitable.",
+          "key_ideas_ar": [
+            "مفهوم الإعجاز",
+            "شروط المعجزة",
+            "إثبات معجزة القرآن بالأدلة",
+            "أقوال العلماء في القدر المعجز"
+          ],
+          "key_ideas_en": [
+            "Concept of i'jaz",
+            "Conditions of a miracle",
+            "Evidence for the Quran's miracle",
+            "Scholars' views on the inimitable portion"
+          ],
+          "keywords_ar": [
+            "إعجاز القرآن",
+            "المعجزة",
+            "شروط المعجزة",
+            "التحدي بالقرآن"
+          ],
+          "keywords_en": [
+            "inimitability of the Quran",
+            "i'jaz",
+            "conditions of a miracle",
+            "Quranic challenge"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 6,
+          "title": "وجوه الإعجاز في القرآن الكريم",
+          "title_en": "Aspects of inimitability in the Holy Quran",
+          "start_page": 18,
+          "end_page": 22,
+          "summary_ar": "وجوه إعجاز القرآن الكريم، ومعنى القول بالصرفة، وطريقة القرآن ونظمه، مع مثال على الإعجاز العلمي.",
+          "summary_en": "Aspects of the Quran's inimitability, the meaning of the sarfa theory, the Quran's style and composition, with an example of scientific inimitability.",
+          "key_ideas_ar": [
+            "المقصود بالصرفة",
+            "تعداد وجوه الإعجاز",
+            "طريقة القرآن ونظمه",
+            "التمثيل على الإعجاز العلمي"
+          ],
+          "key_ideas_en": [
+            "Meaning of the sarfa theory",
+            "Listing aspects of inimitability",
+            "The Quran's style and composition",
+            "Example of scientific inimitability"
+          ],
+          "keywords_ar": [
+            "وجوه الإعجاز",
+            "الصرفة",
+            "نظم القرآن",
+            "أنواع الإعجاز"
+          ],
+          "keywords_en": [
+            "aspects of inimitability",
+            "sarfa",
+            "Quranic composition",
+            "types of i'jaz"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 7,
+          "title": "الإعجاز البياني في القرآن الكريم",
+          "title_en": "Rhetorical inimitability in the Holy Quran",
+          "start_page": 23,
+          "end_page": 28,
+          "summary_ar": "الإعجاز البياني في القرآن: معناه وأهميته ومميزات المفردات القرآنية، مع أمثلة على الإيجاز.",
+          "summary_en": "Rhetorical inimitability: its meaning and importance, features of Quranic vocabulary, and examples of concision.",
+          "key_ideas_ar": [
+            "المقصود بالإعجاز البياني",
+            "أهمية الإعجاز البياني",
+            "مميزات المفردات القرآنية",
+            "الإيجاز في الاستعمال القرآني"
+          ],
+          "key_ideas_en": [
+            "Meaning of rhetorical inimitability",
+            "Its importance",
+            "Features of Quranic vocabulary",
+            "Concision in Quranic usage"
+          ],
+          "keywords_ar": [
+            "الإعجاز البياني",
+            "بلاغة القرآن",
+            "الإيجاز",
+            "المفردة القرآنية"
+          ],
+          "keywords_en": [
+            "rhetorical inimitability",
+            "eloquence of the Quran",
+            "concision",
+            "Quranic vocabulary"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 8,
+          "title": "الإعجاز التشريعي في القرآن الكريم",
+          "title_en": "Legislative inimitability in the Holy Quran",
+          "start_page": 29,
+          "end_page": 33,
+          "summary_ar": "الإعجاز التشريعي في القرآن: معناه وشمولية التشريع القرآني ومكانته في نفوس المؤمنين.",
+          "summary_en": "Legislative inimitability: its meaning, the comprehensiveness of Quranic law and the respect it holds among believers.",
+          "key_ideas_ar": [
+            "المقصود بالإعجاز التشريعي",
+            "شمولية التشريع القرآني",
+            "هيبة التشريع واحترامه في نفوس المؤمنين"
+          ],
+          "key_ideas_en": [
+            "Meaning of legislative inimitability",
+            "Comprehensiveness of Quranic law",
+            "Respect for its laws among believers"
+          ],
+          "keywords_ar": [
+            "الإعجاز التشريعي",
+            "التشريع القرآني",
+            "شمولية التشريع",
+            "أنواع الإعجاز"
+          ],
+          "keywords_en": [
+            "legislative inimitability",
+            "Quranic legislation",
+            "comprehensiveness of Islamic law",
+            "types of i'jaz"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 9,
+          "title": "الإعجاز الغيبي في القرآن الكريم",
+          "title_en": "Inimitability in foretelling the unseen in the Holy Quran",
+          "start_page": 34,
+          "end_page": 37,
+          "summary_ar": "الإعجاز الغيبي في القرآن: أقسامه (غيب الماضي والحاضر والمستقبل) مع أمثلة والحكمة منه.",
+          "summary_en": "Inimitability in foretelling the unseen: its categories (past, present and future) with examples and its wisdom.",
+          "key_ideas_ar": [
+            "أقسام الإعجاز الغيبي",
+            "أهمية غيب الماضي",
+            "أمثلة على أنواع الإعجاز الغيبي",
+            "الحكمة من غيب المستقبل"
+          ],
+          "key_ideas_en": [
+            "Categories of foretelling the unseen",
+            "Importance of reports about the past",
+            "Examples of each type",
+            "Wisdom of future prophecies"
+          ],
+          "keywords_ar": [
+            "الإعجاز الغيبي",
+            "الغيب في القرآن",
+            "غيب المستقبل",
+            "أنواع الإعجاز"
+          ],
+          "keywords_en": [
+            "unseen in the Quran",
+            "prophecy",
+            "foretelling the future",
+            "types of i'jaz"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 10,
+          "title": "الإعجاز العلمي في القرآن الكريم (1)",
+          "title_en": "Scientific inimitability in the Holy Quran (1)",
+          "start_page": 38,
+          "end_page": 41,
+          "summary_ar": "الإعجاز العلمي في القرآن: علاقة القرآن بالعلم، وتعريف الإعجاز العلمي وضوابطه وفوائده.",
+          "summary_en": "Scientific inimitability: the Quran's relation to science, definition, guidelines and benefits.",
+          "key_ideas_ar": [
+            "علاقة القرآن بالعلم",
+            "عدم تناقض القرآن مع الحقائق العلمية",
+            "تعريف الإعجاز العلمي وضوابطه",
+            "فوائد الإعجاز العلمي"
+          ],
+          "key_ideas_en": [
+            "The Quran and science",
+            "No contradiction with scientific facts",
+            "Definition and guidelines",
+            "Benefits of scientific inimitability"
+          ],
+          "keywords_ar": [
+            "الإعجاز العلمي",
+            "القرآن والعلم",
+            "ضوابط الإعجاز العلمي",
+            "الإعجاز العلمي 1"
+          ],
+          "keywords_en": [
+            "scientific miracles of the Quran",
+            "Quran and science",
+            "guidelines",
+            "scientific inimitability"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 11,
+          "title": "الإعجاز العلمي في القرآن الكريم (2)",
+          "title_en": "Scientific inimitability in the Holy Quran (2)",
+          "start_page": 42,
+          "end_page": 46,
+          "summary_ar": "سبب الاهتمام بالكشف عن الإعجاز العلمي، ونماذج على الإعجاز العلمي في القرآن الكريم.",
+          "summary_en": "Why uncovering scientific inimitability matters, with examples from the Quran.",
+          "key_ideas_ar": [
+            "سبب الاهتمام بالإعجاز العلمي",
+            "نماذج على الإعجاز العلمي",
+            "الإعجاز العلمي في نصوص الدرس"
+          ],
+          "key_ideas_en": [
+            "Why scientific inimitability is studied",
+            "Examples of scientific inimitability",
+            "Scientific inimitability in the lesson's texts"
+          ],
+          "keywords_ar": [
+            "الإعجاز العلمي 2",
+            "نماذج الإعجاز العلمي",
+            "أمثلة الإعجاز العلمي",
+            "القرآن والعلم"
+          ],
+          "keywords_en": [
+            "scientific inimitability part 2",
+            "examples",
+            "Quran and science",
+            "i'jaz"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 46
+    },
+    {
+      "number": 3,
+      "title": "الأمثال والقسم في القرآن الكريم",
+      "title_en": "Parables and oaths in the Holy Quran",
+      "start_page": 47,
+      "lessons": [
+        {
+          "number": 12,
+          "title": "الأمثال في القرآن الكريم",
+          "title_en": "Parables in the Holy Quran",
+          "start_page": 47,
+          "end_page": 49,
+          "summary_ar": "الأمثال في القرآن: تعريف المثل وصوره وأنواعه وفوائده مع أمثلة.",
+          "summary_en": "Parables in the Quran: definition, forms, types and benefits with examples.",
+          "key_ideas_ar": [
+            "تعريف المثل",
+            "صور الأمثال في القرآن",
+            "أنواع الأمثال",
+            "فوائد الأمثال"
+          ],
+          "key_ideas_en": [
+            "Definition of a parable",
+            "Forms of Quranic parables",
+            "Types of parables",
+            "Benefits of parables"
+          ],
+          "keywords_ar": [
+            "الأمثال في القرآن",
+            "أنواع الأمثال",
+            "فوائد الأمثال",
+            "المثل"
+          ],
+          "keywords_en": [
+            "parables in the Quran",
+            "types of parables",
+            "Quranic similes",
+            "amthal"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 13,
+          "title": "القسم في القرآن الكريم",
+          "title_en": "Oaths in the Holy Quran",
+          "start_page": 50,
+          "end_page": 54,
+          "summary_ar": "القسم في القرآن: تعريفه وصيغه وأركانه وأغراضه، والحكمة من قسم الله بمخلوقاته.",
+          "summary_en": "Oaths in the Quran: definition, wording, components and purposes, and the wisdom of God swearing by His creation.",
+          "key_ideas_ar": [
+            "تعريف القسم وصيغه",
+            "أركان القسم",
+            "أغراض القسم في القرآن",
+            "الحكمة من القسم بالمخلوقات"
+          ],
+          "key_ideas_en": [
+            "Definition and wording of oaths",
+            "Components of an oath",
+            "Purposes of oaths in the Quran",
+            "Wisdom of swearing by created things"
+          ],
+          "keywords_ar": [
+            "القسم في القرآن",
+            "أركان القسم",
+            "صيغ القسم",
+            "أغراض القسم"
+          ],
+          "keywords_en": [
+            "oaths in the Quran",
+            "qasam",
+            "components of oath",
+            "purposes of oaths"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 14,
+          "title": "بلاغة القسم في القرآن الكريم",
+          "title_en": "The rhetoric of oaths in the Holy Quran",
+          "start_page": 55,
+          "end_page": 57,
+          "summary_ar": "بلاغة القسم في القرآن: التناسب بين القسم وجوابه ووجوه البلاغة في أسلوبه، والقسم المبدوء بأداة النفي.",
+          "summary_en": "The rhetoric of Quranic oaths: harmony between oath and its answer, rhetorical aspects, and oaths opening with a negative particle.",
+          "key_ideas_ar": [
+            "التناسب بين القسم وجوابه",
+            "وجوه البلاغة في أسلوب القسم",
+            "القسم المبدوء بأداة النفي"
+          ],
+          "key_ideas_en": [
+            "Harmony between oath and answer",
+            "Rhetorical features of oaths",
+            "Oaths beginning with a negative particle"
+          ],
+          "keywords_ar": [
+            "بلاغة القسم",
+            "جواب القسم",
+            "القسم بلا النافية",
+            "علوم القرآن"
+          ],
+          "keywords_en": [
+            "rhetoric of oaths",
+            "answer of oath",
+            "negated oath",
+            "Quranic sciences"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 15,
+          "title": "أسلوب الشرط في القرآن الكريم",
+          "title_en": "Conditional style in the Holy Quran",
+          "start_page": 58,
+          "end_page": 62,
+          "summary_ar": "أسلوب الشرط في القرآن: تعريفه وأركانه وأدوات الشرط الجازمة وغير الجازمة وتطبيقها على الآيات.",
+          "summary_en": "The conditional style in the Quran: definition, components, jussive and non-jussive conditional particles, applied to verses.",
+          "key_ideas_ar": [
+            "تعريف أسلوب الشرط",
+            "أركان الشرط: الأداة والفعل والجواب",
+            "أدوات الشرط الجازمة",
+            "أدوات الشرط غير الجازمة"
+          ],
+          "key_ideas_en": [
+            "Definition of the conditional style",
+            "Components: particle, condition, answer",
+            "Jussive conditional particles",
+            "Non-jussive conditional particles"
+          ],
+          "keywords_ar": [
+            "أسلوب الشرط",
+            "أدوات الشرط",
+            "الشرط في القرآن",
+            "جواب الشرط"
+          ],
+          "keywords_en": [
+            "conditional style",
+            "conditional particles",
+            "condition in the Quran",
+            "answer of condition"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 16,
+          "title": "الشرط والقسم في القرآن الكريم",
+          "title_en": "Condition and oath in the Holy Quran",
+          "start_page": 63,
+          "end_page": 64,
+          "summary_ar": "العلاقة بين القسم والشرط في القرآن وأوجه الاتفاق والاختلاف بينهما.",
+          "summary_en": "The relation between oath and condition in the Quran, with similarities and differences.",
+          "key_ideas_ar": [
+            "العلاقة بين القسم والشرط",
+            "أوجه الاختلاف بينهما",
+            "المقارنة بين القسم والشرط"
+          ],
+          "key_ideas_en": [
+            "Relation between oath and condition",
+            "Differences between them",
+            "Comparing oath and condition"
+          ],
+          "keywords_ar": [
+            "الشرط والقسم",
+            "اجتماع الشرط والقسم",
+            "الفرق بين القسم والشرط",
+            "علوم القرآن"
+          ],
+          "keywords_en": [
+            "condition and oath",
+            "oath vs condition",
+            "Quranic style",
+            "Quranic sciences"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 64
+    },
+    {
+      "number": 4,
+      "title": null,
+      "title_en": null,
+      "start_page": null,
+      "lessons": [],
+      "end_page": null,
+      "summary_ar": "وحدة غير متوفرة في ملف الكتاب؛ تقع بين وحدة الأمثال والقسم ووحدة قضايا مهمة في علوم القرآن.",
+      "summary_en": "A unit not available in the book file; it falls between the unit on parables and oaths and the unit on key issues in the Quranic sciences.",
+      "key_ideas_ar": [
+        "وحدة من كتاب علوم القرآن للصف الثاني عشر",
+        "المحتوى غير متوفر في الملف"
+      ],
+      "key_ideas_en": [
+        "A unit of the grade 12 Quranic sciences book",
+        "Content not available in the file"
+      ],
+      "keywords_ar": [
+        "علوم القرآن توجيهي",
+        "القرآن الكريم",
+        "الوحدة الرابعة"
+      ],
+      "keywords_en": [
+        "Quranic sciences grade 12",
+        "Holy Quran",
+        "unit 4"
+      ],
+      "summary_low_confidence": true
+    },
+    {
+      "number": 5,
+      "title": "قضايا مهمة في علوم القرآن",
+      "title_en": "Important issues in the Quranic sciences",
+      "start_page": 65,
+      "lessons": [
+        {
+          "number": 21,
+          "title": "دعوى الترادف في القرآن الكريم",
+          "title_en": "The claim of synonymy in the Holy Quran",
+          "start_page": 65,
+          "end_page": 67,
+          "summary_ar": "دعوى الترادف في القرآن: تعريف الترادف والتفريق في المعنى بين كلمات قرآنية متقاربة، وتوضيح دلالات بعض النصوص.",
+          "summary_en": "The claim of synonymy in the Quran: defining synonymy and distinguishing the meanings of similar Quranic words.",
+          "key_ideas_ar": [
+            "تعريف الترادف",
+            "التفريق بين كلمات قرآنية متقاربة المعنى",
+            "دلالات بعض النصوص"
+          ],
+          "key_ideas_en": [
+            "Definition of synonymy",
+            "Distinguishing Quranic words of similar meaning",
+            "Implications of some texts"
+          ],
+          "keywords_ar": [
+            "الترادف في القرآن",
+            "الفروق اللغوية",
+            "دعوى الترادف",
+            "علوم القرآن"
+          ],
+          "keywords_en": [
+            "synonymy in the Quran",
+            "word differences",
+            "taraduf",
+            "Quranic sciences"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 22,
+          "title": "العطف في القرآن الكريم",
+          "title_en": "Conjunction ('atf) in the Holy Quran",
+          "start_page": 68,
+          "end_page": 70,
+          "summary_ar": "العطف في القرآن: التوابع، وتعريف العطف وحالاته وأدواته الواردة في القرآن.",
+          "summary_en": "Conjunction in the Quran: the dependent elements, definition of conjunction, its cases and particles used in the Quran.",
+          "key_ideas_ar": [
+            "التوابع في اللغة",
+            "تعريف العطف",
+            "حالات العطف في القرآن",
+            "أدوات العطف"
+          ],
+          "key_ideas_en": [
+            "Dependent elements (tawabi')",
+            "Definition of conjunction",
+            "Cases of conjunction in the Quran",
+            "Conjunction particles"
+          ],
+          "keywords_ar": [
+            "العطف في القرآن",
+            "حروف العطف",
+            "التوابع",
+            "علوم القرآن"
+          ],
+          "keywords_en": [
+            "conjunction in the Quran",
+            "conjunction particles",
+            "atf",
+            "Quranic sciences"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 23,
+          "title": "السؤال والجواب في القرآن الكريم",
+          "title_en": "Question and answer in the Holy Quran",
+          "start_page": 71,
+          "end_page": 78,
+          "summary_ar": "السؤال والجواب في القرآن: أقسام الكلام عند البلاغيين وأدوات الاستفهام وأمثلة على السؤال في القرآن.",
+          "summary_en": "Question and answer in the Quran: types of speech in rhetoric, interrogative particles and examples of questions in the Quran.",
+          "key_ideas_ar": [
+            "أقسام الكلام عند البلاغيين",
+            "أدوات الاستفهام في القرآن",
+            "أمثلة على السؤال في القرآن"
+          ],
+          "key_ideas_en": [
+            "Types of speech in Arabic rhetoric",
+            "Interrogative particles in the Quran",
+            "Examples of questions in the Quran"
+          ],
+          "keywords_ar": [
+            "السؤال والجواب في القرآن",
+            "الاستفهام",
+            "أدوات الاستفهام",
+            "علوم القرآن"
+          ],
+          "keywords_en": [
+            "question and answer in the Quran",
+            "interrogative",
+            "question particles",
+            "Quranic sciences"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 78
+    },
+    {
+      "number": 6,
+      "title": "تفسير الآيات (1-31) من سورة النساء",
+      "title_en": "Exegesis of verses 1-31 of Surat al-Nisa",
+      "start_page": 79,
+      "lessons": [
+        {
+          "number": 26,
+          "title": "تفسير وحفظ: وحدة الجنس البشري",
+          "title_en": "Exegesis and memorisation: the unity of humankind",
+          "start_page": 79,
+          "end_page": 82,
+          "summary_ar": "تلاوة وتفسير وحفظ آيات من بداية سورة النساء عن وحدة الجنس البشري، وبيان مفرداتها وأحكامها والحكمة من اقتران تقوى الله بصلة الرحم.",
+          "summary_en": "Reciting, explaining and memorising the opening verses of Surat al-Nisa on the unity of humankind, their vocabulary, rulings and the link between God-consciousness and family ties.",
+          "key_ideas_ar": [
+            "قراءة الآيات قراءة تجويدية",
+            "بيان المفردات والتراكيب",
+            "استخراج الأحكام",
+            "الربط بين التقوى وصلة الرحم"
+          ],
+          "key_ideas_en": [
+            "Reciting with tajwid",
+            "Vocabulary and expressions",
+            "Extracting rulings",
+            "Link between piety and family ties"
+          ],
+          "keywords_ar": [
+            "سورة النساء",
+            "وحدة الجنس البشري",
+            "تفسير سورة النساء",
+            "صلة الرحم"
+          ],
+          "keywords_en": [
+            "Surat al-Nisa",
+            "unity of humankind",
+            "tafsir",
+            "family ties"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 27,
+          "title": "تفسير وحفظ: الحفاظ على حقوق الأيتام",
+          "title_en": "Exegesis and memorisation: protecting orphans' rights",
+          "start_page": 83,
+          "end_page": 88,
+          "summary_ar": "تفسير وحفظ آيات من سورة النساء عن الحفاظ على حقوق الأيتام، وسبب نزولها، والحكمة من تعدد الزوجات.",
+          "summary_en": "Explaining and memorising verses of Surat al-Nisa on protecting orphans' rights, their occasion of revelation and the wisdom of polygamy.",
+          "key_ideas_ar": [
+            "المفردات والتراكيب",
+            "سبب نزول الآيات",
+            "حقوق الأيتام",
+            "الحكمة من تعدد الزوجات"
+          ],
+          "key_ideas_en": [
+            "Vocabulary and expressions",
+            "Occasion of revelation",
+            "Orphans' rights",
+            "Wisdom of polygamy"
+          ],
+          "keywords_ar": [
+            "حقوق الأيتام",
+            "سورة النساء",
+            "تعدد الزوجات",
+            "تفسير"
+          ],
+          "keywords_en": [
+            "orphans' rights",
+            "Surat al-Nisa",
+            "polygamy",
+            "tafsir"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 28,
+          "title": "تفسير وحفظ: المحافظة على مهور النساء وأموال السفهاء",
+          "title_en": "Exegesis and memorisation: protecting women's dowries and the property of the incompetent",
+          "start_page": 89,
+          "end_page": 92,
+          "summary_ar": "تفسير وحفظ آيات من سورة النساء عن حفظ مهور النساء وأموال السفهاء، والحكمة من جعل المهر واجباً على الرجل.",
+          "summary_en": "Explaining and memorising verses of Surat al-Nisa on protecting women's dowries and the property of those unable to manage it, and why the dowry is the man's duty.",
+          "key_ideas_ar": [
+            "المفردات والتراكيب",
+            "الحكمة من وجوب المهر",
+            "الحجر على مال السفيه",
+            "أحكام شرعية من الآيات"
+          ],
+          "key_ideas_en": [
+            "Vocabulary and expressions",
+            "Why the dowry is obligatory",
+            "Restricting the property of the incompetent",
+            "Rulings from the verses"
+          ],
+          "keywords_ar": [
+            "مهور النساء",
+            "المهر",
+            "أموال السفهاء",
+            "سورة النساء"
+          ],
+          "keywords_en": [
+            "dowry",
+            "mahr",
+            "property of the incompetent",
+            "Surat al-Nisa"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 29,
+          "title": "تفسير وحفظ: الولاية على مال اليتيم",
+          "title_en": "Exegesis and memorisation: guardianship of an orphan's property",
+          "start_page": 93,
+          "end_page": 97,
+          "summary_ar": "تفسير وحفظ آيات من سورة النساء عن الولاية على مال اليتيم، وأسباب نزولها، والمقصود من ابتلاء اليتامى.",
+          "summary_en": "Explaining and memorising verses of Surat al-Nisa on managing an orphan's property, their occasions of revelation and testing orphans' maturity.",
+          "key_ideas_ar": [
+            "المفردات والتراكيب",
+            "أسباب نزول الآيات",
+            "المقصود من ابتلاء اليتامى",
+            "أحكام الولاية على مال اليتيم"
+          ],
+          "key_ideas_en": [
+            "Vocabulary and expressions",
+            "Occasions of revelation",
+            "Testing orphans' maturity",
+            "Rules of guardianship over orphans' property"
+          ],
+          "keywords_ar": [
+            "الولاية على مال اليتيم",
+            "ابتلاء اليتامى",
+            "سورة النساء",
+            "تفسير"
+          ],
+          "keywords_en": [
+            "guardianship of orphan's property",
+            "orphans",
+            "Surat al-Nisa",
+            "tafsir"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 30,
+          "title": "تفسير وحفظ: مبدأ التوارث في الإسلام",
+          "title_en": "Exegesis and memorisation: the principle of inheritance in Islam",
+          "start_page": 98,
+          "end_page": 101,
+          "summary_ar": "تفسير وحفظ آيات من سورة النساء عن مبدأ التوارث في الإسلام وحق الرجال والنساء في الميراث، والدروس المستفادة.",
+          "summary_en": "Explaining and memorising verses of Surat al-Nisa on the principle of inheritance in Islam for men and women, and lessons drawn.",
+          "key_ideas_ar": [
+            "المفردات والتراكيب",
+            "شرح الآيات شرحاً وافياً",
+            "مبدأ التوارث للرجال والنساء",
+            "الدروس المستفادة"
+          ],
+          "key_ideas_en": [
+            "Vocabulary and expressions",
+            "Full explanation of the verses",
+            "Inheritance for men and women",
+            "Lessons learned"
+          ],
+          "keywords_ar": [
+            "التوارث في الإسلام",
+            "الميراث",
+            "سورة النساء",
+            "تفسير"
+          ],
+          "keywords_en": [
+            "inheritance in Islam",
+            "Surat al-Nisa",
+            "inheritance rights",
+            "tafsir"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 31,
+          "title": "تفسير وحفظ: رعاية الأيتام وحرمة أكل أموالهم",
+          "title_en": "Exegesis and memorisation: caring for orphans and the prohibition of consuming their wealth",
+          "start_page": 102,
+          "end_page": 105,
+          "summary_ar": "تفسير وحفظ آيات من سورة النساء عن رعاية الأيتام وحرمة أكل أموالهم، وسبب النزول والأحكام الشرعية.",
+          "summary_en": "Explaining and memorising verses of Surat al-Nisa on caring for orphans and the prohibition of consuming their wealth.",
+          "key_ideas_ar": [
+            "تلاوة الآيات تلاوة سليمة",
+            "تفسير المفردات الصعبة",
+            "سبب النزول",
+            "حرمة أكل أموال اليتامى"
+          ],
+          "key_ideas_en": [
+            "Correct recitation",
+            "Difficult vocabulary",
+            "Occasion of revelation",
+            "Prohibition of consuming orphans' wealth"
+          ],
+          "keywords_ar": [
+            "رعاية الأيتام",
+            "أكل مال اليتيم",
+            "سورة النساء",
+            "تفسير"
+          ],
+          "keywords_en": [
+            "caring for orphans",
+            "orphans' wealth",
+            "Surat al-Nisa",
+            "tafsir"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 32,
+          "title": "تفسير وحفظ: ميراث أصحاب الفروض (1)",
+          "title_en": "Exegesis and memorisation: inheritance of fixed-share heirs (1)",
+          "start_page": 106,
+          "end_page": 109,
+          "summary_ar": "تفسير وحفظ آيات المواريث من سورة النساء عن ميراث أصحاب الفروض، وتمييز الحقوق المتعلقة بالتركة.",
+          "summary_en": "Explaining and memorising the inheritance verses of Surat al-Nisa on heirs with fixed shares, and the rights attached to an estate.",
+          "key_ideas_ar": [
+            "شرح الآيات إجمالاً",
+            "أصحاب الفروض",
+            "الحقوق المتعلقة بالتركة",
+            "الأحكام الشرعية في الآية"
+          ],
+          "key_ideas_en": [
+            "Overall explanation of the verses",
+            "Heirs with fixed shares",
+            "Rights attached to the estate",
+            "Rulings in the verse"
+          ],
+          "keywords_ar": [
+            "ميراث أصحاب الفروض",
+            "آيات المواريث",
+            "التركة",
+            "سورة النساء"
+          ],
+          "keywords_en": [
+            "fixed-share heirs",
+            "inheritance verses",
+            "estate",
+            "Surat al-Nisa"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 33,
+          "title": "تفسير وحفظ: ميراث أصحاب الفروض (2)",
+          "title_en": "Exegesis and memorisation: inheritance of fixed-share heirs (2)",
+          "start_page": 110,
+          "end_page": 113,
+          "summary_ar": "استكمال ميراث أصحاب الفروض: نصيب الورثة من التركة، وشروط الوصية، والحكمة من تحديد حقوق الورثة.",
+          "summary_en": "Continuing fixed-share inheritance: heirs' shares in the estate, conditions of a will, and the wisdom of fixing heirs' rights.",
+          "key_ideas_ar": [
+            "نصيب الورثة من التركة",
+            "شروط الوصية",
+            "الحكمة من تحديد حق الورثة"
+          ],
+          "key_ideas_en": [
+            "Heirs' shares of the estate",
+            "Conditions of a will",
+            "Wisdom of fixing heirs' rights"
+          ],
+          "keywords_ar": [
+            "ميراث أصحاب الفروض 2",
+            "الوصية",
+            "أنصبة الورثة",
+            "المواريث"
+          ],
+          "keywords_en": [
+            "fixed-share heirs part 2",
+            "will",
+            "inheritance shares",
+            "Islamic inheritance"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 34,
+          "title": "تفسير وحفظ: عقوبة ارتكاب الفاحشة في أول الإسلام",
+          "title_en": "Exegesis and memorisation: the penalty for indecency in early Islam",
+          "start_page": 114,
+          "end_page": 117,
+          "summary_ar": "تفسير وحفظ آيات من سورة النساء عن عقوبة الفاحشة في أول الإسلام، وأقوال المفسرين فيها، واشتراط أربعة شهود لإثبات الجريمة.",
+          "summary_en": "Explaining and memorising verses of Surat al-Nisa on the penalty for indecency in early Islam, commentators' views, and the requirement of four witnesses.",
+          "key_ideas_ar": [
+            "أقوال المفسرين في الآيات",
+            "سبب اشتراط شهادة أربعة رجال عدول",
+            "تدرج التشريع في العقوبة"
+          ],
+          "key_ideas_en": [
+            "Commentators' views on the verses",
+            "Why four upright witnesses are required",
+            "Gradual legislation of penalties"
+          ],
+          "keywords_ar": [
+            "عقوبة الفاحشة",
+            "سورة النساء",
+            "أول الإسلام",
+            "تفسير"
+          ],
+          "keywords_en": [
+            "penalty for indecency",
+            "Surat al-Nisa",
+            "early Islam",
+            "tafsir"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 117
+    }
+  ]
+}

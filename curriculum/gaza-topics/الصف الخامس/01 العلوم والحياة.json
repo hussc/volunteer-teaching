@@ -1,0 +1,547 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 5,
+  "track": null,
+  "section": "الصف الخامس",
+  "subject": "العلوم والحياة",
+  "subject_en": "Science and Life",
+  "language": "ar",
+  "book_title": "العلوم والحياة - الصف الخامس (الرزمة التعليمية)",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/m/4070",
+  "pdf": "gaza/الصف الخامس/01 العلوم والحياة.pdf",
+  "page_count": 92,
+  "same_book_as": [],
+  "notes": "Units are numbered only (no unit titles printed). Each unit ends with unit questions. PDF page = printed page + 2.",
+  "units": [
+    {
+      "number": 1,
+      "title": null,
+      "title_en": null,
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "الخلية وأنواعها",
+          "title_en": "The cell and its types",
+          "start_page": 4,
+          "end_page": 10,
+          "summary_ar": "التعرف إلى الخلية بوصفها وحدة بناء الكائنات الحية، وأنواعها مثل الخلية النباتية والحيوانية.",
+          "summary_en": "Learning that the cell is the building block of living things, and its types such as plant and animal cells.",
+          "key_ideas_ar": [
+            "الخلية وحدة بناء الكائنات الحية",
+            "اكتشاف الخلية على يد روبرت هوك",
+            "الفرق بين الخلية النباتية والحيوانية",
+            "استخدام المجهر"
+          ],
+          "key_ideas_en": [
+            "The cell as the building unit of living things",
+            "Discovery of the cell by Robert Hooke",
+            "Plant vs animal cells",
+            "Using a microscope"
+          ],
+          "keywords_ar": [
+            "الخلية",
+            "أنواع الخلايا",
+            "الخلية النباتية",
+            "الخلية الحيوانية",
+            "علوم خامس"
+          ],
+          "keywords_en": [
+            "cell",
+            "types of cells",
+            "plant cell",
+            "animal cell",
+            "grade 5 science"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "أنواع المواد وخصائصها",
+          "title_en": "Types of materials and their properties",
+          "start_page": 11,
+          "end_page": 17,
+          "summary_ar": "التعرف إلى المادة وخصائصها القابلة للقياس مثل الكتلة والحجم، وأنواع المواد المختلفة.",
+          "summary_en": "Learning about matter and its measurable properties such as mass and volume, and different types of materials.",
+          "key_ideas_ar": [
+            "قياس الكتلة بالميزان",
+            "قياس الحجم بالمخبار المدرج",
+            "خصائص المواد وأنواعها"
+          ],
+          "key_ideas_en": [
+            "Measuring mass with a balance",
+            "Measuring volume with a graduated cylinder",
+            "Properties and types of materials"
+          ],
+          "keywords_ar": [
+            "المادة",
+            "خصائص المواد",
+            "الكتلة والحجم",
+            "أنواع المواد"
+          ],
+          "keywords_en": [
+            "matter",
+            "properties of materials",
+            "mass and volume",
+            "types of materials"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "طرائق فصل المواد",
+          "title_en": "Methods of separating mixtures",
+          "start_page": 18,
+          "end_page": 30,
+          "summary_ar": "التعرف إلى طرائق فصل مكونات المخاليط مثل الجذب المغناطيسي والترشيح والتبخير.",
+          "summary_en": "Learning methods of separating mixtures, such as magnetic attraction, filtration and evaporation.",
+          "key_ideas_ar": [
+            "الفصل بالمغناطيس",
+            "الترشيح",
+            "التبخير",
+            "اختيار طريقة الفصل حسب خصائص المواد"
+          ],
+          "key_ideas_en": [
+            "Separating with a magnet",
+            "Filtration",
+            "Evaporation",
+            "Choosing a method based on properties"
+          ],
+          "keywords_ar": [
+            "طرائق فصل المواد",
+            "فصل المخاليط",
+            "الترشيح",
+            "التبخير",
+            "الفصل بالمغناطيس"
+          ],
+          "keywords_en": [
+            "separating mixtures",
+            "separation methods",
+            "filtration",
+            "evaporation",
+            "magnetic separation"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 30
+    },
+    {
+      "number": 2,
+      "title": null,
+      "title_en": null,
+      "start_page": 31,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "التغيرات الفيزيائية والكيميائية",
+          "title_en": "Physical and chemical changes",
+          "start_page": 31,
+          "end_page": 37,
+          "summary_ar": "التمييز بين التغيرات الفيزيائية مثل انصهار الجليد والتغيرات الكيميائية التي تنتج مواد جديدة.",
+          "summary_en": "Distinguishing physical changes, like melting ice, from chemical changes that produce new substances.",
+          "key_ideas_ar": [
+            "حالات المادة وتحولاتها",
+            "التغير الفيزيائي لا ينتج مادة جديدة",
+            "التغير الكيميائي ينتج مادة جديدة"
+          ],
+          "key_ideas_en": [
+            "States of matter and changes between them",
+            "Physical change makes no new substance",
+            "Chemical change makes a new substance"
+          ],
+          "keywords_ar": [
+            "التغيرات الفيزيائية",
+            "التغيرات الكيميائية",
+            "حالات المادة",
+            "الانصهار"
+          ],
+          "keywords_en": [
+            "physical changes",
+            "chemical changes",
+            "states of matter",
+            "melting"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "الطاقة وأشكالها",
+          "title_en": "Energy and its forms",
+          "start_page": 38,
+          "end_page": 44,
+          "summary_ar": "التعرف إلى مفهوم الطاقة وأشكالها المختلفة وأهميتها في إنجاز الأعمال اليومية.",
+          "summary_en": "Learning what energy is, its different forms, and why we need it for daily work.",
+          "key_ideas_ar": [
+            "مفهوم الطاقة",
+            "أشكال الطاقة: الحركية والحرارية والضوئية والكهربائية وغيرها",
+            "مصادر الطاقة مثل الغذاء والوقود"
+          ],
+          "key_ideas_en": [
+            "What energy is",
+            "Forms of energy: kinetic, heat, light, electrical and more",
+            "Energy sources like food and fuel"
+          ],
+          "keywords_ar": [
+            "الطاقة",
+            "أشكال الطاقة",
+            "الطاقة الحركية",
+            "مصادر الطاقة"
+          ],
+          "keywords_en": [
+            "energy",
+            "forms of energy",
+            "kinetic energy",
+            "energy sources"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "تحولات الطاقة",
+          "title_en": "Energy transformations",
+          "start_page": 45,
+          "end_page": 47,
+          "summary_ar": "التعرف إلى تحولات الطاقة من شكل إلى آخر، مثل تحول الطاقة الحركية إلى كهربائية في المولد.",
+          "summary_en": "Learning how energy changes from one form to another, such as kinetic to electrical energy in a generator.",
+          "key_ideas_ar": [
+            "مكونات المولد الكهربائي",
+            "تحول الطاقة الحركية إلى كهربائية",
+            "أمثلة على تحولات الطاقة في الحياة"
+          ],
+          "key_ideas_en": [
+            "Parts of an electric generator",
+            "Kinetic to electrical energy",
+            "Everyday examples of energy changes"
+          ],
+          "keywords_ar": [
+            "تحولات الطاقة",
+            "المولد الكهربائي",
+            "تحول الطاقة",
+            "الطاقة الكهربائية"
+          ],
+          "keywords_en": [
+            "energy transformations",
+            "electric generator",
+            "energy conversion",
+            "electrical energy"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "الطاقة والبيئة",
+          "title_en": "Energy and the environment",
+          "start_page": 48,
+          "end_page": 54,
+          "summary_ar": "التعرف إلى مصادر الطاقة المتجددة وغير المتجددة وأثر استخدام الوقود في تلوث البيئة.",
+          "summary_en": "Learning renewable and non-renewable energy sources and how burning fuel pollutes the environment.",
+          "key_ideas_ar": [
+            "مصادر الطاقة غير المتجددة: الفحم والنفط والغاز",
+            "مصادر الطاقة المتجددة الصديقة للبيئة",
+            "أثر الوقود في تلوث البيئة"
+          ],
+          "key_ideas_en": [
+            "Non-renewable sources: coal, oil, gas",
+            "Renewable, eco-friendly sources",
+            "Fuel and environmental pollution"
+          ],
+          "keywords_ar": [
+            "الطاقة والبيئة",
+            "الطاقة المتجددة",
+            "الطاقة غير المتجددة",
+            "تلوث البيئة"
+          ],
+          "keywords_en": [
+            "energy and the environment",
+            "renewable energy",
+            "non-renewable energy",
+            "pollution"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 54
+    },
+    {
+      "number": 3,
+      "title": null,
+      "title_en": null,
+      "start_page": 55,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "الجهاز الهيكلي",
+          "title_en": "The skeletal system",
+          "start_page": 55,
+          "end_page": 64,
+          "summary_ar": "التعرف إلى الجهاز الهيكلي ودوره في دعم الجسم وحماية أعضائه وحركته.",
+          "summary_en": "Learning about the skeletal system and its role in supporting the body, protecting organs and movement.",
+          "key_ideas_ar": [
+            "العظام تكوّن الهيكل العظمي",
+            "وظائف الجهاز الهيكلي: الدعامة والحماية والحركة",
+            "المفاصل"
+          ],
+          "key_ideas_en": [
+            "Bones form the skeleton",
+            "Functions: support, protection, movement",
+            "Joints"
+          ],
+          "keywords_ar": [
+            "الجهاز الهيكلي",
+            "الهيكل العظمي",
+            "العظام",
+            "المفاصل"
+          ],
+          "keywords_en": [
+            "skeletal system",
+            "skeleton",
+            "bones",
+            "joints"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "الجهاز العضلي",
+          "title_en": "The muscular system",
+          "start_page": 65,
+          "end_page": 68,
+          "summary_ar": "التعرف إلى الجهاز العضلي وأنواع العضلات الهيكلية والقلبية والملساء ووظائفها.",
+          "summary_en": "Learning about the muscular system and the types of muscle, skeletal, cardiac and smooth, and their functions.",
+          "key_ideas_ar": [
+            "العضلات الهيكلية المخططة",
+            "العضلة القلبية",
+            "العضلات الملساء",
+            "تعاون العضلات والعظام في الحركة"
+          ],
+          "key_ideas_en": [
+            "Skeletal (striated) muscles",
+            "Cardiac muscle",
+            "Smooth muscles",
+            "Muscles and bones working together"
+          ],
+          "keywords_ar": [
+            "الجهاز العضلي",
+            "العضلات",
+            "أنواع العضلات",
+            "العضلة القلبية"
+          ],
+          "keywords_en": [
+            "muscular system",
+            "muscles",
+            "types of muscles",
+            "cardiac muscle"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "الجلد",
+          "title_en": "The skin",
+          "start_page": 69,
+          "end_page": 71,
+          "summary_ar": "التعرف إلى الجلد الذي يغطي الجسم، وتركيبه ووظائفه وطرق العناية به.",
+          "summary_en": "Learning about the skin that covers the body, its structure, functions and how to care for it.",
+          "key_ideas_ar": [
+            "طبقات الجلد",
+            "وظائف الجلد مثل الحماية والإحساس",
+            "العناية بالجلد"
+          ],
+          "key_ideas_en": [
+            "Layers of the skin",
+            "Functions such as protection and sensation",
+            "Skin care"
+          ],
+          "keywords_ar": [
+            "الجلد",
+            "طبقات الجلد",
+            "وظائف الجلد",
+            "العناية بالجلد"
+          ],
+          "keywords_en": [
+            "skin",
+            "layers of skin",
+            "functions of skin",
+            "skin care"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "التكهرب",
+          "title_en": "Electrification (static charge)",
+          "start_page": 72,
+          "end_page": 78,
+          "summary_ar": "التعرف إلى التكهرب بالدلك وكيف تجذب الأجسام المشحونة قصاصات الورق.",
+          "summary_en": "Learning about charging objects by rubbing and how charged objects attract bits of paper.",
+          "key_ideas_ar": [
+            "التكهرب بالدلك",
+            "الشحنات الموجبة والسالبة",
+            "التجاذب والتنافر بين الشحنات"
+          ],
+          "key_ideas_en": [
+            "Charging by rubbing (friction)",
+            "Positive and negative charges",
+            "Attraction and repulsion between charges"
+          ],
+          "keywords_ar": [
+            "التكهرب",
+            "الكهرباء السكونية",
+            "الشحنات الكهربائية",
+            "التكهرب بالدلك"
+          ],
+          "keywords_en": [
+            "static electricity",
+            "electric charge",
+            "charging by friction",
+            "attraction and repulsion"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 78
+    },
+    {
+      "number": 4,
+      "title": null,
+      "title_en": null,
+      "start_page": 79,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "الكشاف الكهربائي",
+          "title_en": "The electroscope",
+          "start_page": 79,
+          "end_page": 82,
+          "summary_ar": "التعرف إلى الكشاف الكهربائي وأجزائه واستخدامه في الكشف عن الشحنات الكهربائية.",
+          "summary_en": "Learning about the electroscope, its parts, and how it is used to detect electric charge.",
+          "key_ideas_ar": [
+            "أجزاء الكشاف الكهربائي",
+            "مبدأ عمل الكشاف",
+            "الكشف عن وجود الشحنة ونوعها"
+          ],
+          "key_ideas_en": [
+            "Parts of an electroscope",
+            "How it works",
+            "Detecting charge and its type"
+          ],
+          "keywords_ar": [
+            "الكشاف الكهربائي",
+            "الشحنات",
+            "الكهرباء السكونية",
+            "أجزاء الكشاف"
+          ],
+          "keywords_en": [
+            "electroscope",
+            "electric charge",
+            "static electricity",
+            "detecting charge"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "ظواهر مرتبطة بالكهرباء السكونية",
+          "title_en": "Phenomena related to static electricity",
+          "start_page": 83,
+          "end_page": 85,
+          "summary_ar": "تفسير ظواهر مرتبطة بالكهرباء السكونية مثل البرق والرعد وطرق الوقاية منها.",
+          "summary_en": "Explaining phenomena caused by static electricity, such as lightning and thunder, and how to stay safe.",
+          "key_ideas_ar": [
+            "تفسير حدوث البرق",
+            "سبب صوت الرعد",
+            "مانعة الصواعق والسلامة أثناء العواصف"
+          ],
+          "key_ideas_en": [
+            "How lightning forms",
+            "Why thunder happens",
+            "Lightning rods and storm safety"
+          ],
+          "keywords_ar": [
+            "البرق والرعد",
+            "الكهرباء السكونية",
+            "مانعة الصواعق",
+            "الصواعق"
+          ],
+          "keywords_en": [
+            "lightning and thunder",
+            "static electricity",
+            "lightning rod",
+            "storm safety"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "المياه في فلسطين",
+          "title_en": "Water in Palestine",
+          "start_page": 86,
+          "end_page": 87,
+          "summary_ar": "التعرف إلى مصادر المياه في فلسطين السطحية والجوفية، وتوزيع المياه العذبة والمالحة على الأرض.",
+          "summary_en": "Learning about water sources in Palestine, surface and groundwater, and how fresh and salt water are distributed on Earth.",
+          "key_ideas_ar": [
+            "المياه العذبة والمالحة",
+            "المياه السطحية والجوفية",
+            "مصادر المياه في فلسطين وترشيد استهلاكها"
+          ],
+          "key_ideas_en": [
+            "Fresh and salt water",
+            "Surface water and groundwater",
+            "Water sources in Palestine and conserving water"
+          ],
+          "keywords_ar": [
+            "المياه في فلسطين",
+            "المياه الجوفية",
+            "المياه العذبة",
+            "ترشيد المياه"
+          ],
+          "keywords_en": [
+            "water in Palestine",
+            "groundwater",
+            "fresh water",
+            "water conservation"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "النفط والغاز الطبيعي",
+          "title_en": "Oil and natural gas",
+          "start_page": 88,
+          "end_page": 92,
+          "summary_ar": "التعرف إلى النفط والغاز الطبيعي وخصائصهما ومشتقاتهما مثل البنزين والديزل ووجودهما في فلسطين.",
+          "summary_en": "Learning about oil and natural gas, their properties and products such as petrol and diesel, and their presence in Palestine.",
+          "key_ideas_ar": [
+            "النفط (الذهب الأسود) وخصائصه",
+            "مشتقات النفط: البنزين والديزل والكيروسين",
+            "الغاز الطبيعي ومصادره"
+          ],
+          "key_ideas_en": [
+            "Oil ('black gold') and its properties",
+            "Oil products: petrol, diesel, kerosene",
+            "Natural gas and its sources"
+          ],
+          "keywords_ar": [
+            "النفط",
+            "الغاز الطبيعي",
+            "مشتقات النفط",
+            "البنزين",
+            "الوقود"
+          ],
+          "keywords_en": [
+            "oil",
+            "natural gas",
+            "petroleum products",
+            "petrol",
+            "fuel"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 92
+    }
+  ]
+}

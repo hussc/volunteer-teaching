@@ -1,0 +1,430 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 12,
+  "track": "صناعي - علم الصناعة",
+  "section": "الثاني عشر - صناعي - علم الصناعة",
+  "subject": "كهرباء استعمال",
+  "subject_en": "Electrical Installation (Industrial Science)",
+  "language": "ar",
+  "book_title": "كهرباء استعمال – الفرع الصناعي – الصف الثاني عشر (رزمة تعليمية – غزة)",
+  "year": 2019,
+  "source_url": "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Industrial/Industrial_science/%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1%20%D8%A7%D8%B3%D8%AA%D8%B9%D9%85%D8%A7%D9%84.pdf",
+  "pdf": "gaza/الثاني عشر - صناعي - علم الصناعة/09 كهرباء استعمال.pdf",
+  "page_count": 135,
+  "same_book_as": [],
+  "notes": "Gaza condensed learning package of a 6-unit book. Included: unit 1 (transformers), unit 3 (control circuits, situations 1-4) and unit 4 (AC machines, situations 1,2,3,5). Omitted from the package: unit 2 (power electronics / rectifiers), unit 3 situation 5 (manual switch), unit 4 situation 4 (speed control), unit 5 (DC motors), unit 6 (PLC). Lessons are practical 'learning situations'.",
+  "units": [
+    {
+      "number": 1,
+      "title": "المحولات الكهربائية",
+      "title_en": "Electrical Transformers",
+      "start_page": 6,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "تحليل مكونات المحولات الكهربائية ومواصفاتها",
+          "title_en": "Analyzing transformer components and specifications",
+          "start_page": 9,
+          "end_page": 14,
+          "summary_ar": "يحلل الطالب مكونات المحول الكهربائي ومواصفاته من خلال موقف عملي لاختيار محول مناسب لدارة كهربائية بسيطة.",
+          "summary_en": "Students analyse the components and specifications of an electrical transformer through a practical case of choosing one for a simple circuit.",
+          "key_ideas_ar": [
+            "مكونات المحول: القلب والملفات",
+            "قراءة لوحة بيانات المحول",
+            "اختيار المحول المناسب للدارة"
+          ],
+          "key_ideas_en": [
+            "Transformer parts: core and windings",
+            "Reading the transformer nameplate",
+            "Choosing a suitable transformer"
+          ],
+          "keywords_ar": [
+            "مكونات المحول",
+            "المحولات الكهربائية",
+            "مواصفات المحول",
+            "تمديدات كهربائية"
+          ],
+          "keywords_en": [
+            "transformer components",
+            "electrical transformers",
+            "transformer specifications",
+            "electrical installation"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "التعرف إلى أنواع المحولات الكهربائية أحادية الطور وثلاثية الأطوار",
+          "title_en": "Types of single-phase and three-phase transformers",
+          "start_page": 15,
+          "end_page": 27,
+          "summary_ar": "يتعرف الطالب على أنواع المحولات الكهربائية أحادية الطور وثلاثية الأطوار واستخداماتها، كتزويد منطقة سكنية بالطاقة.",
+          "summary_en": "Students learn the types of single-phase and three-phase transformers and their uses, such as supplying a residential area with power.",
+          "key_ideas_ar": [
+            "المحولات أحادية الطور",
+            "المحولات ثلاثية الأطوار",
+            "اختيار نوع المحول حسب الاستخدام"
+          ],
+          "key_ideas_en": [
+            "Single-phase transformers",
+            "Three-phase transformers",
+            "Choosing a transformer type by use"
+          ],
+          "keywords_ar": [
+            "أنواع المحولات",
+            "محول أحادي الطور",
+            "محول ثلاثي الأطوار",
+            "المحولات الكهربائية"
+          ],
+          "keywords_en": [
+            "types of transformers",
+            "single-phase transformer",
+            "three-phase transformer",
+            "power distribution"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "توصيل المحولات الكهربائية أحادية الطور وثلاثية الأطوار",
+          "title_en": "Connecting single-phase and three-phase transformers",
+          "start_page": 28,
+          "end_page": 36,
+          "summary_ar": "يتعلم الطالب توصيل المحولات أحادية الطور وثلاثية الأطوار للحصول على الجهود والتيارات المناسبة لتشغيل الأحمال.",
+          "summary_en": "Students learn to connect single-phase and three-phase transformers to get the voltages and currents needed to run loads.",
+          "key_ideas_ar": [
+            "توصيل المحولات على التوالي والتوازي",
+            "توصيلات النجمة والدلتا",
+            "مطابقة الجهد مع الحمل"
+          ],
+          "key_ideas_en": [
+            "Series and parallel transformer connections",
+            "Star and delta connections",
+            "Matching voltage to the load"
+          ],
+          "keywords_ar": [
+            "توصيل المحولات",
+            "نجمة ودلتا",
+            "المحولات الكهربائية",
+            "توصيلات كهربائية"
+          ],
+          "keywords_en": [
+            "connecting transformers",
+            "star and delta",
+            "transformer wiring",
+            "electrical connections"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "التعرف إلى الحسابات الخاصة بالمحولات الكهربائية",
+          "title_en": "Transformer calculations",
+          "start_page": 37,
+          "end_page": 48,
+          "summary_ar": "يجري الطالب الحسابات الخاصة بالمحولات الكهربائية مثل نسبة التحويل والقدرة والكفاءة، انطلاقًا من مشكلة ضعف التيار في مصنع.",
+          "summary_en": "Students carry out transformer calculations such as turns ratio, power and efficiency, starting from a case of weak supply to a factory.",
+          "key_ideas_ar": [
+            "نسبة التحويل بين الجهود واللفات",
+            "حساب قدرة المحول",
+            "حساب كفاءة المحول والمفاقيد"
+          ],
+          "key_ideas_en": [
+            "Turns ratio and voltage ratio",
+            "Calculating transformer power",
+            "Efficiency and losses"
+          ],
+          "keywords_ar": [
+            "حسابات المحولات",
+            "نسبة التحويل",
+            "قدرة المحول",
+            "كفاءة المحول"
+          ],
+          "keywords_en": [
+            "transformer calculations",
+            "turns ratio",
+            "transformer power",
+            "transformer efficiency"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 48
+    },
+    {
+      "number": 3,
+      "title": "دارات التحكم",
+      "title_en": "Control Circuits",
+      "start_page": 49,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "التعرف إلى البيانات الأساسية للمفاتيح التلامسية",
+          "title_en": "Basic data of contactors",
+          "start_page": 52,
+          "end_page": 57,
+          "summary_ar": "يتعرف الطالب على البيانات الأساسية للمفاتيح التلامسية (الكونتاكتور) مثل جهد التشغيل وعدد النقاط اللازمة لدارة التحكم.",
+          "summary_en": "Students learn the basic data of contactors, such as coil voltage and number of contacts, needed for a control circuit.",
+          "key_ideas_ar": [
+            "تركيب المفتاح التلامسي",
+            "جهد ملف التشغيل",
+            "النقاط الرئيسية والمساعدة"
+          ],
+          "key_ideas_en": [
+            "Structure of a contactor",
+            "Coil operating voltage",
+            "Main and auxiliary contacts"
+          ],
+          "keywords_ar": [
+            "المفتاح التلامسي",
+            "الكونتاكتور",
+            "دارات التحكم",
+            "بيانات الكونتاكتور"
+          ],
+          "keywords_en": [
+            "contactor",
+            "control circuits",
+            "contactor ratings",
+            "electrical control"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "توصيل حمل كهربائي باستخدام مفتاح تلامسي",
+          "title_en": "Connecting an electrical load using a contactor",
+          "start_page": 58,
+          "end_page": 69,
+          "summary_ar": "يتعلم الطالب تجميع دارة تحكم لتوصيل حمل كهربائي وتشغيله باستخدام مفتاح تلامسي.",
+          "summary_en": "Students learn to assemble a control circuit that connects and runs an electrical load using a contactor.",
+          "key_ideas_ar": [
+            "دارة القدرة ودارة التحكم",
+            "ضواغط التشغيل والإيقاف",
+            "التثبيت الذاتي للكونتاكتور"
+          ],
+          "key_ideas_en": [
+            "Power circuit and control circuit",
+            "Start and stop push buttons",
+            "Self-holding (latching) contact"
+          ],
+          "keywords_ar": [
+            "توصيل حمل بكونتاكتور",
+            "دارة تحكم",
+            "تشغيل وإيقاف",
+            "لوحات كهربائية"
+          ],
+          "keywords_en": [
+            "contactor wiring",
+            "control circuit",
+            "start stop circuit",
+            "electrical panels"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "تشغيل حمل كهربائي باستخدام مفتاح تلامسي ومرحلات حماية",
+          "title_en": "Operating a load with a contactor and protection relays",
+          "start_page": 70,
+          "end_page": 74,
+          "summary_ar": "يتعلم الطالب تشغيل حمل كهربائي بمفتاح تلامسي مع مرحلات حماية تحميه من التلف بسبب زيادة الحمل.",
+          "summary_en": "Students learn to run an electrical load with a contactor and protection relays that prevent damage from overload.",
+          "key_ideas_ar": [
+            "مرحل الحماية من زيادة الحمل",
+            "توصيل المرحل في دارة التحكم",
+            "أسباب تلف الأحمال"
+          ],
+          "key_ideas_en": [
+            "Overload protection relay",
+            "Wiring the relay into the control circuit",
+            "Why loads get damaged"
+          ],
+          "keywords_ar": [
+            "مرحلات الحماية",
+            "الأوفرلود",
+            "حماية المحرك",
+            "دارات التحكم"
+          ],
+          "keywords_en": [
+            "protection relays",
+            "overload relay",
+            "motor protection",
+            "control circuits"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "تشغيل حمل كهربائي باستخدام مفتاح تلامسي ومؤقت زمني",
+          "title_en": "Operating a load with a contactor and a timer",
+          "start_page": 75,
+          "end_page": 84,
+          "summary_ar": "يتعلم الطالب تشغيل حمل كهربائي بمفتاح تلامسي ومؤقت زمني، كتشغيل مضخة ماء بالتزامن مع محرك آلة قص الحجر.",
+          "summary_en": "Students learn to run a load with a contactor and a timer, for example making a water pump run in sync with a stone-cutting machine motor.",
+          "key_ideas_ar": [
+            "أنواع المؤقتات الزمنية",
+            "ربط المؤقت مع المفتاح التلامسي",
+            "تشغيل حملين بتسلسل زمني"
+          ],
+          "key_ideas_en": [
+            "Types of timers",
+            "Linking a timer with a contactor",
+            "Running two loads in a timed sequence"
+          ],
+          "keywords_ar": [
+            "المؤقت الزمني",
+            "التايمر",
+            "دارات التحكم",
+            "تشغيل متتابع"
+          ],
+          "keywords_en": [
+            "timer relay",
+            "contactor with timer",
+            "sequential control",
+            "control circuits"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 84
+    },
+    {
+      "number": 4,
+      "title": "آلات التيار المتناوب",
+      "title_en": "AC Machines",
+      "start_page": 85,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "التعرف إلى تركيب المحرك الكهربائي ومبدأ عمله",
+          "title_en": "Electric motor construction and operating principle",
+          "start_page": 88,
+          "end_page": 98,
+          "summary_ar": "يتعرف الطالب على تركيب المحرك الكهربائي ثلاثي الأطوار ومبدأ عمله، ويتأكد من صلاحيته ويجري له الصيانة الدورية.",
+          "summary_en": "Students learn the construction and working principle of a three-phase electric motor, test it and carry out routine maintenance.",
+          "key_ideas_ar": [
+            "أجزاء المحرك: العضو الثابت والدوار",
+            "مبدأ عمل المحرك الحثي",
+            "فحص المحرك وصيانته"
+          ],
+          "key_ideas_en": [
+            "Motor parts: stator and rotor",
+            "How an induction motor works",
+            "Testing and maintaining a motor"
+          ],
+          "keywords_ar": [
+            "المحرك الكهربائي",
+            "تركيب المحرك",
+            "محرك ثلاثي الأطوار",
+            "صيانة المحركات"
+          ],
+          "keywords_en": [
+            "electric motor",
+            "motor construction",
+            "three-phase motor",
+            "motor maintenance"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "حساب قدرة المحركات الكهربائية وكفاءتها",
+          "title_en": "Calculating motor power and efficiency",
+          "start_page": 99,
+          "end_page": 108,
+          "summary_ar": "يحسب الطالب قدرة المحركات الكهربائية وكفاءتها لاختيار محرك ثلاثي الأطوار مناسب لآلة معينة.",
+          "summary_en": "Students calculate electric motor power and efficiency to choose a suitable three-phase motor for a machine.",
+          "key_ideas_ar": [
+            "القدرة الداخلة والخارجة للمحرك",
+            "حساب الكفاءة",
+            "اختيار قدرة المحرك المناسبة"
+          ],
+          "key_ideas_en": [
+            "Input and output power of a motor",
+            "Calculating efficiency",
+            "Choosing the right motor power"
+          ],
+          "keywords_ar": [
+            "قدرة المحرك",
+            "كفاءة المحرك",
+            "حسابات المحركات",
+            "محرك ثلاثي الأطوار"
+          ],
+          "keywords_en": [
+            "motor power",
+            "motor efficiency",
+            "motor calculations",
+            "three-phase motor"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "التحكم في عزم وقيمة تيار البدء للمحركات الحثية ثلاثية الأطوار",
+          "title_en": "Controlling starting torque and current of three-phase induction motors",
+          "start_page": 109,
+          "end_page": 119,
+          "summary_ar": "يتعلم الطالب طرق التحكم في عزم البدء وتيار البدء للمحركات الحثية ثلاثية الأطوار، كتشغيل مضخة غاطسة بأمان.",
+          "summary_en": "Students learn ways to control the starting torque and starting current of three-phase induction motors, such as safely starting a submersible pump.",
+          "key_ideas_ar": [
+            "مشكلة تيار البدء العالي",
+            "طرق بدء التشغيل كنجمة دلتا",
+            "حماية المحرك عند البدء"
+          ],
+          "key_ideas_en": [
+            "The problem of high starting current",
+            "Starting methods like star-delta",
+            "Protecting the motor at start-up"
+          ],
+          "keywords_ar": [
+            "تيار البدء",
+            "عزم البدء",
+            "نجمة دلتا",
+            "المحرك الحثي"
+          ],
+          "keywords_en": [
+            "starting current",
+            "starting torque",
+            "star-delta starter",
+            "induction motor"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "التعرف إلى أنواع المحركات الكهربائية أحادية الطور",
+          "title_en": "Types of single-phase electric motors",
+          "start_page": 120,
+          "end_page": 135,
+          "summary_ar": "يتعرف الطالب على أنواع المحركات الكهربائية أحادية الطور وطريقة تشغيلها وعكس اتجاه دورانها.",
+          "summary_en": "Students learn the types of single-phase electric motors, how to start them and how to reverse their direction.",
+          "key_ideas_ar": [
+            "أنواع المحركات أحادية الطور",
+            "ملف البدء وملف التشغيل",
+            "عكس اتجاه الدوران"
+          ],
+          "key_ideas_en": [
+            "Types of single-phase motors",
+            "Start and run windings",
+            "Reversing rotation"
+          ],
+          "keywords_ar": [
+            "المحركات أحادية الطور",
+            "عكس اتجاه الدوران",
+            "محرك كهربائي",
+            "مكثف البدء"
+          ],
+          "keywords_en": [
+            "single-phase motors",
+            "reversing motor direction",
+            "electric motor",
+            "start capacitor"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 135
+    }
+  ]
+}

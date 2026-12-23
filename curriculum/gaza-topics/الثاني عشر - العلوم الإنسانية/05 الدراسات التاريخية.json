@@ -1,0 +1,343 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 12,
+  "track": "العلوم الإنسانية",
+  "section": "الثاني عشر - العلوم الإنسانية",
+  "subject": "الدراسات التاريخية",
+  "subject_en": "Historical Studies",
+  "language": "ar",
+  "book_title": "الدراسات التاريخية - الصف الثاني عشر (الرزمة التعليمية)",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/storage/app/gaza/subjects/12l/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%20%D9%A1%D9%A2%20%D8%B1%D8%B2%D9%85%20%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9.pdf",
+  "pdf": "gaza/الثاني عشر - العلوم الإنسانية/05 الدراسات التاريخية.pdf",
+  "page_count": 68,
+  "same_book_as": [],
+  "notes": "TOC printed page numbers equal PDF page indices.",
+  "units": [
+    {
+      "number": 1,
+      "title": "فتوحات وحروب عابرة للقارات",
+      "title_en": "Conquests and transcontinental wars",
+      "start_page": 3,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "الحروب: دوافعها وأنواعها",
+          "title_en": "Wars: their motives and types",
+          "start_page": 5,
+          "end_page": 10,
+          "summary_ar": "مفهوم الحرب ودوافعها وتصنيف الحروب حسب أنواعها وأهدافها، وسبب صدور القوانين والاتفاقيات الدولية المتعلقة بالحروب.",
+          "summary_en": "The concept of war, its motives, classifying wars by type and aim, and why international laws and agreements on war were issued.",
+          "key_ideas_ar": [
+            "المقصود بالحرب",
+            "دوافع الحروب",
+            "تصنيف الحروب حسب أنواعها وأهدافها",
+            "القوانين والاتفاقيات الدولية الخاصة بالحروب"
+          ],
+          "key_ideas_en": [
+            "What war means",
+            "Motives for wars",
+            "Classifying wars by type and aim",
+            "International laws and conventions on war"
+          ],
+          "keywords_ar": [
+            "الحروب دوافعها وأنواعها",
+            "أنواع الحروب",
+            "دوافع الحرب",
+            "تاريخ توجيهي"
+          ],
+          "keywords_en": [
+            "wars motives and types",
+            "types of war",
+            "causes of war",
+            "international law of war"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "الفتوحات الإسلامية",
+          "title_en": "The Islamic conquests",
+          "start_page": 11,
+          "end_page": 18,
+          "summary_ar": "الفتوحات الإسلامية: معناها ودوافعها وسيرها في اتجاهاتها المختلفة ونتائجها.",
+          "summary_en": "The Islamic conquests: their meaning, motives, course in different directions, and results.",
+          "key_ideas_ar": [
+            "المقصود بالفتوحات الإسلامية",
+            "دوافع الفتوحات",
+            "تتبع سير الفتوحات في اتجاهاتها",
+            "نتائج الفتوحات الإسلامية"
+          ],
+          "key_ideas_en": [
+            "Meaning of the Islamic conquests",
+            "Motives for the conquests",
+            "Tracing their course in different directions",
+            "Results of the conquests"
+          ],
+          "keywords_ar": [
+            "الفتوحات الإسلامية",
+            "دوافع الفتوحات",
+            "نتائج الفتوحات",
+            "نشر الإسلام"
+          ],
+          "keywords_en": [
+            "Islamic conquests",
+            "early Islamic expansion",
+            "results of conquests",
+            "spread of Islam"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "الحروب الفرنجية (1095-1291م)",
+          "title_en": "The Crusades (1095-1291 CE)",
+          "start_page": 19,
+          "end_page": 25,
+          "summary_ar": "الحروب الفرنجية (الصليبية): تعريفها ودوافعها وأبرز حملاتها على الشرق ونتائجها، والموازنة بين أخلاقيات القتال عند الفرنجة والمسلمين.",
+          "summary_en": "The Crusades (Frankish wars): definition, motives, main campaigns to the East and results, comparing the ethics of fighting of the Franks and the Muslims.",
+          "key_ideas_ar": [
+            "المقصود بالحروب الفرنجية",
+            "دوافع الحروب الفرنجية",
+            "سير أبرز الحملات إلى الشرق",
+            "نتائج الحروب على الشرق"
+          ],
+          "key_ideas_en": [
+            "Meaning of the Frankish wars",
+            "Their motives",
+            "Course of the main campaigns to the East",
+            "Their results for the East"
+          ],
+          "keywords_ar": [
+            "الحروب الفرنجية",
+            "الحروب الصليبية",
+            "الحملات الصليبية",
+            "صلاح الدين"
+          ],
+          "keywords_en": [
+            "Crusades",
+            "Frankish wars",
+            "crusader campaigns",
+            "1095-1291"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "الحرب العالمية الأولى (1914-1918م)",
+          "title_en": "World War I (1914-1918)",
+          "start_page": 26,
+          "end_page": 33,
+          "summary_ar": "الحرب العالمية الأولى: أسبابها وأبرز أحداثها ونتائجها وأثرها على الوطن العربي.",
+          "summary_en": "World War I: its causes, main events, results and impact on the Arab world.",
+          "key_ideas_ar": [
+            "أسباب الحرب العالمية الأولى",
+            "أبرز الأحداث الحربية",
+            "نتائج الحرب",
+            "أثر الحرب على الوطن العربي"
+          ],
+          "key_ideas_en": [
+            "Causes of World War I",
+            "Main military events",
+            "Results of the war",
+            "Impact on the Arab world"
+          ],
+          "keywords_ar": [
+            "الحرب العالمية الأولى",
+            "أسباب الحرب العالمية الأولى",
+            "1914",
+            "نتائج الحرب العالمية الأولى"
+          ],
+          "keywords_en": [
+            "World War I",
+            "WWI causes",
+            "1914-1918",
+            "results of WWI"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "الحرب العالمية الثانية (1939-1945م)",
+          "title_en": "World War II (1939-1945)",
+          "start_page": 34,
+          "end_page": 40,
+          "summary_ar": "الحرب العالمية الثانية: عوامل اندلاعها ومراحلها ونتائجها وآثارها.",
+          "summary_en": "World War II: the factors behind its outbreak, its stages, results and effects.",
+          "key_ideas_ar": [
+            "عوامل اندلاع الحرب العالمية الثانية",
+            "مخلفات الحرب الأولى والمعاهدات",
+            "مراحل الحرب",
+            "نتائج الحرب وآثارها"
+          ],
+          "key_ideas_en": [
+            "Factors behind the outbreak of WWII",
+            "Legacy of WWI and its treaties",
+            "Stages of the war",
+            "Results and effects"
+          ],
+          "keywords_ar": [
+            "الحرب العالمية الثانية",
+            "أسباب الحرب العالمية الثانية",
+            "1939",
+            "نتائج الحرب العالمية الثانية"
+          ],
+          "keywords_en": [
+            "World War II",
+            "WWII causes",
+            "1939-1945",
+            "results of WWII"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 40
+    },
+    {
+      "number": 2,
+      "title": "ثورات شعبية",
+      "title_en": "Popular revolutions",
+      "start_page": 41,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "الثورة",
+          "title_en": "Revolution",
+          "start_page": 43,
+          "end_page": 47,
+          "summary_ar": "مفهوم الثورة ودوافعها وأنواعها وأهميتها للشعوب، وعوامل نجاح الثورات أو فشلها.",
+          "summary_en": "The concept of revolution, its motives and types, its importance for peoples, and factors in its success or failure.",
+          "key_ideas_ar": [
+            "تعريف الثورة",
+            "دوافع الثورات",
+            "تصنيف الثورات مع أمثلة",
+            "عوامل نجاح الثورات أو فشلها"
+          ],
+          "key_ideas_en": [
+            "Definition of revolution",
+            "Motives for revolutions",
+            "Types of revolution with examples",
+            "Factors of success or failure"
+          ],
+          "keywords_ar": [
+            "الثورة",
+            "أنواع الثورات",
+            "دوافع الثورة",
+            "ثورات شعبية"
+          ],
+          "keywords_en": [
+            "revolution",
+            "types of revolutions",
+            "causes of revolution",
+            "popular revolutions"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "الثورة الجزائرية (1954-1962م)",
+          "title_en": "The Algerian Revolution (1954-1962)",
+          "start_page": 48,
+          "end_page": 54,
+          "summary_ar": "الثورة الجزائرية: موقع الجزائر وظروف اندلاع الثورة وأهدافها وأساليبها وعوامل نجاحها ونتائجها.",
+          "summary_en": "The Algerian Revolution: Algeria's location, conditions leading to the revolution, its aims, methods, reasons for success and results.",
+          "key_ideas_ar": [
+            "موقع الجزائر على خريطة الوطن العربي",
+            "ظروف اندلاع الثورة",
+            "أهداف الثورة وأساليبها",
+            "عوامل النجاح والنتائج"
+          ],
+          "key_ideas_en": [
+            "Algeria on the map of the Arab world",
+            "Conditions for the outbreak",
+            "Aims and methods",
+            "Success factors and results"
+          ],
+          "keywords_ar": [
+            "الثورة الجزائرية",
+            "ثورة الجزائر",
+            "1954",
+            "استقلال الجزائر"
+          ],
+          "keywords_en": [
+            "Algerian Revolution",
+            "Algerian independence",
+            "1954-1962",
+            "Algeria"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "الانتفاضة الفلسطينية (1987-1993م)",
+          "title_en": "The Palestinian Intifada (1987-1993)",
+          "start_page": 55,
+          "end_page": 62,
+          "summary_ar": "الانتفاضة الفلسطينية عام 1987م: ظروفها وأسبابها وأهدافها وأساليبها وأدواتها ونتائجها.",
+          "summary_en": "The 1987 Palestinian Intifada: its circumstances and causes, aims, methods and tools, and results.",
+          "key_ideas_ar": [
+            "أسباب اندلاع الانتفاضة",
+            "أهداف الانتفاضة",
+            "أساليب الانتفاضة وأدواتها",
+            "تحليل نتائج الانتفاضة"
+          ],
+          "key_ideas_en": [
+            "Causes of the Intifada",
+            "Aims of the Intifada",
+            "Its methods and tools",
+            "Analysing its results"
+          ],
+          "keywords_ar": [
+            "الانتفاضة الفلسطينية",
+            "انتفاضة الحجارة",
+            "1987",
+            "الانتفاضة الأولى"
+          ],
+          "keywords_en": [
+            "Palestinian Intifada",
+            "first Intifada",
+            "1987",
+            "stones intifada"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "الحراك العربي 2010م (الربيع العربي)",
+          "title_en": "The 2010 Arab uprisings (Arab Spring)",
+          "start_page": 63,
+          "end_page": 68,
+          "summary_ar": "الحراك العربي عام 2010م (الربيع العربي): ظروف اندلاعه وأساليبه وأدواته ونتائجه وآثاره.",
+          "summary_en": "The 2010 Arab uprisings (Arab Spring): conditions of their outbreak, methods and tools, results and effects.",
+          "key_ideas_ar": [
+            "ظروف اندلاع الحراك العربي",
+            "المشكلات الاقتصادية والسياسية كأسباب",
+            "أساليب الحراك وأدواته",
+            "نتائج الحراك وآثاره"
+          ],
+          "key_ideas_en": [
+            "Conditions of the outbreak",
+            "Economic and political problems as causes",
+            "Methods and tools",
+            "Results and effects"
+          ],
+          "keywords_ar": [
+            "الربيع العربي",
+            "الحراك العربي",
+            "2010",
+            "الثورات العربية"
+          ],
+          "keywords_en": [
+            "Arab Spring",
+            "Arab uprisings",
+            "2010",
+            "Arab revolutions"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 68
+    }
+  ]
+}

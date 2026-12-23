@@ -1,0 +1,738 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 10,
+  "track": null,
+  "section": "الصف العاشر",
+  "subject": "الفيزياء",
+  "subject_en": "Physics",
+  "language": "ar",
+  "book_title": "الفيزياء - الصف العاشر (الرزمة التعليمية)",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/m/4097",
+  "pdf": "gaza/الصف العاشر/05 الفيزياء.pdf",
+  "page_count": 70,
+  "same_book_as": [],
+  "notes": "Units here are the book's chapters (الفصل); TOC lists chapters only, sections (e.g. 1-1) taken from body headings. Section 5-4 is misprinted as 4-1 in the body. Chapters 1-4 end with unit questions and a test (excluded); a first-term test sits at PDF page 20. PDF page = printed page + 2.",
+  "units": [
+    {
+      "number": 1,
+      "title": "الفيزياء والقياس",
+      "title_en": "Physics and Measurement",
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "القياس وعناصره",
+          "title_en": "Measurement and its elements",
+          "start_page": 4,
+          "end_page": 4,
+          "summary_ar": "مقدمة عن علم الفيزياء وتطوره عبر العصور، ومفهوم القياس وعناصره الأساسية.",
+          "summary_en": "An introduction to physics and its development through history, and the concept of measurement and its elements.",
+          "key_ideas_ar": [
+            "الفيزياء علم تطور عبر العصور",
+            "عناصر القياس: الكمية والأداة ووحدة القياس",
+            "أهمية القياس في الفيزياء"
+          ],
+          "key_ideas_en": [
+            "Physics developed across historical eras",
+            "Elements of measurement: quantity, instrument, unit",
+            "Importance of measurement in physics"
+          ],
+          "keywords_ar": [
+            "القياس وعناصره",
+            "مقدمة الفيزياء",
+            "فيزياء عاشر الفصل الأول",
+            "وحدة القياس"
+          ],
+          "keywords_en": [
+            "measurement",
+            "elements of measurement",
+            "introduction to physics",
+            "grade 10 physics"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "أنظمة القياس",
+          "title_en": "Measurement systems",
+          "start_page": 5,
+          "end_page": 9,
+          "summary_ar": "أنظمة القياس والوحدات المعيارية الدولية وصفات أداة القياس الجيدة مثل قابلية المعايرة.",
+          "summary_en": "Measurement systems, internationally agreed standard units, and features of a good measuring instrument such as calibration.",
+          "key_ideas_ar": [
+            "صفات أداة القياس الجيدة",
+            "المعايرة بمقارنة القياس بمعيار متفق عليه",
+            "النظام الدولي للوحدات"
+          ],
+          "key_ideas_en": [
+            "Features of a good measuring instrument",
+            "Calibration against an agreed standard",
+            "The International System of Units (SI)"
+          ],
+          "keywords_ar": [
+            "أنظمة القياس",
+            "النظام الدولي للوحدات",
+            "المعايرة",
+            "وحدات القياس"
+          ],
+          "keywords_en": [
+            "measurement systems",
+            "SI units",
+            "calibration",
+            "standard units"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "الكميات الأساسية والمشتقة",
+          "title_en": "Fundamental and derived quantities",
+          "start_page": 10,
+          "end_page": 12,
+          "summary_ar": "تصنيف الكميات الفيزيائية إلى كميات أساسية مثل الكتلة والزمن والطول، وكميات مشتقة منها.",
+          "summary_en": "Classifying physical quantities into fundamental quantities such as mass, time and length, and quantities derived from them.",
+          "key_ideas_ar": [
+            "الكميات الأساسية لا يوجد أبسط منها",
+            "أمثلة: الكتلة والزمن والطول",
+            "الكميات المشتقة تشتق من الأساسية"
+          ],
+          "key_ideas_en": [
+            "Fundamental quantities cannot be simplified",
+            "Examples: mass, time, length",
+            "Derived quantities come from fundamental ones"
+          ],
+          "keywords_ar": [
+            "الكميات الأساسية",
+            "الكميات المشتقة",
+            "الكتلة والزمن والطول",
+            "fundamental quantities"
+          ],
+          "keywords_en": [
+            "fundamental quantities",
+            "derived quantities",
+            "mass time length",
+            "physical quantities"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "اشتقاق الوحدات",
+          "title_en": "Derivation of units",
+          "start_page": 10,
+          "end_page": 12,
+          "summary_ar": "اشتقاق وحدات الكميات المشتقة من وحدات الكميات الأساسية.",
+          "summary_en": "Deriving the units of derived quantities from the units of fundamental quantities.",
+          "key_ideas_ar": [
+            "التعبير عن الوحدة المشتقة بوحدات أساسية",
+            "العلاقة بين الكمية ووحدتها",
+            "أمثلة على وحدات مشتقة"
+          ],
+          "key_ideas_en": [
+            "Expressing a derived unit in fundamental units",
+            "Relation between a quantity and its unit",
+            "Examples of derived units"
+          ],
+          "keywords_ar": [
+            "اشتقاق الوحدات",
+            "الوحدات المشتقة",
+            "وحدات القياس",
+            "فيزياء عاشر"
+          ],
+          "keywords_en": [
+            "derivation of units",
+            "derived units",
+            "unit analysis",
+            "grade 10 physics"
+          ],
+          "summary_low_confidence": true
+        }
+      ],
+      "end_page": 12
+    },
+    {
+      "number": 2,
+      "title": "المتجهات",
+      "title_en": "Vectors",
+      "start_page": 13,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "الكميات الفيزيائية",
+          "title_en": "Physical quantities",
+          "start_page": 13,
+          "end_page": 13,
+          "summary_ar": "تقسيم الكميات الفيزيائية إلى قياسية ومتجهة، وأمثلة على جمع المتجهات في الحياة مثل شد الحبل.",
+          "summary_en": "Dividing physical quantities into scalar and vector quantities, with everyday examples of adding vectors such as tug of war.",
+          "key_ideas_ar": [
+            "الكمية القياسية لها مقدار ووحدة",
+            "الكمية المتجهة لها مقدار واتجاه",
+            "متجهات على خط واحد أو بينها زاوية"
+          ],
+          "key_ideas_en": [
+            "Scalars have magnitude and unit",
+            "Vectors have magnitude and direction",
+            "Vectors on one line or at an angle"
+          ],
+          "keywords_ar": [
+            "الكميات القياسية والمتجهة",
+            "المتجهات",
+            "scalar vector",
+            "فيزياء عاشر المتجهات"
+          ],
+          "keywords_en": [
+            "scalar and vector quantities",
+            "vectors",
+            "magnitude and direction",
+            "physical quantities"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "رسم المتجهات",
+          "title_en": "Drawing vectors",
+          "start_page": 14,
+          "end_page": 15,
+          "summary_ar": "تمثيل المتجهات بالرسم بمقياس رسم واتجاه، ومعكوس المتجه وضربه في عدد.",
+          "summary_en": "Representing vectors by drawing with scale and direction, the negative of a vector and multiplying a vector by a number.",
+          "key_ideas_ar": [
+            "رسم المتجه بسهم بمقياس رسم",
+            "تحديد الاتجاه بالجهات أو الزاوية",
+            "معكوس المتجه له نفس المقدار وعكس الاتجاه"
+          ],
+          "key_ideas_en": [
+            "Drawing a vector as a scaled arrow",
+            "Giving direction with compass points or an angle",
+            "The negative vector has equal size, opposite direction"
+          ],
+          "keywords_ar": [
+            "رسم المتجهات",
+            "تمثيل المتجه",
+            "معكوس المتجه",
+            "مقياس الرسم"
+          ],
+          "keywords_en": [
+            "drawing vectors",
+            "vector representation",
+            "negative vector",
+            "scale drawing"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "جمع المتجهات حسابياً",
+          "title_en": "Adding vectors arithmetically",
+          "start_page": 16,
+          "end_page": 21,
+          "summary_ar": "جمع متجهين أو أكثر حسابياً، وإيجاد المحصلة مقداراً واتجاهاً.",
+          "summary_en": "Adding two or more vectors arithmetically and finding the resultant's magnitude and direction.",
+          "key_ideas_ar": [
+            "جمع المتجهات في الاتجاه نفسه أو المتعاكسة",
+            "جمع متجهين متعامدين",
+            "إيجاد مقدار واتجاه المحصلة"
+          ],
+          "key_ideas_en": [
+            "Adding vectors in the same or opposite directions",
+            "Adding perpendicular vectors",
+            "Finding magnitude and direction of the resultant"
+          ],
+          "keywords_ar": [
+            "جمع المتجهات",
+            "المحصلة",
+            "جمع المتجهات حسابيا",
+            "محصلة متجهين"
+          ],
+          "keywords_en": [
+            "adding vectors",
+            "resultant vector",
+            "vector addition",
+            "perpendicular vectors"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 21
+    },
+    {
+      "number": 3,
+      "title": "وصف الحركة",
+      "title_en": "Kinematics",
+      "start_page": 22,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "الموضع والإزاحة والمسافة",
+          "title_en": "Position, displacement and distance",
+          "start_page": 22,
+          "end_page": 24,
+          "summary_ar": "وصف حركة الأجسام بالموضع والمسافة والإزاحة والتمييز بين المسافة والإزاحة.",
+          "summary_en": "Describing motion with position, distance and displacement, and distinguishing distance from displacement.",
+          "key_ideas_ar": [
+            "تحديد موضع الجسم بالنسبة لنقطة مرجعية",
+            "المسافة كمية قياسية",
+            "الإزاحة كمية متجهة"
+          ],
+          "key_ideas_en": [
+            "Locating position relative to a reference point",
+            "Distance is a scalar",
+            "Displacement is a vector"
+          ],
+          "keywords_ar": [
+            "الموضع والإزاحة",
+            "المسافة والإزاحة",
+            "وصف الحركة",
+            "الفرق بين المسافة والإزاحة"
+          ],
+          "keywords_en": [
+            "position and displacement",
+            "distance vs displacement",
+            "kinematics",
+            "describing motion"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "السرعة المتوسطة",
+          "title_en": "Average velocity",
+          "start_page": 25,
+          "end_page": 25,
+          "summary_ar": "مفهوم السرعة المتوسطة وقانونها وحسابها من الإزاحة والزمن، من خلال مثال سباق سيارتين.",
+          "summary_en": "Average velocity, its formula and calculation from displacement and time, through a race between two cars.",
+          "key_ideas_ar": [
+            "السرعة المتوسطة = الإزاحة ÷ الزمن",
+            "وحدة السرعة م/ث",
+            "تحويل الوحدات كم إلى م ودقيقة إلى ث"
+          ],
+          "key_ideas_en": [
+            "Average velocity = displacement ÷ time",
+            "Unit of velocity m/s",
+            "Converting km to m and minutes to s"
+          ],
+          "keywords_ar": [
+            "السرعة المتوسطة",
+            "قانون السرعة",
+            "average velocity",
+            "حساب السرعة"
+          ],
+          "keywords_en": [
+            "average velocity",
+            "velocity formula",
+            "speed calculation",
+            "m/s"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "السرعة اللحظية",
+          "title_en": "Instantaneous velocity",
+          "start_page": 26,
+          "end_page": 26,
+          "summary_ar": "السرعة اللحظية للجسم عند لحظة معينة وعلاقتها بالسرعة المتوسطة لفترة قصيرة جداً.",
+          "summary_en": "Instantaneous velocity at a given moment and its relation to average velocity over a very short interval.",
+          "key_ideas_ar": [
+            "السرعة اللحظية هي السرعة عند لحظة معينة",
+            "تقريب نقطتين حتى تنطبقا",
+            "مقارنة سرعات الأجسام"
+          ],
+          "key_ideas_en": [
+            "Instantaneous velocity is velocity at one instant",
+            "Bringing two points together until they meet",
+            "Comparing speeds of objects"
+          ],
+          "keywords_ar": [
+            "السرعة اللحظية",
+            "instantaneous velocity",
+            "السرعة عند لحظة",
+            "عداد السرعة"
+          ],
+          "keywords_en": [
+            "instantaneous velocity",
+            "velocity at an instant",
+            "speedometer",
+            "kinematics"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "التسارع",
+          "title_en": "Acceleration",
+          "start_page": 27,
+          "end_page": 27,
+          "summary_ar": "التسارع كمعدل تغير السرعة مع الزمن، وحسابه ووحدته.",
+          "summary_en": "Acceleration as the rate of change of velocity with time, its calculation and unit.",
+          "key_ideas_ar": [
+            "التسارع = التغير في السرعة ÷ الزمن",
+            "وحدة التسارع م/ث²",
+            "التسارع الموجب والسالب (التباطؤ)"
+          ],
+          "key_ideas_en": [
+            "Acceleration = change in velocity ÷ time",
+            "Unit m/s²",
+            "Positive and negative acceleration (deceleration)"
+          ],
+          "keywords_ar": [
+            "التسارع",
+            "قانون التسارع",
+            "acceleration",
+            "التباطؤ"
+          ],
+          "keywords_en": [
+            "acceleration",
+            "rate of change of velocity",
+            "m/s2",
+            "deceleration"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "وصف منحنيات الحركة",
+          "title_en": "Describing motion graphs",
+          "start_page": 28,
+          "end_page": 30,
+          "summary_ar": "تمثيل الحركة بيانياً بمنحنيات الموضع والزمن والسرعة والزمن وتفسيرها في حالات مختلفة.",
+          "summary_en": "Representing motion with position-time and velocity-time graphs and interpreting them in different cases.",
+          "key_ideas_ar": [
+            "رسم منحنى الموضع - الزمن",
+            "الميل يعطي السرعة",
+            "حالة الموضع الثابت والسرعة الثابتة"
+          ],
+          "key_ideas_en": [
+            "Plotting position-time graphs",
+            "Slope gives velocity",
+            "Cases of constant position and constant velocity"
+          ],
+          "keywords_ar": [
+            "منحنيات الحركة",
+            "الرسم البياني للحركة",
+            "موضع زمن",
+            "سرعة زمن"
+          ],
+          "keywords_en": [
+            "motion graphs",
+            "position-time graph",
+            "velocity-time graph",
+            "slope"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 6,
+          "title": "الحركة بتسارع ثابت",
+          "title_en": "Motion with constant acceleration",
+          "start_page": 31,
+          "end_page": 32,
+          "summary_ar": "معادلات الحركة في خط مستقيم بتسارع ثابت واستخدامها في حل المسائل.",
+          "summary_en": "Equations of motion in a straight line with constant acceleration and using them to solve problems.",
+          "key_ideas_ar": [
+            "معادلات الحركة الثلاث",
+            "حساب السرعة الابتدائية والنهائية",
+            "حساب الإزاحة بتسارع ثابت"
+          ],
+          "key_ideas_en": [
+            "The three equations of motion",
+            "Finding initial and final velocity",
+            "Finding displacement under constant acceleration"
+          ],
+          "keywords_ar": [
+            "معادلات الحركة",
+            "التسارع الثابت",
+            "حركة في خط مستقيم",
+            "مسائل الحركة"
+          ],
+          "keywords_en": [
+            "equations of motion",
+            "constant acceleration",
+            "kinematics equations",
+            "motion problems"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 7,
+          "title": "السقوط الحر في مجال الجاذبية الأرضية",
+          "title_en": "Free fall under gravity",
+          "start_page": 33,
+          "end_page": 37,
+          "summary_ar": "السقوط الحر للأجسام بتأثير الجاذبية الأرضية وتطبيق معادلات الحركة عليه.",
+          "summary_en": "Free fall of objects under gravity and applying the equations of motion to it.",
+          "key_ideas_ar": [
+            "تسارع الجاذبية الأرضية ثابت تقريباً",
+            "تطبيق معادلات الحركة على السقوط الحر",
+            "القذف الرأسي لأعلى ولأسفل"
+          ],
+          "key_ideas_en": [
+            "Gravitational acceleration is nearly constant",
+            "Applying motion equations to free fall",
+            "Throwing objects vertically up and down"
+          ],
+          "keywords_ar": [
+            "السقوط الحر",
+            "تسارع الجاذبية",
+            "free fall",
+            "الجاذبية الأرضية"
+          ],
+          "keywords_en": [
+            "free fall",
+            "acceleration due to gravity",
+            "vertical motion",
+            "gravity"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 37
+    },
+    {
+      "number": 4,
+      "title": "قوانين نيوتن",
+      "title_en": "Newton's Laws of Motion",
+      "start_page": 38,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "القوة",
+          "title_en": "Force",
+          "start_page": 39,
+          "end_page": 41,
+          "summary_ar": "مفهوم القوة كمؤثر يغير حالة الجسم الحركية، وأنواع القوى في الطبيعة وقياسها بالنيوتن.",
+          "summary_en": "Force as an external influence that changes an object's motion, types of forces in nature, and measuring force in newtons.",
+          "key_ideas_ar": [
+            "القوة كمية متجهة",
+            "القوة تغير شكل الجسم أو سرعته أو اتجاهه",
+            "قياس القوة بالميزان النابضي بوحدة نيوتن",
+            "أنواع القوى مثل الجاذبية والمركزية والكهربائية"
+          ],
+          "key_ideas_en": [
+            "Force is a vector",
+            "Force changes shape, speed or direction",
+            "Measuring force with a spring balance in newtons",
+            "Types of force such as gravity, centripetal and electric"
+          ],
+          "keywords_ar": [
+            "القوة",
+            "أنواع القوى",
+            "وحدة نيوتن",
+            "القوة المركزية"
+          ],
+          "keywords_en": [
+            "force",
+            "types of forces",
+            "newton",
+            "centripetal force"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "القانون الأول لنيوتن",
+          "title_en": "Newton's first law of motion",
+          "start_page": 42,
+          "end_page": 42,
+          "summary_ar": "القانون الأول لنيوتن (قانون القصور الذاتي): الجسم يبقى على حالته ما لم تؤثر عليه محصلة قوى.",
+          "summary_en": "Newton's first law (inertia): an object keeps its state of motion unless a net force acts on it.",
+          "key_ideas_ar": [
+            "الجسم الساكن يبقى ساكناً",
+            "الجسم المتحرك بسرعة ثابتة يستمر",
+            "القصور الذاتي ومحصلة القوى"
+          ],
+          "key_ideas_en": [
+            "A body at rest stays at rest",
+            "A body moving at constant velocity continues",
+            "Inertia and net force"
+          ],
+          "keywords_ar": [
+            "القانون الأول لنيوتن",
+            "القصور الذاتي",
+            "قوانين نيوتن",
+            "inertia"
+          ],
+          "keywords_en": [
+            "Newton's first law",
+            "inertia",
+            "laws of motion",
+            "net force"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "القانون الثاني لنيوتن",
+          "title_en": "Newton's second law of motion",
+          "start_page": 43,
+          "end_page": 53,
+          "summary_ar": "القانون الثاني لنيوتن: العلاقة بين محصلة القوة والكتلة والتسارع وحل مسائل عليه.",
+          "summary_en": "Newton's second law: the relation between net force, mass and acceleration, with problems.",
+          "key_ideas_ar": [
+            "محصلة القوة = الكتلة × التسارع",
+            "التسارع يتناسب طردياً مع القوة وعكسياً مع الكتلة",
+            "حل مسائل على القانون الثاني"
+          ],
+          "key_ideas_en": [
+            "Net force = mass × acceleration",
+            "Acceleration is proportional to force and inversely to mass",
+            "Solving problems with the second law"
+          ],
+          "keywords_ar": [
+            "القانون الثاني لنيوتن",
+            "ق = ك × ت",
+            "F=ma",
+            "قوانين نيوتن"
+          ],
+          "keywords_en": [
+            "Newton's second law",
+            "F = ma",
+            "force mass acceleration",
+            "Newton's laws problems"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 53
+    },
+    {
+      "number": 5,
+      "title": "الموائع السكونية",
+      "title_en": "Static Fluids",
+      "start_page": 54,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "ضغط المائع",
+          "title_en": "Fluid pressure",
+          "start_page": 54,
+          "end_page": 55,
+          "summary_ar": "مقدمة عن الموائع (السوائل والغازات) ومفهوم الضغط كقوة عمودية على وحدة المساحة.",
+          "summary_en": "An introduction to fluids (liquids and gases) and pressure as force acting perpendicularly per unit area.",
+          "key_ideas_ar": [
+            "الموائع تشمل السوائل والغازات",
+            "الضغط = القوة ÷ المساحة",
+            "وحدة الضغط باسكال"
+          ],
+          "key_ideas_en": [
+            "Fluids include liquids and gases",
+            "Pressure = force ÷ area",
+            "Unit of pressure: pascal"
+          ],
+          "keywords_ar": [
+            "ضغط المائع",
+            "الموائع السكونية",
+            "الضغط",
+            "باسكال"
+          ],
+          "keywords_en": [
+            "fluid pressure",
+            "static fluids",
+            "pressure",
+            "pascal"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "ضغط السائل",
+          "title_en": "Liquid pressure",
+          "start_page": 56,
+          "end_page": 58,
+          "summary_ar": "ضغط السائل وعلاقته بالعمق والكثافة، ووحدات الضغط المختلفة والضغط الجوي.",
+          "summary_en": "Liquid pressure and its dependence on depth and density, different pressure units and atmospheric pressure.",
+          "key_ideas_ar": [
+            "ضغط السائل يزداد بالعمق",
+            "يعتمد على كثافة السائل",
+            "وحدات الضغط: باسكال وبار وملم زئبق"
+          ],
+          "key_ideas_en": [
+            "Liquid pressure increases with depth",
+            "It depends on liquid density",
+            "Pressure units: pascal, bar, mm Hg"
+          ],
+          "keywords_ar": [
+            "ضغط السائل",
+            "الضغط والعمق",
+            "الضغط الجوي",
+            "وحدات الضغط"
+          ],
+          "keywords_en": [
+            "liquid pressure",
+            "pressure and depth",
+            "atmospheric pressure",
+            "pressure units"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "مبدأ باسكال",
+          "title_en": "Pascal's principle",
+          "start_page": 59,
+          "end_page": 60,
+          "summary_ar": "مبدأ باسكال لانتقال الضغط في السائل المحصور وتطبيقاته مثل المكبس الهيدروليكي.",
+          "summary_en": "Pascal's principle of pressure transmission in an enclosed liquid and applications such as the hydraulic press.",
+          "key_ideas_ar": [
+            "الضغط ينتقل بالتساوي في السائل المحصور",
+            "المكبس الهيدروليكي يضاعف القوة",
+            "حساب القوة بنسبة المساحات"
+          ],
+          "key_ideas_en": [
+            "Pressure is transmitted equally in an enclosed liquid",
+            "The hydraulic press multiplies force",
+            "Calculating force from area ratios"
+          ],
+          "keywords_ar": [
+            "مبدأ باسكال",
+            "المكبس الهيدروليكي",
+            "قاعدة باسكال",
+            "Pascal"
+          ],
+          "keywords_en": [
+            "Pascal's principle",
+            "hydraulic press",
+            "hydraulic lift",
+            "enclosed liquid"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "قاعدة أرخميدس",
+          "title_en": "Archimedes' principle",
+          "start_page": 61,
+          "end_page": 70,
+          "summary_ar": "قاعدة أرخميدس وقوة الطفو على الأجسام المغمورة في السوائل وتطبيقاتها.",
+          "summary_en": "Archimedes' principle and the buoyant force on objects immersed in liquids, with applications.",
+          "key_ideas_ar": [
+            "قوة الطفو تساوي وزن السائل المزاح",
+            "طفو الأجسام وغرقها",
+            "تطبيقات قاعدة أرخميدس"
+          ],
+          "key_ideas_en": [
+            "Buoyant force equals the weight of displaced liquid",
+            "Floating and sinking",
+            "Applications of Archimedes' principle"
+          ],
+          "keywords_ar": [
+            "قاعدة أرخميدس",
+            "قوة الطفو",
+            "الطفو والغرق",
+            "Archimedes"
+          ],
+          "keywords_en": [
+            "Archimedes' principle",
+            "buoyancy",
+            "floating and sinking",
+            "upthrust"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 70
+    }
+  ]
+}

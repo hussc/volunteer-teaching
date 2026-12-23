@@ -1,0 +1,669 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 12,
+  "track": "علمي",
+  "section": "الثاني عشر- علمي",
+  "subject": "اللغة العربية",
+  "subject_en": "Arabic Language (1)",
+  "language": "ar",
+  "book_title": "اللغة العربية (1): المطالعة والقواعد والعروض والتعبير - المسار الأكاديمي - الرزمة التعليمية",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/m/4063",
+  "pdf": "gaza/الثاني عشر- علمي/02 اللغة العربية.pdf",
+  "page_count": 76,
+  "same_book_as": [
+    "gaza/الثاني عشر - العلوم الإنسانية/03 اللغة العربية- المطالعة والقواعد والعروض والتعبير.pdf",
+    "gaza/الثاني عشر - ريادة الأعمال/03 اللغة العربية.pdf"
+  ],
+  "notes": "Grade 12 scientific stream (academic track), part 1. TOC printed page + 2 = PDF page. Units have no titles; unit title = its first text. Lessons are branches (reading, poem, grammar, prosody, composition), unnumbered. Composition lessons have no topic title in the TOC. Worksheets and assessment tests at pages 25-28, 47-51, 64, 73-76.",
+  "units": [
+    {
+      "number": 1,
+      "title": "اشتدي أزمة تنفرجي",
+      "title_en": "Tighten, O Crisis, and You Will Be Relieved",
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": null,
+          "title": "المطالعة: اشتدي أزمة تنفرجي",
+          "title_en": "Reading: Tighten, O Crisis, and You Will Be Relieved",
+          "start_page": 4,
+          "end_page": 7,
+          "summary_ar": "قراءة نص \"اشتدي أزمة تنفرجي\" عن الصبر والتفاؤل في الشدائد، من خلال جانب من قصة النبي يوسف عليه السلام في القرآن الكريم.",
+          "summary_en": "Reading \"Tighten, O crisis, and you will be relieved\", about patience and optimism in hardship, through part of the story of the Prophet Yusuf (Joseph) in the Quran.",
+          "key_ideas_ar": [
+            "تقلّب أحوال الناس بين الرخاء والشدة",
+            "الصبر مفتاح الفرج",
+            "العبر من قصة يوسف عليه السلام"
+          ],
+          "key_ideas_en": [
+            "People's lives swing between ease and hardship",
+            "Patience is the key to relief",
+            "Lessons from the story of Yusuf"
+          ],
+          "keywords_ar": [
+            "اشتدي أزمة تنفرجي",
+            "قصة يوسف",
+            "الصبر والتفاؤل",
+            "مطالعة توجيهي"
+          ],
+          "keywords_en": [
+            "tighten O crisis",
+            "story of Joseph",
+            "patience and hope",
+            "reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد: الممنوع من الصرف (1)",
+          "title_en": "Grammar: Diptotes (1)",
+          "start_page": 8,
+          "end_page": 10,
+          "summary_ar": "الممنوع من الصرف (1): الأسماء الأعلام الممنوعة من الصرف وأسبابها، وعلامات إعرابها.",
+          "summary_en": "Diptotes (1): proper names that do not take tanwin, the reasons, and their case markings.",
+          "key_ideas_ar": [
+            "الممنوع من الصرف لا ينوّن ويجر بالفتحة",
+            "العلم المؤنث والأعجمي والمركب تركيباً مزجياً",
+            "العلم المختوم بألف ونون زائدتين والعلم على وزن الفعل"
+          ],
+          "key_ideas_en": [
+            "Diptotes take no tanwin and take fatha in the genitive",
+            "Feminine, foreign and compound names",
+            "Names ending in added alif-nun and names on a verb pattern"
+          ],
+          "keywords_ar": [
+            "الممنوع من الصرف",
+            "العلم الممنوع من الصرف",
+            "أسباب المنع من الصرف",
+            "نحو توجيهي"
+          ],
+          "keywords_en": [
+            "diptotes",
+            "mamnu' min al-sarf",
+            "proper nouns",
+            "Arabic grammar"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "العروض: البحر الوافر",
+          "title_en": "Prosody: The Wafir Meter",
+          "start_page": 11,
+          "end_page": 13,
+          "summary_ar": "البحر الوافر في علم العروض: تفعيلاته وكيفية تقطيع أبياته.",
+          "summary_en": "The Wafir meter in prosody: its feet and how to scan its verses.",
+          "key_ideas_ar": [
+            "تفعيلة الوافر مفاعلتن",
+            "تقطيع البيت وكتابته عروضياً",
+            "التعرف على البحر من البيت"
+          ],
+          "key_ideas_en": [
+            "The foot mufa'alatun",
+            "Scanning and writing a verse prosodically",
+            "Identifying the meter from a verse"
+          ],
+          "keywords_ar": [
+            "البحر الوافر",
+            "العروض",
+            "تقطيع الشعر",
+            "مفاعلتن"
+          ],
+          "keywords_en": [
+            "Wafir meter",
+            "Arabic prosody",
+            "scansion",
+            "'arud"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 13
+    },
+    {
+      "number": 2,
+      "title": "مسرحية غروب الأندلس",
+      "title_en": "The Play 'Sunset of Andalusia'",
+      "start_page": 14,
+      "lessons": [
+        {
+          "number": null,
+          "title": "المطالعة: مسرحية غروب الأندلس",
+          "title_en": "Reading: The Play 'Sunset of Andalusia'",
+          "start_page": 14,
+          "end_page": 18,
+          "summary_ar": "قراءة مشاهد من الفصل الأخير من مسرحية \"غروب الأندلس\" للشاعر المصري عزيز أباظة عن سقوط الأندلس.",
+          "summary_en": "Reading scenes from the last act of the verse play \"Sunset of Andalusia\" by Egyptian poet Aziz Abaza, about the fall of Andalusia.",
+          "key_ideas_ar": [
+            "التعريف بعزيز أباظة",
+            "المسرحية الشعرية وعناصرها",
+            "أسباب سقوط الأندلس كما يصورها النص"
+          ],
+          "key_ideas_en": [
+            "About Aziz Abaza",
+            "Verse drama and its elements",
+            "Causes of the fall of Andalusia in the text"
+          ],
+          "keywords_ar": [
+            "غروب الأندلس",
+            "عزيز أباظة",
+            "المسرحية الشعرية",
+            "سقوط الأندلس"
+          ],
+          "keywords_en": [
+            "Sunset of Andalusia",
+            "Aziz Abaza",
+            "verse drama",
+            "fall of Andalusia"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "النص الشعري: رسالة إلى صديق قديم",
+          "title_en": "Poem: A Letter to an Old Friend",
+          "start_page": 19,
+          "end_page": 21,
+          "summary_ar": "دراسة قصيدة \"رسالة إلى صديق قديم\" للشاعر الفلسطيني عبد اللطيف عقل، القائمة على الحوار مع صديق والتمسك بالأرض.",
+          "summary_en": "Studying the poem \"A letter to an old friend\" by Palestinian poet Abdul Latif Aqel, built on dialogue with a friend and attachment to the land.",
+          "key_ideas_ar": [
+            "التعريف بالشاعر",
+            "أسلوب الحوار في القصيدة",
+            "توظيف التراث الشعبي",
+            "الانتماء إلى الأرض"
+          ],
+          "key_ideas_en": [
+            "About the poet",
+            "Dialogue in the poem",
+            "Use of folk heritage",
+            "Belonging to the land"
+          ],
+          "keywords_ar": [
+            "رسالة إلى صديق قديم",
+            "عبد اللطيف عقل",
+            "قصيدة",
+            "شعر فلسطيني"
+          ],
+          "keywords_en": [
+            "letter to an old friend",
+            "Abdul Latif Aqel",
+            "Palestinian poetry",
+            "poem"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد: الممنوع من الصرف (2)",
+          "title_en": "Grammar: Diptotes (2)",
+          "start_page": 22,
+          "end_page": 28,
+          "summary_ar": "الممنوع من الصرف (2): الصفات وصيغ منتهى الجموع وما ختم بألف التأنيث، ومتى يُصرف الممنوع من الصرف.",
+          "summary_en": "Diptotes (2): adjectives, the \"ultimate plural\" patterns and words ending in feminine alif, and when a diptote takes normal endings.",
+          "key_ideas_ar": [
+            "الصفة على وزن أفعل وفعلان",
+            "صيغة منتهى الجموع",
+            "الاسم المختوم بألف التأنيث المقصورة أو الممدودة",
+            "صرف الممنوع إذا عُرّف بأل أو أضيف"
+          ],
+          "key_ideas_en": [
+            "Adjectives on af'al and fa'lan",
+            "Ultimate plural patterns",
+            "Words ending in feminine alif (short or long)",
+            "Diptotes take kasra with al- or in idafa"
+          ],
+          "keywords_ar": [
+            "الممنوع من الصرف",
+            "صيغة منتهى الجموع",
+            "ألف التأنيث",
+            "نحو"
+          ],
+          "keywords_en": [
+            "diptotes",
+            "broken plural pattern",
+            "feminine alif",
+            "Arabic grammar"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 28
+    },
+    {
+      "number": 3,
+      "title": "القدس بوصلة ومجد",
+      "title_en": "Jerusalem: Compass and Glory",
+      "start_page": 29,
+      "lessons": [
+        {
+          "number": null,
+          "title": "المطالعة: القدس بوصلة ومجد",
+          "title_en": "Reading: Jerusalem: Compass and Glory",
+          "start_page": 29,
+          "end_page": 32,
+          "summary_ar": "قراءة خاطرة \"القدس بوصلة ومجد\" عن مكانة القدس الدينية في الوعي الفلسطيني والعربي والإسلامي وتاريخها المقاوم.",
+          "summary_en": "Reading \"Jerusalem: compass and glory\", a reflective piece on Jerusalem's religious status in Palestinian, Arab and Muslim awareness and its history of resistance.",
+          "key_ideas_ar": [
+            "مكانة القدس الدينية",
+            "تعاقب الغزاة على المدينة وصمودها",
+            "فن الخاطرة"
+          ],
+          "key_ideas_en": [
+            "Jerusalem's religious status",
+            "Successive invaders and the city's resilience",
+            "The khatira (reflective essay) form"
+          ],
+          "keywords_ar": [
+            "القدس بوصلة ومجد",
+            "القدس",
+            "خاطرة",
+            "مطالعة"
+          ],
+          "keywords_en": [
+            "Jerusalem compass and glory",
+            "Jerusalem",
+            "reflective essay",
+            "reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "النص الشعري: أنا وليلى",
+          "title_en": "Poem: Layla and I",
+          "start_page": 33,
+          "end_page": 36,
+          "summary_ar": "دراسة قصيدة \"أنا وليلى\" للشاعر العراقي حسن المرواني، وهي قصيدة وجدانية عن حب لم يُكتب له النجاح.",
+          "summary_en": "Studying the poem \"Layla and I\" by Iraqi poet Hassan al-Marwani, an emotional poem about an unreturned love.",
+          "key_ideas_ar": [
+            "قصة القصيدة ومناسبتها",
+            "العاطفة والصور الفنية",
+            "الأساليب اللغوية"
+          ],
+          "key_ideas_en": [
+            "The story and occasion of the poem",
+            "Emotion and imagery",
+            "Language styles"
+          ],
+          "keywords_ar": [
+            "أنا وليلى",
+            "حسن المرواني",
+            "قصيدة",
+            "شعر وجداني"
+          ],
+          "keywords_en": [
+            "Layla and I",
+            "Hassan al-Marwani",
+            "Arabic poetry",
+            "love poem"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد: من المعاني النحوية لـ (الواو) و(الفاء)",
+          "title_en": "Grammar: Grammatical Meanings of 'Waw' and 'Faa'",
+          "start_page": 37,
+          "end_page": 38,
+          "summary_ar": "من المعاني النحوية للواو (القسم والعطف والحال والمعية والاستئناف) وللفاء (العطف والسببية والجواب والاستئناف).",
+          "summary_en": "Grammatical meanings of waw (oath, conjunction, circumstance, accompaniment, resumption) and fa' (conjunction, causation, answer, resumption).",
+          "key_ideas_ar": [
+            "واو القسم وواو العطف",
+            "واو الحال وواو المعية",
+            "الفاء العاطفة والسببية",
+            "الفاء الرابطة لجواب الشرط"
+          ],
+          "key_ideas_en": [
+            "Waw of oath and of conjunction",
+            "Waw of circumstance and of accompaniment",
+            "Fa' of conjunction and causation",
+            "Fa' linking the conditional answer"
+          ],
+          "keywords_ar": [
+            "معاني الواو",
+            "معاني الفاء",
+            "واو المعية",
+            "فاء السببية",
+            "نحو"
+          ],
+          "keywords_en": [
+            "meanings of waw",
+            "meanings of fa",
+            "Arabic particles",
+            "Arabic grammar"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "التعبير",
+          "title_en": "Composition",
+          "start_page": 39,
+          "end_page": 39,
+          "summary_ar": "درس تعبير كتابي ضمن وحدة \"القدس بوصلة ومجد\" لتطبيق مهارات الكتابة.",
+          "summary_en": "A written composition lesson in the unit \"Jerusalem: compass and glory\", applying writing skills.",
+          "key_ideas_ar": [
+            "التخطيط للكتابة",
+            "تنظيم الأفكار في فقرات",
+            "سلامة اللغة والأسلوب"
+          ],
+          "key_ideas_en": [
+            "Planning the writing",
+            "Organising ideas in paragraphs",
+            "Correct language and style"
+          ],
+          "keywords_ar": [
+            "التعبير",
+            "كتابة موضوع",
+            "تعبير كتابي",
+            "توجيهي"
+          ],
+          "keywords_en": [
+            "composition",
+            "writing",
+            "Arabic essay"
+          ],
+          "summary_low_confidence": true
+        }
+      ],
+      "end_page": 39
+    },
+    {
+      "number": 4,
+      "title": "أمرني خليلي",
+      "title_en": "My Beloved Friend Commanded Me",
+      "start_page": 40,
+      "lessons": [
+        {
+          "number": null,
+          "title": "المطالعة: أمرني خليلي",
+          "title_en": "Reading: My Beloved Friend Commanded Me (Hadith)",
+          "start_page": 40,
+          "end_page": 43,
+          "summary_ar": "قراءة أحاديث نبوية بعنوان \"أمرني خليلي\" عن القيم الخلقية، مثل حرمة دم المسلم وفضل الرباط والنصح والإرشاد.",
+          "summary_en": "Reading Prophetic hadiths titled \"My beloved friend commanded me\" about moral values, such as the sanctity of a Muslim's life, the merit of guarding the frontier, and giving sincere advice.",
+          "key_ideas_ar": [
+            "القيم والضوابط الخلقية وأثرها في الأمة",
+            "حرمة دم المسلم",
+            "فضل الرباط",
+            "النصح والإرشاد"
+          ],
+          "key_ideas_en": [
+            "Moral values and their effect on the nation",
+            "Sanctity of a Muslim's life",
+            "Merit of ribat",
+            "Sincere advice"
+          ],
+          "keywords_ar": [
+            "أمرني خليلي",
+            "الحديث الشريف",
+            "القيم الخلقية",
+            "مطالعة"
+          ],
+          "keywords_en": [
+            "my beloved friend commanded me",
+            "hadith",
+            "moral values",
+            "reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد: من المعاني النحوية لـ (ما) و(من)",
+          "title_en": "Grammar: Grammatical Meanings of 'Ma' and 'Man'",
+          "start_page": 44,
+          "end_page": 51,
+          "summary_ar": "من المعاني النحوية لـ\"ما\" (الموصولة والاستفهامية والشرطية والنافية والتعجبية) و\"مَن\" (الموصولة والاستفهامية والشرطية).",
+          "summary_en": "Grammatical meanings of \"ma\" (relative, interrogative, conditional, negative, exclamatory) and \"man\" (relative, interrogative, conditional).",
+          "key_ideas_ar": [
+            "ما الموصولة والاستفهامية",
+            "ما الشرطية والنافية والتعجبية",
+            "مَن الموصولة والاستفهامية والشرطية",
+            "إعرابهما"
+          ],
+          "key_ideas_en": [
+            "Relative and interrogative ma",
+            "Conditional, negative and exclamatory ma",
+            "Relative, interrogative and conditional man",
+            "Parsing them"
+          ],
+          "keywords_ar": [
+            "معاني ما",
+            "معاني من",
+            "ما الموصولة",
+            "من الشرطية",
+            "نحو"
+          ],
+          "keywords_en": [
+            "meanings of ma",
+            "meanings of man",
+            "Arabic particles",
+            "Arabic grammar"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 51
+    },
+    {
+      "number": 5,
+      "title": "مرافعات أمام ضمير غائب",
+      "title_en": "Pleas Before an Absent Conscience",
+      "start_page": 52,
+      "lessons": [
+        {
+          "number": null,
+          "title": "المطالعة: مرافعات أمام ضمير غائب",
+          "title_en": "Reading: Pleas Before an Absent Conscience",
+          "start_page": 52,
+          "end_page": 56,
+          "summary_ar": "قراءة نص \"مرافعات أمام ضمير غائب\" للأديب الفلسطيني وائل محيي الدين عن محنة الاعتقال الإداري دون تهمة.",
+          "summary_en": "Reading \"Pleas before an absent conscience\" by Palestinian writer Wael Mohyeddin about the ordeal of administrative detention without charge.",
+          "key_ideas_ar": [
+            "التعريف بالكاتب",
+            "مفهوم الاعتقال الإداري والملف السري",
+            "معاناة الأسرى",
+            "أسلوب المرافعة"
+          ],
+          "key_ideas_en": [
+            "About the writer",
+            "Administrative detention and the \"secret file\"",
+            "Prisoners' suffering",
+            "The plea style"
+          ],
+          "keywords_ar": [
+            "مرافعات أمام ضمير غائب",
+            "الاعتقال الإداري",
+            "الأسرى",
+            "وائل محيي الدين"
+          ],
+          "keywords_en": [
+            "pleas before an absent conscience",
+            "administrative detention",
+            "prisoners",
+            "reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "النص الشعري: وصية لاجئ",
+          "title_en": "Poem: A Refugee's Will",
+          "start_page": 57,
+          "end_page": 60,
+          "summary_ar": "دراسة قصيدة \"وصية لاجئ\" للشاعر المصري هاشم الرفاعي، التي يتقمص فيها شخصية اللاجئ الفلسطيني.",
+          "summary_en": "Studying the poem \"A refugee's will\" by Egyptian poet Hashem al-Rifa'i, who speaks in the voice of a Palestinian refugee.",
+          "key_ideas_ar": [
+            "التعريف بالشاعر",
+            "تقمص الشخصية في الشعر",
+            "قضية اللجوء والعودة",
+            "الأساليب: النهي والاستفهام والشرط"
+          ],
+          "key_ideas_en": [
+            "About the poet",
+            "Speaking through a persona",
+            "Refugees and return",
+            "Styles: prohibition, question, condition"
+          ],
+          "keywords_ar": [
+            "وصية لاجئ",
+            "هاشم الرفاعي",
+            "اللاجئين",
+            "قصيدة"
+          ],
+          "keywords_en": [
+            "a refugee's will",
+            "Hashem al-Rifai",
+            "refugees",
+            "Arabic poetry"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد: من المعاني النحوية لـ (لا) و(اللام)",
+          "title_en": "Grammar: Grammatical Meanings of 'La' and 'Lam'",
+          "start_page": 61,
+          "end_page": 64,
+          "summary_ar": "من المعاني النحوية لـ\"لا\" (النافية والناهية والنافية للجنس) و\"اللام\" (لام الأمر والتعليل والجر وغيرها).",
+          "summary_en": "Grammatical meanings of \"la\" (negation, prohibition, categorical negation) and \"lam\" (command, purpose, preposition and others).",
+          "key_ideas_ar": [
+            "لا النافية ولا الناهية",
+            "لا النافية للجنس",
+            "لام الأمر ولام التعليل",
+            "لام الجر وأثر كل نوع في الإعراب"
+          ],
+          "key_ideas_en": [
+            "Negative and prohibitive la",
+            "Categorical-negation la",
+            "Lam of command and of purpose",
+            "Prepositional lam and their grammatical effects"
+          ],
+          "keywords_ar": [
+            "معاني لا",
+            "معاني اللام",
+            "لا الناهية",
+            "لام التعليل",
+            "نحو"
+          ],
+          "keywords_en": [
+            "meanings of la",
+            "meanings of lam",
+            "Arabic particles",
+            "Arabic grammar"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 64
+    },
+    {
+      "number": 6,
+      "title": "البومة في غرفة بعيدة",
+      "title_en": "The Owl in a Distant Room",
+      "start_page": 65,
+      "lessons": [
+        {
+          "number": null,
+          "title": "المطالعة: البومة في غرفة بعيدة",
+          "title_en": "Reading: The Owl in a Distant Room (Ghassan Kanafani)",
+          "start_page": 65,
+          "end_page": 69,
+          "summary_ar": "قراءة قصة \"البومة في غرفة بعيدة\" للأديب الشهيد غسان كنفاني ورموزها.",
+          "summary_en": "Reading the short story \"The owl in a distant room\" by the martyred writer Ghassan Kanafani and its symbols.",
+          "key_ideas_ar": [
+            "التعريف بغسان كنفاني وأعماله",
+            "أحداث القصة",
+            "الرمز في القصة"
+          ],
+          "key_ideas_en": [
+            "About Ghassan Kanafani and his works",
+            "Events of the story",
+            "Symbolism"
+          ],
+          "keywords_ar": [
+            "البومة في غرفة بعيدة",
+            "غسان كنفاني",
+            "قصة قصيرة",
+            "أدب فلسطيني"
+          ],
+          "keywords_en": [
+            "the owl in a distant room",
+            "Ghassan Kanafani",
+            "short story",
+            "Palestinian literature"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "العروض: البحر البسيط",
+          "title_en": "Prosody: The Basit Meter",
+          "start_page": 70,
+          "end_page": 71,
+          "summary_ar": "البحر البسيط في علم العروض: تفعيلاته وتقطيع أبياته.",
+          "summary_en": "The Basit meter in prosody: its feet and scanning its verses.",
+          "key_ideas_ar": [
+            "تفعيلات البسيط مستفعلن فاعلن",
+            "تقطيع الأبيات",
+            "تحديد البحر"
+          ],
+          "key_ideas_en": [
+            "Feet mustaf'ilun fa'ilun",
+            "Scanning verses",
+            "Identifying the meter"
+          ],
+          "keywords_ar": [
+            "البحر البسيط",
+            "العروض",
+            "تقطيع الشعر",
+            "مستفعلن فاعلن"
+          ],
+          "keywords_en": [
+            "Basit meter",
+            "Arabic prosody",
+            "scansion",
+            "'arud"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "التعبير",
+          "title_en": "Composition",
+          "start_page": 72,
+          "end_page": 76,
+          "summary_ar": "درس تعبير كتابي ضمن وحدة \"البومة في غرفة بعيدة\" لتطبيق مهارات الكتابة.",
+          "summary_en": "A written composition lesson in the unit \"The owl in a distant room\", applying writing skills.",
+          "key_ideas_ar": [
+            "التخطيط للكتابة",
+            "تنظيم الأفكار",
+            "سلامة اللغة والأسلوب"
+          ],
+          "key_ideas_en": [
+            "Planning the writing",
+            "Organising ideas",
+            "Correct language and style"
+          ],
+          "keywords_ar": [
+            "التعبير",
+            "كتابة موضوع",
+            "تعبير كتابي",
+            "توجيهي"
+          ],
+          "keywords_en": [
+            "composition",
+            "writing",
+            "Arabic essay"
+          ],
+          "summary_low_confidence": true
+        }
+      ],
+      "end_page": 76
+    }
+  ]
+}

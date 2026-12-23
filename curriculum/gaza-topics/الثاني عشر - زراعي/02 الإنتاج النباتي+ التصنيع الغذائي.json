@@ -1,0 +1,246 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 12,
+  "track": "زراعي",
+  "section": "الثاني عشر - زراعي",
+  "subject": "الإنتاج النباتي+ التصنيع الغذائي",
+  "subject_en": "Agricultural Science - Plant Production and Food Processing",
+  "language": "ar",
+  "book_title": "علم الزراعة - الإنتاج النباتي والتصنيع الغذائي (الصف الثاني عشر)",
+  "year": 2019,
+  "source_url": "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/agricultural/Food.pdf",
+  "pdf": "gaza/الثاني عشر - زراعي/02 الإنتاج النباتي+ التصنيع الغذائي.pdf",
+  "page_count": 77,
+  "same_book_as": [],
+  "notes": "Condensed version of the 12th-grade agricultural-stream book (imprint: 2019 trial edition): it keeps units 1, 2 and part of unit 4 only. Unit 3 (plant protection: 3-1 animal pests, 3-2 plant diseases and weeds, 3-3 integrated pest management), situation 4-1 (honey bees and beekeeping equipment), 4-3 (the beekeeper's work) and unit 5 (food processing: 5-1 oils, 5-2 grain technology and bread) appear in the TOC but are not in the file. Lessons are 'learning situations' numbered as printed. Printed page = PDF page - 4 for units 1-2.",
+  "units": [
+    {
+      "number": 1,
+      "title": "إنتاج محاصيل الخضراوات",
+      "title_en": "Vegetable crop production",
+      "start_page": 6,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "إنتاج الخضراوات الصيفية",
+          "title_en": "Summer vegetable production (tomato, pepper, beans)",
+          "start_page": 9,
+          "end_page": 19,
+          "summary_ar": "تخطيط إنتاج البندورة والفلفل والفاصولياء: الوصف النباتي والاحتياجات البيئية ومواعيد الزراعة وكميات التقاوي وعمليات الخدمة والآفات.",
+          "summary_en": "Planning the production of tomato, pepper and beans: plant description, climate and soil needs, planting dates, seed rates, crop care and main pests.",
+          "key_ideas_ar": [
+            "الاحتياجات البيئية للخضراوات الصيفية",
+            "مواعيد الزراعة وكميات التقاوي",
+            "عمليات الخدمة بعد الزراعة",
+            "أهم الآفات التي تصيب المحصول"
+          ],
+          "key_ideas_en": [
+            "Environmental needs of summer vegetables",
+            "Planting dates and seed quantities",
+            "Crop care after planting",
+            "Main pests affecting the crop"
+          ],
+          "keywords_ar": [
+            "زراعة البندورة",
+            "الفلفل",
+            "الفاصولياء",
+            "الخضراوات الصيفية",
+            "عمليات الخدمة"
+          ],
+          "keywords_en": [
+            "tomato farming",
+            "pepper",
+            "beans",
+            "summer vegetables",
+            "crop care"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "إنتاج الخضراوات الشتوية",
+          "title_en": "Winter vegetable production (potato, onion, broad bean)",
+          "start_page": 20,
+          "end_page": 30,
+          "summary_ar": "خطوات إنتاج البطاطا والبصل والفول في الموسم الشتوي: الاحتياجات البيئية وطرق الزراعة وعمليات الخدمة بعد الزراعة.",
+          "summary_en": "Steps for producing potato, onion and broad bean in the winter season: environmental needs, planting methods and crop care.",
+          "key_ideas_ar": [
+            "الاحتياجات البيئية للخضراوات الشتوية",
+            "طرق زراعة البطاطا والبصل والفول",
+            "عمليات الخدمة بعد الزراعة"
+          ],
+          "key_ideas_en": [
+            "Environmental needs of winter vegetables",
+            "Planting potato, onion and broad bean",
+            "Crop care after planting"
+          ],
+          "keywords_ar": [
+            "البطاطا",
+            "البصل",
+            "الفول",
+            "الخضراوات الشتوية"
+          ],
+          "keywords_en": [
+            "potato",
+            "onion",
+            "broad bean",
+            "winter vegetables"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "إنتاج الخضراوات بنظام الزراعة المائية",
+          "title_en": "Hydroponic vegetable production",
+          "start_page": 31,
+          "end_page": 39,
+          "summary_ar": "إنشاء وحدة زراعة مائية: أنواع أنظمة الزراعة المائية والعوامل المؤثرة فيها والخضراوات المناسبة لها.",
+          "summary_en": "Setting up a hydroponic unit: types of hydroponic systems, factors affecting them and suitable vegetables.",
+          "key_ideas_ar": [
+            "أنظمة الزراعة المائية وتقسيماتها",
+            "تخطيط مشروع زراعة مائية حسب الميزانية والمكان",
+            "الخضراوات التي تزرع مائيا"
+          ],
+          "key_ideas_en": [
+            "Types of hydroponic systems",
+            "Planning a hydroponic project by budget and site",
+            "Vegetables grown hydroponically"
+          ],
+          "keywords_ar": [
+            "الزراعة المائية",
+            "الزراعة بدون تربة",
+            "هيدروبونيك",
+            "وحدة زراعة مائية"
+          ],
+          "keywords_en": [
+            "hydroponics",
+            "soilless farming",
+            "hydroponic unit",
+            "hydroponic vegetables"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 39
+    },
+    {
+      "number": 2,
+      "title": "أشجار الفاكهة",
+      "title_en": "Fruit trees",
+      "start_page": 40,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "أشجار فاكهة المناطق المعتدلة",
+          "title_en": "Temperate fruit trees (olive, pome fruits, strawberry)",
+          "start_page": 43,
+          "end_page": 53,
+          "summary_ar": "زراعة وخدمة أشجار فاكهة المناطق المعتدلة مثل الزيتون والتفاح والفراولة: الأصناف والإزهار والإثمار والمناخ والتربة المناسبة.",
+          "summary_en": "Growing temperate fruit trees such as olive, apple and strawberry: varieties, flowering and fruiting, and suitable climate and soil.",
+          "key_ideas_ar": [
+            "أصناف الزيتون والتفاحيات والفراولة",
+            "طبيعة الإزهار والإثمار",
+            "المناخ والتربة المناسبان",
+            "إنشاء وخدمة البساتين"
+          ],
+          "key_ideas_en": [
+            "Olive, pome fruit and strawberry varieties",
+            "Flowering and fruiting habits",
+            "Suitable climate and soil",
+            "Establishing and caring for orchards"
+          ],
+          "keywords_ar": [
+            "الزيتون",
+            "التفاح",
+            "الفراولة",
+            "أشجار الفاكهة",
+            "البساتين"
+          ],
+          "keywords_en": [
+            "olive",
+            "apple",
+            "strawberry",
+            "fruit trees",
+            "orchard"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "أشجار الفاكهة في المناطق الاستوائية وشبه الاستوائية",
+          "title_en": "Tropical and subtropical fruit trees (date palm, citrus)",
+          "start_page": 54,
+          "end_page": 69,
+          "summary_ar": "زراعة النخيل والحمضيات في المناطق الاستوائية وشبه الاستوائية: طبيعة الحمل والإزهار والظروف البيئية والعمليات الزراعية.",
+          "summary_en": "Growing date palms and citrus in tropical and subtropical areas: bearing and flowering habits, environmental conditions and farm operations.",
+          "key_ideas_ar": [
+            "طبائع الحمل والإزهار للنخيل والحمضيات",
+            "الظروف البيئية المناسبة",
+            "العمليات الزراعية لخدمة الأشجار"
+          ],
+          "key_ideas_en": [
+            "Bearing and flowering of date palm and citrus",
+            "Suitable environmental conditions",
+            "Farm operations for tree care"
+          ],
+          "keywords_ar": [
+            "النخيل",
+            "الحمضيات",
+            "البرتقال",
+            "الفاكهة الاستوائية"
+          ],
+          "keywords_en": [
+            "date palm",
+            "citrus",
+            "orange",
+            "tropical fruit"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 69
+    },
+    {
+      "number": 4,
+      "title": "تربية نحل العسل",
+      "title_en": "Honey-bee keeping",
+      "start_page": 70,
+      "lessons": [
+        {
+          "number": 2,
+          "title": "إنشاء المنحل",
+          "title_en": "Establishing an apiary",
+          "start_page": 73,
+          "end_page": 77,
+          "summary_ar": "إنشاء منحل لنحل العسل: اختيار الموقع المناسب للخلايا وتجهيزه ومعايير اختيار سلالة النحل الجيدة.",
+          "summary_en": "Setting up a honey-bee apiary: choosing and preparing a site for the hives and criteria for selecting a good bee strain.",
+          "key_ideas_ar": [
+            "اختيار موقع المنحل",
+            "تجهيز الموقع لوضع الخلايا",
+            "معايير اختيار سلالة النحل"
+          ],
+          "key_ideas_en": [
+            "Choosing an apiary site",
+            "Preparing the site for hives",
+            "Criteria for choosing a bee strain"
+          ],
+          "keywords_ar": [
+            "المنحل",
+            "نحل العسل",
+            "خلايا النحل",
+            "تربية النحل"
+          ],
+          "keywords_en": [
+            "apiary",
+            "honey bee",
+            "beehives",
+            "beekeeping"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 77
+    }
+  ]
+}

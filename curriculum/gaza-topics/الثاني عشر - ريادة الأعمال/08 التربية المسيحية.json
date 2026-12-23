@@ -1,0 +1,571 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 12,
+  "track": "ريادة الأعمال",
+  "section": "الثاني عشر - ريادة الأعمال",
+  "subject": "التربية المسيحية",
+  "subject_en": "Christian Education",
+  "language": "ar",
+  "book_title": "التربية المسيحية (السيد المسيح البداية والنهاية) - الرزمة التعليمية (الصف الثاني عشر)",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/m/4186",
+  "pdf": "gaza/الثاني عشر - ريادة الأعمال/08 التربية المسيحية.pdf",
+  "page_count": 52,
+  "same_book_as": [
+    "gaza/الثاني عشر- علمي/09 التربية المسيحية.pdf",
+    "gaza/الثاني عشر - العلوم الإنسانية/10 التربية المسيحية.pdf",
+    "gaza/الثاني عشر- الصناعي/07 التربية المسيحية.pdf"
+  ],
+  "notes": "2024 condensed learning package. Lessons are numbered continuously across units (1-16). Printed page = PDF page - 1. Each unit ends with a unit evaluation (تقويم الوحدة).",
+  "units": [
+    {
+      "number": 1,
+      "title": "نؤمن بإله واحد",
+      "title_en": "We believe in one God",
+      "start_page": 3,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "الوحي الإلهي في الكتاب المقدس",
+          "title_en": "Divine revelation in the Holy Bible",
+          "start_page": 4,
+          "end_page": 5,
+          "summary_ar": "يتعرف الطالب على مفهوم الوحي الإلهي في الكتاب المقدس والإلهام، والأساليب الأدبية المتنوعة التي كُتبت بها أسفاره.",
+          "summary_en": "Students learn the Christian concept of divine revelation in the Bible, inspiration, and the different literary styles its books use.",
+          "key_ideas_ar": [
+            "مفهوم الوحي الإلهي",
+            "معنى الإلهام في تدوين الكتاب المقدس",
+            "الأساليب الأدبية في الأسفار"
+          ],
+          "key_ideas_en": [
+            "Concept of divine revelation",
+            "Meaning of inspiration in writing the Bible",
+            "Literary styles of the books"
+          ],
+          "keywords_ar": [
+            "الوحي الإلهي",
+            "الكتاب المقدس",
+            "الإلهام",
+            "تربية مسيحية"
+          ],
+          "keywords_en": [
+            "divine revelation",
+            "Bible",
+            "inspiration",
+            "Christian education"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "التقليد المقدس",
+          "title_en": "Sacred Tradition",
+          "start_page": 6,
+          "end_page": 7,
+          "summary_ar": "يتعرف الطالب على التقليد المقدس بوصفه نقلًا للوحي عبر الأجيال من خلال حياة الكنيسة وتعليمها، وعلى المجامع المسكونية.",
+          "summary_en": "Students learn about Sacred Tradition as the passing on of revelation through generations in the Church's life and teaching, and about ecumenical councils.",
+          "key_ideas_ar": [
+            "مفهوم التقليد المقدس",
+            "المجامع المسكونية ودورها",
+            "معنى الهرطقة"
+          ],
+          "key_ideas_en": [
+            "Meaning of Sacred Tradition",
+            "Ecumenical councils and their role",
+            "Meaning of heresy"
+          ],
+          "keywords_ar": [
+            "التقليد المقدس",
+            "المجمع المسكوني",
+            "الكنيسة",
+            "تربية مسيحية"
+          ],
+          "keywords_en": [
+            "Sacred Tradition",
+            "ecumenical council",
+            "Church",
+            "Christian education"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "جواب الإنسان: الإيمان",
+          "title_en": "Humanity's response: faith",
+          "start_page": 8,
+          "end_page": 11,
+          "summary_ar": "يتعرف الطالب على الإيمان في المسيحية بوصفه قبول الإنسان للوحي بعقله وإرادته، وخصائص فعل الإيمان.",
+          "summary_en": "Students learn about faith in Christianity as a person's acceptance of revelation with mind and will, and the features of the act of faith.",
+          "key_ideas_ar": [
+            "تعريف الإيمان",
+            "الإيمان نعمة من الله",
+            "الإيمان فعل إنساني حر"
+          ],
+          "key_ideas_en": [
+            "Definition of faith",
+            "Faith as a gift from God",
+            "Faith as a free human act"
+          ],
+          "keywords_ar": [
+            "الإيمان",
+            "جواب الإنسان",
+            "الإيمان المسيحي",
+            "تربية مسيحية"
+          ],
+          "keywords_en": [
+            "faith",
+            "human response",
+            "Christian faith",
+            "Christian education"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 11
+    },
+    {
+      "number": 2,
+      "title": "يسوع المسيح",
+      "title_en": "Jesus Christ",
+      "start_page": 12,
+      "lessons": [
+        {
+          "number": 4,
+          "title": "القديسة مريم العذراء",
+          "title_en": "The Holy Virgin Mary",
+          "start_page": 13,
+          "end_page": 15,
+          "summary_ar": "يتعرف الطالب على مكانة القديسة مريم العذراء في المسيحية ومرافقتها للسيد المسيح في مراحل حياته.",
+          "summary_en": "Students learn about the place of the Virgin Mary in Christianity and how she accompanied Christ through the stages of his life.",
+          "key_ideas_ar": [
+            "مريم أم المخلص",
+            "معنى البتولية",
+            "مرافقة مريم للمسيح في حياته"
+          ],
+          "key_ideas_en": [
+            "Mary as mother of the Saviour",
+            "Meaning of virginity",
+            "Mary accompanying Christ"
+          ],
+          "keywords_ar": [
+            "مريم العذراء",
+            "القديسة مريم",
+            "السيدة العذراء",
+            "تربية مسيحية"
+          ],
+          "keywords_en": [
+            "Virgin Mary",
+            "Saint Mary",
+            "Mother of Jesus",
+            "Christian education"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "حياة السيد المسيح وتعاليمه",
+          "title_en": "The life and teachings of Christ",
+          "start_page": 16,
+          "end_page": 18,
+          "summary_ar": "يتعرف الطالب على حياة السيد المسيح وتعاليمه ومفهوم التجسد كما يعبّر عنه قانون الإيمان.",
+          "summary_en": "Students learn about the life and teachings of Christ and the concept of the Incarnation as expressed in the Creed.",
+          "key_ideas_ar": [
+            "مفهوم التجسد",
+            "التجسد في قانون الإيمان",
+            "تعاليم السيد المسيح"
+          ],
+          "key_ideas_en": [
+            "Concept of the Incarnation",
+            "The Incarnation in the Creed",
+            "Teachings of Christ"
+          ],
+          "keywords_ar": [
+            "حياة المسيح",
+            "التجسد",
+            "تعاليم المسيح",
+            "قانون الإيمان"
+          ],
+          "keywords_en": [
+            "life of Christ",
+            "Incarnation",
+            "teachings of Jesus",
+            "Creed"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 6,
+          "title": "موت السيد المسيح وقيامته والحياة الأبدية",
+          "title_en": "The death and resurrection of Christ and eternal life",
+          "start_page": 19,
+          "end_page": 21,
+          "summary_ar": "يتعرف الطالب على معنى موت السيد المسيح وقيامته وسر الفداء، والموت عبورًا إلى الحياة الأبدية في المسيحية.",
+          "summary_en": "Students learn the Christian meaning of Christ's death and resurrection, the mystery of redemption, and death as passage to eternal life.",
+          "key_ideas_ar": [
+            "سر الفداء",
+            "الإنسان القديم والإنسان الجديد",
+            "مفهوم الموت والحياة الأبدية"
+          ],
+          "key_ideas_en": [
+            "The mystery of redemption",
+            "The old self and the new self",
+            "Death and eternal life"
+          ],
+          "keywords_ar": [
+            "قيامة المسيح",
+            "الفداء",
+            "الحياة الأبدية",
+            "موت المسيح"
+          ],
+          "keywords_en": [
+            "resurrection",
+            "redemption",
+            "eternal life",
+            "death of Christ"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 7,
+          "title": "الثالوث الأقدس",
+          "title_en": "The Holy Trinity",
+          "start_page": 22,
+          "end_page": 23,
+          "summary_ar": "يتعرف الطالب على عقيدة الثالوث الأقدس ومصطلحاتها مثل الجوهر والأقنوم، وكيف حددتها الكنيسة في مواجهة الهرطقات.",
+          "summary_en": "Students learn the doctrine of the Holy Trinity, its terms such as essence and person, and how the Church defined it against heresies.",
+          "key_ideas_ar": [
+            "معنى الجوهر والأقنوم",
+            "الآب والابن والروح القدس",
+            "دور الكنيسة في تحديد العقيدة"
+          ],
+          "key_ideas_en": [
+            "Meaning of essence and person",
+            "Father, Son and Holy Spirit",
+            "The Church's role in defining doctrine"
+          ],
+          "keywords_ar": [
+            "الثالوث الأقدس",
+            "الأقانيم",
+            "العقيدة المسيحية",
+            "تربية مسيحية"
+          ],
+          "keywords_en": [
+            "Holy Trinity",
+            "Trinity",
+            "Christian doctrine",
+            "Christian education"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 8,
+          "title": "الروح القدس والكنيسة",
+          "title_en": "The Holy Spirit and the Church",
+          "start_page": 24,
+          "end_page": 25,
+          "summary_ar": "يتعرف الطالب على مفهوم الكنيسة وعمل الروح القدس فيها من خلال الأسرار المقدسة كأسرار الدخول إلى الحياة المسيحية.",
+          "summary_en": "Students learn what the Church is and how the Holy Spirit works in it through the sacraments, such as the sacraments of initiation.",
+          "key_ideas_ar": [
+            "تعريف الكنيسة",
+            "الأسرار المقدسة علامات منظورة",
+            "أسرار الدخول إلى الحياة المسيحية"
+          ],
+          "key_ideas_en": [
+            "Definition of the Church",
+            "Sacraments as visible signs",
+            "Sacraments of initiation"
+          ],
+          "keywords_ar": [
+            "الروح القدس",
+            "الكنيسة",
+            "الأسرار المقدسة",
+            "المعمودية"
+          ],
+          "keywords_en": [
+            "Holy Spirit",
+            "Church",
+            "sacraments",
+            "baptism"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 9,
+          "title": "جذورنا المسيحية في فلسطين",
+          "title_en": "Our Christian roots in Palestine",
+          "start_page": 26,
+          "end_page": 31,
+          "summary_ar": "يتعرف الطالب على الجذور المسيحية في فلسطين وانتشار البشارة من كنيسة القدس أم الكنائس منذ القرن الأول.",
+          "summary_en": "Students learn about the Christian roots in Palestine and how the message spread from the Church of Jerusalem, the Mother of Churches, from the first century.",
+          "key_ideas_ar": [
+            "كنيسة القدس أم الكنائس",
+            "انتشار المسيحية من فلسطين",
+            "تاريخ المسيحيين في فلسطين"
+          ],
+          "key_ideas_en": [
+            "Jerusalem as Mother of Churches",
+            "Spread of Christianity from Palestine",
+            "History of Christians in Palestine"
+          ],
+          "keywords_ar": [
+            "المسيحية في فلسطين",
+            "أم الكنائس",
+            "كنيسة القدس",
+            "تاريخ الكنيسة"
+          ],
+          "keywords_en": [
+            "Christianity in Palestine",
+            "Mother of Churches",
+            "Church of Jerusalem",
+            "church history"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 31
+    },
+    {
+      "number": 3,
+      "title": "الحياة المسيحية",
+      "title_en": "Christian life",
+      "start_page": 32,
+      "lessons": [
+        {
+          "number": 10,
+          "title": "ليس بالخبز وحده يحيا الإنسان",
+          "title_en": "Man shall not live by bread alone",
+          "start_page": 33,
+          "end_page": 34,
+          "summary_ar": "يتعرف الطالب على الحاجات الروحية للإنسان كالإيمان بالله والارتباط به، وعلى معنى الصلاة.",
+          "summary_en": "Students learn about humans' spiritual needs, such as faith in God and connection with Him, and the meaning of prayer.",
+          "key_ideas_ar": [
+            "الحاجات الروحية للإنسان",
+            "الحاجة إلى الإيمان بالله",
+            "معنى الصلاة وأهميتها"
+          ],
+          "key_ideas_en": [
+            "Spiritual needs of people",
+            "The need for faith in God",
+            "Meaning and importance of prayer"
+          ],
+          "keywords_ar": [
+            "ليس بالخبز وحده",
+            "الحاجات الروحية",
+            "الصلاة",
+            "تربية مسيحية"
+          ],
+          "keywords_en": [
+            "not by bread alone",
+            "spiritual needs",
+            "prayer",
+            "Christian education"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 11,
+          "title": "الحياة الخلقية",
+          "title_en": "Moral life",
+          "start_page": 35,
+          "end_page": 36,
+          "summary_ar": "يتعرف الطالب على الأخلاق المسيحية المرتكزة على التطويبات، والوصايا العشر التي تنظم علاقة الإنسان بالله والآخرين.",
+          "summary_en": "Students learn about Christian ethics based on the Beatitudes, and the Ten Commandments that order a person's relationship with God and others.",
+          "key_ideas_ar": [
+            "مفهوم الأخلاق المسيحية",
+            "التطويبات أساس الأخلاق",
+            "الوصايا العشر وتنظيم العلاقات"
+          ],
+          "key_ideas_en": [
+            "Meaning of Christian ethics",
+            "The Beatitudes as foundation",
+            "The Ten Commandments and relationships"
+          ],
+          "keywords_ar": [
+            "الحياة الخلقية",
+            "الأخلاق المسيحية",
+            "الوصايا العشر",
+            "التطويبات"
+          ],
+          "keywords_en": [
+            "moral life",
+            "Christian ethics",
+            "Ten Commandments",
+            "Beatitudes"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 12,
+          "title": "الخطيئة والتوبة",
+          "title_en": "Sin and repentance",
+          "start_page": 37,
+          "end_page": 39,
+          "summary_ar": "يتعرف الطالب على مفهوم الخطيئة والتوبة في المسيحية والنتائج الروحية لسر التوبة.",
+          "summary_en": "Students learn the Christian concepts of sin and repentance and the spiritual effects of the sacrament of penance.",
+          "key_ideas_ar": [
+            "تعريف الخطيئة",
+            "تعريف التوبة وشروطها",
+            "نتائج سر التوبة"
+          ],
+          "key_ideas_en": [
+            "Definition of sin",
+            "Definition and conditions of repentance",
+            "Effects of the sacrament of penance"
+          ],
+          "keywords_ar": [
+            "الخطيئة",
+            "التوبة",
+            "سر التوبة",
+            "الاعتراف"
+          ],
+          "keywords_en": [
+            "sin",
+            "repentance",
+            "sacrament of penance",
+            "confession"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 39
+    },
+    {
+      "number": 4,
+      "title": "حضورنا في مجتمعنا الفلسطيني",
+      "title_en": "Our presence in Palestinian society",
+      "start_page": 40,
+      "lessons": [
+        {
+          "number": 13,
+          "title": "هويتنا الفلسطينية",
+          "title_en": "Our Palestinian identity",
+          "start_page": 41,
+          "end_page": 43,
+          "summary_ar": "يتعرف الطالب على الهوية الفلسطينية ومعنى الانتماء الوطني من منظور مسيحي.",
+          "summary_en": "Students learn about Palestinian identity and the meaning of national belonging from a Christian perspective.",
+          "key_ideas_ar": [
+            "مفهوم الانتماء الوطني",
+            "الهوية الفلسطينية هوية رجاء ووحدة",
+            "دور المسيحيين في المجتمع"
+          ],
+          "key_ideas_en": [
+            "Meaning of national belonging",
+            "Palestinian identity of hope and unity",
+            "Christians' role in society"
+          ],
+          "keywords_ar": [
+            "الهوية الفلسطينية",
+            "الانتماء الوطني",
+            "الوطن",
+            "تربية مسيحية"
+          ],
+          "keywords_en": [
+            "Palestinian identity",
+            "national belonging",
+            "homeland",
+            "Christian education"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 14,
+          "title": "مواطن مسؤول",
+          "title_en": "A responsible citizen",
+          "start_page": 44,
+          "end_page": 45,
+          "summary_ar": "يتعرف الطالب على مفهوم المواطنة والتربية عليها وركائزها كالمشاركة والمسؤولية والمساواة.",
+          "summary_en": "Students learn about citizenship, citizenship education and its foundations such as participation, responsibility and equality.",
+          "key_ideas_ar": [
+            "تعريف المواطنة",
+            "التربية على المواطنة",
+            "ركائز المواطنة"
+          ],
+          "key_ideas_en": [
+            "Definition of citizenship",
+            "Citizenship education",
+            "Pillars of citizenship"
+          ],
+          "keywords_ar": [
+            "المواطنة",
+            "مواطن مسؤول",
+            "حقوق الإنسان",
+            "المشاركة"
+          ],
+          "keywords_en": [
+            "citizenship",
+            "responsible citizen",
+            "human rights",
+            "participation"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 15,
+          "title": "التعددية والحوار في المجتمع الفلسطيني",
+          "title_en": "Pluralism and dialogue in Palestinian society",
+          "start_page": 46,
+          "end_page": 48,
+          "summary_ar": "يتعرف الطالب على مفهوم الحوار ومجالاته في المجتمع الفلسطيني، وأهمية التعددية والعيش المشترك.",
+          "summary_en": "Students learn about dialogue and its areas in Palestinian society, and the importance of pluralism and living together.",
+          "key_ideas_ar": [
+            "تعريف الحوار",
+            "مجالات الحوار في الأسرة والمدرسة والمجتمع",
+            "التعددية والعيش المشترك"
+          ],
+          "key_ideas_en": [
+            "Definition of dialogue",
+            "Dialogue in family, school and society",
+            "Pluralism and coexistence"
+          ],
+          "keywords_ar": [
+            "التعددية",
+            "الحوار",
+            "العيش المشترك",
+            "المجتمع الفلسطيني"
+          ],
+          "keywords_en": [
+            "pluralism",
+            "dialogue",
+            "coexistence",
+            "Palestinian society"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 16,
+          "title": "العدل والسلام",
+          "title_en": "Justice and peace",
+          "start_page": 49,
+          "end_page": 52,
+          "summary_ar": "يتعرف الطالب على مفهوم السلام القائم على العدل والمحبة ومستوياته كالسلام الداخلي والسلام مع الآخرين.",
+          "summary_en": "Students learn about peace built on justice and love, and its levels such as inner peace and peace with others.",
+          "key_ideas_ar": [
+            "تعريف السلام",
+            "السلام الداخلي",
+            "السلام مع الآخرين والعدل"
+          ],
+          "key_ideas_en": [
+            "Definition of peace",
+            "Inner peace",
+            "Peace with others and justice"
+          ],
+          "keywords_ar": [
+            "العدل والسلام",
+            "السلام",
+            "العدالة",
+            "تربية مسيحية"
+          ],
+          "keywords_en": [
+            "justice and peace",
+            "peace",
+            "justice",
+            "Christian education"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 52
+    }
+  ]
+}

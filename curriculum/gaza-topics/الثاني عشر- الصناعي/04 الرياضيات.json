@@ -1,0 +1,832 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 12,
+  "track": "الصناعي",
+  "section": "الثاني عشر- الصناعي",
+  "subject": "الرياضيات",
+  "subject_en": "Mathematics",
+  "language": "ar",
+  "book_title": "الرياضيات - الثاني عشر - الفرع العلمي والصناعي - الرزمة التعليمية",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/storage/app/gaza/subjects/12v/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA%20%D8%B9%D9%84%D9%85%D9%8A%20%D9%A1%D9%A2%20%D8%BA%D8%B2%D8%A9%20%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9.pdf",
+  "pdf": "gaza/الثاني عشر- الصناعي/04 الرياضيات.pdf",
+  "page_count": 128,
+  "same_book_as": [
+    "gaza/الثاني عشر- علمي/07 الرياضيات.pdf"
+  ],
+  "notes": "Units are untitled (opener pages show only الوحدة 1/2/3); TOC on page 2 is in a legacy font and its page numbers are scrambled, so start pages come from the lesson codes in the body. Shared book for the scientific and industrial streams: items printed in red (not visible in text) are excluded for the industrial stream; content marked للعلمي فقط (scientific stream only) appears at the start of sections 1-7 and 2-2. Each unit ends with a unit test.",
+  "units": [
+    {
+      "number": 1,
+      "title": null,
+      "title_en": "Unit 1 (Differentiation)",
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "متوسط التغير",
+          "title_en": "Rate of change",
+          "start_page": 5,
+          "end_page": 7,
+          "summary_ar": "يتعلم الطالب مفهوم متوسط التغير للاقتران عندما تتغير س من س1 إلى س2، وحسابه وتفسيره هندسيًا كميل القاطع وفيزيائيًا كالسرعة المتوسطة.",
+          "summary_en": "Students learn the average rate of change of a function as x changes from x1 to x2, how to compute it, and interpret it as a secant slope or average velocity.",
+          "key_ideas_ar": [
+            "تعريف متوسط التغير Δص/Δس",
+            "حساب متوسط التغير لاقترانات مختلفة",
+            "التفسير الهندسي والفيزيائي لمتوسط التغير"
+          ],
+          "key_ideas_en": [
+            "Definition Δy/Δx",
+            "Computing average rate of change",
+            "Geometric and physical meaning"
+          ],
+          "keywords_ar": [
+            "متوسط التغير",
+            "معدل التغير",
+            "ميل القاطع",
+            "تفاضل توجيهي"
+          ],
+          "keywords_en": [
+            "average rate of change",
+            "rate of change",
+            "secant slope",
+            "grade 12 calculus"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "قواعد الاشتقاق",
+          "title_en": "Rules of differentiation",
+          "start_page": 8,
+          "end_page": 14,
+          "summary_ar": "يتعلم الطالب تعريف المشتقة الأولى كنهاية لمتوسط التغير، وقواعد الاشتقاق: مشتقة الثابت والقوة والمجموع والضرب والقسمة، والمشتقات العليا.",
+          "summary_en": "Students learn the derivative as the limit of the average rate of change and the differentiation rules: constant, power, sum, product and quotient, plus higher derivatives.",
+          "key_ideas_ar": [
+            "تعريف المشتقة بالنهاية",
+            "قاعدة القوة ومشتقة الثابت والمجموع",
+            "مشتقة حاصل الضرب وخارج القسمة",
+            "المشتقات العليا"
+          ],
+          "key_ideas_en": [
+            "Derivative as a limit",
+            "Power, constant and sum rules",
+            "Product and quotient rules",
+            "Higher-order derivatives"
+          ],
+          "keywords_ar": [
+            "قواعد الاشتقاق",
+            "المشتقة",
+            "مشتقة الضرب",
+            "مشتقة القسمة",
+            "التفاضل"
+          ],
+          "keywords_en": [
+            "differentiation rules",
+            "derivative",
+            "product rule",
+            "quotient rule",
+            "calculus"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "مشتقات الاقترانات المثلثية",
+          "title_en": "Derivatives of trigonometric functions",
+          "start_page": 15,
+          "end_page": 16,
+          "summary_ar": "يتعلم الطالب قواعد اشتقاق الاقترانات المثلثية مثل مشتقة جا س = جتا س ومشتقات جتا وظا وغيرها، مع أمثلة تطبيقية.",
+          "summary_en": "Students learn the derivatives of trigonometric functions, e.g. d/dx sin x = cos x, and those of cos, tan and others, with examples.",
+          "key_ideas_ar": [
+            "مشتقة جا س وجتا س",
+            "مشتقة ظا س وقا س وقتا س وظتا س",
+            "اشتقاق اقترانات مثلثية مركبة"
+          ],
+          "key_ideas_en": [
+            "Derivatives of sin x and cos x",
+            "Derivatives of tan, sec, csc and cot",
+            "Differentiating combined trig functions"
+          ],
+          "keywords_ar": [
+            "مشتقات الاقترانات المثلثية",
+            "مشتقة جا",
+            "مشتقة جتا",
+            "اشتقاق مثلثي"
+          ],
+          "keywords_en": [
+            "derivatives of trig functions",
+            "derivative of sin",
+            "derivative of cos",
+            "trigonometric differentiation"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "قاعدة لوبيتال، ومشتقة الاقتران الأسي واللوغاريتمي",
+          "title_en": "L'Hôpital's rule; derivatives of exponential and logarithmic functions",
+          "start_page": 17,
+          "end_page": 21,
+          "summary_ar": "يتعلم الطالب قاعدة لوبيتال لإيجاد النهايات على الصورة غير المعينة 0/0، ومشتقة الاقتران الأسي هـ^س والاقتران اللوغاريتمي لو هـ س.",
+          "summary_en": "Students learn L'Hôpital's rule for 0/0 limits and the derivatives of the exponential function e^x and the natural logarithm ln x.",
+          "key_ideas_ar": [
+            "قاعدة لوبيتال للصورة 0/0",
+            "مشتقة الاقتران الأسي الطبيعي",
+            "مشتقة الاقتران اللوغاريتمي الطبيعي"
+          ],
+          "key_ideas_en": [
+            "L'Hôpital's rule for 0/0",
+            "Derivative of the natural exponential",
+            "Derivative of the natural logarithm"
+          ],
+          "keywords_ar": [
+            "قاعدة لوبيتال",
+            "مشتقة الأسي",
+            "مشتقة اللوغاريتم",
+            "الصورة غير المعينة"
+          ],
+          "keywords_en": [
+            "L'Hopital rule",
+            "derivative of e^x",
+            "derivative of ln x",
+            "indeterminate form"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "تطبيقات هندسية وفيزيائية",
+          "title_en": "Geometric and physical applications",
+          "start_page": 22,
+          "end_page": 26,
+          "summary_ar": "يتعلم الطالب التطبيقات الهندسية للمشتقة كإيجاد ميل المماس ومعادلتي المماس والعمودي، والتطبيقات الفيزيائية كالسرعة والتسارع.",
+          "summary_en": "Students apply derivatives geometrically (slope of the tangent, equations of tangent and normal) and physically (velocity and acceleration).",
+          "key_ideas_ar": [
+            "ميل المماس عند نقطة",
+            "معادلة المماس والعمودي على المماس",
+            "السرعة والتسارع كمشتقات للموقع"
+          ],
+          "key_ideas_en": [
+            "Slope of the tangent at a point",
+            "Equations of tangent and normal",
+            "Velocity and acceleration as derivatives"
+          ],
+          "keywords_ar": [
+            "معادلة المماس",
+            "ميل المنحنى",
+            "السرعة والتسارع",
+            "تطبيقات التفاضل"
+          ],
+          "keywords_en": [
+            "tangent line equation",
+            "slope of curve",
+            "velocity and acceleration",
+            "applications of derivatives"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 6,
+          "title": "قاعدة السلسلة",
+          "title_en": "Chain rule",
+          "start_page": 27,
+          "end_page": 29,
+          "summary_ar": "يتعلم الطالب قاعدة السلسلة لاشتقاق الاقترانات المركبة مثل (س² + 1)³ دون فك المقدار.",
+          "summary_en": "Students learn the chain rule to differentiate composite functions such as (x² + 1)³ without expanding.",
+          "key_ideas_ar": [
+            "مفهوم الاقتران المركب",
+            "قاعدة السلسلة دص/دس = دص/دع × دع/دس",
+            "اشتقاق القوى والاقترانات المثلثية المركبة"
+          ],
+          "key_ideas_en": [
+            "Composite functions",
+            "Chain rule dy/dx = dy/du × du/dx",
+            "Differentiating composite powers and trig functions"
+          ],
+          "keywords_ar": [
+            "قاعدة السلسلة",
+            "الاقتران المركب",
+            "اشتقاق مركب"
+          ],
+          "keywords_en": [
+            "chain rule",
+            "composite function",
+            "composite differentiation"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 7,
+          "title": "الاشتقاق الضمني",
+          "title_en": "Implicit differentiation",
+          "start_page": 30,
+          "end_page": 35,
+          "summary_ar": "يتعلم الطالب الاشتقاق الضمني لإيجاد دص/دس عندما تكون العلاقة بين س وص ضمنية لا يسهل كتابة ص فيها بدلالة س.",
+          "summary_en": "Students learn implicit differentiation to find dy/dx when x and y are related implicitly and y cannot easily be written in terms of x.",
+          "key_ideas_ar": [
+            "العلاقة الصريحة والضمنية",
+            "اشتقاق طرفي العلاقة بالنسبة إلى س",
+            "إيجاد ميل المماس لعلاقة ضمنية"
+          ],
+          "key_ideas_en": [
+            "Explicit vs implicit relations",
+            "Differentiating both sides with respect to x",
+            "Slope of tangent for an implicit relation"
+          ],
+          "keywords_ar": [
+            "الاشتقاق الضمني",
+            "العلاقة الضمنية",
+            "دص دس"
+          ],
+          "keywords_en": [
+            "implicit differentiation",
+            "implicit relation",
+            "dy/dx"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 35
+    },
+    {
+      "number": 2,
+      "title": null,
+      "title_en": "Unit 2 (Applications of differentiation; matrices)",
+      "start_page": 36,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "الاقترانات المتزايدة والمتناقصة",
+          "title_en": "Increasing and decreasing functions",
+          "start_page": 37,
+          "end_page": 40,
+          "summary_ar": "يتعلم الطالب تحديد فترات تزايد الاقتران وتناقصه باستخدام إشارة المشتقة الأولى.",
+          "summary_en": "Students determine intervals where a function is increasing or decreasing using the sign of the first derivative.",
+          "key_ideas_ar": [
+            "تعريف الاقتران المتزايد والمتناقص والثابت",
+            "النقاط الحرجة",
+            "دراسة إشارة المشتقة الأولى"
+          ],
+          "key_ideas_en": [
+            "Increasing, decreasing and constant functions",
+            "Critical points",
+            "Sign analysis of the first derivative"
+          ],
+          "keywords_ar": [
+            "الاقترانات المتزايدة",
+            "الاقترانات المتناقصة",
+            "فترات التزايد",
+            "النقاط الحرجة"
+          ],
+          "keywords_en": [
+            "increasing functions",
+            "decreasing functions",
+            "intervals of increase",
+            "critical points"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "القيم القصوى",
+          "title_en": "Extreme values",
+          "start_page": 41,
+          "end_page": 47,
+          "summary_ar": "يتعلم الطالب إيجاد القيم العظمى والصغرى المحلية والمطلقة للاقتران باستخدام اختبار المشتقة الأولى والثانية.",
+          "summary_en": "Students find local and absolute maximum and minimum values using the first and second derivative tests.",
+          "key_ideas_ar": [
+            "القيم القصوى المحلية",
+            "القيم القصوى المطلقة على فترة مغلقة",
+            "اختبار المشتقة الأولى والثانية"
+          ],
+          "key_ideas_en": [
+            "Local extrema",
+            "Absolute extrema on a closed interval",
+            "First and second derivative tests"
+          ],
+          "keywords_ar": [
+            "القيم القصوى",
+            "القيمة العظمى",
+            "القيمة الصغرى",
+            "اختبار المشتقة"
+          ],
+          "keywords_en": [
+            "extreme values",
+            "maximum",
+            "minimum",
+            "derivative test"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "التقعر ونقط الانعطاف",
+          "title_en": "Concavity and points of inflection",
+          "start_page": 48,
+          "end_page": 53,
+          "summary_ar": "يتعلم الطالب دراسة تقعر منحنى الاقتران للأعلى وللأسفل وإيجاد نقط الانعطاف باستخدام المشتقة الثانية.",
+          "summary_en": "Students study concavity (up/down) of a curve and find points of inflection using the second derivative.",
+          "key_ideas_ar": [
+            "التقعر للأعلى وللأسفل",
+            "إشارة المشتقة الثانية",
+            "نقط الانعطاف"
+          ],
+          "key_ideas_en": [
+            "Concave up and down",
+            "Sign of the second derivative",
+            "Points of inflection"
+          ],
+          "keywords_ar": [
+            "التقعر",
+            "نقط الانعطاف",
+            "المشتقة الثانية"
+          ],
+          "keywords_en": [
+            "concavity",
+            "inflection points",
+            "second derivative"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "تطبيقات عملية على القيم القصوى",
+          "title_en": "Applications of extrema",
+          "start_page": 54,
+          "end_page": 57,
+          "summary_ar": "يطبق الطالب القيم القصوى على مسائل عملية مثل إيجاد عددين حاصل ضربهما أكبر ما يمكن، أو أكبر مساحة وأقل تكلفة.",
+          "summary_en": "Students apply extrema to practical optimization problems such as two numbers with maximum product, maximum area or minimum cost.",
+          "key_ideas_ar": [
+            "صياغة الاقتران المراد تعظيمه أو تقليله",
+            "إيجاد النقاط الحرجة والتحقق منها",
+            "حل مسائل المساحة والحجم والتكلفة"
+          ],
+          "key_ideas_en": [
+            "Setting up the function to optimize",
+            "Finding and checking critical points",
+            "Area, volume and cost problems"
+          ],
+          "keywords_ar": [
+            "تطبيقات القيم القصوى",
+            "مسائل الأمثلية",
+            "أكبر مساحة",
+            "أقل تكلفة"
+          ],
+          "keywords_en": [
+            "optimization problems",
+            "applications of extrema",
+            "maximum area",
+            "minimum cost"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "المصفوفة",
+          "title_en": "Matrices",
+          "start_page": 58,
+          "end_page": 61,
+          "summary_ar": "يتعرف الطالب على المصفوفة: تعريفها ومدخلاتها ورتبتها وأنواعها، وتساوي مصفوفتين.",
+          "summary_en": "Students learn what a matrix is: entries, order (m × n), types of matrices and equality of matrices.",
+          "key_ideas_ar": [
+            "تعريف المصفوفة ومدخلاتها",
+            "رتبة المصفوفة",
+            "أنواع المصفوفات (مربعة، صفرية، محايدة...)",
+            "تساوي المصفوفات"
+          ],
+          "key_ideas_en": [
+            "Definition and entries",
+            "Order of a matrix",
+            "Types of matrices (square, zero, identity...)",
+            "Equal matrices"
+          ],
+          "keywords_ar": [
+            "المصفوفة",
+            "رتبة المصفوفة",
+            "أنواع المصفوفات",
+            "مصفوفات"
+          ],
+          "keywords_en": [
+            "matrix",
+            "order of matrix",
+            "types of matrices",
+            "matrices"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 6,
+          "title": "العمليات على المصفوفات",
+          "title_en": "Operations on matrices",
+          "start_page": 62,
+          "end_page": 67,
+          "summary_ar": "يتعلم الطالب العمليات على المصفوفات: الجمع والطرح وضرب المصفوفة بعدد وضرب مصفوفتين وخصائصها.",
+          "summary_en": "Students learn matrix operations: addition, subtraction, scalar multiplication, matrix multiplication and their properties.",
+          "key_ideas_ar": [
+            "جمع المصفوفات وطرحها",
+            "ضرب المصفوفة بعدد حقيقي",
+            "ضرب مصفوفتين وشرطه",
+            "خصائص العمليات على المصفوفات"
+          ],
+          "key_ideas_en": [
+            "Adding and subtracting matrices",
+            "Scalar multiplication",
+            "Multiplying two matrices and its condition",
+            "Properties of matrix operations"
+          ],
+          "keywords_ar": [
+            "جمع المصفوفات",
+            "ضرب المصفوفات",
+            "العمليات على المصفوفات"
+          ],
+          "keywords_en": [
+            "matrix addition",
+            "matrix multiplication",
+            "matrix operations"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 7,
+          "title": "المحددات",
+          "title_en": "Determinants",
+          "start_page": 68,
+          "end_page": 71,
+          "summary_ar": "يتعلم الطالب إيجاد محدد المصفوفات المربعة من الرتبة الأولى والثانية والثالثة واستخداماته.",
+          "summary_en": "Students learn to compute determinants of square matrices of order 1, 2 and 3 and their uses.",
+          "key_ideas_ar": [
+            "مفهوم المحدد",
+            "محدد المصفوفة 2×2",
+            "محدد المصفوفة 3×3"
+          ],
+          "key_ideas_en": [
+            "What a determinant is",
+            "Determinant of a 2×2 matrix",
+            "Determinant of a 3×3 matrix"
+          ],
+          "keywords_ar": [
+            "المحددات",
+            "محدد المصفوفة",
+            "محدد 3×3"
+          ],
+          "keywords_en": [
+            "determinants",
+            "matrix determinant",
+            "3x3 determinant"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 8,
+          "title": "النظير الضربي للمصفوفة المربعة",
+          "title_en": "Inverse of a square matrix",
+          "start_page": 72,
+          "end_page": 75,
+          "summary_ar": "يتعلم الطالب إيجاد النظير الضربي (المعكوس) للمصفوفة المربعة غير المنفردة ومتى يكون موجودًا.",
+          "summary_en": "Students learn to find the multiplicative inverse of a non-singular square matrix and when it exists.",
+          "key_ideas_ar": [
+            "المصفوفة المحايدة",
+            "المصفوفة المنفردة وغير المنفردة",
+            "إيجاد معكوس المصفوفة 2×2"
+          ],
+          "key_ideas_en": [
+            "Identity matrix",
+            "Singular and non-singular matrices",
+            "Finding the inverse of a 2×2 matrix"
+          ],
+          "keywords_ar": [
+            "النظير الضربي",
+            "معكوس المصفوفة",
+            "المصفوفة المنفردة"
+          ],
+          "keywords_en": [
+            "inverse matrix",
+            "matrix inverse",
+            "singular matrix"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 9,
+          "title": "حل أنظمة المعادلات الخطية باستخدام المصفوفات",
+          "title_en": "Solving systems of linear equations using matrices",
+          "start_page": 76,
+          "end_page": 82,
+          "summary_ar": "يتعلم الطالب حل أنظمة المعادلات الخطية باستخدام المصفوفات بطريقتي النظير الضربي وكريمر.",
+          "summary_en": "Students solve systems of linear equations using matrices by the inverse-matrix method and Cramer's rule.",
+          "key_ideas_ar": [
+            "كتابة النظام على صورة معادلة مصفوفية",
+            "الحل بطريقة النظير الضربي",
+            "الحل بطريقة كريمر"
+          ],
+          "key_ideas_en": [
+            "Writing a system as a matrix equation",
+            "Solving with the inverse matrix",
+            "Solving with Cramer's rule"
+          ],
+          "keywords_ar": [
+            "حل أنظمة المعادلات بالمصفوفات",
+            "طريقة كريمر",
+            "النظير الضربي"
+          ],
+          "keywords_en": [
+            "solving systems with matrices",
+            "Cramer's rule",
+            "inverse matrix method"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 82
+    },
+    {
+      "number": 3,
+      "title": null,
+      "title_en": "Unit 3 (Integration)",
+      "start_page": 83,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "التكامل غير المحدود",
+          "title_en": "Indefinite integral",
+          "start_page": 84,
+          "end_page": 87,
+          "summary_ar": "يتعرف الطالب على التكامل غير المحدود كعملية عكسية للاشتقاق، ومفهوم الاقتران الأصلي وثابت التكامل.",
+          "summary_en": "Students learn the indefinite integral as the reverse of differentiation, antiderivatives and the constant of integration.",
+          "key_ideas_ar": [
+            "العلاقة بين التكامل والاشتقاق",
+            "الاقتران الأصلي",
+            "ثابت التكامل جـ"
+          ],
+          "key_ideas_en": [
+            "Integration as reverse differentiation",
+            "Antiderivatives",
+            "Constant of integration C"
+          ],
+          "keywords_ar": [
+            "التكامل غير المحدود",
+            "الاقتران الأصلي",
+            "ثابت التكامل",
+            "التكامل"
+          ],
+          "keywords_en": [
+            "indefinite integral",
+            "antiderivative",
+            "constant of integration",
+            "integration"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "قواعد التكامل غير المحدود",
+          "title_en": "Rules of indefinite integrals",
+          "start_page": 88,
+          "end_page": 90,
+          "summary_ar": "يتعلم الطالب قواعد التكامل غير المحدود: تكامل الثابت والقوة والاقترانات المثلثية والأسية و1/س، وخصائص التكامل.",
+          "summary_en": "Students learn indefinite integral rules: constants, powers, trigonometric and exponential functions, 1/x, and properties of integrals.",
+          "key_ideas_ar": [
+            "تكامل القوة",
+            "تكامل الاقترانات المثلثية",
+            "تكامل الأسي و1/س",
+            "خصائص التكامل غير المحدود"
+          ],
+          "key_ideas_en": [
+            "Power rule for integrals",
+            "Integrals of trig functions",
+            "Integrals of e^x and 1/x",
+            "Properties of indefinite integrals"
+          ],
+          "keywords_ar": [
+            "قواعد التكامل",
+            "تكامل القوة",
+            "تكامل مثلثي",
+            "التكامل غير المحدود"
+          ],
+          "keywords_en": [
+            "integration rules",
+            "power rule integral",
+            "trig integrals",
+            "indefinite integral"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "تطبيقات التكامل غير المحدود",
+          "title_en": "Applications of indefinite integrals",
+          "start_page": 91,
+          "end_page": 93,
+          "summary_ar": "يطبق الطالب التكامل غير المحدود لإيجاد معادلة منحنى علم ميل مماسه ونقطة عليه، وتطبيقات فيزيائية كإيجاد الموقع من السرعة.",
+          "summary_en": "Students use indefinite integrals to find a curve's equation from its tangent slope and a point, and physical applications such as position from velocity.",
+          "key_ideas_ar": [
+            "إيجاد معادلة المنحنى من ميل المماس",
+            "استخدام شرط ابتدائي لإيجاد الثابت",
+            "إيجاد السرعة والموقع من التسارع"
+          ],
+          "key_ideas_en": [
+            "Curve equation from tangent slope",
+            "Using an initial condition to find C",
+            "Velocity and position from acceleration"
+          ],
+          "keywords_ar": [
+            "تطبيقات التكامل",
+            "معادلة المنحنى",
+            "السرعة والموقع"
+          ],
+          "keywords_en": [
+            "applications of integration",
+            "curve equation",
+            "velocity and position"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "طرق التكامل (التعويض، الأجزاء، الكسور الجزئية)",
+          "title_en": "Methods of integration (substitution, parts, partial fractions)",
+          "start_page": 94,
+          "end_page": 101,
+          "summary_ar": "يتعلم الطالب طرق التكامل: التكامل بالتعويض، والتكامل بالأجزاء، والتكامل بالكسور الجزئية.",
+          "summary_en": "Students learn integration methods: substitution, integration by parts and partial fractions.",
+          "key_ideas_ar": [
+            "التكامل بالتعويض",
+            "التكامل بالأجزاء",
+            "التكامل بالكسور الجزئية"
+          ],
+          "key_ideas_en": [
+            "Integration by substitution",
+            "Integration by parts",
+            "Partial fractions"
+          ],
+          "keywords_ar": [
+            "التكامل بالتعويض",
+            "التكامل بالأجزاء",
+            "الكسور الجزئية",
+            "طرق التكامل"
+          ],
+          "keywords_en": [
+            "integration by substitution",
+            "integration by parts",
+            "partial fractions",
+            "integration methods"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "التجزئة ومجموع ريمان",
+          "title_en": "Partitions and Riemann sums",
+          "start_page": 102,
+          "end_page": 106,
+          "summary_ar": "يتعلم الطالب تجزئة الفترة [أ، ب] إلى فترات جزئية وحساب مجموع ريمان لتقريب المساحة تحت المنحنى.",
+          "summary_en": "Students learn to partition an interval [a, b] and compute Riemann sums to approximate the area under a curve.",
+          "key_ideas_ar": [
+            "التجزئة النونية للفترة",
+            "طول الفترات الجزئية",
+            "مجموع ريمان"
+          ],
+          "key_ideas_en": [
+            "n-partition of an interval",
+            "Length of subintervals",
+            "Riemann sum"
+          ],
+          "keywords_ar": [
+            "مجموع ريمان",
+            "التجزئة",
+            "المساحة تحت المنحنى"
+          ],
+          "keywords_en": [
+            "Riemann sum",
+            "partition",
+            "area under curve"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 6,
+          "title": "التكامل المحدود",
+          "title_en": "The definite integral",
+          "start_page": 107,
+          "end_page": 109,
+          "summary_ar": "يتعرف الطالب على التكامل المحدود كنهاية لمجموع ريمان عندما يزداد عدد الفترات، وحسابه بالتعريف.",
+          "summary_en": "Students learn the definite integral as the limit of Riemann sums as the number of subintervals grows, and compute it from the definition.",
+          "key_ideas_ar": [
+            "تعريف التكامل المحدود بنهاية مجموع ريمان",
+            "التجزئة المنتظمة",
+            "حساب تكاملات محدودة بالتعريف"
+          ],
+          "key_ideas_en": [
+            "Definite integral as limit of Riemann sums",
+            "Regular partitions",
+            "Computing integrals from the definition"
+          ],
+          "keywords_ar": [
+            "التكامل المحدود",
+            "مجموع ريمان",
+            "تعريف التكامل"
+          ],
+          "keywords_en": [
+            "definite integral",
+            "Riemann sum",
+            "integral definition"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 7,
+          "title": "العلاقة بين التفاضل والتكامل",
+          "title_en": "Fundamental theorem of calculus",
+          "start_page": 110,
+          "end_page": 113,
+          "summary_ar": "يتعلم الطالب النظرية الأساسية في التفاضل والتكامل التي تربط التكامل المحدود بالاقتران الأصلي: م(ب) − م(أ).",
+          "summary_en": "Students learn the fundamental theorem of calculus linking the definite integral to antiderivatives: F(b) − F(a).",
+          "key_ideas_ar": [
+            "النظرية الأساسية في التفاضل والتكامل",
+            "حساب التكامل المحدود بالاقتران الأصلي",
+            "مشتقة التكامل"
+          ],
+          "key_ideas_en": [
+            "Fundamental theorem of calculus",
+            "Evaluating definite integrals with antiderivatives",
+            "Derivative of an integral"
+          ],
+          "keywords_ar": [
+            "النظرية الأساسية في التفاضل والتكامل",
+            "العلاقة بين التفاضل والتكامل",
+            "التكامل المحدود"
+          ],
+          "keywords_en": [
+            "fundamental theorem of calculus",
+            "calculus relationship",
+            "definite integral"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 8,
+          "title": "خصائص التكامل المحدود",
+          "title_en": "Properties of the definite integral",
+          "start_page": 114,
+          "end_page": 119,
+          "summary_ar": "يتعلم الطالب خصائص التكامل المحدود مثل عكس الحدود وتجزئة الفترة وإخراج الثابت وتكامل المجموع، واستخدامها في الحساب.",
+          "summary_en": "Students learn properties of the definite integral, such as reversing limits, splitting the interval, constant multiples and sums, and use them in calculations.",
+          "key_ideas_ar": [
+            "عكس حدود التكامل",
+            "تجزئة فترة التكامل",
+            "تكامل مضاعف الثابت والمجموع"
+          ],
+          "key_ideas_en": [
+            "Reversing limits of integration",
+            "Splitting the interval",
+            "Constant multiple and sum rules"
+          ],
+          "keywords_ar": [
+            "خصائص التكامل المحدود",
+            "حدود التكامل",
+            "التكامل المحدود"
+          ],
+          "keywords_en": [
+            "properties of definite integral",
+            "limits of integration",
+            "definite integral"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 9,
+          "title": "تطبيقات التكامل المحدود (المساحة)",
+          "title_en": "Applications of the definite integral (area)",
+          "start_page": 120,
+          "end_page": 128,
+          "summary_ar": "يطبق الطالب التكامل المحدود لحساب مساحة المنطقة المحصورة بين منحنى ومحور السينات، وبين منحنيين.",
+          "summary_en": "Students use definite integrals to compute the area between a curve and the x-axis and between two curves.",
+          "key_ideas_ar": [
+            "المساحة بين منحنى ومحور السينات",
+            "المساحة بين منحنيين",
+            "إيجاد نقاط التقاطع لتحديد الحدود"
+          ],
+          "key_ideas_en": [
+            "Area between a curve and the x-axis",
+            "Area between two curves",
+            "Finding intersection points for limits"
+          ],
+          "keywords_ar": [
+            "المساحة بالتكامل",
+            "المساحة بين منحنيين",
+            "تطبيقات التكامل المحدود"
+          ],
+          "keywords_en": [
+            "area by integration",
+            "area between curves",
+            "applications of definite integral"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 128
+    }
+  ]
+}

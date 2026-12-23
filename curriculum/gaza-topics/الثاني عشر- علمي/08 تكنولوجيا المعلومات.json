@@ -1,0 +1,212 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 12,
+  "track": "علمي",
+  "section": "الثاني عشر- علمي",
+  "subject": "تكنولوجيا المعلومات",
+  "subject_en": "Information Technology",
+  "language": "ar",
+  "book_title": "التكنولوجيا ١٢ - العلمي والصناعي - الرزمة التعليمية",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/m/4057",
+  "pdf": "gaza/الثاني عشر- علمي/08 تكنولوجيا المعلومات.pdf",
+  "page_count": 62,
+  "same_book_as": [
+    "gaza/الثاني عشر- الصناعي/06 تكنولوجيا المعلومات.pdf"
+  ],
+  "notes": "Grade 12 scientific and industrial streams. Printed page + 2 = PDF page. The TOC is scrambled in extraction (it labels Databases as unit 4), but the body numbers the units 1 Databases, 2 Smartphone Applications, 3 Communication Networks; body numbering used. OSI lesson covers the upper layers of the model. Lesson and unit questions follow each lesson/unit.",
+  "units": [
+    {
+      "number": 1,
+      "title": "قواعد البيانات",
+      "title_en": "Databases",
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "برنامج إدارة قواعد البيانات",
+          "title_en": "Database Management Software (MS Access)",
+          "start_page": 5,
+          "end_page": 13,
+          "summary_ar": "برامج إدارة قواعد البيانات مثل Microsoft Access ووظائفها في تخزين البيانات وإدخالها وحذفها وتحديثها واسترجاعها وإصدار التقارير.",
+          "summary_en": "Database management software such as Microsoft Access and its role in storing, entering, deleting, updating and retrieving data and producing reports.",
+          "key_ideas_ar": [
+            "وظائف برامج إدارة قواعد البيانات",
+            "أمثلة: Access وMySQL وOracle وSQL Server",
+            "إنشاء قاعدة بيانات وجداول في Access"
+          ],
+          "key_ideas_en": [
+            "Functions of database management software",
+            "Examples: Access, MySQL, Oracle, SQL Server",
+            "Creating a database and tables in Access"
+          ],
+          "keywords_ar": [
+            "قواعد البيانات",
+            "أكسس",
+            "Access",
+            "برنامج إدارة قواعد البيانات"
+          ],
+          "keywords_en": [
+            "database management system",
+            "MS Access",
+            "DBMS",
+            "databases"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "الاستعلامات ولغة SQL",
+          "title_en": "Queries and SQL",
+          "start_page": 14,
+          "end_page": 36,
+          "summary_ar": "لغة الاستعلامات البنيوية SQL وأوامرها لاسترجاع البيانات من الجداول وتحديثها وإضافتها وحذفها.",
+          "summary_en": "Structured Query Language (SQL) and its commands for retrieving, updating, inserting and deleting data in tables.",
+          "key_ideas_ar": [
+            "مفهوم الاستعلام",
+            "أوامر SQL مثل SELECT وINSERT وUPDATE وDELETE",
+            "الاسترجاع من جدول أو أكثر"
+          ],
+          "key_ideas_en": [
+            "Concept of a query",
+            "SQL commands such as SELECT, INSERT, UPDATE, DELETE",
+            "Retrieving from one or more tables"
+          ],
+          "keywords_ar": [
+            "SQL",
+            "الاستعلامات",
+            "أوامر SQL",
+            "لغة الاستعلام البنيوية"
+          ],
+          "keywords_en": [
+            "SQL",
+            "queries",
+            "SQL commands",
+            "select statement"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 36
+    },
+    {
+      "number": 2,
+      "title": "تطبيقات الهاتف الذكي",
+      "title_en": "Smartphone Applications",
+      "start_page": 37,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "أنظمة تشغيل الهاتف الذكي",
+          "title_en": "Smartphone Operating Systems",
+          "start_page": 38,
+          "end_page": 44,
+          "summary_ar": "أنظمة تشغيل الهواتف الذكية مثل أندرويد وميزات كل منها وأنواع التطبيقات المستخدمة فيها.",
+          "summary_en": "Smartphone operating systems such as Android, their features, and the types of apps used on them.",
+          "key_ideas_ar": [
+            "تطور الأجهزة الذكية ووظائفها",
+            "نظام أندرويد مفتوح المصدر ويبرمج بجافا",
+            "مقارنة أنظمة تشغيل الهواتف",
+            "أنواع تطبيقات الهاتف"
+          ],
+          "key_ideas_en": [
+            "Development of smart devices",
+            "Android is open source and programmed in Java",
+            "Comparing mobile operating systems",
+            "Types of mobile apps"
+          ],
+          "keywords_ar": [
+            "أنظمة تشغيل الهاتف الذكي",
+            "أندرويد",
+            "iOS",
+            "تطبيقات الهاتف"
+          ],
+          "keywords_en": [
+            "smartphone operating systems",
+            "Android",
+            "iOS",
+            "mobile apps"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "تطبيقي الخاص على هاتفي",
+          "title_en": "My Own App on My Phone",
+          "start_page": 45,
+          "end_page": 55,
+          "summary_ar": "إنتاج تطبيقات أكثر تقدماً للهاتف الذكي وتطويرها من خلال أنشطة عملية مثل تطبيق لحساب الوزن المثالي.",
+          "summary_en": "Building and developing more advanced smartphone apps through practical activities such as an ideal-weight calculator app.",
+          "key_ideas_ar": [
+            "تصميم واجهة التطبيق",
+            "برمجة منطق التطبيق",
+            "تطبيق عملي: حساب الوزن المثالي"
+          ],
+          "key_ideas_en": [
+            "Designing the app interface",
+            "Programming the app logic",
+            "Practical project: ideal-weight calculator"
+          ],
+          "keywords_ar": [
+            "برمجة تطبيقات الهاتف",
+            "تطبيقي الخاص",
+            "تطبيق الوزن المثالي",
+            "App Inventor"
+          ],
+          "keywords_en": [
+            "mobile app development",
+            "my own app",
+            "ideal weight app",
+            "app programming"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 55
+    },
+    {
+      "number": 3,
+      "title": "شبكات الاتصال",
+      "title_en": "Communication Networks",
+      "start_page": 56,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "طبقات نموذج OSI",
+          "title_en": "OSI Model Layers",
+          "start_page": 57,
+          "end_page": 62,
+          "summary_ar": "الطبقات العليا في نموذج OSI (الجلسة والتقديم والتطبيق) ودور كل طبقة في نقل البيانات عبر الشبكة.",
+          "summary_en": "The upper layers of the OSI model (session, presentation, application) and the role of each in transmitting data over a network.",
+          "key_ideas_ar": [
+            "تقسيم البيانات في طبقة النقل إلى قطع وعنونة المنافذ",
+            "طبقة الجلسة",
+            "طبقة التقديم",
+            "طبقة التطبيق"
+          ],
+          "key_ideas_en": [
+            "Transport layer splits data into segments and addresses ports",
+            "Session layer",
+            "Presentation layer",
+            "Application layer"
+          ],
+          "keywords_ar": [
+            "نموذج OSI",
+            "طبقات OSI",
+            "شبكات الاتصال",
+            "طبقة التطبيق"
+          ],
+          "keywords_en": [
+            "OSI model",
+            "OSI layers",
+            "networking",
+            "application layer"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 62
+    }
+  ]
+}

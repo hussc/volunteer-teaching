@@ -1,0 +1,676 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 9,
+  "track": null,
+  "section": "الصف التاسع",
+  "subject": "العلوم والحياة",
+  "subject_en": "Science and Life",
+  "language": "ar",
+  "book_title": "العلوم والحياة - الرزمة التعليمية (الصف التاسع)",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/m/4089",
+  "pdf": "gaza/الصف التاسع/01 العلوم والحياة.pdf",
+  "page_count": 131,
+  "same_book_as": [],
+  "notes": "2024 condensed learning package; 19 numbered lessons with no units, so one unit with null title. Printed page = PDF page - 2. Titles follow the body headings: the TOC lists lesson 14 as 'إنكسار الضوء' and lesson 16 as 'انعكاس الضوء وتطبيقاته', but in the body lesson 14 is reflection and lesson 16 is refraction. Each lesson ends with lesson questions.",
+  "units": [
+    {
+      "number": null,
+      "title": null,
+      "title_en": null,
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "المغذيات والجهاز الهضمي",
+          "title_en": "Nutrients and the digestive system",
+          "start_page": 4,
+          "end_page": 14,
+          "summary_ar": "المغذيات الرئيسة في الطعام ووظائفها، وتركيب الجهاز الهضمي وكيف يهضم الطعام ويمتصه.",
+          "summary_en": "The main nutrients in food and their functions, and how the digestive system is built and digests and absorbs food.",
+          "key_ideas_ar": [
+            "أنواع المغذيات: الكربوهيدرات والبروتينات والدهون والفيتامينات والأملاح والماء",
+            "الهرم الغذائي",
+            "أعضاء الجهاز الهضمي ووظائفها",
+            "الهضم الميكانيكي والكيميائي والامتصاص"
+          ],
+          "key_ideas_en": [
+            "Types of nutrients: carbohydrates, proteins, fats, vitamins, minerals, water",
+            "The food pyramid",
+            "Digestive organs and their jobs",
+            "Mechanical and chemical digestion and absorption"
+          ],
+          "keywords_ar": [
+            "المغذيات",
+            "الجهاز الهضمي",
+            "الهضم",
+            "الهرم الغذائي",
+            "علوم تاسع"
+          ],
+          "keywords_en": [
+            "nutrients",
+            "digestive system",
+            "digestion",
+            "food pyramid"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "الجهاز التنفسي",
+          "title_en": "The respiratory system",
+          "start_page": 15,
+          "end_page": 20,
+          "summary_ar": "تركيب الجهاز التنفسي ووظيفته في إدخال الأكسجين وإخراج ثاني أكسيد الكربون، وعلاقته بإنتاج الطاقة.",
+          "summary_en": "The structure of the respiratory system and its role in taking in oxygen and removing carbon dioxide, and its link to producing energy.",
+          "key_ideas_ar": [
+            "أعضاء الجهاز التنفسي من الأنف إلى الحويصلات الهوائية",
+            "عمليتا الشهيق والزفير",
+            "تبادل الغازات",
+            "التنفس الخلوي وإنتاج الطاقة"
+          ],
+          "key_ideas_en": [
+            "Respiratory organs from nose to alveoli",
+            "Breathing in and out",
+            "Gas exchange",
+            "Cellular respiration and energy"
+          ],
+          "keywords_ar": [
+            "الجهاز التنفسي",
+            "الرئتين",
+            "الشهيق والزفير",
+            "تبادل الغازات"
+          ],
+          "keywords_en": [
+            "respiratory system",
+            "lungs",
+            "breathing",
+            "gas exchange"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "الجهاز الدوراني",
+          "title_en": "The circulatory system",
+          "start_page": 21,
+          "end_page": 27,
+          "summary_ar": "الجهاز الدوراني بوصفه نظام النقل في الجسم: القلب والأوعية الدموية والدم ومكوناته.",
+          "summary_en": "The circulatory system as the body's transport system: the heart, blood vessels and blood and its components.",
+          "key_ideas_ar": [
+            "تركيب القلب وحجراته",
+            "الشرايين والأوردة والشعيرات الدموية",
+            "مكونات الدم",
+            "الدورة الدموية الصغرى والكبرى"
+          ],
+          "key_ideas_en": [
+            "Structure and chambers of the heart",
+            "Arteries, veins and capillaries",
+            "Components of blood",
+            "Pulmonary and systemic circulation"
+          ],
+          "keywords_ar": [
+            "الجهاز الدوراني",
+            "القلب",
+            "الدم",
+            "الأوعية الدموية",
+            "الدورة الدموية"
+          ],
+          "keywords_en": [
+            "circulatory system",
+            "heart",
+            "blood vessels",
+            "blood circulation"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "الجهاز الليمفي",
+          "title_en": "The lymphatic system",
+          "start_page": 28,
+          "end_page": 33,
+          "summary_ar": "مكونات الجهاز الليمفي ووظائفه مثل الأوعية والعقد الليمفية والطحال واللوزتين، ودوره في المناعة.",
+          "summary_en": "The parts and functions of the lymphatic system, such as lymph vessels and nodes, the spleen and tonsils, and its role in immunity.",
+          "key_ideas_ar": [
+            "الأوعية والعقد الليمفية",
+            "السائل الليمفي وعودته إلى الدم",
+            "الطحال واللوزتان",
+            "دوره في الدفاع عن الجسم"
+          ],
+          "key_ideas_en": [
+            "Lymph vessels and nodes",
+            "Lymph and its return to the blood",
+            "Spleen and tonsils",
+            "Its role in defending the body"
+          ],
+          "keywords_ar": [
+            "الجهاز الليمفي",
+            "العقد الليمفية",
+            "الطحال",
+            "اللوزتين",
+            "المناعة"
+          ],
+          "keywords_en": [
+            "lymphatic system",
+            "lymph nodes",
+            "spleen",
+            "tonsils",
+            "immunity"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "التيار الكهربائي والدارات الكهربائية",
+          "title_en": "Electric current and electric circuits",
+          "start_page": 34,
+          "end_page": 39,
+          "summary_ar": "التيار الكهربائي وكيف يتولد ويسري، ومكونات الدارة الكهربائية البسيطة وقياس التيار.",
+          "summary_en": "Electric current, how it is produced and flows, and the parts of a simple electric circuit and measuring current.",
+          "key_ideas_ar": [
+            "مفهوم التيار الكهربائي ووحدته الأمبير",
+            "مكونات الدارة ورموزها",
+            "الدارة المغلقة والمفتوحة",
+            "قياس التيار بالأميتر"
+          ],
+          "key_ideas_en": [
+            "What electric current is and its unit (ampere)",
+            "Circuit components and symbols",
+            "Open and closed circuits",
+            "Measuring current with an ammeter"
+          ],
+          "keywords_ar": [
+            "التيار الكهربائي",
+            "الدارة الكهربائية",
+            "الأمبير",
+            "الأميتر"
+          ],
+          "keywords_en": [
+            "electric current",
+            "electric circuit",
+            "ampere",
+            "ammeter"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 6,
+          "title": "المقاومات الكهربائية وقانون أوم",
+          "title_en": "Electrical resistance and Ohm's law",
+          "start_page": 40,
+          "end_page": 47,
+          "summary_ar": "المقاومة الكهربائية وقانون أوم، وتوصيل المقاومات على التوالي وعلى التوازي.",
+          "summary_en": "Electrical resistance and Ohm's law, and connecting resistors in series and in parallel.",
+          "key_ideas_ar": [
+            "مفهوم المقاومة ووحدتها الأوم",
+            "قانون أوم: الجهد = التيار × المقاومة",
+            "المقاومة المكافئة للتوالي والتوازي",
+            "سبب استمرار إضاءة المصابيح عند تلف أحدها في التوازي"
+          ],
+          "key_ideas_en": [
+            "Resistance and its unit (ohm)",
+            "Ohm's law V = IR",
+            "Equivalent resistance in series and parallel",
+            "Why other bulbs stay lit in a parallel circuit"
+          ],
+          "keywords_ar": [
+            "قانون أوم",
+            "المقاومة الكهربائية",
+            "التوالي والتوازي",
+            "فرق الجهد"
+          ],
+          "keywords_en": [
+            "Ohm's law",
+            "resistance",
+            "series and parallel",
+            "voltage"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 7,
+          "title": "الأعمدة الكهربائية والقوة الدافعة الكهربائية",
+          "title_en": "Electric cells and electromotive force",
+          "start_page": 48,
+          "end_page": 51,
+          "summary_ar": "الأعمدة الكهربائية الأولية (الجافة) والثانوية (القابلة للشحن) وتركيبها، ومفهوم القوة الدافعة الكهربائية.",
+          "summary_en": "Primary (dry) and secondary (rechargeable) electric cells and how they are built, and the idea of electromotive force.",
+          "key_ideas_ar": [
+            "تركيب الخلية: قطبان ومادة كهرلية",
+            "الأعمدة الأولية والثانوية",
+            "القوة الدافعة الكهربائية",
+            "توصيل الأعمدة"
+          ],
+          "key_ideas_en": [
+            "Cell structure: two electrodes and an electrolyte",
+            "Primary and secondary cells",
+            "Electromotive force",
+            "Connecting cells"
+          ],
+          "keywords_ar": [
+            "البطارية",
+            "الأعمدة الكهربائية",
+            "القوة الدافعة الكهربائية",
+            "العمود الجاف"
+          ],
+          "keywords_en": [
+            "electric cells",
+            "battery",
+            "electromotive force",
+            "dry cell"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 8,
+          "title": "القدرة والطاقة الكهربائية",
+          "title_en": "Electric power and energy",
+          "start_page": 52,
+          "end_page": 61,
+          "summary_ar": "الطاقة والقدرة الكهربائية وحساب استهلاك الأجهزة للطاقة وتكلفتها، وترشيد الاستهلاك.",
+          "summary_en": "Electrical energy and power, calculating how much energy appliances use and what it costs, and saving electricity.",
+          "key_ideas_ar": [
+            "تحول الطاقة الكهربائية لأشكال أخرى",
+            "القدرة ووحدتها الواط",
+            "الطاقة المستهلكة بالكيلوواط ساعة",
+            "قراءة مواصفات الجهاز وحساب التكلفة"
+          ],
+          "key_ideas_en": [
+            "Electrical energy changes into other forms",
+            "Power and its unit (watt)",
+            "Energy used in kilowatt-hours",
+            "Reading appliance ratings and calculating cost"
+          ],
+          "keywords_ar": [
+            "القدرة الكهربائية",
+            "الطاقة الكهربائية",
+            "الكيلوواط ساعة",
+            "فاتورة الكهرباء"
+          ],
+          "keywords_en": [
+            "electric power",
+            "electrical energy",
+            "kilowatt hour",
+            "electricity bill"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 9,
+          "title": "الجدول الدوري الحديث",
+          "title_en": "The modern periodic table",
+          "start_page": 62,
+          "end_page": 67,
+          "summary_ar": "الجدول الدوري الحديث وتنظيم العناصر فيه حسب العدد الذري، والعلاقة بين التوزيع الإلكتروني وموقع العنصر.",
+          "summary_en": "The modern periodic table, how elements are arranged by atomic number, and the link between electron configuration and an element's position.",
+          "key_ideas_ar": [
+            "جهود العلماء في تصنيف العناصر",
+            "الدورات والمجموعات",
+            "التوزيع الإلكتروني وتحديد موقع العنصر",
+            "الفلزات واللافلزات"
+          ],
+          "key_ideas_en": [
+            "Scientists' efforts to classify elements",
+            "Periods and groups",
+            "Electron configuration and position",
+            "Metals and non-metals"
+          ],
+          "keywords_ar": [
+            "الجدول الدوري",
+            "العدد الذري",
+            "التوزيع الإلكتروني",
+            "الدورات والمجموعات"
+          ],
+          "keywords_en": [
+            "periodic table",
+            "atomic number",
+            "electron configuration",
+            "groups and periods"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 10,
+          "title": "الروابط الكيميائية وتمثيل لويس",
+          "title_en": "Chemical bonds and Lewis structures",
+          "start_page": 68,
+          "end_page": 73,
+          "summary_ar": "الروابط الكيميائية الأيونية والتساهمية وكيف تتكون، وتمثيل الجزيئات بتراكيب لويس.",
+          "summary_en": "Ionic and covalent chemical bonds and how they form, and drawing molecules with Lewis structures.",
+          "key_ideas_ar": [
+            "الرابطة الأيونية بين فلز ولافلز",
+            "الرابطة التساهمية بالمشاركة في الإلكترونات",
+            "تمثيل لويس النقطي",
+            "الروابط الأحادية والثنائية والثلاثية"
+          ],
+          "key_ideas_en": [
+            "Ionic bond between a metal and a non-metal",
+            "Covalent bond by sharing electrons",
+            "Lewis dot structures",
+            "Single, double and triple bonds"
+          ],
+          "keywords_ar": [
+            "الروابط الكيميائية",
+            "الرابطة الأيونية",
+            "الرابطة التساهمية",
+            "تمثيل لويس"
+          ],
+          "keywords_en": [
+            "chemical bonds",
+            "ionic bond",
+            "covalent bond",
+            "Lewis structure"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 11,
+          "title": "أنواع التفاعلات الكيميائية",
+          "title_en": "Types of chemical reactions",
+          "start_page": 74,
+          "end_page": 81,
+          "summary_ar": "مفهوم التفاعل الكيميائي وأنواعه مثل الاتحاد والتحلل والإحلال، وموازنة المعادلات.",
+          "summary_en": "What a chemical reaction is and its types, such as combination, decomposition and displacement, and balancing equations.",
+          "key_ideas_ar": [
+            "التفاعل الكيميائي وتكسير الروابط وتكوينها",
+            "حفظ عدد الذرات",
+            "أنواع التفاعلات: اتحاد وتحلل وإحلال",
+            "كتابة المعادلات وموازنتها"
+          ],
+          "key_ideas_en": [
+            "Chemical reactions break and make bonds",
+            "Atoms are conserved",
+            "Types: combination, decomposition, displacement",
+            "Writing and balancing equations"
+          ],
+          "keywords_ar": [
+            "التفاعلات الكيميائية",
+            "أنواع التفاعلات",
+            "موازنة المعادلات",
+            "تفاعل الإحلال"
+          ],
+          "keywords_en": [
+            "chemical reactions",
+            "types of reactions",
+            "balancing equations",
+            "displacement"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 12,
+          "title": "مفهوم التأكسد والاختزال",
+          "title_en": "Oxidation and reduction",
+          "start_page": 82,
+          "end_page": 88,
+          "summary_ar": "مفهوم التأكسد والاختزال قديماً وحديثاً بوصفهما فقداً واكتساباً للإلكترونات، وتحديد العامل المؤكسد والمختزل.",
+          "summary_en": "Oxidation and reduction, old and modern definitions, as losing and gaining electrons, and identifying oxidising and reducing agents.",
+          "key_ideas_ar": [
+            "التعريف القديم بالأكسجين والهيدروجين",
+            "التأكسد فقد إلكترونات والاختزال اكتسابها",
+            "العامل المؤكسد والعامل المختزل"
+          ],
+          "key_ideas_en": [
+            "Old definition with oxygen and hydrogen",
+            "Oxidation is loss, reduction is gain of electrons",
+            "Oxidising and reducing agents"
+          ],
+          "keywords_ar": [
+            "التأكسد والاختزال",
+            "العامل المؤكسد",
+            "العامل المختزل",
+            "فقد الإلكترونات"
+          ],
+          "keywords_en": [
+            "oxidation and reduction",
+            "redox",
+            "oxidising agent",
+            "reducing agent"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 13,
+          "title": "خصائص الضوء وطبيعته",
+          "title_en": "Properties and nature of light",
+          "start_page": 89,
+          "end_page": 93,
+          "summary_ar": "خصائص الضوء وطبيعته: انتشاره في خطوط مستقيمة وسرعته، وإسهام العلماء العرب مثل ابن الهيثم في فهم الرؤية.",
+          "summary_en": "Properties and nature of light: travelling in straight lines and its speed, and Arab scientists' contributions such as Ibn al-Haytham's to understanding vision.",
+          "key_ideas_ar": [
+            "الضوء شكل من أشكال الطاقة",
+            "انتشار الضوء في خطوط مستقيمة",
+            "سرعة الضوء في الأوساط المختلفة",
+            "كيف تتم الرؤية"
+          ],
+          "key_ideas_en": [
+            "Light is a form of energy",
+            "Light travels in straight lines",
+            "Speed of light in different media",
+            "How we see"
+          ],
+          "keywords_ar": [
+            "خصائص الضوء",
+            "طبيعة الضوء",
+            "ابن الهيثم",
+            "انتشار الضوء"
+          ],
+          "keywords_en": [
+            "properties of light",
+            "nature of light",
+            "Ibn al-Haytham",
+            "light travels in straight lines"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 14,
+          "title": "انعكاس الضوء وتطبيقاته",
+          "title_en": "Reflection of light and its applications",
+          "start_page": 94,
+          "end_page": 99,
+          "summary_ar": "انعكاس الضوء المنتظم وغير المنتظم، وقانونا الانعكاس، وتطبيقاته.",
+          "summary_en": "Regular and diffuse reflection of light, the laws of reflection, and their applications.",
+          "key_ideas_ar": [
+            "الانعكاس المنتظم عن السطوح المصقولة وغير المنتظم عن الخشنة",
+            "زاوية السقوط = زاوية الانعكاس",
+            "الشعاع الساقط والمنعكس والعمود في مستوى واحد"
+          ],
+          "key_ideas_en": [
+            "Regular reflection from smooth surfaces, diffuse from rough ones",
+            "Angle of incidence = angle of reflection",
+            "Incident ray, reflected ray and normal in one plane"
+          ],
+          "keywords_ar": [
+            "انعكاس الضوء",
+            "قانون الانعكاس",
+            "زاوية السقوط",
+            "المرآة"
+          ],
+          "keywords_en": [
+            "reflection of light",
+            "laws of reflection",
+            "angle of incidence",
+            "mirror"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 15,
+          "title": "المرايا",
+          "title_en": "Mirrors",
+          "start_page": 100,
+          "end_page": 108,
+          "summary_ar": "المرايا المستوية والكروية (المقعرة والمحدبة) وصفات الصور المتكونة فيها واستخداماتها.",
+          "summary_en": "Plane and curved (concave and convex) mirrors, the images they form and their uses.",
+          "key_ideas_ar": [
+            "صفات الصورة في المرآة المستوية",
+            "المرآة المقعرة والمحدبة",
+            "البؤرة والبعد البؤري",
+            "رسم مسار الأشعة لتحديد الصورة"
+          ],
+          "key_ideas_en": [
+            "Image in a plane mirror",
+            "Concave and convex mirrors",
+            "Focus and focal length",
+            "Ray diagrams to locate images"
+          ],
+          "keywords_ar": [
+            "المرايا",
+            "المرآة المقعرة",
+            "المرآة المحدبة",
+            "البعد البؤري"
+          ],
+          "keywords_en": [
+            "mirrors",
+            "concave mirror",
+            "convex mirror",
+            "focal length"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 16,
+          "title": "انكسار الضوء",
+          "title_en": "Refraction of light",
+          "start_page": 109,
+          "end_page": 112,
+          "summary_ar": "انكسار الضوء عند انتقاله بين وسطين شفافين بسبب تغير سرعته، وقانونا الانكسار.",
+          "summary_en": "Refraction of light when it passes between two transparent media because its speed changes, and the laws of refraction.",
+          "key_ideas_ar": [
+            "مفهوم الانكسار وسببه",
+            "انحراف الشعاع نحو العمود أو بعيداً عنه",
+            "قانونا الانكسار",
+            "ظواهر مثل القلم الذي يبدو مكسوراً في الماء"
+          ],
+          "key_ideas_en": [
+            "What refraction is and why it happens",
+            "Bending towards or away from the normal",
+            "Laws of refraction",
+            "Effects like a pencil looking bent in water"
+          ],
+          "keywords_ar": [
+            "انكسار الضوء",
+            "قانون الانكسار",
+            "الكثافة الضوئية",
+            "معامل الانكسار"
+          ],
+          "keywords_en": [
+            "refraction of light",
+            "laws of refraction",
+            "optical density",
+            "refractive index"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 17,
+          "title": "أنسجة النبات الزهري",
+          "title_en": "Tissues of flowering plants",
+          "start_page": 113,
+          "end_page": 117,
+          "summary_ar": "أنسجة النبات الزهري: الأنسجة المولدة (المرستيمية) والأنسجة الدائمة ووظائفها.",
+          "summary_en": "Tissues of flowering plants: meristematic (growing) tissues and permanent tissues and their functions.",
+          "key_ideas_ar": [
+            "تعريف النسيج",
+            "الأنسجة المرستيمية وأماكنها",
+            "الأنسجة الدائمة: البشرة والأساسية والوعائية",
+            "الخشب واللحاء"
+          ],
+          "key_ideas_en": [
+            "Definition of a tissue",
+            "Meristematic tissues and where they are",
+            "Permanent tissues: dermal, ground, vascular",
+            "Xylem and phloem"
+          ],
+          "keywords_ar": [
+            "أنسجة النبات",
+            "الأنسجة المرستيمية",
+            "الخشب واللحاء",
+            "النبات الزهري"
+          ],
+          "keywords_en": [
+            "plant tissues",
+            "meristem",
+            "xylem and phloem",
+            "flowering plant"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 18,
+          "title": "أجزاء النبات الزهري",
+          "title_en": "Parts of the flowering plant",
+          "start_page": 118,
+          "end_page": 123,
+          "summary_ar": "أجزاء النبات الزهري: البذور وأنواعها وتشريحها، والجذر والساق والورقة والزهرة ووظائفها.",
+          "summary_en": "Parts of the flowering plant: seeds, their types and dissection, and the root, stem, leaf and flower and their functions.",
+          "key_ideas_ar": [
+            "النباتات البذرية واللابذرية",
+            "تركيب البذرة ذات الفلقتين",
+            "الجذر والساق والورقة",
+            "تركيب الزهرة"
+          ],
+          "key_ideas_en": [
+            "Seed and seedless plants",
+            "Structure of a dicot seed",
+            "Root, stem and leaf",
+            "Structure of the flower"
+          ],
+          "keywords_ar": [
+            "أجزاء النبات",
+            "البذرة",
+            "ذوات الفلقتين",
+            "الجذر والساق",
+            "الزهرة"
+          ],
+          "keywords_en": [
+            "parts of a plant",
+            "seed structure",
+            "dicot",
+            "root stem leaf",
+            "flower"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 19,
+          "title": "الهرمونات النباتية",
+          "title_en": "Plant hormones",
+          "start_page": 124,
+          "end_page": 131,
+          "summary_ar": "الهرمونات النباتية وكيف تتحكم في استجابة النبات للضوء والجاذبية وفي نموه.",
+          "summary_en": "Plant hormones and how they control a plant's responses to light and gravity and its growth.",
+          "key_ideas_ar": [
+            "تعريف الهرمون النباتي",
+            "الاستجابة للضوء والجاذبية (الانتحاء)",
+            "أنواع الهرمونات مثل الأكسين",
+            "تحفيز وتثبيط العمليات الحيوية"
+          ],
+          "key_ideas_en": [
+            "What a plant hormone is",
+            "Responses to light and gravity (tropism)",
+            "Types of hormones such as auxin",
+            "Stimulating and inhibiting processes"
+          ],
+          "keywords_ar": [
+            "الهرمونات النباتية",
+            "الأكسين",
+            "الانتحاء الضوئي",
+            "نمو النبات"
+          ],
+          "keywords_en": [
+            "plant hormones",
+            "auxin",
+            "phototropism",
+            "plant growth"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 131
+    }
+  ]
+}

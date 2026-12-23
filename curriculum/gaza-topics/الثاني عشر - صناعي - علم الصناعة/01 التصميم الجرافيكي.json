@@ -1,0 +1,541 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 12,
+  "track": "صناعي - علم الصناعة",
+  "section": "الثاني عشر - صناعي - علم الصناعة",
+  "subject": "التصميم الجرافيكي",
+  "subject_en": "Industrial Science – Graphic Design",
+  "language": "ar",
+  "book_title": "التصميم الجرافيكي (نظري وعملي) - الفرع الصناعي",
+  "year": 2020,
+  "source_url": "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Industrial/Industrial_science/%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85%20%D8%A7%D9%84%D8%AC%D8%B1%D8%A7%D9%81%D9%8A%D9%83%D9%8A.pdf",
+  "pdf": "gaza/الثاني عشر - صناعي - علم الصناعة/01 التصميم الجرافيكي.pdf",
+  "page_count": 150,
+  "same_book_as": [],
+  "notes": "Grade 12 industrial branch, 2020 trial edition. Lessons are 'learning situations' (المواقف التعليمية التعلمية). Unit 1 title not in extracted text (cover is an image); title inferred from content, parallel to unit 2's printed title. The PDF is incomplete: printed pages 122-131 (unit 3 cover and situation 3-1) and everything after printed page 156 (all of unit 4) are missing, so those start pages are null; unit 3/4 titles are not printed in the available pages (title_en describes the topics from the TOC). Unit questions and projects end each unit.",
+  "units": [
+    {
+      "number": 1,
+      "title": "برنامج أدوبي فوتوشوب (Photoshop)",
+      "title_en": "Adobe Photoshop",
+      "start_page": 7,
+      "lessons": [
+        {
+          "number": "1-1",
+          "title": "مفهوم برنامج الفوتوشوب (Photoshop) وتمييز أدواته واستخداماتها",
+          "title_en": "The Photoshop program: concept, tools and their uses",
+          "start_page": 10,
+          "end_page": 16,
+          "summary_ar": "التعرف إلى برنامج أدوبي فوتوشوب واستخداماته في التصميم الجرافيكي وتمييز أدواته الأساسية.",
+          "summary_en": "Introducing Adobe Photoshop, its uses in graphic design, and identifying its main tools.",
+          "key_ideas_ar": [
+            "مفهوم برنامج الفوتوشوب ومجالات استخدامه",
+            "واجهة البرنامج",
+            "صندوق الأدوات ووظيفة كل أداة"
+          ],
+          "key_ideas_en": [
+            "What Photoshop is and where it is used",
+            "The program interface",
+            "The toolbox and what each tool does"
+          ],
+          "keywords_ar": [
+            "فوتوشوب",
+            "أدوات الفوتوشوب",
+            "برنامج الفوتوشوب",
+            "تصميم جرافيكي"
+          ],
+          "keywords_en": [
+            "Photoshop",
+            "Photoshop tools",
+            "Adobe Photoshop basics",
+            "graphic design"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": "1-2",
+          "title": "محتويات قوائم الفوتوشوب (Photoshop) واستخدامها",
+          "title_en": "Photoshop menus and their use",
+          "start_page": 17,
+          "end_page": 29,
+          "summary_ar": "التعرف إلى قوائم برنامج الفوتوشوب ومحتوياتها وطريقة استخدامها في تنفيذ التصاميم.",
+          "summary_en": "Learning Photoshop's menus, what they contain, and how to use them in design work.",
+          "key_ideas_ar": [
+            "قوائم File و Edit و Image و Layer",
+            "أوامر القوائم الأساسية",
+            "استخدام القوائم في تنفيذ تصميم"
+          ],
+          "key_ideas_en": [
+            "File, Edit, Image and Layer menus",
+            "Main menu commands",
+            "Using menus in a design task"
+          ],
+          "keywords_ar": [
+            "قوائم الفوتوشوب",
+            "أوامر الفوتوشوب",
+            "الطبقات في الفوتوشوب",
+            "فوتوشوب"
+          ],
+          "keywords_en": [
+            "Photoshop menus",
+            "Photoshop commands",
+            "Photoshop layers",
+            "Photoshop"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": "1-3",
+          "title": "معالجة الصور باستخدام برنامج الفوتوشوب (Photoshop)",
+          "title_en": "Image processing with Photoshop",
+          "start_page": 30,
+          "end_page": 54,
+          "summary_ar": "معالجة الصور وتعديلها باستخدام برنامج الفوتوشوب مثل تعديل الألوان والقص والدمج.",
+          "summary_en": "Processing and editing images in Photoshop, such as colour correction, cropping and combining.",
+          "key_ideas_ar": [
+            "تعديل الإضاءة والألوان في الصور",
+            "القص والتحديد وإزالة العيوب",
+            "دمج الصور باستخدام الطبقات"
+          ],
+          "key_ideas_en": [
+            "Adjusting brightness and colour",
+            "Cropping, selecting and retouching",
+            "Combining images with layers"
+          ],
+          "keywords_ar": [
+            "معالجة الصور",
+            "تعديل الصور بالفوتوشوب",
+            "تحرير الصور",
+            "فوتوشوب"
+          ],
+          "keywords_en": [
+            "image editing",
+            "photo processing in Photoshop",
+            "retouching",
+            "Photoshop"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 54
+    },
+    {
+      "number": 2,
+      "title": "برنامج أدوبي إنديزاين (InDesign)",
+      "title_en": "Adobe InDesign",
+      "start_page": 55,
+      "lessons": [
+        {
+          "number": "2-1",
+          "title": "مفهوم برنامج الإنديزاين (InDesign) واستخداماته ومميزاته",
+          "title_en": "The InDesign program: concept, uses and features",
+          "start_page": 58,
+          "end_page": 62,
+          "summary_ar": "التعرف إلى برنامج أدوبي إنديزاين واستخداماته في تصميم المطبوعات ومميزاته.",
+          "summary_en": "Introducing Adobe InDesign, its uses in designing printed publications, and its features.",
+          "key_ideas_ar": [
+            "مفهوم برنامج الإنديزاين",
+            "استخداماته في تصميم الكتب والمجلات والمطبوعات",
+            "مميزات البرنامج"
+          ],
+          "key_ideas_en": [
+            "What InDesign is",
+            "Uses in designing books, magazines and print",
+            "Features of the program"
+          ],
+          "keywords_ar": [
+            "إنديزاين",
+            "برنامج الإنديزاين",
+            "تصميم المطبوعات",
+            "InDesign"
+          ],
+          "keywords_en": [
+            "InDesign",
+            "Adobe InDesign",
+            "publication design",
+            "desktop publishing"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": "2-2",
+          "title": "أدوات برنامج الإنديزاين (InDesign) وقوائمه واستخداماتها",
+          "title_en": "InDesign tools and menus and their uses",
+          "start_page": 63,
+          "end_page": 86,
+          "summary_ar": "التعرف إلى أدوات برنامج الإنديزاين وقوائمه وطريقة استخدامها.",
+          "summary_en": "Learning InDesign's tools and menus and how to use them.",
+          "key_ideas_ar": [
+            "صندوق أدوات الإنديزاين",
+            "القوائم الرئيسة في البرنامج",
+            "التعامل مع النصوص والإطارات والصور"
+          ],
+          "key_ideas_en": [
+            "InDesign toolbox",
+            "Main menus",
+            "Working with text, frames and images"
+          ],
+          "keywords_ar": [
+            "أدوات الإنديزاين",
+            "قوائم الإنديزاين",
+            "إنديزاين",
+            "InDesign"
+          ],
+          "keywords_en": [
+            "InDesign tools",
+            "InDesign menus",
+            "text frames",
+            "InDesign"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": "2-3",
+          "title": "تنسيق الصفحة من خلال برنامج الإنديزاين (InDesign) ومعرفة خصائصها",
+          "title_en": "Page layout and its properties in InDesign",
+          "start_page": 87,
+          "end_page": 125,
+          "summary_ar": "تنسيق الصفحات وإعداد خصائصها في برنامج الإنديزاين لتصميم مطبوعات متعددة الصفحات.",
+          "summary_en": "Laying out pages and setting their properties in InDesign to design multi-page publications.",
+          "key_ideas_ar": [
+            "إعداد حجم الصفحة والهوامش والأعمدة",
+            "الصفحات الرئيسة (Master Pages)",
+            "تنسيق النصوص والصور على الصفحة"
+          ],
+          "key_ideas_en": [
+            "Setting page size, margins and columns",
+            "Master pages",
+            "Arranging text and images on the page"
+          ],
+          "keywords_ar": [
+            "تنسيق الصفحة",
+            "إعداد الصفحة في الإنديزاين",
+            "الصفحات الرئيسة",
+            "إخراج المطبوعات"
+          ],
+          "keywords_en": [
+            "page layout",
+            "InDesign page setup",
+            "master pages",
+            "publication layout"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 125
+    },
+    {
+      "number": 3,
+      "title": null,
+      "title_en": "Printing and printed publications",
+      "start_page": null,
+      "lessons": [
+        {
+          "number": "3-1",
+          "title": "أنواع الطباعة",
+          "title_en": "Types of printing",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "التعرف إلى أنواع الطباعة المختلفة وخصائص كل منها واستخداماتها.",
+          "summary_en": "Learning the different types of printing, their characteristics and uses.",
+          "key_ideas_ar": [
+            "أنواع الطباعة الرئيسة",
+            "خصائص كل نوع",
+            "اختيار نوع الطباعة المناسب للمطبوع"
+          ],
+          "key_ideas_en": [
+            "Main printing types",
+            "Characteristics of each type",
+            "Choosing the right printing method"
+          ],
+          "keywords_ar": [
+            "أنواع الطباعة",
+            "الطباعة",
+            "طرق الطباعة",
+            "المطبعة"
+          ],
+          "keywords_en": [
+            "types of printing",
+            "printing methods",
+            "printing techniques",
+            "print production"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": "3-2",
+          "title": "أنواع المطبوعات والتمييز بينها",
+          "title_en": "Types of printed publications and distinguishing between them",
+          "start_page": 126,
+          "end_page": 142,
+          "summary_ar": "التعرف إلى أنواع المطبوعات مثل البطاقة التجارية والبروشور والفلاير والكتالوج والتمييز بينها.",
+          "summary_en": "Learning the types of printed publications, such as business cards, brochures, flyers and catalogues, and telling them apart.",
+          "key_ideas_ar": [
+            "البطاقة التجارية (business card)",
+            "البروشور والفلاير",
+            "الكتالوج",
+            "اختيار المطبوع المناسب لهوية الشركة"
+          ],
+          "key_ideas_en": [
+            "Business card",
+            "Brochure and flyer",
+            "Catalogue",
+            "Choosing print items for a company's identity"
+          ],
+          "keywords_ar": [
+            "أنواع المطبوعات",
+            "بروشور",
+            "فلاير",
+            "كتالوج",
+            "بطاقة عمل"
+          ],
+          "keywords_en": [
+            "printed publications",
+            "brochure",
+            "flyer",
+            "catalogue",
+            "business card"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": "3-3",
+          "title": "أنواع اللوحات الإعلانية",
+          "title_en": "Types of advertising signboards",
+          "start_page": 143,
+          "end_page": 150,
+          "summary_ar": "التعرف إلى أنواع اللوحات الإعلانية وخصائصها وتصميمها لترويج المنتجات.",
+          "summary_en": "Learning the types of advertising signboards, their features, and designing them to promote products.",
+          "key_ideas_ar": [
+            "أنواع اللوحات الإعلانية",
+            "مواصفات اللوحة الإعلانية الناجحة",
+            "تصميم لوحة إعلانية لمنتج"
+          ],
+          "key_ideas_en": [
+            "Types of advertising signboards",
+            "Features of an effective billboard",
+            "Designing a signboard for a product"
+          ],
+          "keywords_ar": [
+            "اللوحات الإعلانية",
+            "لوحة إعلانية",
+            "تصميم إعلان",
+            "يافطة"
+          ],
+          "keywords_en": [
+            "advertising signboards",
+            "billboards",
+            "ad design",
+            "signage"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": null
+    },
+    {
+      "number": 4,
+      "title": null,
+      "title_en": "Marketing communication and promotion",
+      "start_page": null,
+      "lessons": [
+        {
+          "number": "4-1",
+          "title": "التعرف إلى وسائل الاتصال التسويقي، ومفهوم الترويج وأنواعه",
+          "title_en": "Marketing communication channels; the concept and types of promotion",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "التعرف إلى وسائل الاتصال التسويقي ومفهوم الترويج وأنواعه.",
+          "summary_en": "Learning the channels of marketing communication and the concept and types of promotion.",
+          "key_ideas_ar": [
+            "مفهوم الاتصال التسويقي",
+            "وسائل الاتصال التسويقي",
+            "مفهوم الترويج وأنواعه"
+          ],
+          "key_ideas_en": [
+            "Concept of marketing communication",
+            "Marketing communication channels",
+            "Concept and types of promotion"
+          ],
+          "keywords_ar": [
+            "الاتصال التسويقي",
+            "الترويج",
+            "أنواع الترويج",
+            "التسويق"
+          ],
+          "keywords_en": [
+            "marketing communication",
+            "promotion",
+            "types of promotion",
+            "marketing"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": "4-2",
+          "title": "توظيف الإعلان وأنواعه، وأهدافه، ووسائله",
+          "title_en": "Using advertising: types, goals and media",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "التعرف إلى الإعلان وأنواعه وأهدافه ووسائله وكيفية توظيفه في التسويق.",
+          "summary_en": "Learning about advertising: its types, goals, media and how it is used in marketing.",
+          "key_ideas_ar": [
+            "مفهوم الإعلان",
+            "أنواع الإعلان",
+            "أهداف الإعلان",
+            "وسائل الإعلان المختلفة"
+          ],
+          "key_ideas_en": [
+            "Concept of advertising",
+            "Types of advertising",
+            "Advertising goals",
+            "Advertising media"
+          ],
+          "keywords_ar": [
+            "الإعلان",
+            "أنواع الإعلان",
+            "وسائل الإعلان",
+            "أهداف الإعلان"
+          ],
+          "keywords_en": [
+            "advertising",
+            "types of advertising",
+            "advertising media",
+            "advertising goals"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": "4-3",
+          "title": "مفهوم الترويج، وأهدافه، ووسائله",
+          "title_en": "Promotion: concept, goals and means",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "التعرف إلى مفهوم الترويج وأهدافه ووسائله في تسويق المنتجات.",
+          "summary_en": "Learning the concept of promotion, its goals and means in marketing products.",
+          "key_ideas_ar": [
+            "مفهوم الترويج",
+            "أهداف الترويج",
+            "وسائل الترويج"
+          ],
+          "key_ideas_en": [
+            "Concept of promotion",
+            "Goals of promotion",
+            "Means of promotion"
+          ],
+          "keywords_ar": [
+            "الترويج",
+            "أهداف الترويج",
+            "وسائل الترويج",
+            "تسويق المنتجات"
+          ],
+          "keywords_en": [
+            "promotion",
+            "promotion goals",
+            "promotional tools",
+            "product marketing"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": "4-4",
+          "title": "مفهوم البيع الشخصي، وأهدافه، ومزاياه",
+          "title_en": "Personal selling: concept, goals and advantages",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "التعرف إلى البيع الشخصي وأهدافه ومزاياه بوصفه وسيلة ترويجية مباشرة.",
+          "summary_en": "Learning about personal selling, its goals and advantages as a direct promotional method.",
+          "key_ideas_ar": [
+            "مفهوم البيع الشخصي",
+            "أهداف البيع الشخصي",
+            "مزايا البيع الشخصي"
+          ],
+          "key_ideas_en": [
+            "Concept of personal selling",
+            "Goals of personal selling",
+            "Advantages of personal selling"
+          ],
+          "keywords_ar": [
+            "البيع الشخصي",
+            "مندوب المبيعات",
+            "مزايا البيع الشخصي",
+            "الترويج"
+          ],
+          "keywords_en": [
+            "personal selling",
+            "salesperson",
+            "advantages of personal selling",
+            "promotion"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": "4-5",
+          "title": "مفهوم العلاقات العامة، وخصائصها، وأهدافها، وأنشطتها",
+          "title_en": "Public relations: concept, characteristics, goals and activities",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "التعرف إلى العلاقات العامة وخصائصها وأهدافها وأنشطتها في المؤسسات.",
+          "summary_en": "Learning about public relations, its characteristics, goals and activities in organisations.",
+          "key_ideas_ar": [
+            "مفهوم العلاقات العامة",
+            "خصائص العلاقات العامة وأهدافها",
+            "أنشطة العلاقات العامة"
+          ],
+          "key_ideas_en": [
+            "Concept of public relations",
+            "Characteristics and goals of PR",
+            "PR activities"
+          ],
+          "keywords_ar": [
+            "العلاقات العامة",
+            "أنشطة العلاقات العامة",
+            "أهداف العلاقات العامة",
+            "الترويج"
+          ],
+          "keywords_en": [
+            "public relations",
+            "PR activities",
+            "PR goals",
+            "promotion"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": "4-6",
+          "title": "مفهوم التسويق المباشر، وعناصره، وأهدافه",
+          "title_en": "Direct marketing: concept, elements and goals",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "التعرف إلى التسويق المباشر وعناصره وأهدافه في الوصول إلى العملاء.",
+          "summary_en": "Learning about direct marketing, its elements and goals in reaching customers.",
+          "key_ideas_ar": [
+            "مفهوم التسويق المباشر",
+            "عناصر التسويق المباشر",
+            "أهداف التسويق المباشر"
+          ],
+          "key_ideas_en": [
+            "Concept of direct marketing",
+            "Elements of direct marketing",
+            "Goals of direct marketing"
+          ],
+          "keywords_ar": [
+            "التسويق المباشر",
+            "عناصر التسويق المباشر",
+            "التسويق",
+            "العملاء"
+          ],
+          "keywords_en": [
+            "direct marketing",
+            "elements of direct marketing",
+            "marketing",
+            "customers"
+          ],
+          "summary_low_confidence": true
+        }
+      ],
+      "end_page": null
+    }
+  ]
+}

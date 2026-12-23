@@ -1,0 +1,600 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 10,
+  "track": null,
+  "section": "الصف العاشر",
+  "subject": "اللغة العربية / المسار المهني",
+  "subject_en": "Arabic Language",
+  "language": "ar",
+  "book_title": "اللغة العربية - الصف العاشر - المسار المهني - الرزمة التعليمية",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/m/4094",
+  "pdf": "gaza/الصف العاشر/01 اللغة العربية - المسار المهني.pdf",
+  "page_count": 67,
+  "same_book_as": [],
+  "notes": "Units are untitled; each unit is a set of branch sections (reading, poetry, grammar, spelling, writing), listed here as lessons prefixed with the branch name. TOC on page 2 (printed page = PDF page; TOC mislabels every unit as الوحدة الأولى, unit boundaries taken from body openers). Each unit ends with an end-of-unit test (omitted).",
+  "units": [
+    {
+      "number": 1,
+      "title": null,
+      "title_en": "Unit 1",
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": null,
+          "title": "المطالعة: الكلمة مفتاح القلوب",
+          "title_en": "Reading: A word is the key to hearts",
+          "start_page": 4,
+          "end_page": 8,
+          "summary_ar": "نص مطالعة عن أثر الكلمة الطيبة في نجاح العلاقات بين الناس وتقوية العزائم وتطييب القلوب.",
+          "summary_en": "A reading text on how kind words help relationships succeed, lift people's spirits and win hearts.",
+          "key_ideas_ar": [
+            "أثر الكلمة الطيبة",
+            "آداب الحديث مع الناس",
+            "فهم النص وتحليله"
+          ],
+          "key_ideas_en": [
+            "The effect of kind words",
+            "Manners of speaking with people",
+            "Text comprehension"
+          ],
+          "keywords_ar": [
+            "الكلمة مفتاح القلوب",
+            "الكلمة الطيبة",
+            "مطالعة عاشر"
+          ],
+          "keywords_en": [
+            "kind words",
+            "reading comprehension",
+            "key to hearts"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "النص الشعري: مرثية بيت المقدس",
+          "title_en": "Poetry: Elegy for Jerusalem",
+          "start_page": 9,
+          "end_page": 10,
+          "summary_ar": "قصيدة للشاعر أبي المظفر الأبيوردي يرثي فيها بيت المقدس بعد احتلال الصليبيين له ويصور حال الأمة.",
+          "summary_en": "A poem by Abu al-Muzaffar al-Abiwardi lamenting Jerusalem after the Crusader occupation and depicting the state of the nation.",
+          "key_ideas_ar": [
+            "التعريف بالشاعر",
+            "مناسبة القصيدة",
+            "شرح الأبيات والصور الفنية"
+          ],
+          "key_ideas_en": [
+            "About the poet",
+            "Occasion of the poem",
+            "Explaining verses and imagery"
+          ],
+          "keywords_ar": [
+            "مرثية بيت المقدس",
+            "الأبيوردي",
+            "رثاء القدس",
+            "الحروب الصليبية"
+          ],
+          "keywords_en": [
+            "elegy for Jerusalem",
+            "al-Abiwardi",
+            "Crusades",
+            "Arabic poetry"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد اللغوية: الحال",
+          "title_en": "Grammar: The circumstantial accusative (al-hal)",
+          "start_page": 11,
+          "end_page": 14,
+          "summary_ar": "الحال: وصف منصوب يبين هيئة صاحبه وقت وقوع الفعل، وأنواعه وإعرابه.",
+          "summary_en": "The hal (circumstantial accusative): an accusative description showing the state of the noun at the time of the action, its forms and parsing.",
+          "key_ideas_ar": [
+            "تعريف الحال وصاحبه",
+            "الحال مفردة وجملة وشبه جملة",
+            "إعراب الحال"
+          ],
+          "key_ideas_en": [
+            "Definition of hal",
+            "Single-word, clause and phrase hal",
+            "Parsing hal"
+          ],
+          "keywords_ar": [
+            "الحال",
+            "صاحب الحال",
+            "إعراب الحال",
+            "نحو عاشر"
+          ],
+          "keywords_en": [
+            "hal",
+            "circumstantial accusative",
+            "Arabic grammar"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد اللغوية: اسم الآلة",
+          "title_en": "Grammar: The noun of instrument",
+          "start_page": 15,
+          "end_page": 16,
+          "summary_ar": "اسم الآلة: اسم مشتق يدل على أداة الفعل مثل مِشرط ومِنظار ومِحفظة، وأوزانه.",
+          "summary_en": "The noun of instrument: a derived noun naming the tool of an action, like mishrat and minzar, and its patterns.",
+          "key_ideas_ar": [
+            "تعريف اسم الآلة",
+            "أوزان اسم الآلة القياسية",
+            "اسم الآلة الجامد"
+          ],
+          "key_ideas_en": [
+            "Definition of noun of instrument",
+            "Its regular patterns",
+            "Non-derived instrument nouns"
+          ],
+          "keywords_ar": [
+            "اسم الآلة",
+            "أوزان اسم الآلة",
+            "مفعال مفعل مفعلة"
+          ],
+          "keywords_en": [
+            "noun of instrument",
+            "ism al-ala",
+            "Arabic morphology"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الإملاء",
+          "title_en": "Spelling",
+          "start_page": 17,
+          "end_page": 19,
+          "summary_ar": "تدريبات إملائية على كتابة التاء المفتوحة والمربوطة والهمزة المتوسطة وتمييز الكتابة الصحيحة.",
+          "summary_en": "Spelling exercises on open and tied ta', the medial hamza, and choosing the correct spelling.",
+          "key_ideas_ar": [
+            "التاء المفتوحة والمربوطة",
+            "الهمزة المتوسطة",
+            "تصحيح الأخطاء الإملائية"
+          ],
+          "key_ideas_en": [
+            "Open and tied ta'",
+            "Medial hamza",
+            "Correcting spelling mistakes"
+          ],
+          "keywords_ar": [
+            "التاء المربوطة والمفتوحة",
+            "إملاء",
+            "الهمزة"
+          ],
+          "keywords_en": [
+            "spelling",
+            "taa marbuta",
+            "hamza"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "التعبير: كتابة مقالة",
+          "title_en": "Writing: An essay",
+          "start_page": 17,
+          "end_page": 19,
+          "summary_ar": "كتابة مقالة أدبية في أحد الموضوعات المقترحة مع مراعاة عناصر المقالة.",
+          "summary_en": "Writing a literary essay on one of the suggested topics, following the parts of an essay.",
+          "key_ideas_ar": [
+            "عناصر المقالة: مقدمة وعرض وخاتمة",
+            "كتابة مقالة أدبية"
+          ],
+          "key_ideas_en": [
+            "Essay parts: intro, body, conclusion",
+            "Writing a literary essay"
+          ],
+          "keywords_ar": [
+            "كتابة مقالة",
+            "تعبير",
+            "مقالة أدبية"
+          ],
+          "keywords_en": [
+            "essay writing",
+            "composition",
+            "literary essay"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 19
+    },
+    {
+      "number": 2,
+      "title": null,
+      "title_en": "Unit 2",
+      "start_page": 20,
+      "lessons": [
+        {
+          "number": null,
+          "title": "المطالعة: السلامة المهنية",
+          "title_en": "Reading: Occupational safety",
+          "start_page": 20,
+          "end_page": 23,
+          "summary_ar": "مقال عن السلامة المهنية وأهميتها في حماية صحة العاملين ومنع الحوادث والإصابات في بيئة العمل.",
+          "summary_en": "An article on occupational safety and its role in protecting workers' health and preventing accidents and injuries at work.",
+          "key_ideas_ar": [
+            "مفهوم السلامة المهنية",
+            "القوانين والأنظمة لحماية العاملين",
+            "الوقاية من حوادث العمل"
+          ],
+          "key_ideas_en": [
+            "Meaning of occupational safety",
+            "Laws protecting workers",
+            "Preventing work accidents"
+          ],
+          "keywords_ar": [
+            "السلامة المهنية",
+            "الأمن والسلامة",
+            "حوادث العمل",
+            "مطالعة"
+          ],
+          "keywords_en": [
+            "occupational safety",
+            "workplace safety",
+            "work accidents"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "النص الشعري: أغنية ريفية",
+          "title_en": "Poetry: A rural song",
+          "start_page": 24,
+          "end_page": 27,
+          "summary_ar": "قصيدة \"أغنية ريفية\" تصور جمال الريف وحياة الفلاحين، مع شرحها وتحليل صورها.",
+          "summary_en": "The poem \"A Rural Song\" depicting the beauty of the countryside and farmers' life, with explanation and analysis of its imagery.",
+          "key_ideas_ar": [
+            "جمال الطبيعة الريفية",
+            "شرح الأبيات",
+            "الصور الفنية"
+          ],
+          "key_ideas_en": [
+            "Beauty of the countryside",
+            "Explaining the verses",
+            "Poetic imagery"
+          ],
+          "keywords_ar": [
+            "أغنية ريفية",
+            "الريف",
+            "قصيدة",
+            "شعر"
+          ],
+          "keywords_en": [
+            "rural song",
+            "countryside poem",
+            "Arabic poetry"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد اللغوية: النداء",
+          "title_en": "Grammar: The vocative",
+          "start_page": 28,
+          "end_page": 33,
+          "summary_ar": "أسلوب النداء: أدواته وأنواع المنادى وإعرابه.",
+          "summary_en": "The vocative: its particles, types of the addressed noun, and how it is parsed.",
+          "key_ideas_ar": [
+            "أدوات النداء",
+            "أنواع المنادى",
+            "إعراب المنادى"
+          ],
+          "key_ideas_en": [
+            "Vocative particles",
+            "Types of munada",
+            "Parsing the munada"
+          ],
+          "keywords_ar": [
+            "النداء",
+            "المنادى",
+            "أدوات النداء",
+            "يا"
+          ],
+          "keywords_en": [
+            "vocative",
+            "munada",
+            "Arabic grammar"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 33
+    },
+    {
+      "number": 3,
+      "title": null,
+      "title_en": "Unit 3",
+      "start_page": 34,
+      "lessons": [
+        {
+          "number": null,
+          "title": "المطالعة: آداب اجتماعية",
+          "title_en": "Reading: Social etiquette",
+          "start_page": 34,
+          "end_page": 36,
+          "summary_ar": "أحاديث تتناول آدابًا اجتماعية تحفظ تماسك المجتمع وتنشر المحبة والفضيلة.",
+          "summary_en": "Hadiths on social manners that keep society united and spread love and virtue.",
+          "key_ideas_ar": [
+            "الآداب الاجتماعية",
+            "أثر الأخلاق في المجتمع"
+          ],
+          "key_ideas_en": [
+            "Social manners",
+            "Role of morals in society"
+          ],
+          "keywords_ar": [
+            "آداب اجتماعية",
+            "الأخلاق",
+            "الأحاديث"
+          ],
+          "keywords_en": [
+            "social etiquette",
+            "manners",
+            "morals"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "النص الشعري: الأرض",
+          "title_en": "Poetry: The land",
+          "start_page": 37,
+          "end_page": 40,
+          "summary_ar": "قصيدة عن الأرض وارتباط الإنسان الفلسطيني بها، مع شرحها وتحليلها.",
+          "summary_en": "A poem about the land and the Palestinian's bond with it, with explanation and analysis.",
+          "key_ideas_ar": [
+            "حب الأرض والتمسك بها",
+            "شرح الأبيات",
+            "الصور الفنية"
+          ],
+          "key_ideas_en": [
+            "Love of and attachment to the land",
+            "Explaining verses",
+            "Imagery"
+          ],
+          "keywords_ar": [
+            "قصيدة الأرض",
+            "الأرض",
+            "شعر وطني"
+          ],
+          "keywords_en": [
+            "the land poem",
+            "homeland",
+            "Arabic poetry"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد اللغوية: الاستثناء",
+          "title_en": "Grammar: Exception",
+          "start_page": 41,
+          "end_page": 45,
+          "summary_ar": "الاستثناء: أدواته إلا وغير وسوى، وحكم المستثنى في الكلام التام المثبت والمنفي والناقص.",
+          "summary_en": "Exception: the particles illa, ghayr and siwa, and the case of the excepted noun in affirmative, negative and incomplete sentences.",
+          "key_ideas_ar": [
+            "أدوات الاستثناء",
+            "حكم المستثنى بإلا",
+            "إعراب غير وسوى"
+          ],
+          "key_ideas_en": [
+            "Exception particles",
+            "Case after illa",
+            "Parsing ghayr and siwa"
+          ],
+          "keywords_ar": [
+            "الاستثناء",
+            "المستثنى",
+            "إلا غير سوى"
+          ],
+          "keywords_en": [
+            "exception",
+            "istithna",
+            "illa",
+            "Arabic grammar"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الإملاء: علامات الترقيم",
+          "title_en": "Spelling: Punctuation marks",
+          "start_page": 46,
+          "end_page": 46,
+          "summary_ar": "تدريبات على الاستثناء وعلامات الترقيم ومواضع استعمالها.",
+          "summary_en": "Exercises on exception, and punctuation marks and where to use them.",
+          "key_ideas_ar": [
+            "علامات الترقيم",
+            "مواضع استعمالها",
+            "تدريبات الاستثناء"
+          ],
+          "key_ideas_en": [
+            "Punctuation marks",
+            "When to use them",
+            "Exception exercises"
+          ],
+          "keywords_ar": [
+            "علامات الترقيم",
+            "الفاصلة",
+            "النقطة"
+          ],
+          "keywords_en": [
+            "punctuation",
+            "comma",
+            "full stop"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "التعبير: كتابة سيرة ذاتية",
+          "title_en": "Writing: A CV / autobiography",
+          "start_page": 47,
+          "end_page": 49,
+          "summary_ar": "كتابة السيرة الذاتية: تعريفها وأهميتها في الحصول على عمل وعناصرها.",
+          "summary_en": "Writing a CV: its definition, importance for getting a job, and its sections.",
+          "key_ideas_ar": [
+            "تعريف السيرة الذاتية",
+            "عناصرها",
+            "كتابة سيرة ذاتية"
+          ],
+          "key_ideas_en": [
+            "What a CV is",
+            "CV sections",
+            "Writing a CV"
+          ],
+          "keywords_ar": [
+            "السيرة الذاتية",
+            "سي في",
+            "كتابة سيرة ذاتية"
+          ],
+          "keywords_en": [
+            "CV",
+            "resume",
+            "autobiography writing"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 49
+    },
+    {
+      "number": 4,
+      "title": null,
+      "title_en": "Unit 4",
+      "start_page": 50,
+      "lessons": [
+        {
+          "number": null,
+          "title": "المطالعة: هكذا لقي الله عمر",
+          "title_en": "Reading: Thus Umar met God (play)",
+          "start_page": 50,
+          "end_page": 58,
+          "summary_ar": "مسرحية للأديب علي أحمد باكثير تصور مقتل الخليفة عمر بن الخطاب، مع التعريف بالكاتب وتحليل النص.",
+          "summary_en": "A play by Ali Ahmad Bakathir depicting the death of Caliph Umar ibn al-Khattab, with the author's biography and analysis.",
+          "key_ideas_ar": [
+            "التعريف بالكاتب",
+            "فن المسرحية",
+            "شخصيات النص وأحداثه"
+          ],
+          "key_ideas_en": [
+            "About the author",
+            "The play as a genre",
+            "Characters and events"
+          ],
+          "keywords_ar": [
+            "هكذا لقي الله عمر",
+            "باكثير",
+            "مسرحية",
+            "عمر بن الخطاب"
+          ],
+          "keywords_en": [
+            "Umar ibn al-Khattab",
+            "Bakathir",
+            "play",
+            "drama"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "النص الشعري: يا ليل الصب",
+          "title_en": "Poetry: O night of the lover",
+          "start_page": 59,
+          "end_page": 61,
+          "summary_ar": "قصيدة \"يا ليل الصب\" للحصري القيرواني في الغزل والشوق، مع التعريف بالشاعر وشرح الأبيات.",
+          "summary_en": "The poem \"Ya Layl al-Sabb\" by al-Husri al-Qayrawani about love and longing, with the poet's biography and explanation.",
+          "key_ideas_ar": [
+            "التعريف بالشاعر",
+            "شرح الأبيات",
+            "العاطفة والصور الفنية"
+          ],
+          "key_ideas_en": [
+            "About the poet",
+            "Explaining verses",
+            "Emotion and imagery"
+          ],
+          "keywords_ar": [
+            "يا ليل الصب",
+            "الحصري القيرواني",
+            "غزل"
+          ],
+          "keywords_en": [
+            "Ya Layl al-Sabb",
+            "al-Husri",
+            "love poetry"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد اللغوية: اسما الزمان والمكان",
+          "title_en": "Grammar: Nouns of time and place",
+          "start_page": 62,
+          "end_page": 64,
+          "summary_ar": "اسما الزمان والمكان: اشتقاقهما وأوزانهما مثل مَنشأ ومَوسم ومَجرى.",
+          "summary_en": "Nouns of time and place: how they are derived and their patterns, like mansha', mawsim and majra.",
+          "key_ideas_ar": [
+            "تعريف اسمي الزمان والمكان",
+            "أوزانهما من الثلاثي",
+            "صوغهما من غير الثلاثي"
+          ],
+          "key_ideas_en": [
+            "Definition",
+            "Patterns from three-letter verbs",
+            "Forming them from longer verbs"
+          ],
+          "keywords_ar": [
+            "اسم الزمان",
+            "اسم المكان",
+            "مفعل مفعل"
+          ],
+          "keywords_en": [
+            "noun of time",
+            "noun of place",
+            "Arabic morphology"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "التعبير: كتابة تقرير",
+          "title_en": "Writing: A report",
+          "start_page": 65,
+          "end_page": 67,
+          "summary_ar": "كتابة التقرير: مفهومه ومجالاته وعناصره وخطوات إعداده.",
+          "summary_en": "Writing a report: its meaning, fields, parts and steps of preparation.",
+          "key_ideas_ar": [
+            "مفهوم التقرير",
+            "مجالات التقرير",
+            "خطوات كتابة التقرير"
+          ],
+          "key_ideas_en": [
+            "What a report is",
+            "Types of reports",
+            "Steps for writing"
+          ],
+          "keywords_ar": [
+            "كتابة تقرير",
+            "التقرير",
+            "تعبير"
+          ],
+          "keywords_en": [
+            "report writing",
+            "report",
+            "composition"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 67
+    }
+  ]
+}

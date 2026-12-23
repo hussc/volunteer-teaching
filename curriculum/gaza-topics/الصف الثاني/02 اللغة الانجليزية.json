@@ -1,0 +1,1486 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 2,
+  "track": null,
+  "section": "الصف الثاني",
+  "subject": "اللغة الانجليزية",
+  "subject_en": "English",
+  "language": "en",
+  "book_title": "English for Palestine – Grade 2 (New Edition)",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/storage/app/gaza/subjects/%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%20%D9%A2%20%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9%20%D8%BA%D8%B2%D8%A9.pdf",
+  "pdf": "gaza/الصف الثاني/02 اللغة الانجليزية.pdf",
+  "page_count": 59,
+  "same_book_as": [],
+  "notes": "Condensed package: 14 units, each 3 one-page 'periods' (Period 1-3). After every block of units there are 'Blended learning module' worksheet pages (pp. 16-19 for units 1-4, 29-31 for 5-7, 44-47 for 8-11, 57-59 for 12-14). Unit objectives on p. 3: name/age, I/he/she, garden, body parts; instructions, living room, prepositions, town; likes/activities, transport, classroom items, clothes and colours; family members, where people come from, birthdays. Unit 12 Period 3 (p. 50) is misprinted 'Period 2'. Year not printed; 2024 package assumed.",
+  "units": [
+    {
+      "number": 1,
+      "title": "Hi, I'm ...",
+      "title_en": "Hi, I'm ...",
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 4,
+          "end_page": 4,
+          "summary_ar": "التعريف بالنفس بالإنجليزية وقول الاسم، والعدّ من 1 إلى 10، والتعرّف على الحرفين A وC.",
+          "summary_en": "Introducing yourself in English and saying your name, counting 1 to 10, and recognising the letters A and C.",
+          "key_ideas_ar": [
+            "قول \"Hi, I'm\" و\"My name's\"",
+            "السؤال عن الاسم What's your name",
+            "الأعداد من 1 إلى 10"
+          ],
+          "key_ideas_en": [
+            "Saying \"Hi, I'm...\" and \"My name's...\"",
+            "Asking \"What's your name?\"",
+            "Numbers 1 to 10"
+          ],
+          "keywords_ar": [
+            "التعريف بالنفس",
+            "ما اسمك بالانجليزي",
+            "الأعداد 1-10",
+            "حرف A"
+          ],
+          "keywords_en": [
+            "introduce yourself",
+            "what's your name",
+            "numbers 1-10",
+            "hi I'm",
+            "letter A"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 5,
+          "end_page": 5,
+          "summary_ar": "التمييز بين ولد وبنت واستخدام He's وShe's، وتمييز الحرفين A وC الكبيرين والصغيرين.",
+          "summary_en": "Telling boy from girl using I'm, He's and She's, and recognising capital and small A and C.",
+          "key_ideas_ar": [
+            "كلمتا boy وgirl",
+            "استخدام He's وShe's",
+            "الحروف الكبيرة والصغيرة A a C c"
+          ],
+          "key_ideas_en": [
+            "The words boy and girl",
+            "Using He's and She's",
+            "Capital and small letters A a C c"
+          ],
+          "keywords_ar": [
+            "ولد وبنت بالانجليزي",
+            "he she",
+            "حرف C",
+            "حروف كبيرة وصغيرة"
+          ],
+          "keywords_en": [
+            "boy girl",
+            "he's she's",
+            "letter C",
+            "capital and small letters"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 6,
+          "end_page": 6,
+          "summary_ar": "رسم النفس والصديق والكتابة عنهما، وتتبّع كتابة الحرفين A وC.",
+          "summary_en": "Drawing yourself and a friend and writing about them, and tracing the letters A and C.",
+          "key_ideas_ar": [
+            "قول This is me وThis is my friend",
+            "استخدام His/Her name's",
+            "كتابة الحروف A وC"
+          ],
+          "key_ideas_en": [
+            "Saying \"This is me\" and \"This is my friend\"",
+            "Using His/Her name's",
+            "Writing the letters A and C"
+          ],
+          "keywords_ar": [
+            "صديقي بالانجليزي",
+            "this is me",
+            "his her",
+            "كتابة حرف A"
+          ],
+          "keywords_en": [
+            "my friend",
+            "this is me",
+            "his her name",
+            "trace letters"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 6
+    },
+    {
+      "number": 2,
+      "title": "In the kitchen",
+      "title_en": "In the kitchen",
+      "start_page": 7,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 7,
+          "end_page": 7,
+          "summary_ar": "أسماء الأطعمة في المطبخ وقول ما أحبّه، والأعداد 11 إلى 13، والحرفان E وO.",
+          "summary_en": "Food words in the kitchen and saying what you like, numbers 11 to 13, and the letters E and O.",
+          "key_ideas_ar": [
+            "السؤال What do you like وجواب I like",
+            "الأعداد 11 و12 و13",
+            "الحرفان E وO"
+          ],
+          "key_ideas_en": [
+            "Asking \"What do you like?\" and answering \"I like...\"",
+            "Numbers 11, 12, 13",
+            "Letters E and O"
+          ],
+          "keywords_ar": [
+            "الطعام بالانجليزي",
+            "أنا أحب",
+            "المطبخ",
+            "الأعداد 11 12 13"
+          ],
+          "keywords_en": [
+            "food",
+            "I like",
+            "kitchen",
+            "numbers 11 12 13",
+            "letter E O"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 8,
+          "end_page": 8,
+          "summary_ar": "قراءة جمل بسيطة عن الأطعمة المحبوبة ومطابقتها بالصور، والعدّ حتى 13.",
+          "summary_en": "Reading simple sentences about favourite foods and matching them to pictures, and counting to 13.",
+          "key_ideas_ar": [
+            "قراءة جمل I like chicken/rice/fish",
+            "مطابقة الكلمة بالصورة",
+            "العدّ من 1 إلى 13"
+          ],
+          "key_ideas_en": [
+            "Reading \"I like chicken/rice/fish\"",
+            "Matching words to pictures",
+            "Counting 1 to 13"
+          ],
+          "keywords_ar": [
+            "أطعمة بالانجليزي",
+            "دجاج سمك أرز",
+            "أحب الكنافة",
+            "مطابقة"
+          ],
+          "keywords_en": [
+            "I like chicken",
+            "rice fish salad",
+            "food words",
+            "read and match"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 9,
+          "end_page": 9,
+          "summary_ar": "التحدث عمّا يحبّه شخص آخر باستخدام He likes وShe likes مع أسماء الفواكه والأطعمة.",
+          "summary_en": "Talking about what someone else likes using He likes / She likes with fruit and food words.",
+          "key_ideas_ar": [
+            "استخدام He likes وShe likes",
+            "أسماء فواكه مثل apples وoranges وdates",
+            "الربط بـ and"
+          ],
+          "key_ideas_en": [
+            "Using He likes / She likes",
+            "Fruit words such as apples, oranges, dates",
+            "Joining with \"and\""
+          ],
+          "keywords_ar": [
+            "هو يحب هي تحب",
+            "فواكه بالانجليزي",
+            "تفاح برتقال",
+            "he likes"
+          ],
+          "keywords_en": [
+            "he likes she likes",
+            "fruit",
+            "apples oranges",
+            "ice cream"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 9
+    },
+    {
+      "number": 3,
+      "title": "In the garden",
+      "title_en": "In the garden",
+      "start_page": 10,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 10,
+          "end_page": 10,
+          "summary_ar": "مفردات الحديقة والأعداد 14 إلى 16، والحروف D وG وQ.",
+          "summary_en": "Garden words, numbers 14 to 16, and the letters D, G and Q.",
+          "key_ideas_ar": [
+            "أسماء أشياء في الحديقة",
+            "الأعداد 14 و15 و16",
+            "الحروف D وG وQ"
+          ],
+          "key_ideas_en": [
+            "Things in the garden",
+            "Numbers 14, 15, 16",
+            "Letters D, G and Q"
+          ],
+          "keywords_ar": [
+            "الحديقة بالانجليزي",
+            "الأعداد 14 15 16",
+            "حرف D",
+            "حرف G"
+          ],
+          "keywords_en": [
+            "garden",
+            "numbers 14 15 16",
+            "letter D G Q"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 11,
+          "end_page": 11,
+          "summary_ar": "عدّ الحيوانات والنباتات في الحديقة وكتابة كلمات مثل bee وbird وflower وbutterfly.",
+          "summary_en": "Counting garden animals and plants and writing words like bee, bird, flower and butterfly.",
+          "key_ideas_ar": [
+            "كلمات bee وbird وbutterfly وflower وtree",
+            "العدّ والقول",
+            "إكمال الحرف الأول من الكلمة"
+          ],
+          "key_ideas_en": [
+            "Words bee, bird, butterfly, flower, tree",
+            "Counting and saying",
+            "Completing the first letter of a word"
+          ],
+          "keywords_ar": [
+            "نحلة فراشة بالانجليزي",
+            "طائر زهرة",
+            "حيوانات الحديقة",
+            "العد"
+          ],
+          "keywords_en": [
+            "bee bird butterfly",
+            "flower tree",
+            "garden animals",
+            "count"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 12,
+          "end_page": 12,
+          "summary_ar": "جمع الأشياء في الحديقة بالعدّ والكتابة، وتتبّع الحروف D وG وQ.",
+          "summary_en": "Adding garden things by counting and writing, and tracing the letters D, G and Q.",
+          "key_ideas_ar": [
+            "الجمع بالعدّ (flowers, birds, bees)",
+            "صيغة الجمع بإضافة s",
+            "كتابة الحروف D وG وQ"
+          ],
+          "key_ideas_en": [
+            "Adding by counting (flowers, birds, bees)",
+            "Plurals with -s",
+            "Writing D, G and Q"
+          ],
+          "keywords_ar": [
+            "جمع بالانجليزي",
+            "زهور طيور",
+            "كتابة حرف Q",
+            "الجمع s"
+          ],
+          "keywords_en": [
+            "plural s",
+            "flowers birds bees",
+            "trace letters D G Q"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 12
+    },
+    {
+      "number": 4,
+      "title": "My body",
+      "title_en": "My body",
+      "start_page": 13,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 13,
+          "end_page": 13,
+          "summary_ar": "أسماء أجزاء الجسم وأمر Touch your...، والأعداد 17 إلى 20، والحروف I وL وT.",
+          "summary_en": "Body parts and the instruction \"Touch your...\", numbers 17 to 20, and the letters I, L and T.",
+          "key_ideas_ar": [
+            "أجزاء الجسم",
+            "أمر Touch your",
+            "الأعداد من 11 إلى 20",
+            "الحروف I وL وT"
+          ],
+          "key_ideas_en": [
+            "Parts of the body",
+            "\"Touch your...\" instructions",
+            "Numbers 11 to 20",
+            "Letters I, L and T"
+          ],
+          "keywords_ar": [
+            "أجزاء الجسم بالانجليزي",
+            "المس",
+            "الأعداد 17 18 19 20",
+            "حرف T"
+          ],
+          "keywords_en": [
+            "my body",
+            "touch your",
+            "body parts",
+            "numbers 17-20"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 14,
+          "end_page": 14,
+          "summary_ar": "أسماء أجزاء الوجه والرأس مثل hair وear وeye وnose وmouth، ومطابقة الحروف الكبيرة بالصغيرة.",
+          "summary_en": "Face and head words like hair, ear, eye, nose and mouth, and matching capital and small letters.",
+          "key_ideas_ar": [
+            "كلمات hair وear وeye وnose وmouth وshoulder",
+            "جملة You have a...",
+            "مطابقة الحروف الكبيرة والصغيرة"
+          ],
+          "key_ideas_en": [
+            "Words hair, ear, eye, nose, mouth, shoulder",
+            "\"You have a...\"",
+            "Matching capital and small letters"
+          ],
+          "keywords_ar": [
+            "الوجه بالانجليزي",
+            "عين أنف فم",
+            "أذن شعر",
+            "لديك"
+          ],
+          "keywords_en": [
+            "face parts",
+            "eye nose mouth",
+            "ear hair",
+            "you have a"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 15,
+          "end_page": 19,
+          "summary_ar": "وصف الجسم بجمل I have وYou have مع الأعداد مثل two hands وfive fingers، وتتبّع الحروف I وL وT.",
+          "summary_en": "Describing the body with \"I have / You have\" and numbers like two hands and five fingers, and tracing I, L and T.",
+          "key_ideas_ar": [
+            "جملة I have... وYou have...",
+            "أجزاء الجسم مع الأعداد",
+            "كتابة الحروف i وl وt"
+          ],
+          "key_ideas_en": [
+            "\"I have...\" and \"You have...\"",
+            "Body parts with numbers",
+            "Writing i, l and t"
+          ],
+          "keywords_ar": [
+            "لدي بالانجليزي",
+            "يدين أصابع",
+            "رأس ساقين",
+            "i have"
+          ],
+          "keywords_en": [
+            "I have",
+            "hands fingers",
+            "head legs",
+            "body parts"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 19
+    },
+    {
+      "number": 5,
+      "title": "Jump!",
+      "title_en": "Jump!",
+      "start_page": 20,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 20,
+          "end_page": 20,
+          "summary_ar": "أفعال الحركة والأوامر البسيطة ولعبة \"علي يقول\"، والحروف M وN وR.",
+          "summary_en": "Action words and simple commands with the game \"Ali says\", and the letters M, N and R.",
+          "key_ideas_ar": [
+            "أوامر الحركة مثل jump وclap",
+            "لعبة Ali says",
+            "الحروف M وN وR"
+          ],
+          "key_ideas_en": [
+            "Action commands like jump and clap",
+            "The \"Ali says\" game",
+            "Letters M, N and R"
+          ],
+          "keywords_ar": [
+            "أفعال الحركة",
+            "اقفز",
+            "أوامر بالانجليزي",
+            "حرف M N R"
+          ],
+          "keywords_en": [
+            "jump",
+            "action words",
+            "commands",
+            "Simon says",
+            "letter M N R"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 21,
+          "end_page": 21,
+          "summary_ar": "قراءة وكتابة الأوامر مثل Open your hands وSit down وStand up، والتمييز بين M وN وR.",
+          "summary_en": "Reading and writing commands like Open your hands, Sit down and Stand up, and telling M, N and R apart.",
+          "key_ideas_ar": [
+            "أوامر open وclose وsit down وstand up",
+            "أفعال hop وclap وjump",
+            "تمييز الحروف M وN وR"
+          ],
+          "key_ideas_en": [
+            "Commands open, close, sit down, stand up",
+            "Verbs hop, clap, jump",
+            "Telling M, N, R apart"
+          ],
+          "keywords_ar": [
+            "اجلس قف",
+            "افتح أغلق",
+            "أوامر",
+            "صفق"
+          ],
+          "keywords_en": [
+            "sit down stand up",
+            "open close",
+            "hop clap",
+            "commands"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 22,
+          "end_page": 22,
+          "summary_ar": "الأوامر المثبتة والمنفية باستخدام Don't، مثل Don't jump وDon't come here.",
+          "summary_en": "Positive and negative commands using Don't, like Don't jump and Don't come here.",
+          "key_ideas_ar": [
+            "النهي باستخدام Don't",
+            "أوامر come here وgo there",
+            "فتح وإغلاق النافذة"
+          ],
+          "key_ideas_en": [
+            "Negative commands with Don't",
+            "Commands come here and go there",
+            "Open/close the window"
+          ],
+          "keywords_ar": [
+            "لا تفعل بالانجليزي",
+            "don't",
+            "تعال هنا",
+            "أوامر النفي"
+          ],
+          "keywords_en": [
+            "don't",
+            "negative commands",
+            "come here",
+            "go there"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 22
+    },
+    {
+      "number": 6,
+      "title": "My home",
+      "title_en": "My home",
+      "start_page": 23,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 23,
+          "end_page": 23,
+          "summary_ar": "أسماء أشياء البيت والسؤال What's this? والجواب It's a...، والحروف J وU وY.",
+          "summary_en": "Things in the home, asking \"What's this?\" and answering \"It's a...\", and the letters J, U and Y.",
+          "key_ideas_ar": [
+            "أثاث وأغراض البيت",
+            "السؤال What's this وجواب It's a",
+            "الحروف J وU وY"
+          ],
+          "key_ideas_en": [
+            "Furniture and things at home",
+            "\"What's this?\" / \"It's a...\"",
+            "Letters J, U and Y"
+          ],
+          "keywords_ar": [
+            "البيت بالانجليزي",
+            "ما هذا",
+            "أثاث",
+            "حرف J U Y"
+          ],
+          "keywords_en": [
+            "my home",
+            "what's this",
+            "furniture",
+            "it's a"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 24,
+          "end_page": 24,
+          "summary_ar": "وصف مكان الأشياء في البيت بحروف الجر in وon وunder.",
+          "summary_en": "Describing where things are at home with in, on and under.",
+          "key_ideas_ar": [
+            "حروف الجر in وon وunder",
+            "كلمات sofa وtable وrug وcomputer وtelephone",
+            "قراءة جمل المكان"
+          ],
+          "key_ideas_en": [
+            "Prepositions in, on, under",
+            "Words sofa, table, rug, computer, telephone",
+            "Reading location sentences"
+          ],
+          "keywords_ar": [
+            "حروف الجر بالانجليزي",
+            "في على تحت",
+            "in on under",
+            "أين"
+          ],
+          "keywords_en": [
+            "in on under",
+            "prepositions",
+            "where is",
+            "sofa table"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 25,
+          "end_page": 25,
+          "summary_ar": "كتابة جمل عن الأماكن بحروف in وon وunder، وتتبّع الحروف J وU وY.",
+          "summary_en": "Writing place sentences with in, on and under, and tracing the letters J, U and Y.",
+          "key_ideas_ar": [
+            "استخدام in وon وunder",
+            "كلمات bed وbag وtable",
+            "كتابة الحروف J وU وY"
+          ],
+          "key_ideas_en": [
+            "Using in, on, under",
+            "Words bed, bag, table",
+            "Writing J, U and Y"
+          ],
+          "keywords_ar": [
+            "in on under",
+            "كتابة حرف Y",
+            "حروف الجر",
+            "على الطاولة"
+          ],
+          "keywords_en": [
+            "in on under",
+            "prepositions",
+            "trace J U Y"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 25
+    },
+    {
+      "number": 7,
+      "title": "My town",
+      "title_en": "My town",
+      "start_page": 26,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 26,
+          "end_page": 26,
+          "summary_ar": "أماكن في المدينة والسؤال What's this? والجواب This is the...، والحروف V وW وX.",
+          "summary_en": "Places in town, asking \"What's this?\" and answering \"This is the...\", and the letters V, W and X.",
+          "key_ideas_ar": [
+            "أماكن المدينة",
+            "جملة This is the...",
+            "الحروف V وW وX"
+          ],
+          "key_ideas_en": [
+            "Places in town",
+            "\"This is the...\"",
+            "Letters V, W and X"
+          ],
+          "keywords_ar": [
+            "مدينتي بالانجليزي",
+            "أماكن",
+            "حرف V W X"
+          ],
+          "keywords_en": [
+            "my town",
+            "places",
+            "this is the",
+            "letter W"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 27,
+          "end_page": 27,
+          "summary_ar": "كتابة أسماء الأماكن مثل house وpark وshop وplayground، وتمييز الحروف V وW وX.",
+          "summary_en": "Writing place words like house, park, shop and playground, and finding V, W and X.",
+          "key_ideas_ar": [
+            "كلمات house وpark وshop وplayground",
+            "أصوات p وh وsh",
+            "تمييز V وW وX"
+          ],
+          "key_ideas_en": [
+            "Words house, park, shop, playground",
+            "Sounds p, h, sh",
+            "Finding V, W, X"
+          ],
+          "keywords_ar": [
+            "بيت حديقة دكان",
+            "ملعب",
+            "أماكن المدينة",
+            "أصوات الحروف"
+          ],
+          "keywords_en": [
+            "house park shop",
+            "playground",
+            "places",
+            "phonics"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 28,
+          "end_page": 31,
+          "summary_ar": "قول أين يوجد الشخص باستخدام He's at وShe's at وحروف الجر next to وbetween.",
+          "summary_en": "Saying where someone is with He's at / She's at and the prepositions next to and between.",
+          "key_ideas_ar": [
+            "جملة She's at the park",
+            "حروف الجر at وnext to وbetween",
+            "أماكن المدينة"
+          ],
+          "key_ideas_en": [
+            "\"She's at the park\"",
+            "Prepositions at, next to, between",
+            "Town places"
+          ],
+          "keywords_ar": [
+            "أين هو",
+            "بجانب بين",
+            "في الحديقة",
+            "at the park"
+          ],
+          "keywords_en": [
+            "she's at the",
+            "next to",
+            "between",
+            "where is he"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 31
+    },
+    {
+      "number": 8,
+      "title": "My hobbies",
+      "title_en": "My hobbies",
+      "start_page": 32,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 32,
+          "end_page": 32,
+          "summary_ar": "الهوايات والسؤال What do you like? والجواب I like playing...",
+          "summary_en": "Hobbies, asking \"What do you like?\" and answering \"I like playing...\".",
+          "key_ideas_ar": [
+            "أسماء الهوايات",
+            "جملة I like + فعل بـ ing",
+            "السؤال What do you like"
+          ],
+          "key_ideas_en": [
+            "Hobby words",
+            "\"I like\" + -ing verb",
+            "Asking \"What do you like?\""
+          ],
+          "keywords_ar": [
+            "هواياتي بالانجليزي",
+            "أحب لعب كرة القدم",
+            "هوايات",
+            "i like playing"
+          ],
+          "keywords_en": [
+            "my hobbies",
+            "I like playing football",
+            "hobbies",
+            "what do you like"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 33,
+          "end_page": 33,
+          "summary_ar": "التحدث عن هوايات الآخرين باستخدام He likes وShe likes مثل swimming وsinging وreading.",
+          "summary_en": "Talking about others' hobbies with He likes / She likes, e.g. swimming, singing and reading.",
+          "key_ideas_ar": [
+            "He likes وShe likes + ing",
+            "هوايات swimming وsinging وdancing وreading",
+            "مطابقة الجمل بالصور"
+          ],
+          "key_ideas_en": [
+            "He likes / She likes + -ing",
+            "Hobbies swimming, singing, dancing, reading",
+            "Matching sentences to pictures"
+          ],
+          "keywords_ar": [
+            "السباحة الغناء",
+            "القراءة الرقص",
+            "هو يحب",
+            "هوايات"
+          ],
+          "keywords_en": [
+            "swimming singing",
+            "reading dancing",
+            "he likes",
+            "she likes"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 34,
+          "end_page": 34,
+          "summary_ar": "اختيار الضمير الصحيح I وWe وHe وShe مع like وlikes في جمل الهوايات.",
+          "summary_en": "Choosing the right pronoun I, We, He or She with like or likes in hobby sentences.",
+          "key_ideas_ar": [
+            "الضمائر I وWe وHe وShe",
+            "like مع I وWe وlikes مع He وShe",
+            "قراءة جمل الهوايات"
+          ],
+          "key_ideas_en": [
+            "Pronouns I, We, He, She",
+            "like with I/We and likes with He/She",
+            "Reading hobby sentences"
+          ],
+          "keywords_ar": [
+            "like likes",
+            "الضمائر",
+            "نحن نحب",
+            "الرسم"
+          ],
+          "keywords_en": [
+            "like or likes",
+            "pronouns",
+            "we like",
+            "drawing"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 34
+    },
+    {
+      "number": 9,
+      "title": "Transport",
+      "title_en": "Transport",
+      "start_page": 35,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 35,
+          "end_page": 35,
+          "summary_ar": "أسماء وسائل النقل والسؤال What's this? والجواب It's a...",
+          "summary_en": "Names of transport and asking \"What's this?\" – \"It's a...\".",
+          "key_ideas_ar": [
+            "وسائل النقل",
+            "السؤال What's this",
+            "جواب It's a..."
+          ],
+          "key_ideas_en": [
+            "Means of transport",
+            "\"What's this?\"",
+            "\"It's a...\""
+          ],
+          "keywords_ar": [
+            "المواصلات بالانجليزي",
+            "سيارة باص",
+            "وسائل النقل"
+          ],
+          "keywords_en": [
+            "transport",
+            "car bus",
+            "what's this",
+            "vehicles"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 36,
+          "end_page": 36,
+          "summary_ar": "وصف وسائل النقل بالألوان مثل a red plane وa blue bike.",
+          "summary_en": "Describing transport with colours, e.g. a red plane, a blue bike.",
+          "key_ideas_ar": [
+            "وسائل النقل train وplane وship وbus وbike وcar وvan",
+            "الألوان",
+            "الصفة قبل الاسم"
+          ],
+          "key_ideas_en": [
+            "Transport words train, plane, ship, bus, bike, car, van",
+            "Colours",
+            "Adjective before the noun"
+          ],
+          "keywords_ar": [
+            "قطار طائرة سفينة",
+            "دراجة",
+            "الألوان بالانجليزي",
+            "سيارة حمراء"
+          ],
+          "keywords_en": [
+            "train plane ship",
+            "bike van",
+            "colours",
+            "a red car"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 37,
+          "end_page": 37,
+          "summary_ar": "وصف السرعة باستخدام fast وslow وvery.",
+          "summary_en": "Describing speed using fast, slow and very.",
+          "key_ideas_ar": [
+            "الصفتان fast وslow",
+            "استخدام very",
+            "قراءة وتلوين حسب الجملة"
+          ],
+          "key_ideas_en": [
+            "Adjectives fast and slow",
+            "Using very",
+            "Read and colour"
+          ],
+          "keywords_ar": [
+            "سريع بطيء",
+            "fast slow",
+            "جدا very",
+            "السيارة سريعة"
+          ],
+          "keywords_en": [
+            "fast slow",
+            "very fast",
+            "the car is fast"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 37
+    },
+    {
+      "number": 10,
+      "title": "Let's find out!",
+      "title_en": "Let's find out!",
+      "start_page": 38,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 38,
+          "end_page": 38,
+          "summary_ar": "أدوات المدرسة والسؤال What can you see? والجواب I can see a...",
+          "summary_en": "School things, asking \"What can you see?\" and answering \"I can see a...\".",
+          "key_ideas_ar": [
+            "السؤال What can you see",
+            "جملة I can see a...",
+            "أدوات مثل flag وpen"
+          ],
+          "key_ideas_en": [
+            "\"What can you see?\"",
+            "\"I can see a...\"",
+            "Objects like flag and pen"
+          ],
+          "keywords_ar": [
+            "ماذا ترى",
+            "أرى قلم",
+            "أدوات المدرسة",
+            "علم"
+          ],
+          "keywords_en": [
+            "what can you see",
+            "I can see",
+            "school things",
+            "flag pen"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 39,
+          "end_page": 39,
+          "summary_ar": "أسماء أدوات الصف والحاسوب واستخدام a وan، مثل keyboard وmouse وruler وan eraser.",
+          "summary_en": "Classroom and computer objects and using a or an, e.g. keyboard, mouse, ruler, an eraser.",
+          "key_ideas_ar": [
+            "كلمات keyboard وmouse وruler وcrayon وpen وflag",
+            "استخدام a وan",
+            "مطابقة الكلمة بالصورة"
+          ],
+          "key_ideas_en": [
+            "Words keyboard, mouse, ruler, crayon, pen, flag",
+            "Using a and an",
+            "Matching words and pictures"
+          ],
+          "keywords_ar": [
+            "a an",
+            "ممحاة مسطرة",
+            "لوحة المفاتيح",
+            "فأرة الحاسوب"
+          ],
+          "keywords_en": [
+            "a or an",
+            "eraser ruler",
+            "keyboard mouse",
+            "crayon"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 40,
+          "end_page": 40,
+          "summary_ar": "وصف أماكن الأدوات بحروف on وin وnext to وbetween، وكتابة I'm وme وmy.",
+          "summary_en": "Describing where objects are with on, in, next to and between, and writing I'm, me and my.",
+          "key_ideas_ar": [
+            "حروف الجر on وin وnext to وbetween",
+            "كتابة I'm وme وmy",
+            "الرسم والكتابة"
+          ],
+          "key_ideas_en": [
+            "Prepositions on, in, next to, between",
+            "Writing I'm, me, my",
+            "Draw and write"
+          ],
+          "keywords_ar": [
+            "بين بجانب",
+            "حروف الجر",
+            "أين القلم",
+            "my me"
+          ],
+          "keywords_en": [
+            "between next to",
+            "prepositions",
+            "where is the pen",
+            "my me"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 40
+    },
+    {
+      "number": 11,
+      "title": "Let's go shopping!",
+      "title_en": "Let's go shopping!",
+      "start_page": 41,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 41,
+          "end_page": 41,
+          "summary_ar": "أسماء الملابس وألوانها باستخدام is للمفرد وare للجمع.",
+          "summary_en": "Clothes and their colours using \"is\" for one and \"are\" for more than one.",
+          "key_ideas_ar": [
+            "أسماء الملابس",
+            "The sweater is... وThe socks are...",
+            "الألوان"
+          ],
+          "key_ideas_en": [
+            "Clothes words",
+            "\"The sweater is...\" / \"The socks are...\"",
+            "Colours"
+          ],
+          "keywords_ar": [
+            "الملابس بالانجليزي",
+            "is are",
+            "جوارب",
+            "سترة"
+          ],
+          "keywords_en": [
+            "clothes",
+            "is are",
+            "socks sweater",
+            "colours"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 42,
+          "end_page": 42,
+          "summary_ar": "قراءة وصف الملابس وتلوينها، مثل shirt وhat وboots وpyjamas.",
+          "summary_en": "Reading descriptions of clothes and colouring them, e.g. shirt, hat, boots, pyjamas.",
+          "key_ideas_ar": [
+            "كلمات shirt وhat وboots وsocks وpyjamas وsweater",
+            "وصف اللون",
+            "المفرد والجمع"
+          ],
+          "key_ideas_en": [
+            "Words shirt, hat, boots, socks, pyjamas, sweater",
+            "Describing colour",
+            "Singular and plural"
+          ],
+          "keywords_ar": [
+            "قميص قبعة",
+            "حذاء بوت",
+            "بيجامة",
+            "ملابس"
+          ],
+          "keywords_en": [
+            "shirt hat",
+            "boots",
+            "pyjamas",
+            "clothes colours"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 43,
+          "end_page": 47,
+          "summary_ar": "طلب ملابس جديدة بجملة I'd like a new...، وأسماء مثل jeans وshoes وdress وskirt.",
+          "summary_en": "Asking for new clothes with \"I'd like a new...\", and words like jeans, shoes, dress, skirt.",
+          "key_ideas_ar": [
+            "جملة I'd like a new...",
+            "كلمات jeans وshoes وt-shirt وdress وshorts وskirt",
+            "البحث عن الكلمات"
+          ],
+          "key_ideas_en": [
+            "\"I'd like a new...\"",
+            "Words jeans, shoes, t-shirt, dress, shorts, skirt",
+            "Word search"
+          ],
+          "keywords_ar": [
+            "أريد",
+            "التسوق",
+            "فستان تنورة",
+            "حذاء"
+          ],
+          "keywords_en": [
+            "I'd like",
+            "shopping",
+            "dress skirt",
+            "jeans shoes"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 47
+    },
+    {
+      "number": 12,
+      "title": "Guess who?",
+      "title_en": "Guess who?",
+      "start_page": 48,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 48,
+          "end_page": 48,
+          "summary_ar": "التعريف بأفراد العائلة ووصفهم بـ tall وshort.",
+          "summary_en": "Introducing family members and describing them as tall or short.",
+          "key_ideas_ar": [
+            "جملة This is my brother/grandfather",
+            "الصفتان tall وshort",
+            "He's وShe's"
+          ],
+          "key_ideas_en": [
+            "\"This is my brother/grandfather\"",
+            "Adjectives tall and short",
+            "He's and She's"
+          ],
+          "keywords_ar": [
+            "العائلة بالانجليزي",
+            "طويل قصير",
+            "أخي جدي"
+          ],
+          "keywords_en": [
+            "family",
+            "tall short",
+            "this is my brother",
+            "grandfather"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 49,
+          "end_page": 49,
+          "summary_ar": "أسماء أفراد العائلة مثل mum وdad وgrandmother وcousin، ووصفهم بالطول والقِصَر.",
+          "summary_en": "Family words like mum, dad, grandmother and cousin, and describing them as tall or short.",
+          "key_ideas_ar": [
+            "كلمات mum وdad وgrandfather وgrandmother وbrother وcousin",
+            "tall وshort",
+            "He's وShe's"
+          ],
+          "key_ideas_en": [
+            "Words mum, dad, grandfather, grandmother, brother, cousin",
+            "tall and short",
+            "He's and She's"
+          ],
+          "keywords_ar": [
+            "أفراد العائلة",
+            "أمي أبي",
+            "ابن العم",
+            "جدتي"
+          ],
+          "keywords_en": [
+            "family members",
+            "mum dad",
+            "cousin",
+            "grandmother"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 50,
+          "end_page": 50,
+          "summary_ar": "رسم أحد أفراد العائلة والكتابة عنه، وكتابة الكلمتين go وcome.",
+          "summary_en": "Drawing a family member and writing about them, and writing the words go and come.",
+          "key_ideas_ar": [
+            "جملة This is my...",
+            "وصف tall وshort",
+            "كتابة go وcome"
+          ],
+          "key_ideas_en": [
+            "\"This is my...\"",
+            "Describing tall/short",
+            "Writing go and come"
+          ],
+          "keywords_ar": [
+            "أرسم عائلتي",
+            "أمي طويلة",
+            "go come",
+            "وصف"
+          ],
+          "keywords_en": [
+            "draw my family",
+            "this is my mum",
+            "go come",
+            "describe"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 50
+    },
+    {
+      "number": 13,
+      "title": "My country",
+      "title_en": "My country",
+      "start_page": 51,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 51,
+          "end_page": 51,
+          "summary_ar": "معالم الطبيعة في بلدي والسؤال What's this? وWhat's that? مثل flower وmountain وriver.",
+          "summary_en": "Nature in my country, asking \"What's this?\" and \"What's that?\", e.g. flower, mountain, river.",
+          "key_ideas_ar": [
+            "الفرق بين this وthat",
+            "كلمات flower وmountain وriver",
+            "جملة It's a..."
+          ],
+          "key_ideas_en": [
+            "Difference between this and that",
+            "Words flower, mountain, river",
+            "\"It's a...\""
+          ],
+          "keywords_ar": [
+            "this that",
+            "جبل نهر",
+            "بلدي",
+            "ما ذلك"
+          ],
+          "keywords_en": [
+            "this and that",
+            "mountain river",
+            "my country",
+            "what's that"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 52,
+          "end_page": 52,
+          "summary_ar": "السؤال Where are you from? وأسماء مدن فلسطينية، وجملة We're from Palestine.",
+          "summary_en": "Asking \"Where are you from?\", names of Palestinian cities, and \"We're from Palestine\".",
+          "key_ideas_ar": [
+            "السؤال Where are you from",
+            "أسماء مدن مثل Nablus وGaza وHebron وJerusalem",
+            "جملة I'm from"
+          ],
+          "key_ideas_en": [
+            "\"Where are you from?\"",
+            "City names Nablus, Gaza, Hebron, Jerusalem",
+            "\"I'm from...\""
+          ],
+          "keywords_ar": [
+            "من أين أنت",
+            "مدن فلسطين",
+            "أنا من غزة",
+            "فلسطين"
+          ],
+          "keywords_en": [
+            "where are you from",
+            "Palestine cities",
+            "I'm from Gaza",
+            "Nablus"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 53,
+          "end_page": 53,
+          "summary_ar": "السؤال عن مكان شخص آخر Where's he/she from? والإجابة He's/She's from...",
+          "summary_en": "Asking where someone else is from – \"Where's he/she from?\" – and answering \"He's/She's from...\".",
+          "key_ideas_ar": [
+            "السؤال Where's he/she from",
+            "الإجابة He's/She's from",
+            "أسماء المدن"
+          ],
+          "key_ideas_en": [
+            "\"Where's he/she from?\"",
+            "\"He's/She's from...\"",
+            "City names"
+          ],
+          "keywords_ar": [
+            "من أين هو",
+            "هي من نابلس",
+            "مدن",
+            "where is she from"
+          ],
+          "keywords_en": [
+            "where is he from",
+            "she's from",
+            "cities",
+            "Palestine"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 53
+    },
+    {
+      "number": 14,
+      "title": "Happy birthday!",
+      "title_en": "Happy birthday!",
+      "start_page": 54,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 54,
+          "end_page": 54,
+          "summary_ar": "عبارات عيد الميلاد مثل Happy birthday! وقول العمر I'm...",
+          "summary_en": "Birthday expressions like \"Happy birthday!\" and saying your age \"I'm...\".",
+          "key_ideas_ar": [
+            "عبارة Happy birthday",
+            "قول العمر I'm + عدد",
+            "مفردات الحفلة"
+          ],
+          "key_ideas_en": [
+            "\"Happy birthday!\"",
+            "Saying your age \"I'm + number\"",
+            "Party words"
+          ],
+          "keywords_ar": [
+            "عيد ميلاد سعيد",
+            "كم عمرك",
+            "عمري",
+            "happy birthday"
+          ],
+          "keywords_en": [
+            "happy birthday",
+            "how old are you",
+            "my age",
+            "party"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 55,
+          "end_page": 55,
+          "summary_ar": "مفردات حفلة عيد الميلاد مثل balloons وcandles وcake وpresents مع الألوان.",
+          "summary_en": "Birthday party words such as balloons, candles, cake and presents, with colours.",
+          "key_ideas_ar": [
+            "كلمات balloons وcandles وcake وpresents وparty",
+            "الألوان مع الجمع",
+            "قراءة وتلوين"
+          ],
+          "key_ideas_en": [
+            "Words balloons, candles, cake, presents, party",
+            "Colours with plurals",
+            "Read and colour"
+          ],
+          "keywords_ar": [
+            "بالونات شموع",
+            "كعكة هدايا",
+            "حفلة",
+            "عيد ميلاد"
+          ],
+          "keywords_en": [
+            "balloons candles",
+            "cake presents",
+            "birthday party"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 56,
+          "end_page": 59,
+          "summary_ar": "التعبير عن المشاعر بجملة I feel happy أو I feel sad.",
+          "summary_en": "Expressing feelings with \"I feel happy\" or \"I feel sad\".",
+          "key_ideas_ar": [
+            "جملة I feel...",
+            "الصفتان happy وsad",
+            "الرسم والكتابة عن المشاعر"
+          ],
+          "key_ideas_en": [
+            "\"I feel...\"",
+            "Adjectives happy and sad",
+            "Draw and write about feelings"
+          ],
+          "keywords_ar": [
+            "سعيد حزين",
+            "مشاعر بالانجليزي",
+            "أشعر",
+            "happy sad"
+          ],
+          "keywords_en": [
+            "I feel",
+            "happy sad",
+            "feelings",
+            "emotions"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 59
+    }
+  ]
+}

@@ -1,0 +1,1536 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 7,
+  "track": null,
+  "section": "الصف السابع",
+  "subject": "لغتنا الجميلة",
+  "subject_en": "Arabic Language",
+  "language": "ar",
+  "book_title": "اللغة العربية - الرزمة التعليمية",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/m/4081",
+  "pdf": "gaza/الصف السابع/04 لغتنا الجميلة.pdf",
+  "page_count": 122,
+  "same_book_as": [],
+  "notes": "Grade 7, 2024 learning package (TOC p2 heavily scrambled; rebuilt from body headings; printed page = PDF page - 2). Units have no title of their own: unit title = its main reading text. Lessons are the unit's skill sections (reading, poem, grammar, spelling, writing, handwriting), unnumbered. Sample exams on pp87-88 (mid-package) and pp119-122 (end) are not listed.",
+  "units": [
+    {
+      "number": 1,
+      "title": "رحمة الله بعباده",
+      "title_en": "God's mercy to His servants",
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": null,
+          "title": "القراءة: رحمة الله بعباده",
+          "title_en": "Reading: God's mercy to His servants (Surat Fatir)",
+          "start_page": 4,
+          "end_page": 5,
+          "summary_ar": "نص قراءة من سورة فاطر يبين رحمة الله بعباده ودلائل عظمته وقدرته في الكون وإرسال الرسل لهداية الناس، مع شرح المفردات والأساليب.",
+          "summary_en": "A reading from Surat Fatir showing God's mercy to His servants, signs of His greatness and power in the universe, and sending messengers to guide people, with vocabulary and styles.",
+          "key_ideas_ar": [
+            "الفكرة العامة للنص",
+            "مظاهر رحمة الله بالناس",
+            "الأساليب اللغوية: الأمر والنهي والنداء"
+          ],
+          "key_ideas_en": [
+            "Main idea of the text",
+            "Signs of God's mercy",
+            "Language styles: command, prohibition, vocative"
+          ],
+          "keywords_ar": [
+            "رحمة الله بعباده",
+            "سورة فاطر",
+            "قراءة",
+            "لغة عربية سابع"
+          ],
+          "keywords_en": [
+            "God's mercy",
+            "Surat Fatir",
+            "reading",
+            "grade 7 Arabic"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الإملاء: الهمزة المتوسطة",
+          "title_en": "Spelling: the medial hamza",
+          "start_page": 6,
+          "end_page": 8,
+          "summary_ar": "يتعلم الطالب قواعد كتابة الهمزة المتوسطة على الألف أو الواو أو الياء أو على السطر حسب حركتها وحركة ما قبلها.",
+          "summary_en": "Students learn the rules for writing the medial hamza on alif, waw, ya or the line, based on its vowel and the vowel before it.",
+          "key_ideas_ar": [
+            "أقوى الحركات: الكسرة ثم الضمة ثم الفتحة ثم السكون",
+            "كتابة الهمزة المتوسطة على الألف والواو والياء",
+            "الهمزة المتوسطة على السطر"
+          ],
+          "key_ideas_en": [
+            "Vowel strength: kasra, damma, fatha, sukun",
+            "Medial hamza on alif, waw and ya",
+            "Medial hamza on the line"
+          ],
+          "keywords_ar": [
+            "الهمزة المتوسطة",
+            "إملاء",
+            "كتابة الهمزة",
+            "قواعد الإملاء"
+          ],
+          "keywords_en": [
+            "medial hamza",
+            "spelling",
+            "writing hamza",
+            "Arabic spelling rules"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 8
+    },
+    {
+      "number": 2,
+      "title": "فلسطين قلب الأمة",
+      "title_en": "Palestine, heart of the nation",
+      "start_page": 9,
+      "lessons": [
+        {
+          "number": null,
+          "title": "القراءة: فلسطين قلب الأمة",
+          "title_en": "Reading: Palestine, heart of the nation",
+          "start_page": 9,
+          "end_page": 11,
+          "summary_ar": "نص قراءة يبين مكانة فلسطين الدينية والتاريخية في قلوب العرب والمسلمين، وأهمية المسجد الأقصى والوحدة لتحريرها.",
+          "summary_en": "A reading text on Palestine's religious and historical status for Arabs and Muslims, the importance of al-Aqsa Mosque and unity for its liberation.",
+          "key_ideas_ar": [
+            "مكانة فلسطين الدينية والتاريخية",
+            "المسجد الأقصى أولى القبلتين",
+            "قيمة الوحدة والانتماء"
+          ],
+          "key_ideas_en": [
+            "Palestine's religious and historical status",
+            "Al-Aqsa, the first qibla",
+            "Value of unity and belonging"
+          ],
+          "keywords_ar": [
+            "فلسطين قلب الأمة",
+            "المسجد الأقصى",
+            "قراءة",
+            "فلسطين"
+          ],
+          "keywords_en": [
+            "Palestine heart of the nation",
+            "al-Aqsa Mosque",
+            "reading",
+            "Palestine"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد اللغوية: النكرة والمعرفة",
+          "title_en": "Grammar: indefinite and definite nouns",
+          "start_page": 12,
+          "end_page": 13,
+          "summary_ar": "يتعلم الطالب التمييز بين الاسم النكرة والاسم المعرفة وأنواع المعارف كالضمير والعلم واسم الإشارة والاسم الموصول والمعرف بأل والمضاف إلى معرفة.",
+          "summary_en": "Students learn to distinguish indefinite from definite nouns and the types of definite nouns: pronouns, proper nouns, demonstratives, relative nouns, nouns with al-, and nouns in idafa with a definite.",
+          "key_ideas_ar": [
+            "تعريف النكرة والمعرفة",
+            "أنواع المعارف",
+            "تحويل النكرة إلى معرفة"
+          ],
+          "key_ideas_en": [
+            "Indefinite vs definite nouns",
+            "Types of definite nouns",
+            "Making an indefinite noun definite"
+          ],
+          "keywords_ar": [
+            "النكرة والمعرفة",
+            "أنواع المعارف",
+            "المعرف بأل",
+            "قواعد"
+          ],
+          "keywords_en": [
+            "indefinite and definite nouns",
+            "types of definite nouns",
+            "definite article",
+            "grammar"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 13
+    },
+    {
+      "number": 3,
+      "title": "الأسرى قضية شعب وأمة",
+      "title_en": "Prisoners: the cause of a people and a nation",
+      "start_page": 14,
+      "lessons": [
+        {
+          "number": null,
+          "title": "القراءة: الأسرى قضية شعب وأمة",
+          "title_en": "Reading: Prisoners, the cause of a people and a nation",
+          "start_page": 14,
+          "end_page": 17,
+          "summary_ar": "نص قراءة عن قضية الأسرى الفلسطينيين في سجون الاحتلال ومعاناتهم، وواجب الشعب والأمة تجاههم.",
+          "summary_en": "A reading text on the cause of Palestinian prisoners in occupation prisons, their suffering, and the duty of the people and the nation toward them.",
+          "key_ideas_ar": [
+            "قضية الأسرى ومكانتها",
+            "معاناة الأسرى في السجون",
+            "واجبنا تجاه الأسرى"
+          ],
+          "key_ideas_en": [
+            "The prisoners' cause",
+            "Prisoners' suffering",
+            "Our duty toward prisoners"
+          ],
+          "keywords_ar": [
+            "الأسرى",
+            "قضية الأسرى",
+            "قراءة",
+            "السجون"
+          ],
+          "keywords_en": [
+            "prisoners",
+            "prisoners' cause",
+            "reading",
+            "detention"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد اللغوية: أنواع الفعل الصحيح",
+          "title_en": "Grammar: types of sound verbs",
+          "start_page": 18,
+          "end_page": 18,
+          "summary_ar": "يتعلم الطالب أنواع الفعل الصحيح: السالم والمهموز والمضعف، وكيفية رد الفعل المضارع أو الأمر إلى الماضي لمعرفة نوعه.",
+          "summary_en": "Students learn the types of sound verbs: salim (regular), mahmuz (with hamza) and mudaaf (doubled), and returning present or imperative verbs to the past to identify the type.",
+          "key_ideas_ar": [
+            "الفعل الصحيح السالم",
+            "الفعل المهموز",
+            "الفعل المضعف",
+            "رد الفعل إلى الماضي لمعرفة نوعه"
+          ],
+          "key_ideas_en": [
+            "Regular sound verb",
+            "Verb with hamza",
+            "Doubled verb",
+            "Returning to the past form to classify"
+          ],
+          "keywords_ar": [
+            "الفعل الصحيح",
+            "الفعل السالم",
+            "الفعل المهموز",
+            "الفعل المضعف"
+          ],
+          "keywords_en": [
+            "sound verb",
+            "regular verb",
+            "hamzated verb",
+            "doubled verb"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "التعبير: كتابة جمل داعمة",
+          "title_en": "Writing: supporting sentences",
+          "start_page": 19,
+          "end_page": 20,
+          "summary_ar": "يتعلم الطالب كتابة جمل داعمة تشرح الفكرة الرئيسة للفقرة وتوضحها بالأمثلة والتفاصيل.",
+          "summary_en": "Students learn to write supporting sentences that explain and illustrate a paragraph's main idea with examples and details.",
+          "key_ideas_ar": [
+            "الجملة الرئيسة في الفقرة",
+            "وظيفة الجمل الداعمة",
+            "كتابة جمل داعمة بالأمثلة والتفاصيل"
+          ],
+          "key_ideas_en": [
+            "Topic sentence of a paragraph",
+            "Role of supporting sentences",
+            "Writing supporting sentences with examples"
+          ],
+          "keywords_ar": [
+            "الجمل الداعمة",
+            "كتابة الفقرة",
+            "تعبير"
+          ],
+          "keywords_en": [
+            "supporting sentences",
+            "paragraph writing",
+            "composition"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 20
+    },
+    {
+      "number": 4,
+      "title": "رجال في الشمس",
+      "title_en": "Men in the Sun",
+      "start_page": 21,
+      "lessons": [
+        {
+          "number": null,
+          "title": "القراءة: رجال في الشمس",
+          "title_en": "Reading: Men in the Sun",
+          "start_page": 21,
+          "end_page": 26,
+          "summary_ar": "مقطع من رواية رجال في الشمس لغسان كنفاني يصور معاناة الفلسطينيين بعد النكبة، مع التعريف بالكاتب وتحليل الأحداث والشخصيات.",
+          "summary_en": "An excerpt from Ghassan Kanafani's novel \"Men in the Sun\" depicting Palestinian suffering after the Nakba, with the author's biography and analysis of events and characters.",
+          "key_ideas_ar": [
+            "التعريف بغسان كنفاني",
+            "أحداث النص وشخصياته",
+            "معاناة اللاجئين بعد النكبة"
+          ],
+          "key_ideas_en": [
+            "About Ghassan Kanafani",
+            "Events and characters",
+            "Refugees' suffering after the Nakba"
+          ],
+          "keywords_ar": [
+            "رجال في الشمس",
+            "غسان كنفاني",
+            "النكبة",
+            "قراءة"
+          ],
+          "keywords_en": [
+            "Men in the Sun",
+            "Ghassan Kanafani",
+            "Nakba",
+            "reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "النص الشعري: سنعود",
+          "title_en": "Poem: We will return",
+          "start_page": 27,
+          "end_page": 28,
+          "summary_ar": "قصيدة سنعود للشاعر أبو سلمى (عبد الكريم الكرمي) عن حق العودة إلى الوطن، يتدرب الطالب فيها على القراءة المعبرة وفهم الأبيات وتذوق صورها.",
+          "summary_en": "The poem \"We Will Return\" by Abu Salma (Abd al-Karim al-Karmi) about the right to return to the homeland; students practise expressive reading, understanding the verses and appreciating imagery.",
+          "key_ideas_ar": [
+            "التعريف بالشاعر أبو سلمى (عبد الكريم الكرمي)",
+            "الفكرة العامة للقصيدة",
+            "شرح المفردات والصور الفنية"
+          ],
+          "key_ideas_en": [
+            "About the poet Abu Salma (Abd al-Karim al-Karmi)",
+            "Main idea of the poem",
+            "Vocabulary and imagery"
+          ],
+          "keywords_ar": [
+            "سنعود",
+            "أبو سلمى (عبد الكريم الكرمي)",
+            "نص شعري",
+            "حق العودة"
+          ],
+          "keywords_en": [
+            "We Will Return",
+            "Abu Salma (Abd al-Karim al-Karmi)",
+            "poem",
+            "right of return"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد اللغوية: أنواع الفعل المعتل",
+          "title_en": "Grammar: types of weak verbs",
+          "start_page": 29,
+          "end_page": 29,
+          "summary_ar": "يتعلم الطالب الفعل المعتل وأنواعه الأربعة: المثال والأجوف والناقص واللفيف بنوعيه.",
+          "summary_en": "Students learn weak verbs and their four types: mithal, ajwaf, naqis and lafif.",
+          "key_ideas_ar": [
+            "تعريف الفعل المعتل وحروف العلة",
+            "المثال والأجوف",
+            "الناقص واللفيف المقرون والمفروق"
+          ],
+          "key_ideas_en": [
+            "Weak verbs and weak letters",
+            "Mithal and ajwaf",
+            "Naqis and lafif (joined and separated)"
+          ],
+          "keywords_ar": [
+            "الفعل المعتل",
+            "المثال",
+            "الأجوف",
+            "الناقص",
+            "اللفيف"
+          ],
+          "keywords_en": [
+            "weak verb",
+            "mithal",
+            "ajwaf",
+            "naqis",
+            "lafif"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الخط",
+          "title_en": "Handwriting (Naskh and Ruq'a)",
+          "start_page": 30,
+          "end_page": 32,
+          "summary_ar": "يتدرب الطالب على كتابة نماذج بخطي النسخ والرقعة مع مراعاة قواعد كل خط.",
+          "summary_en": "Students practise writing passages in Naskh and Ruq'a scripts following each script's rules.",
+          "key_ideas_ar": [
+            "قواعد خط النسخ",
+            "قواعد خط الرقعة",
+            "محاكاة النماذج بخط جميل"
+          ],
+          "key_ideas_en": [
+            "Rules of Naskh script",
+            "Rules of Ruq'a script",
+            "Copying models neatly"
+          ],
+          "keywords_ar": [
+            "الخط العربي",
+            "خط النسخ",
+            "خط الرقعة"
+          ],
+          "keywords_en": [
+            "Arabic calligraphy",
+            "Naskh script",
+            "Ruqaa script"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 32
+    },
+    {
+      "number": 5,
+      "title": "الخليفة والوالي الفقير",
+      "title_en": "The caliph and the poor governor",
+      "start_page": 33,
+      "lessons": [
+        {
+          "number": null,
+          "title": "القراءة: الخليفة والوالي الفقير",
+          "title_en": "Reading: The caliph and the poor governor",
+          "start_page": 33,
+          "end_page": 35,
+          "summary_ar": "قصة الصحابي سعيد بن عامر والي حمص الذي كان فقيرًا زاهدًا رغم ولايته، وموقف الخليفة عمر بن الخطاب منه.",
+          "summary_en": "The story of the companion Said ibn Amir, governor of Homs, who stayed poor and ascetic despite his post, and Caliph Umar ibn al-Khattab's reaction.",
+          "key_ideas_ar": [
+            "أحداث القصة وشخصياتها",
+            "صفات الحاكم العادل الزاهد",
+            "القيم المستفادة"
+          ],
+          "key_ideas_en": [
+            "Events and characters of the story",
+            "Qualities of a just, ascetic ruler",
+            "Lessons and values"
+          ],
+          "keywords_ar": [
+            "الخليفة والوالي الفقير",
+            "سعيد بن عامر",
+            "عمر بن الخطاب",
+            "الزهد"
+          ],
+          "keywords_en": [
+            "the caliph and the poor governor",
+            "Said ibn Amir",
+            "Umar ibn al-Khattab",
+            "asceticism"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد اللغوية: الأسماء المعربة والأسماء المبنية",
+          "title_en": "Grammar: declinable and indeclinable nouns",
+          "start_page": 36,
+          "end_page": 37,
+          "summary_ar": "يتعلم الطالب التمييز بين الأسماء المعربة التي تتغير حركة آخرها حسب موقعها والأسماء المبنية التي تلزم حركة واحدة.",
+          "summary_en": "Students learn to tell declinable nouns, whose endings change with their role, from indeclinable nouns, whose endings stay fixed.",
+          "key_ideas_ar": [
+            "مفهوم الإعراب والبناء",
+            "الأسماء المعربة",
+            "الأسماء المبنية"
+          ],
+          "key_ideas_en": [
+            "Declension vs fixed endings",
+            "Declinable nouns",
+            "Indeclinable nouns"
+          ],
+          "keywords_ar": [
+            "المعرب والمبني",
+            "الأسماء المعربة",
+            "الأسماء المبنية",
+            "الإعراب"
+          ],
+          "keywords_en": [
+            "declinable and indeclinable",
+            "declinable nouns",
+            "indeclinable nouns",
+            "parsing"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الإملاء: ألف المد وسط الكلمة",
+          "title_en": "Spelling: the madd alif in mid-word",
+          "start_page": 38,
+          "end_page": 38,
+          "summary_ar": "يتعلم الطالب كتابة ألف المد وسط الكلمة بصورة (آ) عند اجتماع همزة وألف، وتمييزها في الكلمات.",
+          "summary_en": "Students learn to write the madd alif (آ) in the middle of a word when a hamza and an alif combine, and spot it in words.",
+          "key_ideas_ar": [
+            "متى تكتب ألف المد (آ)",
+            "ألف المد وسط الكلمة",
+            "أمثلة وتدريبات إملائية"
+          ],
+          "key_ideas_en": [
+            "When to write madd alif (آ)",
+            "Madd alif in mid-word",
+            "Spelling examples and practice"
+          ],
+          "keywords_ar": [
+            "ألف المد",
+            "المدة",
+            "إملاء"
+          ],
+          "keywords_en": [
+            "madd alif",
+            "alif madda",
+            "spelling"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 38
+    },
+    {
+      "number": 6,
+      "title": "بين الوفاء وسوء العاقبة",
+      "title_en": "Between loyalty and a bad end",
+      "start_page": 39,
+      "lessons": [
+        {
+          "number": null,
+          "title": "القراءة: بين الوفاء وسوء العاقبة",
+          "title_en": "Reading: Between loyalty and a bad end",
+          "start_page": 39,
+          "end_page": 41,
+          "summary_ar": "نص قراءة وصفي يروي فيه الكاتب لقاءه بكلب عجوز مريض أمام منزل مهجور، ويتأمل قيمة الوفاء وسوء العاقبة.",
+          "summary_en": "A descriptive reading in which the writer meets an old, sick dog by an abandoned house and reflects on loyalty and a bad end.",
+          "key_ideas_ar": [
+            "أحداث النص ووصف المشهد",
+            "قيمة الوفاء",
+            "الصور الفنية والعاطفة"
+          ],
+          "key_ideas_en": [
+            "Events and description",
+            "The value of loyalty",
+            "Imagery and emotion"
+          ],
+          "keywords_ar": [
+            "بين الوفاء وسوء العاقبة",
+            "الوفاء",
+            "قراءة",
+            "نص وصفي"
+          ],
+          "keywords_en": [
+            "between loyalty and a bad end",
+            "loyalty",
+            "reading",
+            "descriptive text"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد اللغوية: الأسماء المبنية",
+          "title_en": "Grammar: indeclinable nouns",
+          "start_page": 42,
+          "end_page": 43,
+          "summary_ar": "يتعلم الطالب الأسماء المبنية مثل الضمائر وأسماء الإشارة والأسماء الموصولة وبعض أسماء الاستفهام والشرط.",
+          "summary_en": "Students learn indeclinable nouns such as pronouns, demonstratives, relative nouns and some interrogative and conditional nouns.",
+          "key_ideas_ar": [
+            "الضمائر",
+            "أسماء الإشارة",
+            "الأسماء الموصولة",
+            "أسماء الاستفهام والشرط"
+          ],
+          "key_ideas_en": [
+            "Pronouns",
+            "Demonstratives",
+            "Relative nouns",
+            "Interrogative and conditional nouns"
+          ],
+          "keywords_ar": [
+            "الأسماء المبنية",
+            "الضمائر",
+            "أسماء الإشارة",
+            "الأسماء الموصولة"
+          ],
+          "keywords_en": [
+            "indeclinable nouns",
+            "pronouns",
+            "demonstratives",
+            "relative pronouns"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الإملاء: الهمزة المتطرفة",
+          "title_en": "Spelling: the final hamza",
+          "start_page": 44,
+          "end_page": 44,
+          "summary_ar": "يتعلم الطالب كتابة الهمزة المتطرفة في آخر الكلمة على الألف أو الواو أو الياء أو على السطر حسب حركة ما قبلها.",
+          "summary_en": "Students learn to write the final hamza on alif, waw, ya or the line according to the vowel before it.",
+          "key_ideas_ar": [
+            "الهمزة المتطرفة بعد حرف متحرك",
+            "الهمزة المتطرفة بعد حرف ساكن",
+            "تدريبات إملائية"
+          ],
+          "key_ideas_en": [
+            "Final hamza after a voweled letter",
+            "Final hamza after a silent letter",
+            "Spelling practice"
+          ],
+          "keywords_ar": [
+            "الهمزة المتطرفة",
+            "الهمزة في آخر الكلمة",
+            "إملاء"
+          ],
+          "keywords_en": [
+            "final hamza",
+            "hamza at end of word",
+            "spelling"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 44
+    },
+    {
+      "number": 7,
+      "title": "الرقيب",
+      "title_en": "The watcher",
+      "start_page": 45,
+      "lessons": [
+        {
+          "number": null,
+          "title": "القراءة: الرقيب",
+          "title_en": "Reading: The watcher",
+          "start_page": 45,
+          "end_page": 47,
+          "summary_ar": "قصة أب يودع ابنه المسافر للدراسة في لندن ويخبره أنه وضع عليه رقيبًا، وما يكتشفه الابن عن المراقبة والرقابة الذاتية.",
+          "summary_en": "A story of a father seeing off his son to study in London and telling him he has arranged a watcher, and what the son learns about being watched and self-monitoring.",
+          "key_ideas_ar": [
+            "أحداث القصة وشخصياتها",
+            "فكرة الرقابة والرقابة الذاتية",
+            "القيم المستفادة"
+          ],
+          "key_ideas_en": [
+            "Events and characters",
+            "Being watched and self-monitoring",
+            "Lessons and values"
+          ],
+          "keywords_ar": [
+            "الرقيب",
+            "المراقبة",
+            "الضمير",
+            "قراءة"
+          ],
+          "keywords_en": [
+            "the watcher",
+            "monitoring",
+            "conscience",
+            "reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد اللغوية: من علامات الإعراب الفرعية",
+          "title_en": "Grammar: secondary case markers",
+          "start_page": 48,
+          "end_page": 49,
+          "summary_ar": "يتعلم الطالب علامات الإعراب الفرعية مثل إعراب جمع المذكر السالم بالواو والياء، والمثنى بالألف والياء، والأفعال الخمسة بثبوت النون وحذفها.",
+          "summary_en": "Students learn secondary case markers, e.g. sound masculine plurals with waw/ya, duals with alif/ya, and the five verbs with keeping or dropping the nun.",
+          "key_ideas_ar": [
+            "علامات الإعراب الأصلية والفرعية",
+            "إعراب المثنى وجمع المذكر السالم",
+            "إعراب الأفعال الخمسة"
+          ],
+          "key_ideas_en": [
+            "Primary and secondary case markers",
+            "Parsing duals and sound masculine plurals",
+            "Parsing the five verbs"
+          ],
+          "keywords_ar": [
+            "علامات الإعراب الفرعية",
+            "جمع المذكر السالم",
+            "المثنى",
+            "الأفعال الخمسة"
+          ],
+          "keywords_en": [
+            "secondary case markers",
+            "sound masculine plural",
+            "dual",
+            "five verbs"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 49
+    },
+    {
+      "number": 8,
+      "title": "فضل المعلم",
+      "title_en": "The teacher's merit",
+      "start_page": 50,
+      "lessons": [
+        {
+          "number": null,
+          "title": "النص الشعري: فضل المعلم",
+          "title_en": "Poem: The teacher's merit",
+          "start_page": 50,
+          "end_page": 50,
+          "summary_ar": "قصيدة فضل المعلم للشاعر إبراهيم عبد العزيز السمري في تقدير المعلم ودوره وفضله، يتدرب الطالب فيها على القراءة المعبرة وفهم الأبيات وتذوق صورها.",
+          "summary_en": "The poem \"The Teacher's Merit\" by Ibrahim Abd al-Aziz al-Samri on honouring the teacher and his role; students practise expressive reading, understanding the verses and appreciating imagery.",
+          "key_ideas_ar": [
+            "التعريف بالشاعر إبراهيم عبد العزيز السمري",
+            "الفكرة العامة للقصيدة",
+            "شرح المفردات والصور الفنية"
+          ],
+          "key_ideas_en": [
+            "About the poet Ibrahim Abd al-Aziz al-Samri",
+            "Main idea of the poem",
+            "Vocabulary and imagery"
+          ],
+          "keywords_ar": [
+            "فضل المعلم",
+            "إبراهيم عبد العزيز السمري",
+            "نص شعري",
+            "المعلم"
+          ],
+          "keywords_en": [
+            "The Teacher's Merit",
+            "Ibrahim Abd al-Aziz al-Samri",
+            "poem",
+            "teacher"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد اللغوية: علامات البناء",
+          "title_en": "Grammar: markers of indeclinability",
+          "start_page": 51,
+          "end_page": 51,
+          "summary_ar": "يتعلم الطالب علامات البناء في الأسماء والأفعال والحروف: السكون والفتح والضم والكسر.",
+          "summary_en": "Students learn the fixed-ending markers of indeclinable words: sukun, fatha, damma and kasra.",
+          "key_ideas_ar": [
+            "مفهوم البناء",
+            "علامات البناء الأربع",
+            "تمييز علامة بناء الكلمة"
+          ],
+          "key_ideas_en": [
+            "What fixed endings (bina') are",
+            "The four markers of bina'",
+            "Identifying a word's fixed ending"
+          ],
+          "keywords_ar": [
+            "علامات البناء",
+            "المبني",
+            "البناء على السكون"
+          ],
+          "keywords_en": [
+            "markers of indeclinability",
+            "indeclinable words",
+            "fixed endings"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "التعبير: كتابة جمل داعمة وجملة ختامية",
+          "title_en": "Writing: supporting sentences and a concluding sentence",
+          "start_page": 52,
+          "end_page": 55,
+          "summary_ar": "تدريبات على علامات البناء، ثم كتابة جمل داعمة وجملة ختامية تلخص فكرة الفقرة.",
+          "summary_en": "Exercises on fixed-ending markers, then writing supporting sentences and a concluding sentence that sums up the paragraph.",
+          "key_ideas_ar": [
+            "تحديد علامات البناء",
+            "كتابة الجمل الداعمة",
+            "كتابة الجملة الختامية للفقرة"
+          ],
+          "key_ideas_en": [
+            "Identifying fixed-ending markers",
+            "Writing supporting sentences",
+            "Writing a concluding sentence"
+          ],
+          "keywords_ar": [
+            "الجملة الختامية",
+            "الجمل الداعمة",
+            "كتابة الفقرة",
+            "تعبير"
+          ],
+          "keywords_en": [
+            "concluding sentence",
+            "supporting sentences",
+            "paragraph writing",
+            "composition"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 55
+    },
+    {
+      "number": 9,
+      "title": "حفظ اللسان",
+      "title_en": "Guarding the tongue",
+      "start_page": 56,
+      "lessons": [
+        {
+          "number": null,
+          "title": "القراءة: حفظ اللسان",
+          "title_en": "Reading: Guarding the tongue",
+          "start_page": 56,
+          "end_page": 58,
+          "summary_ar": "نص قراءة عن نعمة اللسان وأهمية حفظه من الكذب والغيبة والكلام السيئ، وأثر الكلمة في حياة الإنسان.",
+          "summary_en": "A reading text on the blessing of the tongue and guarding it from lying, backbiting and bad speech, and the impact of words.",
+          "key_ideas_ar": [
+            "نعمة الكلام",
+            "آفات اللسان",
+            "آداب الحديث"
+          ],
+          "key_ideas_en": [
+            "The blessing of speech",
+            "Faults of the tongue",
+            "Etiquette of speaking"
+          ],
+          "keywords_ar": [
+            "حفظ اللسان",
+            "آفات اللسان",
+            "الغيبة",
+            "قراءة"
+          ],
+          "keywords_en": [
+            "guarding the tongue",
+            "faults of speech",
+            "backbiting",
+            "reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد اللغوية: الجملة الاسمية",
+          "title_en": "Grammar: the nominal sentence",
+          "start_page": 59,
+          "end_page": 61,
+          "summary_ar": "يتعلم الطالب الجملة الاسمية وركنيها: المبتدأ والخبر، وحكمهما الإعرابي الرفع.",
+          "summary_en": "Students learn the nominal sentence and its two parts, the subject (mubtada') and predicate (khabar), both in the nominative.",
+          "key_ideas_ar": [
+            "تعريف الجملة الاسمية",
+            "المبتدأ والخبر",
+            "رفع المبتدأ والخبر"
+          ],
+          "key_ideas_en": [
+            "The nominal sentence",
+            "Subject and predicate",
+            "Both in the nominative"
+          ],
+          "keywords_ar": [
+            "الجملة الاسمية",
+            "المبتدأ والخبر",
+            "قواعد"
+          ],
+          "keywords_en": [
+            "nominal sentence",
+            "subject and predicate",
+            "grammar"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الإملاء: كتابة الألف المتطرفة في الفعل الثلاثي",
+          "title_en": "Spelling: final alif in three-letter verbs",
+          "start_page": 62,
+          "end_page": 62,
+          "summary_ar": "يتعلم الطالب كتابة الألف المتطرفة في الفعل الثلاثي قائمة (ا) أو مقصورة (ى) حسب أصلها.",
+          "summary_en": "Students learn to write the final alif in three-letter verbs as tall alif (ا) or alif maqsura (ى) depending on its origin.",
+          "key_ideas_ar": [
+            "الألف القائمة في الفعل الثلاثي",
+            "الألف المقصورة في الفعل الثلاثي",
+            "معرفة أصل الألف"
+          ],
+          "key_ideas_en": [
+            "Tall alif in three-letter verbs",
+            "Alif maqsura in three-letter verbs",
+            "Finding the alif's origin"
+          ],
+          "keywords_ar": [
+            "الألف المتطرفة",
+            "الألف المقصورة",
+            "الفعل الثلاثي",
+            "إملاء"
+          ],
+          "keywords_en": [
+            "final alif",
+            "alif maqsura",
+            "three-letter verb",
+            "spelling"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "التعبير: كتابة الإعلان (نموذج تطبيقي)",
+          "title_en": "Writing: an advertisement (applied model)",
+          "start_page": 63,
+          "end_page": 64,
+          "summary_ar": "يتعلم الطالب كتابة الإعلان بوصفه نوعًا من التعبير الوظيفي يوجه رسالة إلى جمهور معين، مع نموذج تطبيقي.",
+          "summary_en": "Students learn to write an advertisement as functional writing aimed at a specific audience, with an applied model.",
+          "key_ideas_ar": [
+            "مفهوم الإعلان وهدفه",
+            "عناصر الإعلان",
+            "كتابة إعلان"
+          ],
+          "key_ideas_en": [
+            "What an advertisement is and its aim",
+            "Elements of an advertisement",
+            "Writing an ad"
+          ],
+          "keywords_ar": [
+            "كتابة الإعلان",
+            "الإعلان",
+            "التعبير الوظيفي"
+          ],
+          "keywords_en": [
+            "writing an advertisement",
+            "advertisement",
+            "functional writing"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 64
+    },
+    {
+      "number": 10,
+      "title": "من ذاكرة التاريخ.. عمواس، ويالو، وبيت نوبا",
+      "title_en": "From history's memory: Imwas, Yalu and Beit Nuba",
+      "start_page": 65,
+      "lessons": [
+        {
+          "number": null,
+          "title": "القراءة: من ذاكرة التاريخ.. عمواس، ويالو، وبيت نوبا",
+          "title_en": "Reading: From history's memory: Imwas, Yalu and Beit Nuba",
+          "start_page": 65,
+          "end_page": 67,
+          "summary_ar": "مقال للكاتب مصطفى الدباغ من موسوعة بلادنا فلسطين عن قرى عمواس ويالو وبيت نوبا وتاريخها.",
+          "summary_en": "An article by Mustafa al-Dabbagh from the encyclopedia \"Our Country Palestine\" about the villages of Imwas, Yalu and Beit Nuba and their history.",
+          "key_ideas_ar": [
+            "التعريف بقرى عمواس ويالو وبيت نوبا",
+            "تاريخ القرى ومكانتها",
+            "الحفاظ على الذاكرة الفلسطينية"
+          ],
+          "key_ideas_en": [
+            "About Imwas, Yalu and Beit Nuba",
+            "History of the villages",
+            "Preserving Palestinian memory"
+          ],
+          "keywords_ar": [
+            "عمواس",
+            "يالو",
+            "بيت نوبا",
+            "مصطفى الدباغ",
+            "قراءة"
+          ],
+          "keywords_en": [
+            "Imwas",
+            "Yalu",
+            "Beit Nuba",
+            "Mustafa al-Dabbagh",
+            "reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "المحفوظات: فلسطين روحي",
+          "title_en": "Memorisation poem: Palestine is my soul",
+          "start_page": 68,
+          "end_page": 68,
+          "summary_ar": "قصيدة فلسطين روحي للشاعر عبد الرحيم القمودي التي كتبها بعد انتفاضة الحجارة تعبيرًا عن حبه لفلسطين ومدنها، يتدرب الطالب فيها على القراءة المعبرة وفهم الأبيات وتذوق صورها.",
+          "summary_en": "The poem \"Palestine Is My Soul\" by Abd al-Rahim al-Qamudi written after the stone Intifada to express love for Palestine and its cities; students practise expressive reading, understanding the verses and appreciating imagery.",
+          "key_ideas_ar": [
+            "التعريف بالشاعر عبد الرحيم القمودي",
+            "الفكرة العامة للقصيدة",
+            "شرح المفردات والصور الفنية"
+          ],
+          "key_ideas_en": [
+            "About the poet Abd al-Rahim al-Qamudi",
+            "Main idea of the poem",
+            "Vocabulary and imagery"
+          ],
+          "keywords_ar": [
+            "فلسطين روحي",
+            "عبد الرحيم القمودي",
+            "نص شعري",
+            "محفوظات"
+          ],
+          "keywords_en": [
+            "Palestine Is My Soul",
+            "Abd al-Rahim al-Qamudi",
+            "poem",
+            "memorisation"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد اللغوية: الجملة الاسمية: صور الخبر",
+          "title_en": "Grammar: the nominal sentence: forms of the predicate",
+          "start_page": 69,
+          "end_page": 72,
+          "summary_ar": "يتعلم الطالب صور الخبر في الجملة الاسمية: خبر مفرد، وجملة اسمية أو فعلية، وشبه جملة.",
+          "summary_en": "Students learn the forms of the predicate in a nominal sentence: single word, nominal or verbal sentence, and semi-sentence.",
+          "key_ideas_ar": [
+            "الخبر المفرد",
+            "الخبر جملة اسمية أو فعلية",
+            "الخبر شبه جملة"
+          ],
+          "key_ideas_en": [
+            "Single-word predicate",
+            "Sentence predicate",
+            "Semi-sentence predicate"
+          ],
+          "keywords_ar": [
+            "صور الخبر",
+            "الخبر",
+            "الجملة الاسمية"
+          ],
+          "keywords_en": [
+            "forms of predicate",
+            "khabar",
+            "nominal sentence"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 72
+    },
+    {
+      "number": 11,
+      "title": "عبد الله بن حذافة السهمي",
+      "title_en": "Abdullah ibn Hudhafa al-Sahmi",
+      "start_page": 73,
+      "lessons": [
+        {
+          "number": null,
+          "title": "القراءة: عبد الله بن حذافة السهمي",
+          "title_en": "Reading: Abdullah ibn Hudhafa al-Sahmi",
+          "start_page": 73,
+          "end_page": 76,
+          "summary_ar": "قصة الصحابي عبد الله بن حذافة السهمي الذي أُسر في حرب الروم زمن عمر بن الخطاب وثبت على دينه.",
+          "summary_en": "The story of the companion Abdullah ibn Hudhafa al-Sahmi, captured by the Byzantines in Umar's time, who stayed firm in his faith.",
+          "key_ideas_ar": [
+            "أحداث القصة",
+            "صفات عبد الله بن حذافة: الثبات والشجاعة",
+            "القيم المستفادة"
+          ],
+          "key_ideas_en": [
+            "Events of the story",
+            "His steadfastness and courage",
+            "Lessons and values"
+          ],
+          "keywords_ar": [
+            "عبد الله بن حذافة السهمي",
+            "الصحابة",
+            "الثبات",
+            "قراءة"
+          ],
+          "keywords_en": [
+            "Abdullah ibn Hudhafa",
+            "companions",
+            "steadfastness",
+            "reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "المحفوظات: عابرون في كلام عابر",
+          "title_en": "Memorisation poem: Passers-by in passing words (Mahmoud Darwish)",
+          "start_page": 77,
+          "end_page": 78,
+          "summary_ar": "قصيدة عابرون في كلام عابر للشاعر محمود درويش يخاطب فيها المحتلين بأن يرحلوا عن الأرض، يتدرب الطالب فيها على القراءة المعبرة وفهم الأبيات وتذوق صورها.",
+          "summary_en": "The poem \"Passers-by in Passing Words\" by Mahmoud Darwish addressing the occupiers to leave the land; students practise expressive reading, understanding the verses and appreciating imagery.",
+          "key_ideas_ar": [
+            "التعريف بالشاعر محمود درويش",
+            "الفكرة العامة للقصيدة",
+            "شرح المفردات والصور الفنية"
+          ],
+          "key_ideas_en": [
+            "About the poet Mahmoud Darwish",
+            "Main idea of the poem",
+            "Vocabulary and imagery"
+          ],
+          "keywords_ar": [
+            "عابرون في كلام عابر",
+            "محمود درويش",
+            "نص شعري",
+            "محفوظات"
+          ],
+          "keywords_en": [
+            "Passers-by in Passing Words",
+            "Mahmoud Darwish",
+            "poem",
+            "memorisation"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد اللغوية: من الأفعال الناسخة: كان وأخواتها",
+          "title_en": "Grammar: kana and its sisters",
+          "start_page": 79,
+          "end_page": 81,
+          "summary_ar": "يتعلم الطالب الأفعال الناسخة كان وأخواتها، وعملها في رفع الاسم ونصب الخبر.",
+          "summary_en": "Students learn kana and its sisters and how they make the subject nominative and the predicate accusative.",
+          "key_ideas_ar": [
+            "كان وأخواتها ومعانيها",
+            "رفع الاسم ونصب الخبر",
+            "إعراب الجملة بعد كان"
+          ],
+          "key_ideas_en": [
+            "Kana and its sisters and their meanings",
+            "Subject nominative, predicate accusative",
+            "Parsing sentences with kana"
+          ],
+          "keywords_ar": [
+            "كان وأخواتها",
+            "الأفعال الناسخة",
+            "اسم كان وخبرها"
+          ],
+          "keywords_en": [
+            "kana and its sisters",
+            "abrogating verbs",
+            "kana grammar"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد اللغوية: من النواسخ: إن وأخواتها",
+          "title_en": "Grammar: inna and its sisters",
+          "start_page": 82,
+          "end_page": 85,
+          "summary_ar": "يتعلم الطالب الحروف الناسخة إن وأخواتها، وعملها في نصب الاسم ورفع الخبر ومعانيها.",
+          "summary_en": "Students learn inna and its sisters, how they make the subject accusative and the predicate nominative, and their meanings.",
+          "key_ideas_ar": [
+            "إن وأخواتها ومعانيها",
+            "نصب الاسم ورفع الخبر",
+            "إعراب الجملة بعد إن"
+          ],
+          "key_ideas_en": [
+            "Inna and its sisters and their meanings",
+            "Subject accusative, predicate nominative",
+            "Parsing sentences with inna"
+          ],
+          "keywords_ar": [
+            "إن وأخواتها",
+            "الحروف الناسخة",
+            "اسم إن وخبرها"
+          ],
+          "keywords_en": [
+            "inna and its sisters",
+            "abrogating particles",
+            "inna grammar"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الخط",
+          "title_en": "Handwriting (Naskh and Ruq'a)",
+          "start_page": 86,
+          "end_page": 88,
+          "summary_ar": "تدريبات على إعراب النواسخ، ثم كتابة نماذج بخطي النسخ والرقعة.",
+          "summary_en": "Parsing exercises on kana/inna, then writing models in Naskh and Ruq'a scripts.",
+          "key_ideas_ar": [
+            "إعراب جمل فيها نواسخ",
+            "قواعد خط النسخ",
+            "قواعد خط الرقعة"
+          ],
+          "key_ideas_en": [
+            "Parsing sentences with abrogators",
+            "Naskh script rules",
+            "Ruq'a script rules"
+          ],
+          "keywords_ar": [
+            "الخط العربي",
+            "خط النسخ",
+            "خط الرقعة"
+          ],
+          "keywords_en": [
+            "Arabic calligraphy",
+            "Naskh script",
+            "Ruqaa script"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 88
+    },
+    {
+      "number": 12,
+      "title": "وتستمر المعاناة...",
+      "title_en": "And the suffering continues...",
+      "start_page": 89,
+      "lessons": [
+        {
+          "number": null,
+          "title": "القراءة: وتستمر المعاناة...",
+          "title_en": "Reading: And the suffering continues...",
+          "start_page": 89,
+          "end_page": 91,
+          "summary_ar": "نص قراءة عن معاناة الشعب الفلسطيني اليومية بسبب ممارسات الاحتلال كالحواجز والجدار والمستوطنات وتقطيع أوصال الأرض.",
+          "summary_en": "A reading text on Palestinians' daily suffering from occupation practices such as checkpoints, the wall, settlements and fragmenting the land.",
+          "key_ideas_ar": [
+            "صور معاناة الشعب الفلسطيني",
+            "أثر الحواجز والجدار والمستوطنات",
+            "الصمود والأمل"
+          ],
+          "key_ideas_en": [
+            "Forms of Palestinian suffering",
+            "Impact of checkpoints, the wall and settlements",
+            "Steadfastness and hope"
+          ],
+          "keywords_ar": [
+            "وتستمر المعاناة",
+            "الحواجز",
+            "الجدار",
+            "قراءة"
+          ],
+          "keywords_en": [
+            "and the suffering continues",
+            "checkpoints",
+            "separation wall",
+            "reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "النص الشعري: تقدموا",
+          "title_en": "Poem: Advance! (Samih al-Qasim)",
+          "start_page": 92,
+          "end_page": 94,
+          "summary_ar": "قصيدة تقدموا للشاعر سميح القاسم من شعر المقاومة يتحدى فيها المحتل، يتدرب الطالب فيها على القراءة المعبرة وفهم الأبيات وتذوق صورها.",
+          "summary_en": "The poem \"Advance!\" by Samih al-Qasim a resistance poem challenging the occupier; students practise expressive reading, understanding the verses and appreciating imagery.",
+          "key_ideas_ar": [
+            "التعريف بالشاعر سميح القاسم",
+            "الفكرة العامة للقصيدة",
+            "شرح المفردات والصور الفنية"
+          ],
+          "key_ideas_en": [
+            "About the poet Samih al-Qasim",
+            "Main idea of the poem",
+            "Vocabulary and imagery"
+          ],
+          "keywords_ar": [
+            "تقدموا",
+            "سميح القاسم",
+            "نص شعري",
+            "شعر المقاومة"
+          ],
+          "keywords_en": [
+            "Advance!",
+            "Samih al-Qasim",
+            "poem",
+            "resistance poetry"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "التعبير: تلخيص قصة",
+          "title_en": "Writing: summarising a story",
+          "start_page": 95,
+          "end_page": 97,
+          "summary_ar": "يتعلم الطالب فن تلخيص القصة: إيجاز النص مع الحفاظ على جوهره والتعبير عن أفكاره الأساسية بأسلوبه الخاص.",
+          "summary_en": "Students learn to summarise a story: shortening the text while keeping its core and expressing its main ideas in their own words.",
+          "key_ideas_ar": [
+            "مفهوم التلخيص",
+            "خطوات تلخيص القصة",
+            "التعبير بالأسلوب الخاص"
+          ],
+          "key_ideas_en": [
+            "What summarising is",
+            "Steps to summarise a story",
+            "Using one's own words"
+          ],
+          "keywords_ar": [
+            "تلخيص قصة",
+            "التلخيص",
+            "تعبير"
+          ],
+          "keywords_en": [
+            "summarising a story",
+            "summary writing",
+            "composition"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 97
+    },
+    {
+      "number": 13,
+      "title": "خطبة عمر بن عبد العزيز",
+      "title_en": "The sermon of Umar ibn Abd al-Aziz",
+      "start_page": 98,
+      "lessons": [
+        {
+          "number": null,
+          "title": "القراءة: خطبة عمر بن عبد العزيز",
+          "title_en": "Reading: The sermon of Umar ibn Abd al-Aziz",
+          "start_page": 98,
+          "end_page": 101,
+          "summary_ar": "خطبة الخليفة عمر بن عبد العزيز بعد توليه الخلافة، وما فيها من مواعظ وعدل وزهد.",
+          "summary_en": "The sermon of Caliph Umar ibn Abd al-Aziz after taking office, with its counsel, justice and asceticism.",
+          "key_ideas_ar": [
+            "التعريف بعمر بن عبد العزيز",
+            "فن الخطابة وخصائصها",
+            "القيم في الخطبة: العدل والزهد"
+          ],
+          "key_ideas_en": [
+            "About Umar ibn Abd al-Aziz",
+            "The art of oration",
+            "Values: justice and asceticism"
+          ],
+          "keywords_ar": [
+            "خطبة عمر بن عبد العزيز",
+            "الخطابة",
+            "عمر بن عبد العزيز"
+          ],
+          "keywords_en": [
+            "sermon of Umar ibn Abd al-Aziz",
+            "oration",
+            "Umar ibn Abd al-Aziz"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد اللغوية: تطبيقات على كان وأخواتها، وإن وأخواتها",
+          "title_en": "Grammar: practice on kana and inna and their sisters",
+          "start_page": 102,
+          "end_page": 102,
+          "summary_ar": "تدريبات تطبيقية على كان وأخواتها وإن وأخواتها: استخراجها وتعيين أسمائها وأخبارها وإعرابها.",
+          "summary_en": "Practice on kana and inna and their sisters: identifying them, their subjects and predicates, and parsing.",
+          "key_ideas_ar": [
+            "استخراج الأفعال الناقصة",
+            "تعيين الاسم والخبر",
+            "إعراب جمل النواسخ"
+          ],
+          "key_ideas_en": [
+            "Finding incomplete verbs",
+            "Identifying subject and predicate",
+            "Parsing sentences with abrogators"
+          ],
+          "keywords_ar": [
+            "كان وأخواتها",
+            "إن وأخواتها",
+            "تدريبات",
+            "النواسخ"
+          ],
+          "keywords_en": [
+            "kana and sisters",
+            "inna and sisters",
+            "exercises",
+            "abrogators"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 102
+    },
+    {
+      "number": 14,
+      "title": "فراسة الأعراب",
+      "title_en": "The perspicacity of the Bedouins",
+      "start_page": 103,
+      "lessons": [
+        {
+          "number": null,
+          "title": "القراءة: فراسة الأعراب",
+          "title_en": "Reading: The perspicacity of the Bedouins",
+          "start_page": 103,
+          "end_page": 107,
+          "summary_ar": "نص مسرحي عن أعرابي يشكو إلى ملك نجران سرقة بعيره ويتهم أربعة رجال، ويظهر فيه ذكاء الأعراب وفراستهم.",
+          "summary_en": "A play about a Bedouin who complains to the king of Najran that his camel was stolen, accusing four men, showing the Bedouins' sharp insight.",
+          "key_ideas_ar": [
+            "عناصر النص المسرحي",
+            "أحداث القصة وشخصياتها",
+            "الفراسة والذكاء"
+          ],
+          "key_ideas_en": [
+            "Elements of a play",
+            "Events and characters",
+            "Insight and intelligence"
+          ],
+          "keywords_ar": [
+            "فراسة الأعراب",
+            "مسرحية",
+            "الفراسة",
+            "قراءة"
+          ],
+          "keywords_en": [
+            "Bedouin insight",
+            "play",
+            "perspicacity",
+            "reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد اللغوية: الجر بحرف الجر",
+          "title_en": "Grammar: the genitive after prepositions",
+          "start_page": 108,
+          "end_page": 110,
+          "summary_ar": "يتعلم الطالب حروف الجر وأثرها في جر الاسم بعدها، وإعراب الاسم المجرور.",
+          "summary_en": "Students learn prepositions and how they put the following noun in the genitive, and how to parse it.",
+          "key_ideas_ar": [
+            "حروف الجر",
+            "الاسم المجرور وعلامة جره",
+            "شبه الجملة من الجار والمجرور"
+          ],
+          "key_ideas_en": [
+            "Prepositions",
+            "The genitive noun and its marker",
+            "Prepositional phrase"
+          ],
+          "keywords_ar": [
+            "حروف الجر",
+            "الجار والمجرور",
+            "الاسم المجرور"
+          ],
+          "keywords_en": [
+            "prepositions",
+            "prepositional phrase",
+            "genitive noun"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الإملاء: علامتا الترقيم: القوسان الهلاليان ( )، والحذف (...)",
+          "title_en": "Punctuation: parentheses and ellipsis",
+          "start_page": 111,
+          "end_page": 112,
+          "summary_ar": "يتعلم الطالب استخدام علامتي الترقيم: القوسين الهلاليين ( ) وعلامة الحذف (...) ومواضعهما.",
+          "summary_en": "Students learn to use two punctuation marks, parentheses ( ) and the ellipsis (...), and where they go.",
+          "key_ideas_ar": [
+            "مواضع القوسين الهلاليين",
+            "مواضع علامة الحذف",
+            "تطبيق علامات الترقيم"
+          ],
+          "key_ideas_en": [
+            "Uses of parentheses",
+            "Uses of the ellipsis",
+            "Applying punctuation"
+          ],
+          "keywords_ar": [
+            "علامات الترقيم",
+            "القوسان",
+            "علامة الحذف"
+          ],
+          "keywords_en": [
+            "punctuation",
+            "parentheses",
+            "ellipsis"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 112
+    },
+    {
+      "number": 15,
+      "title": "العمل في الإسلام",
+      "title_en": "Work in Islam",
+      "start_page": 113,
+      "lessons": [
+        {
+          "number": null,
+          "title": "القراءة: العمل في الإسلام",
+          "title_en": "Reading: Work in Islam",
+          "start_page": 113,
+          "end_page": 115,
+          "summary_ar": "نص قراءة عن قيمة العمل في الإسلام بوصفه جهدًا لتحقيق المنفعة وأساسًا لبناء المجتمع واقتصاده.",
+          "summary_en": "A reading text on the value of work in Islam as effort for benefit and a foundation of society and its economy.",
+          "key_ideas_ar": [
+            "مفهوم العمل وقيمته",
+            "مكانة العمل في الإسلام",
+            "أثر العمل في المجتمع"
+          ],
+          "key_ideas_en": [
+            "Meaning and value of work",
+            "Work in Islam",
+            "Impact of work on society"
+          ],
+          "keywords_ar": [
+            "العمل في الإسلام",
+            "قيمة العمل",
+            "قراءة"
+          ],
+          "keywords_en": [
+            "work in Islam",
+            "value of work",
+            "reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد اللغوية: الجر بالإضافة",
+          "title_en": "Grammar: the genitive construct (idafa)",
+          "start_page": 116,
+          "end_page": 122,
+          "summary_ar": "يتعلم الطالب الإضافة: المضاف والمضاف إليه، وجر المضاف إليه، وأحكام المضاف.",
+          "summary_en": "Students learn the genitive construct (idafa): the possessed and possessor, the possessor in the genitive, and rules for the first noun.",
+          "key_ideas_ar": [
+            "المضاف والمضاف إليه",
+            "جر المضاف إليه",
+            "حذف التنوين ونون المثنى والجمع من المضاف"
+          ],
+          "key_ideas_en": [
+            "Mudaf and mudaf ilayh",
+            "Possessor in the genitive",
+            "Dropping tanween and nun from the mudaf"
+          ],
+          "keywords_ar": [
+            "الإضافة",
+            "المضاف إليه",
+            "الجر بالإضافة"
+          ],
+          "keywords_en": [
+            "idafa",
+            "genitive construct",
+            "possessive"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 122
+    }
+  ]
+}

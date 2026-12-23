@@ -1,0 +1,761 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 11,
+  "track": "علمي",
+  "section": "الحادي عشر - علمي",
+  "subject": "الرياضيات",
+  "subject_en": "Mathematics (Scientific and Industrial streams)",
+  "language": "ar",
+  "book_title": "الرياضيات - الفرع العلمي والصناعي - الرزمة التعليمية (الصف الحادي عشر)",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/m/4107",
+  "pdf": "gaza/الحادي عشر - علمي/07 الرياضيات.pdf",
+  "page_count": 72,
+  "same_book_as": [
+    "gaza/الحادي عشر - صناعي/04 الرياضيات.pdf"
+  ],
+  "notes": "2024 condensed learning package. Only unit 1 has a printed title in the TOC (المتجهات والهندسة الفراغية), although it also contains the mathematical-logic lessons 1-5 to 1-7; units 2-4 are numbered only. Lessons are numbered as printed (e.g. 2-3 = unit 2, lesson 3). Lesson 2-5 (absolute-value equations) is for the scientific stream only. Printed page = PDF page. The text extraction uses a broken font mapping (e.g. 'املتجهات' for 'المتجهات'); titles have been corrected. Units end with worksheets, unit tests and a model semester exam; appendices of formulas and the standard normal table at pp. 70-72.",
+  "units": [
+    {
+      "number": 1,
+      "title": "المتجهات والهندسة الفراغية",
+      "title_en": "Vectors and solid geometry (plus mathematical logic)",
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "الإحداثيات الديكارتية في الفراغ ثلاثي الأبعاد",
+          "title_en": "Cartesian coordinates in three-dimensional space",
+          "start_page": 4,
+          "end_page": 5,
+          "summary_ar": "يتعلم الطالب تمثيل النقاط في الفراغ ثلاثي الأبعاد بالإحداثيات الديكارتية (س، ص، ع)، وحساب المسافة بين نقطتين وإحداثيات نقطة المنتصف.",
+          "summary_en": "Students locate points in 3D space with Cartesian coordinates (x, y, z) and compute the distance between two points and the midpoint.",
+          "key_ideas_ar": [
+            "المحاور الثلاثة والمستويات الإحداثية",
+            "قانون المسافة بين نقطتين في الفراغ",
+            "إحداثيات نقطة منتصف قطعة مستقيمة"
+          ],
+          "key_ideas_en": [
+            "The three axes and coordinate planes",
+            "Distance between two points in space",
+            "Midpoint of a segment"
+          ],
+          "keywords_ar": [
+            "الإحداثيات في الفراغ",
+            "ثلاثي الأبعاد",
+            "المسافة بين نقطتين",
+            "نقطة المنتصف",
+            "رياضيات حادي عشر"
+          ],
+          "keywords_en": [
+            "3D coordinates",
+            "three-dimensional space",
+            "distance formula",
+            "midpoint",
+            "grade 11 math"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "المتجهات في المستوى",
+          "title_en": "Vectors in the plane",
+          "start_page": 6,
+          "end_page": 8,
+          "summary_ar": "يتعرف الطالب على المتجهات في المستوى: الفرق بين الكمية القياسية والمتجهة، وتمثيل المتجه وطوله واتجاهه، والمتجه في الوضع القياسي.",
+          "summary_en": "Students learn vectors in the plane: scalar vs vector quantities, representing a vector, its magnitude and direction, and standard position.",
+          "key_ideas_ar": [
+            "الفرق بين المسافة والإزاحة",
+            "طول المتجه واتجاهه",
+            "المتجه في الوضع القياسي ومتجها الوحدة"
+          ],
+          "key_ideas_en": [
+            "Distance vs displacement",
+            "Magnitude and direction of a vector",
+            "Standard position and unit vectors"
+          ],
+          "keywords_ar": [
+            "المتجهات",
+            "طول المتجه",
+            "اتجاه المتجه",
+            "الكميات المتجهة"
+          ],
+          "keywords_en": [
+            "vectors",
+            "vector magnitude",
+            "vector direction",
+            "vector quantities"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "العمليات على المتجهات",
+          "title_en": "Operations on vectors",
+          "start_page": 9,
+          "end_page": 12,
+          "summary_ar": "يتعلم الطالب العمليات على المتجهات: جمعها وطرحها جبريًا وهندسيًا، وضرب المتجه بعدد حقيقي، والتعبير عنها بمتجهات الوحدة.",
+          "summary_en": "Students learn operations on vectors: adding and subtracting algebraically and geometrically, multiplying by a scalar, and using unit vectors.",
+          "key_ideas_ar": [
+            "جمع المتجهات جبريًا وهندسيًا",
+            "طرح المتجهات",
+            "ضرب متجه بعدد حقيقي",
+            "متجهات الوحدة الأساسية"
+          ],
+          "key_ideas_en": [
+            "Adding vectors algebraically and geometrically",
+            "Subtracting vectors",
+            "Scalar multiplication",
+            "Basic unit vectors"
+          ],
+          "keywords_ar": [
+            "جمع المتجهات",
+            "طرح المتجهات",
+            "ضرب متجه بعدد",
+            "متجه الوحدة"
+          ],
+          "keywords_en": [
+            "vector addition",
+            "vector subtraction",
+            "scalar multiplication",
+            "unit vector"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "ضرب المتجهات",
+          "title_en": "Vector multiplication (dot product)",
+          "start_page": 13,
+          "end_page": 14,
+          "summary_ar": "يتعلم الطالب الضرب القياسي (الداخلي) للمتجهين وحسابه بالمركبات وبدلالة الزاوية بينهما، واستخدامه لإيجاد الزاوية واختبار التعامد.",
+          "summary_en": "Students learn the dot (scalar) product of two vectors, computing it from components and from the angle, and using it to find angles and test perpendicularity.",
+          "key_ideas_ar": [
+            "تعريف الضرب القياسي: |أ||ب| جتا هـ",
+            "حساب الضرب القياسي بالمركبات",
+            "إيجاد الزاوية بين متجهين",
+            "شرط تعامد متجهين"
+          ],
+          "key_ideas_en": [
+            "Dot product definition |a||b|cos θ",
+            "Dot product from components",
+            "Angle between two vectors",
+            "Perpendicular vectors"
+          ],
+          "keywords_ar": [
+            "الضرب القياسي",
+            "الضرب الداخلي",
+            "الزاوية بين متجهين",
+            "تعامد المتجهات"
+          ],
+          "keywords_en": [
+            "dot product",
+            "scalar product",
+            "angle between vectors",
+            "perpendicular vectors"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "العبارة الرياضية، ونفيها",
+          "title_en": "Mathematical statements and their negation",
+          "start_page": 15,
+          "end_page": 17,
+          "summary_ar": "يتعرف الطالب على العبارة الرياضية (جملة خبرية صائبة أو خاطئة) وقيمة صوابها، وكيفية نفيها.",
+          "summary_en": "Students learn what a mathematical statement is (a declarative sentence that is true or false), its truth value, and its negation.",
+          "key_ideas_ar": [
+            "تعريف العبارة الرياضية",
+            "قيمة الصواب (ص/خ)",
+            "نفي العبارة الرياضية"
+          ],
+          "key_ideas_en": [
+            "Definition of a mathematical statement",
+            "Truth value (T/F)",
+            "Negating a statement"
+          ],
+          "keywords_ar": [
+            "العبارة الرياضية",
+            "نفي العبارة",
+            "المنطق الرياضي",
+            "قيمة الصواب"
+          ],
+          "keywords_en": [
+            "mathematical statement",
+            "negation",
+            "mathematical logic",
+            "truth value"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 6,
+          "title": "جداول الصواب، وأدوات الربط",
+          "title_en": "Truth tables and logical connectives",
+          "start_page": 18,
+          "end_page": 20,
+          "summary_ar": "يتعلم الطالب العبارات المركبة وأدوات الربط (و، أو)، وبناء جداول الصواب لها.",
+          "summary_en": "Students learn compound statements, the connectives \"and\" and \"or\", and building truth tables for them.",
+          "key_ideas_ar": [
+            "العبارة الرياضية المركبة",
+            "أداة الربط (و) وجدول صوابها",
+            "أداة الربط (أو) وجدول صوابها"
+          ],
+          "key_ideas_en": [
+            "Compound statements",
+            "The \"and\" connective and its truth table",
+            "The \"or\" connective and its truth table"
+          ],
+          "keywords_ar": [
+            "جداول الصواب",
+            "أدوات الربط",
+            "و أو",
+            "المنطق"
+          ],
+          "keywords_en": [
+            "truth tables",
+            "logical connectives",
+            "and or",
+            "logic"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 7,
+          "title": "أدوات الربط الشرطية",
+          "title_en": "Conditional connectives",
+          "start_page": 21,
+          "end_page": 26,
+          "summary_ar": "يتعلم الطالب أدوات الربط الشرطية (إذا كان... فإن) والشرطية الثنائية (إذا وفقط إذا)، وجداول صوابها، والعكس والمعاكس الإيجابي.",
+          "summary_en": "Students learn the conditional (if...then) and biconditional (if and only if) connectives, their truth tables, the converse and contrapositive.",
+          "key_ideas_ar": [
+            "العبارة الشرطية وجدول صوابها",
+            "العبارة الشرطية الثنائية",
+            "العكس والمعكوس والمعاكس الإيجابي"
+          ],
+          "key_ideas_en": [
+            "Conditional statement and truth table",
+            "Biconditional statement",
+            "Converse, inverse and contrapositive"
+          ],
+          "keywords_ar": [
+            "العبارة الشرطية",
+            "إذا وفقط إذا",
+            "المعاكس الإيجابي",
+            "أدوات الربط الشرطية"
+          ],
+          "keywords_en": [
+            "conditional statement",
+            "if and only if",
+            "contrapositive",
+            "conditional connectives"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 26
+    },
+    {
+      "number": 2,
+      "title": null,
+      "title_en": null,
+      "start_page": 27,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "حل نظام مكون من ثلاث معادلات خطية",
+          "title_en": "Solving a system of three linear equations",
+          "start_page": 27,
+          "end_page": 28,
+          "summary_ar": "يتعلم الطالب حل نظام مكون من ثلاث معادلات خطية في ثلاثة متغيرات، وتطبيقه على مسائل حياتية.",
+          "summary_en": "Students solve a system of three linear equations in three variables and apply it to word problems.",
+          "key_ideas_ar": [
+            "طريقة الحذف",
+            "طريقة التعويض",
+            "التحقق من الحل",
+            "صياغة مسائل حياتية كنظام معادلات"
+          ],
+          "key_ideas_en": [
+            "Elimination method",
+            "Substitution method",
+            "Checking the solution",
+            "Modelling word problems as systems"
+          ],
+          "keywords_ar": [
+            "ثلاث معادلات خطية",
+            "نظام معادلات",
+            "الحذف والتعويض",
+            "ثلاثة متغيرات"
+          ],
+          "keywords_en": [
+            "three linear equations",
+            "system of equations",
+            "elimination substitution",
+            "three variables"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "حل نظام من معادلتين في متغيرين: إحداهما خطية، والأخرى تربيعية",
+          "title_en": "Solving a system of one linear and one quadratic equation in two variables",
+          "start_page": 29,
+          "end_page": 29,
+          "summary_ar": "يتعلم الطالب حل نظام من معادلتين في متغيرين إحداهما خطية والأخرى تربيعية بطريقة التعويض، مع تطبيقات.",
+          "summary_en": "Students solve a system of one linear and one quadratic equation in two variables by substitution, with applications.",
+          "key_ideas_ar": [
+            "التعويض من المعادلة الخطية في التربيعية",
+            "حل المعادلة التربيعية الناتجة",
+            "تفسير الحلول هندسيًا كنقاط تقاطع"
+          ],
+          "key_ideas_en": [
+            "Substituting the linear equation into the quadratic",
+            "Solving the resulting quadratic",
+            "Interpreting solutions as intersection points"
+          ],
+          "keywords_ar": [
+            "معادلة خطية وتربيعية",
+            "نظام معادلات",
+            "التعويض",
+            "نقاط التقاطع"
+          ],
+          "keywords_en": [
+            "linear and quadratic system",
+            "simultaneous equations",
+            "substitution",
+            "intersection points"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "حل نظام مكون من معادلتين تربيعيتين في متغيرين",
+          "title_en": "Solving a system of two quadratic equations in two variables",
+          "start_page": 30,
+          "end_page": 31,
+          "summary_ar": "يتعلم الطالب حل نظام مكون من معادلتين تربيعيتين في متغيرين، وإيجاد نقاط تقاطع المنحنيات في مسائل تطبيقية.",
+          "summary_en": "Students solve systems of two quadratic equations in two variables and find curve intersection points in applied problems.",
+          "key_ideas_ar": [
+            "الحذف بين معادلتين تربيعيتين",
+            "إيجاد قيم المتغيرين",
+            "نقاط تقاطع منحنيين"
+          ],
+          "key_ideas_en": [
+            "Eliminating between two quadratics",
+            "Finding both variables",
+            "Intersection points of two curves"
+          ],
+          "keywords_ar": [
+            "معادلتان تربيعيتان",
+            "نظام معادلات",
+            "نقاط التقاطع",
+            "الحذف"
+          ],
+          "keywords_en": [
+            "two quadratic equations",
+            "system of equations",
+            "intersection points",
+            "elimination"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "حل معادلات أسية ولوغاريتمية",
+          "title_en": "Solving exponential and logarithmic equations",
+          "start_page": 32,
+          "end_page": 33,
+          "summary_ar": "يتعلم الطالب حل المعادلات الأسية بتوحيد الأساسات، وحل المعادلات اللوغاريتمية باستخدام خصائص اللوغاريتمات.",
+          "summary_en": "Students solve exponential equations by matching bases and logarithmic equations using properties of logarithms.",
+          "key_ideas_ar": [
+            "حل المعادلات الأسية بتوحيد الأساس",
+            "خصائص اللوغاريتمات",
+            "حل المعادلات اللوغاريتمية والتحقق من الحلول"
+          ],
+          "key_ideas_en": [
+            "Solving exponential equations by equal bases",
+            "Properties of logarithms",
+            "Solving log equations and checking solutions"
+          ],
+          "keywords_ar": [
+            "معادلات أسية",
+            "معادلات لوغاريتمية",
+            "اللوغاريتمات",
+            "الأسس"
+          ],
+          "keywords_en": [
+            "exponential equations",
+            "logarithmic equations",
+            "logarithms",
+            "exponents"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "حل معادلات تتضمن القيمة المطلقة (للفرع العلمي فقط)",
+          "title_en": "Solving equations involving absolute value (scientific stream only)",
+          "start_page": 34,
+          "end_page": 37,
+          "summary_ar": "يتعلم الطالب حل المعادلات التي تتضمن القيمة المطلقة بإعادة تعريف المقدار واستخدام خط الأعداد، والتحقق من الحلول.",
+          "summary_en": "Students solve equations involving absolute value by redefining the expression, using a number line and checking solutions.",
+          "key_ideas_ar": [
+            "تعريف القيمة المطلقة",
+            "فصل المعادلة إلى حالتين",
+            "استخدام خط الأعداد والتحقق من الحلول"
+          ],
+          "key_ideas_en": [
+            "Definition of absolute value",
+            "Splitting into two cases",
+            "Using the number line and checking solutions"
+          ],
+          "keywords_ar": [
+            "القيمة المطلقة",
+            "معادلات القيمة المطلقة",
+            "خط الأعداد"
+          ],
+          "keywords_en": [
+            "absolute value",
+            "absolute value equations",
+            "number line"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 37
+    },
+    {
+      "number": 3,
+      "title": null,
+      "title_en": null,
+      "start_page": 38,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "المتتاليات",
+          "title_en": "Sequences",
+          "start_page": 38,
+          "end_page": 39,
+          "summary_ar": "يتعرف الطالب على المتتالية بوصفها اقترانًا مجاله الأعداد الطبيعية، وأنواعها (منتهية وغير منتهية)، وإيجاد حدودها من الحد العام.",
+          "summary_en": "Students learn that a sequence is a function on the natural numbers, finite vs infinite sequences, and finding terms from the general term.",
+          "key_ideas_ar": [
+            "تعريف المتتالية",
+            "المتتالية المنتهية وغير المنتهية",
+            "الحد العام وإيجاد الحدود"
+          ],
+          "key_ideas_en": [
+            "Definition of a sequence",
+            "Finite and infinite sequences",
+            "General term and finding terms"
+          ],
+          "keywords_ar": [
+            "المتتاليات",
+            "الحد العام",
+            "حدود المتتالية"
+          ],
+          "keywords_en": [
+            "sequences",
+            "general term",
+            "terms of a sequence"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "المتسلسلات",
+          "title_en": "Series",
+          "start_page": 40,
+          "end_page": 42,
+          "summary_ar": "يتعرف الطالب على المتسلسلة بوصفها مجموع حدود متتالية، واستخدام رمز المجموع Σ في كتابتها وحسابها.",
+          "summary_en": "Students learn that a series is the sum of a sequence's terms and use sigma (Σ) notation to write and compute it.",
+          "key_ideas_ar": [
+            "الفرق بين المتتالية والمتسلسلة",
+            "رمز المجموع Σ",
+            "إيجاد مجموع متسلسلة منتهية"
+          ],
+          "key_ideas_en": [
+            "Sequence vs series",
+            "Sigma notation",
+            "Summing a finite series"
+          ],
+          "keywords_ar": [
+            "المتسلسلات",
+            "رمز المجموع",
+            "سيجما",
+            "مجموع الحدود"
+          ],
+          "keywords_en": [
+            "series",
+            "summation notation",
+            "sigma",
+            "sum of terms"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "المتتاليات الحسابية (العددية)",
+          "title_en": "Arithmetic sequences",
+          "start_page": 43,
+          "end_page": 45,
+          "summary_ar": "يتعلم الطالب المتتالية الحسابية التي يكون فيها الفرق بين أي حدين متتاليين ثابتًا (الأساس د)، وقانون حدها العام.",
+          "summary_en": "Students learn arithmetic sequences, where consecutive terms differ by a constant (common difference d), and their general term formula.",
+          "key_ideas_ar": [
+            "تعريف المتتالية الحسابية وأساسها",
+            "الحد العام: حن = أ + (ن-1)د",
+            "التمييز بين المتتاليات الحسابية وغيرها"
+          ],
+          "key_ideas_en": [
+            "Definition and common difference",
+            "General term a_n = a + (n-1)d",
+            "Identifying arithmetic sequences"
+          ],
+          "keywords_ar": [
+            "المتتالية الحسابية",
+            "الحد العام",
+            "أساس المتتالية",
+            "المتتالية العددية"
+          ],
+          "keywords_en": [
+            "arithmetic sequence",
+            "general term",
+            "common difference",
+            "arithmetic progression"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "مجموع المتسلسلة الحسابية",
+          "title_en": "Sum of an arithmetic series",
+          "start_page": 46,
+          "end_page": 47,
+          "summary_ar": "يتعلم الطالب إيجاد مجموع أول ن حدًا من المتسلسلة الحسابية بالقانون جـن = ن/2 (أ + ل) أو ن/2 [2أ + (ن-1)د].",
+          "summary_en": "Students find the sum of the first n terms of an arithmetic series using S_n = n/2 (a + l) or n/2 [2a + (n-1)d].",
+          "key_ideas_ar": [
+            "قانون مجموع المتسلسلة الحسابية بدلالة الحد الأخير",
+            "قانون المجموع بدلالة الأساس",
+            "تطبيقات على المجموع"
+          ],
+          "key_ideas_en": [
+            "Sum formula using the last term",
+            "Sum formula using the common difference",
+            "Applications of the sum"
+          ],
+          "keywords_ar": [
+            "مجموع المتسلسلة الحسابية",
+            "قانون المجموع",
+            "متسلسلة حسابية"
+          ],
+          "keywords_en": [
+            "arithmetic series sum",
+            "sum formula",
+            "arithmetic series"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "المتتالية الهندسية",
+          "title_en": "Geometric sequences",
+          "start_page": 48,
+          "end_page": 49,
+          "summary_ar": "يتعلم الطالب المتتالية الهندسية التي تكون فيها النسبة بين أي حدين متتاليين ثابتة (الأساس ر)، وقانون حدها العام حن = أ ر^(ن-1).",
+          "summary_en": "Students learn geometric sequences with a constant ratio r between consecutive terms and the general term a_n = a r^(n-1).",
+          "key_ideas_ar": [
+            "تعريف المتتالية الهندسية وأساسها",
+            "الحد العام للمتتالية الهندسية",
+            "التمييز بين المتتاليات الهندسية وغيرها"
+          ],
+          "key_ideas_en": [
+            "Definition and common ratio",
+            "General term of a geometric sequence",
+            "Identifying geometric sequences"
+          ],
+          "keywords_ar": [
+            "المتتالية الهندسية",
+            "أساس المتتالية",
+            "الحد العام"
+          ],
+          "keywords_en": [
+            "geometric sequence",
+            "common ratio",
+            "general term"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 6,
+          "title": "المتسلسلة الهندسية المنتهية، ومجموعها",
+          "title_en": "Finite geometric series and their sum",
+          "start_page": 50,
+          "end_page": 52,
+          "summary_ar": "يتعلم الطالب إيجاد مجموع أول ن حدًا من متسلسلة هندسية منتهية باستخدام قانون المجموع.",
+          "summary_en": "Students find the sum of the first n terms of a finite geometric series using the sum formula.",
+          "key_ideas_ar": [
+            "قانون مجموع المتسلسلة الهندسية",
+            "المجموع بدلالة الحد الأخير",
+            "تطبيقات على المتسلسلات الهندسية"
+          ],
+          "key_ideas_en": [
+            "Geometric series sum formula",
+            "Sum using the last term",
+            "Applications of geometric series"
+          ],
+          "keywords_ar": [
+            "مجموع المتسلسلة الهندسية",
+            "متسلسلة هندسية منتهية",
+            "قانون المجموع"
+          ],
+          "keywords_en": [
+            "geometric series sum",
+            "finite geometric series",
+            "sum formula"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 52
+    },
+    {
+      "number": 4,
+      "title": null,
+      "title_en": null,
+      "start_page": 53,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "نهاية الاقتران عند نقطة ونظريات في النهايات",
+          "title_en": "Limit of a function at a point and limit theorems",
+          "start_page": 53,
+          "end_page": 56,
+          "summary_ar": "يتعرف الطالب على مفهوم نهاية الاقتران عند نقطة من اليمين واليسار، ونظريات النهايات لحسابها.",
+          "summary_en": "Students learn the limit of a function at a point from the left and right, and limit theorems for computing limits.",
+          "key_ideas_ar": [
+            "مفهوم النهاية من اليمين واليسار",
+            "شرط وجود النهاية",
+            "نظريات النهايات"
+          ],
+          "key_ideas_en": [
+            "Left- and right-hand limits",
+            "When a limit exists",
+            "Limit theorems"
+          ],
+          "keywords_ar": [
+            "النهايات",
+            "نهاية الاقتران",
+            "نظريات النهايات",
+            "تفاضل"
+          ],
+          "keywords_en": [
+            "limits",
+            "limit of a function",
+            "limit theorems",
+            "calculus"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "النهايات والصورة غير المعينة",
+          "title_en": "Limits and indeterminate forms",
+          "start_page": 57,
+          "end_page": 58,
+          "summary_ar": "يتعلم الطالب إيجاد النهايات التي تعطي الصورة غير المعينة 0/0 بالتحليل إلى العوامل أو الضرب بالمرافق أو توحيد المقامات.",
+          "summary_en": "Students evaluate limits giving the indeterminate form 0/0 by factoring, multiplying by the conjugate or combining fractions.",
+          "key_ideas_ar": [
+            "الصورة غير المعينة 0/0",
+            "التحليل إلى العوامل",
+            "الضرب بالمرافق",
+            "توحيد المقامات"
+          ],
+          "key_ideas_en": [
+            "Indeterminate form 0/0",
+            "Factoring",
+            "Multiplying by the conjugate",
+            "Combining fractions"
+          ],
+          "keywords_ar": [
+            "الصورة غير المعينة",
+            "صفر على صفر",
+            "الضرب بالمرافق",
+            "النهايات"
+          ],
+          "keywords_en": [
+            "indeterminate form",
+            "zero over zero",
+            "conjugate",
+            "limits"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "نهاية الاقتران عندما س ← ±∞",
+          "title_en": "Limits at infinity",
+          "start_page": 59,
+          "end_page": 60,
+          "summary_ar": "يتعلم الطالب إيجاد نهاية الاقتران عندما تقترب س من موجب أو سالب ما لا نهاية، خاصة للاقترانات النسبية وكثيرات الحدود.",
+          "summary_en": "Students find limits as x approaches positive or negative infinity, especially for rational and polynomial functions.",
+          "key_ideas_ar": [
+            "نظريات النهاية عند اللانهاية",
+            "نهاية كثيرات الحدود عند اللانهاية",
+            "نهاية الاقترانات النسبية بالقسمة على أعلى قوة"
+          ],
+          "key_ideas_en": [
+            "Limit theorems at infinity",
+            "Limits of polynomials at infinity",
+            "Rational functions: dividing by the highest power"
+          ],
+          "keywords_ar": [
+            "النهاية عند ما لا نهاية",
+            "اللانهاية",
+            "نهايات",
+            "اقترانات نسبية"
+          ],
+          "keywords_en": [
+            "limits at infinity",
+            "infinity",
+            "limits",
+            "rational functions"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "الاتصال",
+          "title_en": "Continuity",
+          "start_page": 61,
+          "end_page": 72,
+          "summary_ar": "يتعلم الطالب مفهوم اتصال الاقتران عند نقطة وعلى فترة، وشروط الاتصال، والبحث في اتصال اقترانات متنوعة.",
+          "summary_en": "Students learn continuity of a function at a point and on an interval, the conditions for continuity, and test various functions.",
+          "key_ideas_ar": [
+            "شروط اتصال الاقتران عند نقطة",
+            "الاتصال على فترة",
+            "البحث في اتصال اقترانات متشعبة ونسبية"
+          ],
+          "key_ideas_en": [
+            "Conditions for continuity at a point",
+            "Continuity on an interval",
+            "Testing piecewise and rational functions"
+          ],
+          "keywords_ar": [
+            "الاتصال",
+            "اتصال الاقتران",
+            "شروط الاتصال",
+            "نهايات"
+          ],
+          "keywords_en": [
+            "continuity",
+            "continuous function",
+            "continuity conditions",
+            "limits"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 72
+    }
+  ]
+}

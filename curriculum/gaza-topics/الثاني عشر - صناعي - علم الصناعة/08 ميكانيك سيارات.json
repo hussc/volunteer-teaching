@@ -1,0 +1,919 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 12,
+  "track": "صناعي - علم الصناعة",
+  "section": "الثاني عشر - صناعي - علم الصناعة",
+  "subject": "ميكانيك سيارات",
+  "subject_en": "Vocational Industrial: Industrial Science (Auto Mechanics)",
+  "language": "ar",
+  "book_title": "علم الصناعة - ميكانيك السيارات - الصف الثاني عشر - المسار المهني - الفرع الصناعي",
+  "year": 2019,
+  "source_url": "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Industrial/Industrial_science/%D9%85%D9%8A%D9%83%D8%A7%D9%86%D9%8A%D9%83%20%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA.pdf",
+  "pdf": "gaza/الثاني عشر - صناعي - علم الصناعة/08 ميكانيك سيارات.pdf",
+  "page_count": 166,
+  "same_book_as": [],
+  "notes": "Full vocational textbook (trial edition 2019), units of \"learning situations\" (الموقف التعليمي التعلمي). The PDF is INCOMPLETE (166 of ~280 pages): missing printed pages include about 5-28, 47-56, 70-77, 108-111, 129-139, 148-155, 167-175, 181-187, 227-247, 262-273. Start pages are null for situations whose first page is missing (1-1, 1-2, 2-1, 2-4, 3-4, 4-1, 4-3, 4-5, 5-1, all of unit 6, 7-2). Body numbers situations as situation-unit (e.g. 3-1 = situation 3 of unit 1). Title of 1-2 is truncated in the TOC; \"CVT\" inferred from the unit objectives.",
+  "units": [
+    {
+      "number": 1,
+      "title": "ناقل الحركة الأوتوماتيكي",
+      "title_en": "Automatic transmission",
+      "start_page": 6,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "خدمة ناقل الحركة الأوتوماتيكي الهيدروليكي",
+          "title_en": "Servicing the hydraulic automatic transmission",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "يتعلم الطالب خدمة ناقل الحركة الأوتوماتيكي الهيدروليكي: مكوناته الأساسية ومبدأ عمله وفحص زيته وصيانته الدورية.",
+          "summary_en": "Students learn to service the hydraulic automatic transmission: its main parts, how it works, checking its fluid and routine maintenance.",
+          "key_ideas_ar": [
+            "مكونات ناقل الحركة الأوتوماتيكي الهيدروليكي",
+            "مبدأ عمل ناقل الحركة",
+            "فحص زيت الجير وتغييره"
+          ],
+          "key_ideas_en": [
+            "Parts of the hydraulic automatic transmission",
+            "How the transmission works",
+            "Checking and changing transmission fluid"
+          ],
+          "keywords_ar": [
+            "ناقل الحركة الأوتوماتيكي",
+            "الجير الأوتوماتيك",
+            "زيت الجير",
+            "ميكانيك السيارات"
+          ],
+          "keywords_en": [
+            "automatic transmission",
+            "automatic gearbox",
+            "transmission fluid",
+            "auto mechanics"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": 2,
+          "title": "خدمة ناقل الحركة الأوتوماتيكي من نوع CVT",
+          "title_en": "Servicing the CVT automatic transmission",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "يتعلم الطالب خدمة ناقل الحركة الأوتوماتيكي من نوع CVT متغير النسب باستمرار: فكرة عمله ومكوناته وصيانته.",
+          "summary_en": "Students learn to service the CVT (continuously variable) automatic transmission: how it works, its parts and maintenance.",
+          "key_ideas_ar": [
+            "مبدأ عمل ناقل الحركة CVT",
+            "مكونات ناقل الحركة CVT",
+            "صيانة ناقل الحركة CVT"
+          ],
+          "key_ideas_en": [
+            "How a CVT works",
+            "CVT components",
+            "CVT servicing"
+          ],
+          "keywords_ar": [
+            "ناقل الحركة CVT",
+            "جير CVT",
+            "ناقل الحركة الأوتوماتيكي",
+            "صيانة الجير"
+          ],
+          "keywords_en": [
+            "CVT transmission",
+            "continuously variable transmission",
+            "automatic transmission",
+            "gearbox service"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": 3,
+          "title": "خدمة ناقل الحركة الأوتوماتيكي DSG",
+          "title_en": "Servicing the DSG automatic transmission",
+          "start_page": 9,
+          "end_page": 23,
+          "summary_ar": "يتعلم الطالب خدمة ناقل الحركة الأوتوماتيكي DSG ثنائي القابض، وتشخيص مشكلة عدم انتظام انتقال السرعات فيه.",
+          "summary_en": "Students learn to service the DSG dual-clutch automatic transmission and diagnose irregular gear shifting.",
+          "key_ideas_ar": [
+            "مبدأ عمل ناقل الحركة DSG ثنائي القابض",
+            "مكونات ناقل الحركة DSG",
+            "تشخيص أعطال انتقال السرعات"
+          ],
+          "key_ideas_en": [
+            "How the DSG dual-clutch transmission works",
+            "DSG components",
+            "Diagnosing gear-shift faults"
+          ],
+          "keywords_ar": [
+            "ناقل الحركة DSG",
+            "جير DSG",
+            "ثنائي القابض",
+            "انتقال السرعات"
+          ],
+          "keywords_en": [
+            "DSG transmission",
+            "dual clutch",
+            "automatic gearbox",
+            "gear shifting problem"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 23
+    },
+    {
+      "number": 2,
+      "title": "أنظمة التوليد والشحن وبدء الحركة",
+      "title_en": "Charging, generating and starting systems",
+      "start_page": 24,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "فحص البطارية وإجراء الصيانة اللازمة لها",
+          "title_en": "Battery testing and maintenance",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "يتعلم الطالب فحص بطارية السيارة وإجراء الصيانة اللازمة لها، مثل قياس الجهد وفحص الشحن وتنظيف الأقطاب.",
+          "summary_en": "Students learn to test the car battery and carry out its maintenance, such as measuring voltage, checking charge and cleaning terminals.",
+          "key_ideas_ar": [
+            "مكونات البطارية ووظيفتها",
+            "فحص جهد البطارية وحالة الشحن",
+            "صيانة البطارية وأقطابها"
+          ],
+          "key_ideas_en": [
+            "Battery parts and function",
+            "Testing battery voltage and charge",
+            "Battery and terminal maintenance"
+          ],
+          "keywords_ar": [
+            "بطارية السيارة",
+            "فحص البطارية",
+            "شحن البطارية",
+            "صيانة البطارية"
+          ],
+          "keywords_en": [
+            "car battery",
+            "battery testing",
+            "battery charging",
+            "battery maintenance"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": 2,
+          "title": "فحص نظام التوليد والشحن (المولد)",
+          "title_en": "Testing the charging system (alternator)",
+          "start_page": 27,
+          "end_page": 33,
+          "summary_ar": "يتعلم الطالب فحص نظام التوليد والشحن (المولد/الدينمو) وتشخيص أعطاله، مثل إضاءة مصباح البطارية وضعف إضاءة المصابيح الأمامية.",
+          "summary_en": "Students learn to test the charging system (alternator) and diagnose faults such as the battery warning light and dim headlights.",
+          "key_ideas_ar": [
+            "مكونات نظام الشحن والمولد",
+            "مبدأ عمل المولد ومنظم الجهد",
+            "فحص جهد الشحن وتشخيص الأعطال"
+          ],
+          "key_ideas_en": [
+            "Charging system and alternator parts",
+            "How the alternator and regulator work",
+            "Testing charging voltage and diagnosing faults"
+          ],
+          "keywords_ar": [
+            "الدينمو",
+            "المولد",
+            "نظام الشحن",
+            "لمبة البطارية"
+          ],
+          "keywords_en": [
+            "alternator",
+            "charging system",
+            "battery warning light",
+            "voltage regulator"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "فحص نظام بدء الحركة (السلف)",
+          "title_en": "Testing the starting system (starter motor)",
+          "start_page": 34,
+          "end_page": 41,
+          "summary_ar": "يتعلم الطالب فحص نظام بدء الحركة (السلف) وتشخيص أعطاله مثل عدم دوران المحرك وعدم عمل السلف.",
+          "summary_en": "Students learn to test the starting system (starter motor) and diagnose faults such as the engine not cranking.",
+          "key_ideas_ar": [
+            "مكونات نظام بدء الحركة",
+            "مبدأ عمل محرك السلف",
+            "فحص دائرة السلف وتشخيص الأعطال"
+          ],
+          "key_ideas_en": [
+            "Starting system components",
+            "How the starter motor works",
+            "Testing the starter circuit and diagnosing faults"
+          ],
+          "keywords_ar": [
+            "السلف",
+            "بادئ الحركة",
+            "نظام بدء الحركة",
+            "المحرك لا يدور"
+          ],
+          "keywords_en": [
+            "starter motor",
+            "starting system",
+            "engine not cranking",
+            "starter circuit"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "فحص المصهرات والجدلات والمرحلات وصيانتها",
+          "title_en": "Testing and maintaining fuses, wiring harnesses and relays",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "يتعلم الطالب فحص المصهرات (الفيوزات) والجدلات الكهربائية والمرحلات (الريليهات) في السيارة وصيانتها.",
+          "summary_en": "Students learn to test and maintain fuses, wiring harnesses and relays in the car.",
+          "key_ideas_ar": [
+            "وظيفة المصهرات وأنواعها",
+            "المرحلات ومبدأ عملها",
+            "فحص الجدلات الكهربائية وصيانتها"
+          ],
+          "key_ideas_en": [
+            "Function and types of fuses",
+            "Relays and how they work",
+            "Testing and maintaining wiring harnesses"
+          ],
+          "keywords_ar": [
+            "الفيوزات",
+            "المصهرات",
+            "الريليه",
+            "الجدلات الكهربائية"
+          ],
+          "keywords_en": [
+            "fuses",
+            "relays",
+            "wiring harness",
+            "car electrical"
+          ],
+          "summary_low_confidence": true
+        }
+      ],
+      "end_page": 41
+    },
+    {
+      "number": 3,
+      "title": "المجسات، والمفعلات، ووحدة التحكم وأنظمة الاشتعال",
+      "title_en": "Sensors, actuators, control unit and ignition systems",
+      "start_page": 42,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "المجسات الفعالة",
+          "title_en": "Active sensors",
+          "start_page": 45,
+          "end_page": 51,
+          "summary_ar": "يتعرف الطالب على المجسات الفعالة في نظام إدارة المحرك مثل مجس عمود المرفق ومجس عمود الكامات ومجس الطرق ومجس الأكسجين، وأماكن تركيبها وطرق فحصها.",
+          "summary_en": "Students learn the active sensors of the engine management system, such as crankshaft, camshaft, knock and oxygen sensors, where they are fitted and how to test them.",
+          "key_ideas_ar": [
+            "مفهوم المجسات الفعالة",
+            "مجسات عمود المرفق وعمود الكامات",
+            "مجس الطرق ومجس الأكسجين",
+            "فحص المجسات وتحديد صلاحيتها"
+          ],
+          "key_ideas_en": [
+            "What active sensors are",
+            "Crankshaft and camshaft sensors",
+            "Knock and oxygen sensors",
+            "Testing sensors"
+          ],
+          "keywords_ar": [
+            "المجسات الفعالة",
+            "مجس عمود المرفق",
+            "مجس الأكسجين",
+            "إدارة المحرك",
+            "كهرباء السيارات"
+          ],
+          "keywords_en": [
+            "active sensors",
+            "crankshaft sensor",
+            "oxygen sensor",
+            "engine management",
+            "auto electrics"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "المجسات الخاملة",
+          "title_en": "Passive sensors",
+          "start_page": 52,
+          "end_page": 61,
+          "summary_ar": "يتعرف الطالب على المجسات الخاملة مثل مجس حرارة المحرك ومجسات الضغط ومجس كمية الهواء الداخل ومجس وضعية صمام الخنق ودواسة الوقود، ومبدأ عملها وفحصها.",
+          "summary_en": "Students learn passive sensors such as engine temperature, pressure, air-mass, throttle position and accelerator pedal sensors, how they work and how to test them.",
+          "key_ideas_ar": [
+            "مفهوم المجسات الخاملة",
+            "مجسات الحرارة وفحصها",
+            "مجسات الضغط ومجس كمية الهواء",
+            "مجس وضعية صمام الخنق ودواسة الوقود"
+          ],
+          "key_ideas_en": [
+            "What passive sensors are",
+            "Temperature sensors and testing",
+            "Pressure and air-mass sensors",
+            "Throttle position and pedal sensors"
+          ],
+          "keywords_ar": [
+            "المجسات الخاملة",
+            "مجس حرارة المحرك",
+            "مجس كمية الهواء",
+            "مجس صمام الخنق"
+          ],
+          "keywords_en": [
+            "passive sensors",
+            "engine temperature sensor",
+            "mass air flow sensor",
+            "throttle position sensor"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "المفعلات والمنفذات",
+          "title_en": "Actuators",
+          "start_page": 62,
+          "end_page": 69,
+          "summary_ar": "يتعرف الطالب على المفعلات (المنفذات) في نظام إدارة المحرك مثل صمامات حقن الوقود (البخاخات)، ودورها في تنفيذ أوامر وحدة التحكم، وطرق فحصها.",
+          "summary_en": "Students learn the actuators of the engine management system, such as fuel injectors, their role in carrying out ECU commands, and how to test them.",
+          "key_ideas_ar": [
+            "مفهوم المفعلات ولماذا تسمى منفذات الأوامر",
+            "صمامات حقن الوقود (البخاخات)",
+            "فحص المفعلات"
+          ],
+          "key_ideas_en": [
+            "What actuators are",
+            "Fuel injectors",
+            "Testing actuators"
+          ],
+          "keywords_ar": [
+            "المفعلات",
+            "المنفذات",
+            "البخاخات",
+            "صمامات الحقن",
+            "إدارة المحرك"
+          ],
+          "keywords_en": [
+            "actuators",
+            "fuel injectors",
+            "injector testing",
+            "engine management"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "وحدة التحكم الإلكترونية",
+          "title_en": "Electronic control unit (ECU)",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "يتعرف الطالب على وحدة التحكم الإلكترونية (ECU) في السيارة: وظيفتها في استقبال إشارات المجسات وإصدار الأوامر، وتشخيص أعطالها مثل تأثرها بالماء.",
+          "summary_en": "Students learn about the vehicle's electronic control unit (ECU): how it receives sensor signals and commands actuators, and diagnosing faults such as water damage.",
+          "key_ideas_ar": [
+            "وظيفة وحدة التحكم الإلكترونية",
+            "العلاقة بين المجسات والوحدة والمفعلات",
+            "تشخيص أعطال وحدة التحكم"
+          ],
+          "key_ideas_en": [
+            "Function of the ECU",
+            "Sensors - ECU - actuators relationship",
+            "Diagnosing ECU faults"
+          ],
+          "keywords_ar": [
+            "وحدة التحكم الإلكترونية",
+            "ECU",
+            "كمبيوتر السيارة",
+            "إدارة المحرك"
+          ],
+          "keywords_en": [
+            "electronic control unit",
+            "ECU",
+            "car computer",
+            "engine management"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": 5,
+          "title": "نظام الإشعال الإلكتروني",
+          "title_en": "Electronic ignition system",
+          "start_page": 70,
+          "end_page": 83,
+          "summary_ar": "يدرس الطالب نظام الإشعال الإلكتروني: مكوناته ومبدأ عمله وعلاقته بأداء المحرك، وتشخيص أعطال مثل صعوبة التشغيل وعدم انتظام الدوران.",
+          "summary_en": "Students study the electronic ignition system: its components, how it works, its effect on engine performance, and diagnosing faults like hard starting and rough running.",
+          "key_ideas_ar": [
+            "مكونات نظام الإشعال الإلكتروني",
+            "مبدأ عمل الإشعال وتوقيته",
+            "فحص الملفات والبواجي وتشخيص الأعطال"
+          ],
+          "key_ideas_en": [
+            "Components of electronic ignition",
+            "How ignition and timing work",
+            "Testing coils and spark plugs; diagnosing faults"
+          ],
+          "keywords_ar": [
+            "نظام الإشعال الإلكتروني",
+            "البواجي",
+            "ملف الإشعال",
+            "تشخيص أعطال"
+          ],
+          "keywords_en": [
+            "electronic ignition system",
+            "spark plugs",
+            "ignition coil",
+            "fault diagnosis"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 83
+    },
+    {
+      "number": 4,
+      "title": "أنظمة حقن الوقود",
+      "title_en": "Fuel injection systems",
+      "start_page": 84,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "نظام حقن وقود البنزين متعدد النقاط",
+          "title_en": "Multi-point petrol fuel injection",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "يدرس الطالب نظام حقن وقود البنزين متعدد نقاط الحقن: مكوناته ومبدأ عمله ودور منظم ضغط الوقود، وفحص ضغط الوقود مع مراعاة السلامة المهنية.",
+          "summary_en": "Students study multi-point petrol injection: its components, operation and fuel pressure regulator, and testing fuel pressure safely.",
+          "key_ideas_ar": [
+            "مكونات نظام الحقن متعدد النقاط",
+            "مبدأ عمل النظام",
+            "منظم ضغط الوقود",
+            "اختبار ضغط الوقود"
+          ],
+          "key_ideas_en": [
+            "Components of multi-point injection",
+            "How the system works",
+            "Fuel pressure regulator",
+            "Fuel pressure testing"
+          ],
+          "keywords_ar": [
+            "حقن البنزين",
+            "الحقن المتعدد",
+            "منظم ضغط الوقود",
+            "نظام الوقود"
+          ],
+          "keywords_en": [
+            "petrol injection",
+            "multi-point injection",
+            "fuel pressure regulator",
+            "fuel system"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": 2,
+          "title": "أنظمة حقن وقود البنزين الحديثة",
+          "title_en": "Modern petrol fuel injection systems",
+          "start_page": 87,
+          "end_page": 94,
+          "summary_ar": "يتعرف الطالب على أنظمة حقن البنزين الحديثة مثل الحقن المباشر GDI وTSI، ومعنى هذه الرموز وميزاتها مقارنة بالحقن التقليدي.",
+          "summary_en": "Students learn about modern petrol injection systems such as GDI and TSI direct injection, what the labels mean and their advantages over conventional injection.",
+          "key_ideas_ar": [
+            "الحقن المباشر للبنزين GDI",
+            "تقنية TSI والشحن التوربيني",
+            "مقارنة الحقن المباشر بغير المباشر"
+          ],
+          "key_ideas_en": [
+            "Gasoline direct injection (GDI)",
+            "TSI technology and turbocharging",
+            "Direct vs indirect injection"
+          ],
+          "keywords_ar": [
+            "الحقن المباشر",
+            "GDI",
+            "TSI",
+            "حقن البنزين الحديث"
+          ],
+          "keywords_en": [
+            "direct injection",
+            "GDI",
+            "TSI",
+            "modern petrol injection"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "نظام حقن وقود الديزل الإلكتروني",
+          "title_en": "Electronic diesel fuel injection",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "يدرس الطالب نظام حقن وقود الديزل الإلكتروني: مكوناته ومبدأ عمله ودور التحكم الإلكتروني في الحقن.",
+          "summary_en": "Students study electronic diesel fuel injection: its components, operation and the role of electronic control.",
+          "key_ideas_ar": [
+            "مكونات نظام حقن الديزل الإلكتروني",
+            "مبدأ عمل الحقن الإلكتروني للديزل",
+            "فحص النظام"
+          ],
+          "key_ideas_en": [
+            "Electronic diesel injection components",
+            "How electronic diesel injection works",
+            "Testing the system"
+          ],
+          "keywords_ar": [
+            "حقن الديزل الإلكتروني",
+            "الديزل",
+            "نظام الوقود"
+          ],
+          "keywords_en": [
+            "electronic diesel injection",
+            "diesel engine",
+            "fuel system"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": 4,
+          "title": "نظام المجمع المشترك",
+          "title_en": "Common rail system",
+          "start_page": 95,
+          "end_page": 107,
+          "summary_ar": "يدرس الطالب نظام حقن الديزل ذا المجمع المشترك (Common Rail): مكوناته ومبدأ عمله وتشخيص أعطاله مثل ضعف سحب المحرك.",
+          "summary_en": "Students study the common-rail diesel injection system: its components, how it works and diagnosing faults such as loss of engine power.",
+          "key_ideas_ar": [
+            "مكونات نظام المجمع المشترك",
+            "مضخة الضغط العالي والبخاخات",
+            "تشخيص أعطال حقن الديزل"
+          ],
+          "key_ideas_en": [
+            "Components of common rail",
+            "High-pressure pump and injectors",
+            "Diagnosing diesel injection faults"
+          ],
+          "keywords_ar": [
+            "كومن ريل",
+            "حقن الديزل",
+            "المجمع المشترك",
+            "ضعف سحب المحرك"
+          ],
+          "keywords_en": [
+            "common rail",
+            "diesel injection",
+            "high-pressure pump",
+            "loss of power"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "أنظمة التحكم والتقليل من انبعاثات الغازات",
+          "title_en": "Emission control systems",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "يتعرف الطالب على أنظمة التحكم في انبعاثات غازات العادم والتقليل منها، مثل المحول الحفاز وإعادة تدوير غازات العادم.",
+          "summary_en": "Students learn about systems that control and reduce exhaust emissions, such as the catalytic converter and exhaust gas recirculation.",
+          "key_ideas_ar": [
+            "الغازات الضارة في العادم",
+            "المحول الحفاز (الكتلايزر)",
+            "أنظمة تقليل الانبعاثات"
+          ],
+          "key_ideas_en": [
+            "Harmful exhaust gases",
+            "Catalytic converter",
+            "Emission reduction systems"
+          ],
+          "keywords_ar": [
+            "انبعاثات العادم",
+            "الكتلايزر",
+            "المحول الحفاز",
+            "تلوث السيارات"
+          ],
+          "keywords_en": [
+            "exhaust emissions",
+            "catalytic converter",
+            "emission control",
+            "EGR"
+          ],
+          "summary_low_confidence": true
+        }
+      ],
+      "end_page": 107
+    },
+    {
+      "number": 5,
+      "title": "تشخيص الأعطال الميكانيكية والكهربائية",
+      "title_en": "Diagnosing mechanical and electrical faults",
+      "start_page": 108,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "تشخيص الأعطال الميكانيكية",
+          "title_en": "Diagnosing mechanical faults",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "يتعلم الطالب تشخيص الأعطال الميكانيكية في المحرك والمركبة من خلال الأعراض كالأصوات والاهتزازات والدخان.",
+          "summary_en": "Students learn to diagnose mechanical faults in the engine and vehicle from symptoms like noises, vibration and smoke.",
+          "key_ideas_ar": [
+            "خطوات التشخيص المنهجي للأعطال",
+            "ربط الأعراض بالأسباب المحتملة",
+            "استخدام أدوات الفحص الميكانيكي"
+          ],
+          "key_ideas_en": [
+            "Systematic fault diagnosis steps",
+            "Linking symptoms to likely causes",
+            "Using mechanical testing tools"
+          ],
+          "keywords_ar": [
+            "تشخيص الأعطال الميكانيكية",
+            "أعطال المحرك",
+            "صيانة السيارات"
+          ],
+          "keywords_en": [
+            "mechanical fault diagnosis",
+            "engine problems",
+            "car repair"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": 2,
+          "title": "تشخيص أعطال المحرك بوساطة فحص الضغط وفحص التسريب",
+          "title_en": "Engine diagnosis by compression and leak-down testing",
+          "start_page": 111,
+          "end_page": 118,
+          "summary_ar": "يتعلم الطالب تشخيص أعطال المحرك بفحص ضغط الأسطوانات وفحص التسريب، مثل حالة ضعف قدرة المحرك.",
+          "summary_en": "Students learn to diagnose engine faults using cylinder compression and leak-down tests, e.g. for loss of engine power.",
+          "key_ideas_ar": [
+            "فحص ضغط الأسطوانات",
+            "فحص التسريب",
+            "تفسير النتائج وتحديد مكان الخلل"
+          ],
+          "key_ideas_en": [
+            "Cylinder compression test",
+            "Leak-down test",
+            "Interpreting results to locate the fault"
+          ],
+          "keywords_ar": [
+            "فحص الضغط",
+            "فحص التسريب",
+            "ضعف المحرك",
+            "كومبريشن"
+          ],
+          "keywords_en": [
+            "compression test",
+            "leak-down test",
+            "loss of engine power",
+            "cylinder pressure"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "تشخيص الأعطال بوساطة أجهزة التشخيص",
+          "title_en": "Diagnosis using scan tools",
+          "start_page": 119,
+          "end_page": 127,
+          "summary_ar": "يتعرف الطالب على أجهزة فحص السيارات وتشخيصها وأنواعها ومواصفاتها، وكيفية اختيار جهاز مناسب.",
+          "summary_en": "Students learn about vehicle diagnostic devices, their types and specifications, and how to choose a suitable one.",
+          "key_ideas_ar": [
+            "أنواع أجهزة الفحص والتشخيص",
+            "مواصفات جهاز الفحص",
+            "اختيار الجهاز المناسب"
+          ],
+          "key_ideas_en": [
+            "Types of diagnostic devices",
+            "Scanner specifications",
+            "Choosing a suitable device"
+          ],
+          "keywords_ar": [
+            "أجهزة فحص السيارات",
+            "جهاز تشخيص",
+            "سكانر",
+            "OBD"
+          ],
+          "keywords_en": [
+            "car diagnostic tools",
+            "diagnostic scanner",
+            "OBD scanner",
+            "scan tool"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "قراءة ومسح رموز الأخطاء في الأنظمة الإلكترونية في المركبة",
+          "title_en": "Reading and clearing fault codes in vehicle electronic systems",
+          "start_page": 128,
+          "end_page": 137,
+          "summary_ar": "يتعلم الطالب قراءة رموز الأخطاء في الأنظمة الإلكترونية للمركبة ومسحها بأجهزة التشخيص، مثل حالة إضاءة لمبة فحص المحرك.",
+          "summary_en": "Students learn to read and clear fault codes in vehicle electronic systems with scan tools, e.g. when the check-engine light is on.",
+          "key_ideas_ar": [
+            "توصيل جهاز التشخيص",
+            "قراءة رموز الأخطاء وتفسيرها",
+            "مسح الرموز والتحقق من الإصلاح"
+          ],
+          "key_ideas_en": [
+            "Connecting the scan tool",
+            "Reading and interpreting fault codes",
+            "Clearing codes and verifying repair"
+          ],
+          "keywords_ar": [
+            "رموز الأخطاء",
+            "لمبة فحص المحرك",
+            "مسح الأعطال",
+            "جهاز التشخيص"
+          ],
+          "keywords_en": [
+            "fault codes",
+            "check engine light",
+            "clear codes",
+            "scan tool"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "قراءة البيانات الحية وتفعيل عناصر الأنظمة الإلكترونية",
+          "title_en": "Reading live data and actuating electronic system components",
+          "start_page": 138,
+          "end_page": 149,
+          "summary_ar": "يتعلم الطالب قراءة البيانات الحية من أنظمة المركبة الإلكترونية وتفعيل عناصرها بجهاز التشخيص لتحديد أعطال لا تظهر لها رموز، مثل زيادة استهلاك الوقود.",
+          "summary_en": "Students learn to read live data and actuate components with a scan tool to find faults that set no codes, e.g. high fuel consumption.",
+          "key_ideas_ar": [
+            "قراءة البيانات الحية للمجسات",
+            "تفعيل المفعلات بجهاز التشخيص",
+            "تحليل القيم لتحديد الخلل"
+          ],
+          "key_ideas_en": [
+            "Reading live sensor data",
+            "Actuating components with the scan tool",
+            "Analysing values to find the fault"
+          ],
+          "keywords_ar": [
+            "البيانات الحية",
+            "جهاز التشخيص",
+            "تفعيل العناصر",
+            "استهلاك الوقود"
+          ],
+          "keywords_en": [
+            "live data",
+            "scan tool",
+            "actuator test",
+            "fuel consumption"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 149
+    },
+    {
+      "number": 6,
+      "title": "تجديد المحرك",
+      "title_en": "Engine overhaul",
+      "start_page": null,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "فك رأس المحرك وإجراء الصيانة اللازمة له",
+          "title_en": "Removing and servicing the cylinder head",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "يتعلم الطالب فك رأس المحرك (السلندر هيد) وفحصه وإجراء الصيانة اللازمة له ثم تركيبه.",
+          "summary_en": "Students learn to remove the cylinder head, inspect it, service it and refit it.",
+          "key_ideas_ar": [
+            "خطوات فك رأس المحرك",
+            "فحص رأس المحرك والصمامات",
+            "صيانة رأس المحرك وتركيبه"
+          ],
+          "key_ideas_en": [
+            "Steps to remove the cylinder head",
+            "Inspecting the head and valves",
+            "Servicing and refitting the head"
+          ],
+          "keywords_ar": [
+            "رأس المحرك",
+            "السلندر هيد",
+            "فك المحرك",
+            "الصمامات"
+          ],
+          "keywords_en": [
+            "cylinder head",
+            "head removal",
+            "engine valves",
+            "engine repair"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": 2,
+          "title": "تجديد المحرك (عمل أفرهول للمحرك)",
+          "title_en": "Engine rebuild (overhaul)",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "يتعلم الطالب تجديد المحرك (الأفرهول): فك المحرك وفحص أجزائه وقياسها واستبدال التالف ثم تجميعه.",
+          "summary_en": "Students learn engine overhaul: dismantling the engine, inspecting and measuring its parts, replacing worn ones and reassembling it.",
+          "key_ideas_ar": [
+            "خطوات فك المحرك وتجميعه",
+            "قياس الأجزاء وفحص التآكل",
+            "استبدال الأجزاء التالفة"
+          ],
+          "key_ideas_en": [
+            "Dismantling and reassembling the engine",
+            "Measuring parts and checking wear",
+            "Replacing worn parts"
+          ],
+          "keywords_ar": [
+            "أفرهول",
+            "تجديد المحرك",
+            "فك المحرك",
+            "ميكانيك"
+          ],
+          "keywords_en": [
+            "engine overhaul",
+            "engine rebuild",
+            "engine dismantling",
+            "mechanics"
+          ],
+          "summary_low_confidence": true
+        }
+      ],
+      "end_page": null
+    },
+    {
+      "number": 7,
+      "title": "السيارات الهجينة (Hybrid)",
+      "title_en": "Hybrid vehicles",
+      "start_page": 150,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "تمييز سيارات الهايبرد ومبدأ عملها وأجزائها",
+          "title_en": "Identifying hybrid cars, their operating principle and parts",
+          "start_page": 153,
+          "end_page": 166,
+          "summary_ar": "يتعرف الطالب على السيارات الهجينة (الهايبرد): كيفية تمييزها، ومبدأ عملها، وأجزائها التي تعمل بنظام الجهد العالي.",
+          "summary_en": "Students learn about hybrid cars: how to identify them, how they work and which parts run on high voltage.",
+          "key_ideas_ar": [
+            "تمييز سيارة الهايبرد",
+            "مبدأ عمل السيارة الهجينة",
+            "أجزاء نظام الجهد العالي"
+          ],
+          "key_ideas_en": [
+            "Identifying a hybrid car",
+            "How a hybrid works",
+            "High-voltage system parts"
+          ],
+          "keywords_ar": [
+            "السيارات الهجينة",
+            "هايبرد",
+            "الجهد العالي",
+            "بطارية الهايبرد"
+          ],
+          "keywords_en": [
+            "hybrid cars",
+            "hybrid vehicle",
+            "high voltage",
+            "hybrid battery"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "تطبيق إجراءات السلامة المهنية في التعامل مع سيارة الهايبرد",
+          "title_en": "Applying occupational safety procedures when working on hybrid cars",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "يتعلم الطالب إجراءات السلامة المهنية عند التعامل مع سيارات الهايبرد وأنظمتها عالية الجهد.",
+          "summary_en": "Students learn occupational safety procedures for working on hybrid cars and their high-voltage systems.",
+          "key_ideas_ar": [
+            "مخاطر الجهد العالي في الهايبرد",
+            "معدات الوقاية الشخصية",
+            "فصل نظام الجهد العالي بأمان"
+          ],
+          "key_ideas_en": [
+            "High-voltage hazards in hybrids",
+            "Personal protective equipment",
+            "Safely isolating the high-voltage system"
+          ],
+          "keywords_ar": [
+            "السلامة المهنية",
+            "الهايبرد",
+            "الجهد العالي",
+            "إجراءات السلامة"
+          ],
+          "keywords_en": [
+            "occupational safety",
+            "hybrid",
+            "high voltage safety",
+            "safety procedures"
+          ],
+          "summary_low_confidence": true
+        }
+      ],
+      "end_page": 166
+    }
+  ]
+}

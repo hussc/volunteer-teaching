@@ -1,0 +1,505 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 12,
+  "track": "اقتصاد منزلي",
+  "section": "الثاني عشر - اقتصاد منزلي",
+  "subject": "علوم مهنية خاصة ازياء وملابس",
+  "subject_en": "Vocational Home Economics: Clothing Design",
+  "language": "ar",
+  "book_title": "تصميم ملابس (نظري وعملي) - الصف الثاني عشر - المسار المهني - اقتصاد منزلي",
+  "year": 2020,
+  "source_url": "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/HomeEconomics/%D8%B9%D9%84%D9%88%D9%85%20%D9%85%D9%87%D9%86%D9%8A%D8%A9%20%D8%AE%D8%A7%D8%B5%D8%A9%20%D8%A7%D8%B2%D9%8A%D8%A7%D8%A1%20%D9%88%D9%85%D9%84%D8%A7%D8%A8%D8%B3.pdf",
+  "pdf": "gaza/الثاني عشر - اقتصاد منزلي/02 علوم مهنية خاصة ازياء وملابس.pdf",
+  "page_count": 101,
+  "same_book_as": [],
+  "notes": "Full vocational textbook (trial edition 2019/2020), each lesson is a \"learning situation\" (الموقف التعليمي التعلمي) numbered unit-lesson. The PDF is INCOMPLETE: Unit 1 (printed pages 1-34) is missing entirely, and printed pages 92-103 (lessons 3-2 and 3-3) are missing; those start pages are null. Units 2 and 4 share the same title in the book. Printed->PDF offset is -29 for printed pages 35-91 and -41 from printed page 104 on.",
+  "units": [
+    {
+      "number": 1,
+      "title": "تاريخ الأزياء",
+      "title_en": "History of fashion",
+      "start_page": null,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "أزياء العصر الفرعوني والعصر البيزنطي",
+          "title_en": "Fashion of the Pharaonic and Byzantine eras",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "التعرف إلى ملامح الأزياء في العصر الفرعوني والعصر البيزنطي وأبرز قطع الملابس فيهما.",
+          "summary_en": "Learning the main features of clothing in the Pharaonic and Byzantine eras and their typical garments.",
+          "key_ideas_ar": [
+            "خصائص الأزياء الفرعونية",
+            "خصائص الأزياء البيزنطية",
+            "المقارنة بين أزياء العصرين"
+          ],
+          "key_ideas_en": [
+            "Features of Pharaonic clothing",
+            "Features of Byzantine clothing",
+            "Comparing the two eras"
+          ],
+          "keywords_ar": [
+            "أزياء العصر الفرعوني",
+            "الأزياء البيزنطية",
+            "تاريخ الأزياء",
+            "ملابس الفراعنة"
+          ],
+          "keywords_en": [
+            "Pharaonic fashion",
+            "Byzantine fashion",
+            "history of fashion",
+            "ancient Egyptian clothing"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": 2,
+          "title": "أزياء العصر العباسي والعثماني",
+          "title_en": "Fashion of the Abbasid and Ottoman eras",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "التعرف إلى ملامح الأزياء في العصرين العباسي والعثماني وأبرز قطع الملابس فيهما.",
+          "summary_en": "Learning the main features of clothing in the Abbasid and Ottoman eras and their typical garments.",
+          "key_ideas_ar": [
+            "خصائص الأزياء العباسية",
+            "خصائص الأزياء العثمانية",
+            "أثر الحضارة في شكل الملابس"
+          ],
+          "key_ideas_en": [
+            "Features of Abbasid clothing",
+            "Features of Ottoman clothing",
+            "How civilisation shaped clothing"
+          ],
+          "keywords_ar": [
+            "أزياء العصر العباسي",
+            "الأزياء العثمانية",
+            "تاريخ الأزياء",
+            "الأزياء الإسلامية"
+          ],
+          "keywords_en": [
+            "Abbasid fashion",
+            "Ottoman fashion",
+            "history of fashion",
+            "Islamic-era clothing"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": 3,
+          "title": "أزياء عصر النهضة وأزياء القرن التاسع عشر",
+          "title_en": "Renaissance and 19th-century fashion",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "التعرف إلى ملامح الأزياء في عصر النهضة الأوروبية وفي القرن التاسع عشر.",
+          "summary_en": "Learning the main features of clothing in the European Renaissance and the 19th century.",
+          "key_ideas_ar": [
+            "خصائص أزياء عصر النهضة",
+            "أزياء القرن التاسع عشر",
+            "تطور الموضة عبر العصور"
+          ],
+          "key_ideas_en": [
+            "Features of Renaissance clothing",
+            "19th-century fashion",
+            "How fashion developed over time"
+          ],
+          "keywords_ar": [
+            "أزياء عصر النهضة",
+            "أزياء القرن التاسع عشر",
+            "تاريخ الأزياء",
+            "تطور الموضة"
+          ],
+          "keywords_en": [
+            "Renaissance fashion",
+            "19th century fashion",
+            "history of fashion",
+            "fashion evolution"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": 4,
+          "title": "مشاهير الموضة (مصممو الأزياء)",
+          "title_en": "Famous fashion designers",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "التعرف إلى أشهر مصممي الأزياء في العالم وإسهاماتهم في عالم الموضة.",
+          "summary_en": "Learning about famous fashion designers and their contributions to the fashion world.",
+          "key_ideas_ar": [
+            "مشاهير مصممي الأزياء",
+            "إسهامات المصممين في تطور الموضة",
+            "دور المصمم في صناعة الأزياء"
+          ],
+          "key_ideas_en": [
+            "Famous fashion designers",
+            "Designers' contributions to fashion",
+            "The designer's role in the fashion industry"
+          ],
+          "keywords_ar": [
+            "مشاهير الموضة",
+            "مصممو الأزياء",
+            "مصمم أزياء",
+            "الموضة"
+          ],
+          "keywords_en": [
+            "famous fashion designers",
+            "fashion designers",
+            "fashion icons",
+            "fashion industry"
+          ],
+          "summary_low_confidence": true
+        }
+      ],
+      "end_page": null
+    },
+    {
+      "number": 2,
+      "title": "تفصيل الملابس وخياطتها",
+      "title_en": "Garment cutting and sewing",
+      "start_page": 6,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "رسم أساس باترون فستان نسائي وبقصات مختلفة وتنفيذه",
+          "title_en": "Drafting a basic women's dress pattern with different cuts and making it",
+          "start_page": 9,
+          "end_page": 24,
+          "summary_ar": "رسم باترون أساس للفستان النسائي وتعديله بقصات مختلفة وتنفيذه، من خلال موقف تصميم فستان يناسب جسماً ممتلئاً.",
+          "summary_en": "Drafting a basic women's dress pattern, adapting it with different cuts, and sewing it, through the case of designing a dress for a full figure.",
+          "key_ideas_ar": [
+            "أخذ المقاسات اللازمة للفستان",
+            "رسم الباترون الأساسي للفستان",
+            "تعديل الباترون بقصات مختلفة",
+            "قص القماش وخياطة الفستان"
+          ],
+          "key_ideas_en": [
+            "Taking the measurements for a dress",
+            "Drafting the basic dress pattern",
+            "Adapting the pattern with different cuts",
+            "Cutting fabric and sewing the dress"
+          ],
+          "keywords_ar": [
+            "باترون فستان",
+            "رسم باترون",
+            "تفصيل فستان نسائي",
+            "خياطة فستان"
+          ],
+          "keywords_en": [
+            "dress pattern",
+            "pattern drafting",
+            "women's dress sewing",
+            "dressmaking"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "أشكال الحفرات والقبات المتصلة",
+          "title_en": "Necklines and attached collars",
+          "start_page": 25,
+          "end_page": 32,
+          "summary_ar": "التعرف إلى أشكال فتحات الرقبة (الحفرات) والقبات المتصلة ورسمها وتنفيذها، مثل تحويل قبة دائرية إلى مربعة.",
+          "summary_en": "Learning neckline shapes and attached collars, drafting and sewing them, such as changing a round neckline to a square one.",
+          "key_ideas_ar": [
+            "أشكال حفرات الرقبة: الدائرية والمربعة وغيرها",
+            "رسم القبات المتصلة",
+            "تعديل شكل الحفرة في الباترون"
+          ],
+          "key_ideas_en": [
+            "Neckline shapes: round, square and others",
+            "Drafting attached collars",
+            "Changing a neckline on the pattern"
+          ],
+          "keywords_ar": [
+            "حفرات الرقبة",
+            "القبات",
+            "أشكال الياقات",
+            "فتحة الرقبة"
+          ],
+          "keywords_en": [
+            "necklines",
+            "collars",
+            "neckline shapes",
+            "attached collar"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "تعديل الباترونات لحل مشكلات الأجسام",
+          "title_en": "Adjusting patterns for body-shape problems",
+          "start_page": 33,
+          "end_page": 37,
+          "summary_ar": "تعديل الباترونات لحل مشكلات الأجسام مثل الظهر المنحني لضمان ملاءمة الملابس للجسم.",
+          "summary_en": "Adjusting patterns to fix fitting problems caused by body shape, such as a curved back.",
+          "key_ideas_ar": [
+            "مشكلات الجسم الشائعة في التفصيل",
+            "تعديل الباترون للظهر المنحني",
+            "ضبط ملاءمة القطعة للجسم"
+          ],
+          "key_ideas_en": [
+            "Common body-shape fitting problems",
+            "Adjusting a pattern for a curved back",
+            "Achieving a good fit"
+          ],
+          "keywords_ar": [
+            "تعديل الباترون",
+            "مشكلات الأجسام",
+            "الظهر المنحني",
+            "ضبط المقاس"
+          ],
+          "keywords_en": [
+            "pattern alteration",
+            "body shape problems",
+            "fitting adjustments",
+            "curved back"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "رسم باترون أساس بنطال نسائي وتنفيذه",
+          "title_en": "Drafting a basic women's trousers pattern and making it",
+          "start_page": 38,
+          "end_page": 52,
+          "summary_ar": "رسم باترون أساس للبنطال النسائي وتنفيذه وفق تصميم يواكب الموضة.",
+          "summary_en": "Drafting a basic women's trousers pattern and sewing it in a fashionable design.",
+          "key_ideas_ar": [
+            "أخذ مقاسات البنطال",
+            "رسم الباترون الأساسي للبنطال",
+            "قص البنطال وخياطته"
+          ],
+          "key_ideas_en": [
+            "Taking trouser measurements",
+            "Drafting the basic trouser pattern",
+            "Cutting and sewing the trousers"
+          ],
+          "keywords_ar": [
+            "باترون بنطال",
+            "بنطال نسائي",
+            "رسم باترون بنطلون",
+            "خياطة بنطال"
+          ],
+          "keywords_en": [
+            "trousers pattern",
+            "women's trousers",
+            "pants pattern drafting",
+            "sewing trousers"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 52
+    },
+    {
+      "number": 3,
+      "title": "العناية بالملابس",
+      "title_en": "Clothing care",
+      "start_page": 53,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "الرموز المستخدمة في العناية بالملابس",
+          "title_en": "Clothing care symbols",
+          "start_page": 56,
+          "end_page": 63,
+          "summary_ar": "التعرف إلى رموز العناية بالملابس على البطاقات وطريقة غسل الملابس والعناية بها وفقها.",
+          "summary_en": "Learning the clothing care symbols on labels and how to wash and care for garments according to them.",
+          "key_ideas_ar": [
+            "رموز الغسيل",
+            "رموز الكي والتجفيف",
+            "رموز التنظيف الجاف والتبييض"
+          ],
+          "key_ideas_en": [
+            "Washing symbols",
+            "Ironing and drying symbols",
+            "Dry cleaning and bleaching symbols"
+          ],
+          "keywords_ar": [
+            "رموز العناية بالملابس",
+            "رموز الغسيل",
+            "بطاقة الملابس",
+            "العناية بالملابس"
+          ],
+          "keywords_en": [
+            "clothing care symbols",
+            "laundry symbols",
+            "care labels",
+            "garment care"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "الأسس العامة لغسيل المنسوجات",
+          "title_en": "General principles of washing textiles",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "التعرف إلى الأسس العامة لغسل المنسوجات حسب نوع الألياف والمنظفات المناسبة.",
+          "summary_en": "Learning the general principles of washing textiles according to fibre type and suitable detergents.",
+          "key_ideas_ar": [
+            "فرز الملابس قبل الغسيل",
+            "اختيار المنظف ودرجة الحرارة حسب نوع النسيج",
+            "إزالة البقع"
+          ],
+          "key_ideas_en": [
+            "Sorting clothes before washing",
+            "Choosing detergent and temperature by fabric",
+            "Stain removal"
+          ],
+          "keywords_ar": [
+            "غسيل المنسوجات",
+            "أسس الغسيل",
+            "غسيل الملابس",
+            "إزالة البقع"
+          ],
+          "keywords_en": [
+            "washing textiles",
+            "laundry basics",
+            "washing clothes",
+            "stain removal"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": 3,
+          "title": "صباغة المنسوجات",
+          "title_en": "Dyeing textiles",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "التعرف إلى صباغة المنسوجات وأنواع الأصباغ وطرق صبغ الأقمشة.",
+          "summary_en": "Learning about dyeing textiles, the types of dyes and methods of dyeing fabric.",
+          "key_ideas_ar": [
+            "أنواع الأصباغ الطبيعية والصناعية",
+            "طرق صباغة الأقمشة",
+            "ثبات الألوان"
+          ],
+          "key_ideas_en": [
+            "Natural and synthetic dyes",
+            "Fabric dyeing methods",
+            "Colour fastness"
+          ],
+          "keywords_ar": [
+            "صباغة المنسوجات",
+            "صبغ الأقمشة",
+            "الأصباغ",
+            "تلوين القماش"
+          ],
+          "keywords_en": [
+            "textile dyeing",
+            "fabric dyeing",
+            "dyes",
+            "colour fastness"
+          ],
+          "summary_low_confidence": true
+        }
+      ],
+      "end_page": 63
+    },
+    {
+      "number": 4,
+      "title": "تفصيل الملابس وخياطتها",
+      "title_en": "Garment cutting and sewing",
+      "start_page": 64,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "رسم باترون بيجامة نسائية وتنفيذه",
+          "title_en": "Drafting a women's pajama pattern and making it",
+          "start_page": 67,
+          "end_page": 79,
+          "summary_ar": "رسم باترون بيجامة نسائية وتنفيذها مع اختيار قماش مناسب لمن لديها حساسية من بعض الأقمشة.",
+          "summary_en": "Drafting and sewing a women's pajama pattern, choosing a suitable fabric for someone allergic to some fabrics.",
+          "key_ideas_ar": [
+            "رسم باترون البيجامة",
+            "اختيار القماش المناسب",
+            "قص البيجامة وخياطتها"
+          ],
+          "key_ideas_en": [
+            "Drafting the pajama pattern",
+            "Choosing suitable fabric",
+            "Cutting and sewing the pajamas"
+          ],
+          "keywords_ar": [
+            "باترون بيجامة",
+            "بيجامة نسائية",
+            "خياطة بيجامة",
+            "تفصيل"
+          ],
+          "keywords_en": [
+            "pajama pattern",
+            "women's pajamas",
+            "sewing pajamas",
+            "garment making"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "رسم باترون القميص الرجالي وتنفيذه",
+          "title_en": "Drafting a men's shirt pattern and making it",
+          "start_page": 80,
+          "end_page": 89,
+          "summary_ar": "رسم باترون القميص الرجالي وتنفيذه بما يناسب جسماً نحيلاً وقصيراً.",
+          "summary_en": "Drafting and sewing a men's shirt pattern to fit a slim, short body.",
+          "key_ideas_ar": [
+            "أخذ مقاسات القميص الرجالي",
+            "رسم باترون القميص والياقة والأكمام",
+            "قص القميص وخياطته"
+          ],
+          "key_ideas_en": [
+            "Taking men's shirt measurements",
+            "Drafting the shirt, collar and sleeves",
+            "Cutting and sewing the shirt"
+          ],
+          "keywords_ar": [
+            "باترون قميص رجالي",
+            "قميص رجالي",
+            "خياطة قميص",
+            "تفصيل قميص"
+          ],
+          "keywords_en": [
+            "men's shirt pattern",
+            "shirt making",
+            "sewing a shirt",
+            "shirt drafting"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "تكبير الباترون الصناعي وتصغيره",
+          "title_en": "Grading industrial patterns up and down",
+          "start_page": 90,
+          "end_page": 101,
+          "summary_ar": "تكبير الباترون الصناعي وتصغيره لإنتاج مقاسات مختلفة في مشاغل الخياطة.",
+          "summary_en": "Grading industrial patterns up and down to produce different sizes in garment workshops.",
+          "key_ideas_ar": [
+            "مفهوم الباترون الصناعي",
+            "طرق تكبير الباترون وتصغيره (التدريج)",
+            "جدول المقاسات"
+          ],
+          "key_ideas_en": [
+            "What an industrial pattern is",
+            "Methods of grading patterns up and down",
+            "Size charts"
+          ],
+          "keywords_ar": [
+            "تكبير الباترون",
+            "تصغير الباترون",
+            "الباترون الصناعي",
+            "تدريج المقاسات"
+          ],
+          "keywords_en": [
+            "pattern grading",
+            "industrial pattern",
+            "grading sizes",
+            "size chart"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 101
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 12,
+  "track": "العلوم الإنسانية",
+  "section": "الثاني عشر - العلوم الإنسانية",
+  "subject": "تكنولوجيا المعلومات",
+  "subject_en": "Information Technology",
+  "language": "ar",
+  "book_title": "التكنولوجيا - العلوم الإنسانية، الريادة والأعمال، الشرعي، الزراعي، الفندقي، الاقتصاد المنزلي - الرزمة التعليمية (الصف الثاني عشر)",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/storage/app/gaza/subjects/12l/%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7%20%D8%A7%D8%AF%D8%A8%D9%8A%20%D9%A1%D9%A2%20%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9.pdf",
+  "pdf": "gaza/الثاني عشر - العلوم الإنسانية/09 تكنولوجيا المعلومات.pdf",
+  "page_count": 52,
+  "same_book_as": [
+    "gaza/الثاني عشر - ريادة الأعمال/06 تكنولوجيا المعلومات.pdf"
+  ],
+  "notes": "2024 condensed learning package shared by the humanities, entrepreneurship, sharia, agricultural, hospitality and home-economics streams (year not printed on the cover; same series as the other 2024 packages). Printed page = PDF page - 2. Each unit ends with unit questions.",
+  "units": [
+    {
+      "number": 1,
+      "title": "شبكات الاتصال",
+      "title_en": "Communication networks",
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "الطبقة الثانية: طبقة ربط البيانات",
+          "title_en": "Layer 2: the data link layer (MAC addressing, LAN switches)",
+          "start_page": 5,
+          "end_page": 12,
+          "summary_ar": "يتعرف الطالب على طبقة ربط البيانات التي تنظم الإرسال على الوسيط المشترك لمنع تداخل البيانات، باستخدام بطاقة واجهة الشبكة والعنونة الفيزيائية MAC ومحول الشبكة المحلية.",
+          "summary_en": "Students learn the data link layer, which organises transmission on a shared medium to prevent data collisions, using network interface cards, MAC (physical) addresses and LAN switches.",
+          "key_ideas_ar": [
+            "وظيفة الطبقة الثانية في تنظيم الإرسال",
+            "بطاقة واجهة الشبكة NIC وعنوان MAC",
+            "محول الشبكة المحلية Switch",
+            "الإطار Frame وحدة البيانات"
+          ],
+          "key_ideas_en": [
+            "Role of layer 2 in organising transmission",
+            "Network interface card and MAC address",
+            "LAN switch",
+            "The frame as the data unit"
+          ],
+          "keywords_ar": [
+            "طبقة ربط البيانات",
+            "عنوان MAC",
+            "السويتش",
+            "بطاقة الشبكة",
+            "شبكات الحاسوب"
+          ],
+          "keywords_en": [
+            "data link layer",
+            "MAC address",
+            "network switch",
+            "NIC",
+            "computer networks"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "الطبقة الثالثة: طبقة الشبكة",
+          "title_en": "Layer 3: the network layer (IP addressing, subnet masks, routers)",
+          "start_page": 13,
+          "end_page": 29,
+          "summary_ar": "يتعرف الطالب على طبقة الشبكة التي تنقل البيانات بين الشبكات بالعنونة المنطقية IP، وعلى قناع الشبكة الفرعية والموجهات.",
+          "summary_en": "Students learn the network layer, which moves data between networks using logical IP addressing, plus subnet masks and routers.",
+          "key_ideas_ar": [
+            "العنونة المنطقية وعنوان IP",
+            "الحزمة Packet وحدة البيانات",
+            "قناع الشبكة الفرعية",
+            "دور الموجه Router"
+          ],
+          "key_ideas_en": [
+            "Logical addressing and IP addresses",
+            "The packet as the data unit",
+            "Subnet masks",
+            "Role of the router"
+          ],
+          "keywords_ar": [
+            "طبقة الشبكة",
+            "عنوان IP",
+            "قناع الشبكة",
+            "الراوتر",
+            "شبكات الحاسوب"
+          ],
+          "keywords_en": [
+            "network layer",
+            "IP address",
+            "subnet mask",
+            "router",
+            "computer networks"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 29
+    },
+    {
+      "number": 2,
+      "title": "الحياة في العالم الافتراضي",
+      "title_en": "Life in the virtual world",
+      "start_page": 30,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "المواقع الإلكترونية",
+          "title_en": "Websites",
+          "start_page": 31,
+          "end_page": 37,
+          "summary_ar": "يتعرف الطالب على بداية المواقع الإلكترونية على الشبكة العنكبوتية، ومراحل تصميم الموقع ونشره، والمهن المرتبطة بذلك.",
+          "summary_en": "Students learn how websites began on the World Wide Web, the stages of designing and publishing a site, and the related careers.",
+          "key_ideas_ar": [
+            "نشأة أول موقع إلكتروني",
+            "مراحل بناء الموقع: الدراسة والتحليل والتصميم والنشر",
+            "مهن تحليل النظم والبرمجة"
+          ],
+          "key_ideas_en": [
+            "How the first website started",
+            "Stages of building a site: study, analysis, design, publishing",
+            "Careers in systems analysis and programming"
+          ],
+          "keywords_ar": [
+            "المواقع الإلكترونية",
+            "تصميم المواقع",
+            "الإنترنت",
+            "الشبكة العنكبوتية"
+          ],
+          "keywords_en": [
+            "websites",
+            "web design",
+            "internet",
+            "World Wide Web"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "مواقع التواصل الاجتماعي",
+          "title_en": "Social media",
+          "start_page": 38,
+          "end_page": 46,
+          "summary_ar": "يتعرف الطالب على مواقع التواصل الاجتماعي بوصفها وسيلة سهلة وقليلة التكلفة للتواصل، وكيف يمكن استثمارها بشكل مفيد.",
+          "summary_en": "Students learn about social media as an easy, low-cost means of communication and how it can be used productively.",
+          "key_ideas_ar": [
+            "مفهوم التواصل الاجتماعي",
+            "مزايا مواقع التواصل",
+            "استثمار مواقع التواصل في الحياة"
+          ],
+          "key_ideas_en": [
+            "Meaning of social communication",
+            "Advantages of social media",
+            "Using social media productively"
+          ],
+          "keywords_ar": [
+            "مواقع التواصل الاجتماعي",
+            "السوشال ميديا",
+            "التواصل",
+            "الإنترنت"
+          ],
+          "keywords_en": [
+            "social media",
+            "social networking",
+            "online communication",
+            "internet"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "المهن المستقبلية في العالم الافتراضي",
+          "title_en": "Future careers in the virtual world",
+          "start_page": 47,
+          "end_page": 52,
+          "summary_ar": "يتعرف الطالب على المهن المستقبلية في العالم الافتراضي وكيفية الاستفادة من المواقع الإلكترونية لتحقيق طموحاته.",
+          "summary_en": "Students learn about future careers in the virtual world and how to use websites and online tools to reach their goals.",
+          "key_ideas_ar": [
+            "مفهوم العالم الافتراضي",
+            "مهن مستقبلية مرتبطة بالإنترنت",
+            "المهارات اللازمة لهذه المهن"
+          ],
+          "key_ideas_en": [
+            "Meaning of the virtual world",
+            "Future internet-based careers",
+            "Skills these careers need"
+          ],
+          "keywords_ar": [
+            "المهن المستقبلية",
+            "العالم الافتراضي",
+            "العمل عن بعد",
+            "وظائف الإنترنت"
+          ],
+          "keywords_en": [
+            "future careers",
+            "virtual world",
+            "online jobs",
+            "remote work"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 52
+    }
+  ]
+}

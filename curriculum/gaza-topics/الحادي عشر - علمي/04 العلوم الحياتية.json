@@ -1,0 +1,782 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 11,
+  "track": "علمي",
+  "section": "الحادي عشر - علمي",
+  "subject": "العلوم الحياتية",
+  "subject_en": "Biology (Life Sciences)",
+  "language": "ar",
+  "book_title": "العلوم الحياتية – الصف الحادي عشر العلمي والزراعي – الرزمة التعليمية",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/m/4104",
+  "pdf": "gaza/الحادي عشر - علمي/04 العلوم الحياتية.pdf",
+  "page_count": 80,
+  "same_book_as": [],
+  "notes": "TOC page is an image (no text); structure built from body headings. Top level here is the chapter (فصل); the book groups chapters into 4 units (chapters 1-2 cell, 3-5 body systems, 6-7 genetics, 8-10 classification) with unit questions at pp. 22, 43, 64, 79. TOC marks some chapters as scientific-stream only vs scientific+agricultural (not readable in text). Printed page = PDF page - 2.",
+  "units": [
+    {
+      "number": 1,
+      "title": "التركيب الكيميائي للخلية",
+      "title_en": "Chemical Structure of the Cell",
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "التركيب الكيميائي للخلية",
+          "title_en": "Chemical composition of the cell",
+          "start_page": 4,
+          "end_page": 4,
+          "summary_ar": "مقدمة عن المواد الكيميائية التي تتكون منها الخلية وتقسيمها إلى مركبات بسيطة غير عضوية ومركبات عضوية معقدة.",
+          "summary_en": "An introduction to the chemicals that make up the cell, divided into simple inorganic compounds and complex organic compounds.",
+          "key_ideas_ar": [
+            "التفاعلات الكيميائية في الخلايا الحية",
+            "المركبات البسيطة والمعقدة في الخلية",
+            "الفرق بين المركبات العضوية وغير العضوية"
+          ],
+          "key_ideas_en": [
+            "Chemical reactions inside living cells",
+            "Simple and complex compounds in the cell",
+            "Organic vs inorganic compounds"
+          ],
+          "keywords_ar": [
+            "التركيب الكيميائي للخلية",
+            "كيمياء الخلية",
+            "مركبات الخلية",
+            "أحياء حادي عشر"
+          ],
+          "keywords_en": [
+            "chemical composition of the cell",
+            "cell chemistry",
+            "cell compounds",
+            "biomolecules"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "المركبات غير العضوية",
+          "title_en": "Inorganic compounds",
+          "start_page": 5,
+          "end_page": 5,
+          "summary_ar": "دراسة المركبات غير العضوية في الخلية وأهمها الماء والأملاح المعدنية وأدوارها في الكائن الحي.",
+          "summary_en": "Studying the inorganic compounds of the cell, mainly water and mineral salts, and their roles in living things.",
+          "key_ideas_ar": [
+            "خصائص الماء وأهميته للخلية",
+            "الأملاح المعدنية ووظائفها",
+            "حصول الكائن الحي عليها عن طريق التغذية"
+          ],
+          "key_ideas_en": [
+            "Properties of water and its importance to cells",
+            "Mineral salts and their functions",
+            "Obtained through nutrition"
+          ],
+          "keywords_ar": [
+            "المركبات غير العضوية",
+            "الماء في الخلية",
+            "الأملاح المعدنية",
+            "أهمية الماء"
+          ],
+          "keywords_en": [
+            "inorganic compounds",
+            "water in cells",
+            "mineral salts",
+            "importance of water"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "المركبات العضوية: الكربوهيدرات والليبيدات والبروتينات والحموض النووية",
+          "title_en": "Organic compounds: carbohydrates, lipids, proteins, nucleic acids",
+          "start_page": 6,
+          "end_page": 12,
+          "summary_ar": "التعرف إلى المركبات العضوية الحيوية: الكربوهيدرات والليبيدات والبروتينات والحموض النووية، وتركيبها ووظائفها.",
+          "summary_en": "Learning the biological organic compounds: carbohydrates, lipids, proteins and nucleic acids, their structure and functions.",
+          "key_ideas_ar": [
+            "المركبات العضوية مكونة أساساً من الكربون والهيدروجين",
+            "الكربوهيدرات والليبيدات",
+            "البروتينات والأحماض الأمينية",
+            "الحموض النووية DNA و RNA"
+          ],
+          "key_ideas_en": [
+            "Organic compounds are built mainly from carbon and hydrogen",
+            "Carbohydrates and lipids",
+            "Proteins and amino acids",
+            "Nucleic acids DNA and RNA"
+          ],
+          "keywords_ar": [
+            "المركبات العضوية",
+            "الكربوهيدرات",
+            "البروتينات",
+            "الليبيدات",
+            "الحموض النووية"
+          ],
+          "keywords_en": [
+            "organic compounds",
+            "carbohydrates",
+            "proteins",
+            "lipids",
+            "nucleic acids",
+            "DNA RNA"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 12
+    },
+    {
+      "number": 2,
+      "title": "الغشاء الخلوي: التركيب والوظيفة",
+      "title_en": "Cell Membrane: Structure and Function",
+      "start_page": 13,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "الغشاء الخلوي",
+          "title_en": "The cell membrane",
+          "start_page": 14,
+          "end_page": 15,
+          "summary_ar": "التعرف إلى أهمية الغشاء الخلوي وتركيبه ودوره في حماية الخلية وتنظيم ما يدخلها ويخرج منها.",
+          "summary_en": "Learning the importance and structure of the cell membrane and its role in protecting the cell and controlling what enters and leaves.",
+          "key_ideas_ar": [
+            "أهمية الغشاء الخلوي للخلية",
+            "تركيب الغشاء الخلوي",
+            "النفاذية الاختيارية"
+          ],
+          "key_ideas_en": [
+            "Importance of the cell membrane",
+            "Structure of the membrane",
+            "Selective permeability"
+          ],
+          "keywords_ar": [
+            "الغشاء الخلوي",
+            "غشاء الخلية",
+            "تركيب الغشاء الخلوي",
+            "النفاذية الاختيارية"
+          ],
+          "keywords_en": [
+            "cell membrane",
+            "plasma membrane",
+            "membrane structure",
+            "selective permeability"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "طرق انتقال المواد عبر الغشاء الخلوي",
+          "title_en": "Transport of materials across the cell membrane",
+          "start_page": 16,
+          "end_page": 25,
+          "summary_ar": "دراسة طرق انتقال المواد عبر الغشاء الخلوي مثل الانتشار والخاصية الأسموزية والنقل النشط.",
+          "summary_en": "Studying how materials move across the cell membrane, such as diffusion, osmosis and active transport.",
+          "key_ideas_ar": [
+            "النقل السلبي: الانتشار والخاصية الأسموزية",
+            "الانتشار المسهل",
+            "النقل النشط واستهلاك الطاقة",
+            "الإدخال والإخراج الخلوي"
+          ],
+          "key_ideas_en": [
+            "Passive transport: diffusion and osmosis",
+            "Facilitated diffusion",
+            "Active transport using energy",
+            "Endocytosis and exocytosis"
+          ],
+          "keywords_ar": [
+            "انتقال المواد عبر الغشاء",
+            "الانتشار",
+            "الخاصية الأسموزية",
+            "النقل النشط",
+            "النقل السلبي"
+          ],
+          "keywords_en": [
+            "transport across membrane",
+            "diffusion",
+            "osmosis",
+            "active transport",
+            "passive transport"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 25
+    },
+    {
+      "number": 3,
+      "title": "الجهاز العصبي",
+      "title_en": "The Nervous System",
+      "start_page": 26,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "العصبون (الخلية العصبية)",
+          "title_en": "The neuron",
+          "start_page": 27,
+          "end_page": 28,
+          "summary_ar": "التعرف إلى العصبون بوصفه الوحدة التركيبية والوظيفية للنسيج العصبي، وأجزائه ووظيفته في نقل السيالات العصبية.",
+          "summary_en": "Learning the neuron as the structural and functional unit of nervous tissue, its parts, and how it carries nerve impulses.",
+          "key_ideas_ar": [
+            "العصبون وحدة النسيج العصبي",
+            "أجزاء العصبون",
+            "استقبال المنبهات ونقلها كسيالات عصبية",
+            "العصبونات لا تعوض"
+          ],
+          "key_ideas_en": [
+            "The neuron as the unit of nervous tissue",
+            "Parts of a neuron",
+            "Receiving stimuli and transmitting impulses",
+            "Neurons are not replaced"
+          ],
+          "keywords_ar": [
+            "العصبون",
+            "الخلية العصبية",
+            "أجزاء العصبون",
+            "السيال العصبي"
+          ],
+          "keywords_en": [
+            "neuron",
+            "nerve cell",
+            "parts of a neuron",
+            "nerve impulse"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "أنواع الخلايا العصبية",
+          "title_en": "Types of nerve cells",
+          "start_page": 29,
+          "end_page": 29,
+          "summary_ar": "تصنيف العصبونات حسب وظيفتها إلى حسية وحركية وموصلة (بينية) ودور كل منها.",
+          "summary_en": "Classifying neurons by function into sensory, motor and interneurons, and the role of each.",
+          "key_ideas_ar": [
+            "العصبونات الحسية وأعضاء الاستقبال",
+            "العصبونات الحركية",
+            "العصبونات الموصلة في الجهاز العصبي المركزي"
+          ],
+          "key_ideas_en": [
+            "Sensory neurons and receptors",
+            "Motor neurons",
+            "Interneurons in the central nervous system"
+          ],
+          "keywords_ar": [
+            "أنواع الخلايا العصبية",
+            "عصبونات حسية",
+            "عصبونات حركية",
+            "عصبونات موصلة"
+          ],
+          "keywords_en": [
+            "types of neurons",
+            "sensory neurons",
+            "motor neurons",
+            "interneurons"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "تركيب الجهاز العصبي",
+          "title_en": "Structure of the nervous system",
+          "start_page": 30,
+          "end_page": 33,
+          "summary_ar": "دراسة تركيب الجهاز العصبي المركزي (الدماغ والحبل الشوكي) والجهاز العصبي الطرفي ووظائفهما.",
+          "summary_en": "Studying the structure of the central nervous system (brain and spinal cord) and the peripheral nervous system and their functions.",
+          "key_ideas_ar": [
+            "الجهاز العصبي المركزي: الدماغ والحبل الشوكي",
+            "حماية الجهاز العصبي المركزي",
+            "الجهاز العصبي الطرفي"
+          ],
+          "key_ideas_en": [
+            "Central nervous system: brain and spinal cord",
+            "Protection of the CNS",
+            "Peripheral nervous system"
+          ],
+          "keywords_ar": [
+            "تركيب الجهاز العصبي",
+            "الجهاز العصبي المركزي",
+            "الدماغ",
+            "الحبل الشوكي",
+            "الجهاز العصبي الطرفي"
+          ],
+          "keywords_en": [
+            "nervous system structure",
+            "central nervous system",
+            "brain",
+            "spinal cord",
+            "peripheral nervous system"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 33
+    },
+    {
+      "number": 4,
+      "title": "جهاز الغدد الصماء",
+      "title_en": "The Endocrine System",
+      "start_page": 34,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "تركيب جهاز الغدد الصماء",
+          "title_en": "Structure of the endocrine system",
+          "start_page": 34,
+          "end_page": 34,
+          "summary_ar": "التعرف إلى جهاز الغدد الصماء ومفهوم الغدة الصماء والهرمون وكيفية انتقاله إلى الخلايا الهدف.",
+          "summary_en": "Introducing the endocrine system: what endocrine glands and hormones are, and how hormones reach target cells.",
+          "key_ideas_ar": [
+            "تآزر الجهاز العصبي والغدد الصماء",
+            "تعريف الغدة الصماء والهرمون",
+            "انتقال الهرمون في الدم إلى الخلية الهدف"
+          ],
+          "key_ideas_en": [
+            "Nervous and endocrine systems working together",
+            "Definition of endocrine gland and hormone",
+            "Hormones travel in blood to target cells"
+          ],
+          "keywords_ar": [
+            "الغدد الصماء",
+            "جهاز الغدد الصماء",
+            "الهرمونات",
+            "الخلية الهدف"
+          ],
+          "keywords_en": [
+            "endocrine system",
+            "endocrine glands",
+            "hormones",
+            "target cell"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "الغدد الرئيسة في الجسم والهرمونات التي تفرزها",
+          "title_en": "Main glands and their hormones",
+          "start_page": 35,
+          "end_page": 37,
+          "summary_ar": "تصنيف الهرمونات إلى ستيرويدية وغير ستيرويدية، والتعرف إلى الغدد الرئيسة في الجسم والهرمونات التي تفرزها.",
+          "summary_en": "Classifying hormones as steroid and non-steroid, and learning the main glands of the body and the hormones they secrete.",
+          "key_ideas_ar": [
+            "الهرمونات الستيرويدية وغير الستيرويدية",
+            "طرق نقل الهرمونات في الدم وآلية عملها",
+            "الغدد الرئيسة في الجسم وهرموناتها"
+          ],
+          "key_ideas_en": [
+            "Steroid and non-steroid (peptide) hormones",
+            "How hormones are carried in blood and act",
+            "Main glands and their hormones"
+          ],
+          "keywords_ar": [
+            "الغدد الرئيسة",
+            "الهرمونات الستيرويدية",
+            "أنواع الهرمونات",
+            "الغدة النخامية",
+            "الغدة الدرقية"
+          ],
+          "keywords_en": [
+            "main endocrine glands",
+            "steroid hormones",
+            "types of hormones",
+            "pituitary gland",
+            "thyroid gland"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 37
+    },
+    {
+      "number": 5,
+      "title": "الجهاز العضلي",
+      "title_en": "The Muscular System",
+      "start_page": 38,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "أنواع الأنسجة العضلية",
+          "title_en": "Types of muscle tissue",
+          "start_page": 39,
+          "end_page": 46,
+          "summary_ar": "المقارنة بين أنواع الأنسجة العضلية: الملساء والقلبية والهيكلية المخططة من حيث الشكل والموقع والتحكم.",
+          "summary_en": "Comparing the types of muscle tissue, smooth, cardiac and skeletal (striated), by shape, location and control.",
+          "key_ideas_ar": [
+            "العضلات الملساء غير المخططة",
+            "العضلة القلبية والأقراص البينية",
+            "العضلات الهيكلية المخططة",
+            "العضلات الإرادية واللاإرادية"
+          ],
+          "key_ideas_en": [
+            "Smooth (unstriated) muscle",
+            "Cardiac muscle and intercalated discs",
+            "Skeletal striated muscle",
+            "Voluntary and involuntary muscles"
+          ],
+          "keywords_ar": [
+            "أنواع العضلات",
+            "الأنسجة العضلية",
+            "العضلات الملساء",
+            "العضلة القلبية",
+            "العضلات الهيكلية"
+          ],
+          "keywords_en": [
+            "types of muscle tissue",
+            "smooth muscle",
+            "cardiac muscle",
+            "skeletal muscle",
+            "muscular system"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 46
+    },
+    {
+      "number": 6,
+      "title": "الوراثة المندلية وغير المندلية",
+      "title_en": "Mendelian and Non-Mendelian Genetics",
+      "start_page": 47,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "مندل وعلم الوراثة",
+          "title_en": "Mendel and genetics",
+          "start_page": 48,
+          "end_page": 51,
+          "summary_ar": "التعرف إلى تجارب مندل على نبات البازيلاء وقوانينه في انتقال الصفات الوراثية من الآباء إلى الأبناء.",
+          "summary_en": "Learning Mendel's pea plant experiments and his laws of how traits pass from parents to offspring.",
+          "key_ideas_ar": [
+            "تجارب مندل على البازيلاء",
+            "الصفات السائدة والمتنحية",
+            "الطرز الجينية والطرز الشكلية",
+            "قوانين مندل"
+          ],
+          "key_ideas_en": [
+            "Mendel's pea experiments",
+            "Dominant and recessive traits",
+            "Genotype and phenotype",
+            "Mendel's laws"
+          ],
+          "keywords_ar": [
+            "مندل",
+            "علم الوراثة",
+            "قوانين مندل",
+            "صفة سائدة",
+            "صفة متنحية"
+          ],
+          "keywords_en": [
+            "Mendel",
+            "genetics",
+            "Mendel's laws",
+            "dominant recessive",
+            "genotype phenotype"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "وراثة بعض الصفات المندلية في الكائنات الحية",
+          "title_en": "Inheritance of some Mendelian traits",
+          "start_page": 52,
+          "end_page": 53,
+          "summary_ar": "تطبيق الوراثة المندلية على صفات في الحيوانات والنباتات والإنسان وكتابة الطرز الجينية للأفراد.",
+          "summary_en": "Applying Mendelian inheritance to traits in animals, plants and humans and writing individuals' genotypes.",
+          "key_ideas_ar": [
+            "الصفات المندلية في الحيوانات",
+            "كتابة الطرز الجينية من نتائج التزاوج",
+            "التلقيح الاختباري لمعرفة الطراز الجيني المجهول"
+          ],
+          "key_ideas_en": [
+            "Mendelian traits in animals",
+            "Writing genotypes from cross results",
+            "Test cross to find an unknown genotype"
+          ],
+          "keywords_ar": [
+            "الصفات المندلية",
+            "الطراز الجيني",
+            "التلقيح الاختباري",
+            "مسائل وراثة"
+          ],
+          "keywords_en": [
+            "Mendelian traits",
+            "genotype",
+            "test cross",
+            "genetics problems"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "الوراثة غير المندلية",
+          "title_en": "Non-Mendelian inheritance",
+          "start_page": 54,
+          "end_page": 60,
+          "summary_ar": "دراسة أنماط وراثية لا تتبع قوانين مندل مثل السيادة غير التامة وغيرها.",
+          "summary_en": "Studying inheritance patterns that do not follow Mendel's laws, such as incomplete dominance and others.",
+          "key_ideas_ar": [
+            "السيادة غير التامة",
+            "السيادة المشتركة والجينات المتعددة",
+            "الصفات المرتبطة بالجنس"
+          ],
+          "key_ideas_en": [
+            "Incomplete dominance",
+            "Codominance and multiple alleles",
+            "Sex-linked traits"
+          ],
+          "keywords_ar": [
+            "الوراثة غير المندلية",
+            "السيادة غير التامة",
+            "السيادة المشتركة",
+            "الصفات المرتبطة بالجنس"
+          ],
+          "keywords_en": [
+            "non-Mendelian inheritance",
+            "incomplete dominance",
+            "codominance",
+            "sex-linked traits"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 60
+    },
+    {
+      "number": 7,
+      "title": "تطبيقات في علم الوراثة",
+      "title_en": "Applications in Genetics",
+      "start_page": 61,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "الجينوم البشري (الحقيبة الوراثية)",
+          "title_en": "The Human Genome Project",
+          "start_page": 61,
+          "end_page": 61,
+          "summary_ar": "التعرف إلى مشروع الجينوم البشري وأثر تطبيقات علم الوراثة في الزراعة والطب والصناعة.",
+          "summary_en": "Learning about the Human Genome Project and how applications of genetics affect agriculture, medicine and industry.",
+          "key_ideas_ar": [
+            "مشروع الجينوم البشري",
+            "الهندسة الجينية",
+            "تطبيقات الوراثة في الزراعة والطب والصناعة"
+          ],
+          "key_ideas_en": [
+            "The Human Genome Project",
+            "Genetic engineering",
+            "Applications in agriculture, medicine and industry"
+          ],
+          "keywords_ar": [
+            "الجينوم البشري",
+            "الحقيبة الوراثية",
+            "الهندسة الوراثية",
+            "تطبيقات الوراثة"
+          ],
+          "keywords_en": [
+            "human genome project",
+            "genome",
+            "genetic engineering",
+            "genetics applications"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "تطبيقات في علم الوراثة",
+          "title_en": "Applications of genetics",
+          "start_page": 62,
+          "end_page": 68,
+          "summary_ar": "دراسة تطبيقات علم الوراثة مثل الاستنساخ الجنيني والجسمي لإنتاج كائنات ذات صفات مرغوبة.",
+          "summary_en": "Studying applications of genetics, such as embryo and somatic cloning, to produce organisms with desired traits.",
+          "key_ideas_ar": [
+            "الاستنساخ الجنيني وإنتاج توائم متطابقة",
+            "الاستنساخ الجسمي باستخدام نواة خلية بالغة",
+            "تحسين الإنتاجية ومقاومة الأمراض"
+          ],
+          "key_ideas_en": [
+            "Embryo cloning and identical twins",
+            "Somatic cell cloning using an adult nucleus",
+            "Improving yield and disease resistance"
+          ],
+          "keywords_ar": [
+            "الاستنساخ",
+            "تطبيقات علم الوراثة",
+            "استنساخ النعجة",
+            "الهندسة الوراثية"
+          ],
+          "keywords_en": [
+            "cloning",
+            "applications of genetics",
+            "embryo cloning",
+            "somatic cloning"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 68
+    },
+    {
+      "number": 8,
+      "title": "تصنيف النباتات",
+      "title_en": "Plant Taxonomy",
+      "start_page": 69,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "المملكة النباتية",
+          "title_en": "The plant kingdom",
+          "start_page": 69,
+          "end_page": 71,
+          "summary_ar": "تصنيف المملكة النباتية إلى نباتات لاوعائية ووعائية، وبذرية ولابذرية، ومغطاة البذور ومعراة البذور.",
+          "summary_en": "Classifying the plant kingdom into non-vascular and vascular plants, seed and seedless plants, and angiosperms and gymnosperms.",
+          "key_ideas_ar": [
+            "النباتات اللاوعائية (الحزازيات)",
+            "النباتات الوعائية",
+            "النباتات البذرية واللابذرية",
+            "مغطاة البذور ومعراة البذور"
+          ],
+          "key_ideas_en": [
+            "Non-vascular plants (bryophytes)",
+            "Vascular plants",
+            "Seed and seedless plants",
+            "Angiosperms and gymnosperms"
+          ],
+          "keywords_ar": [
+            "تصنيف النباتات",
+            "المملكة النباتية",
+            "الحزازيات",
+            "مغطاة البذور",
+            "معراة البذور"
+          ],
+          "keywords_en": [
+            "plant classification",
+            "plant kingdom",
+            "bryophytes",
+            "angiosperms",
+            "gymnosperms"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 71
+    },
+    {
+      "number": 9,
+      "title": "اللافقاريات",
+      "title_en": "Invertebrates",
+      "start_page": 72,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "الخصائص العامة للافقاريات",
+          "title_en": "General characteristics of invertebrates",
+          "start_page": 73,
+          "end_page": 75,
+          "summary_ar": "التعرف إلى الخصائص العامة للافقاريات وقبائلها الرئيسة الثماني مثل الإسفنجيات والديدان والرخويات.",
+          "summary_en": "Learning the general characteristics of invertebrates and their eight main phyla, such as sponges, worms and mollusks.",
+          "key_ideas_ar": [
+            "قبائل اللافقاريات الثماني",
+            "الإسفنجيات واللاسعات",
+            "الديدان المفلطحة والأسطوانية والحلقية",
+            "الرخويات والمفصليات وشوكيات الجلد"
+          ],
+          "key_ideas_en": [
+            "The eight invertebrate phyla",
+            "Sponges and cnidarians",
+            "Flat, round and segmented worms",
+            "Mollusks, arthropods and echinoderms"
+          ],
+          "keywords_ar": [
+            "اللافقاريات",
+            "خصائص اللافقاريات",
+            "الرخويات",
+            "الديدان",
+            "الإسفنجيات"
+          ],
+          "keywords_en": [
+            "invertebrates",
+            "invertebrate phyla",
+            "mollusks",
+            "worms",
+            "sponges"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 75
+    },
+    {
+      "number": 10,
+      "title": "الحبليات",
+      "title_en": "Chordates",
+      "start_page": 76,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "خصائص الحبليات",
+          "title_en": "Characteristics of chordates",
+          "start_page": 77,
+          "end_page": 80,
+          "summary_ar": "التعرف إلى الخصائص المشتركة للحبليات مثل الحبل الظهري والحبل العصبي الظهري والجيوب البلعومية والذيل العضلي.",
+          "summary_en": "Learning the shared features of chordates: the notochord, dorsal nerve cord, pharyngeal slits and post-anal tail.",
+          "key_ideas_ar": [
+            "الحبل الظهري",
+            "الحبل العصبي الظهري",
+            "الجيوب البلعومية (الشقوق الخيشومية)",
+            "الذيل العضلي خلف الشرج"
+          ],
+          "key_ideas_en": [
+            "Notochord",
+            "Dorsal nerve cord",
+            "Pharyngeal slits",
+            "Muscular post-anal tail"
+          ],
+          "keywords_ar": [
+            "الحبليات",
+            "خصائص الحبليات",
+            "الحبل الظهري",
+            "الشقوق الخيشومية"
+          ],
+          "keywords_en": [
+            "chordates",
+            "characteristics of chordates",
+            "notochord",
+            "pharyngeal slits"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "تصنيف الحبليات",
+          "title_en": "Classification of chordates",
+          "start_page": 77,
+          "end_page": 80,
+          "summary_ar": "تصنيف الحبليات إلى ثلاث تحت قبائل رئيسة منها حبليات الذيل والفقاريات، وخصائص كل منها.",
+          "summary_en": "Classifying chordates into three main subphyla, including tunicates (urochordates) and vertebrates, and their features.",
+          "key_ideas_ar": [
+            "حبليات الذيل (الزقيات)",
+            "حبليات الرأس",
+            "الفقاريات وصفوفها"
+          ],
+          "key_ideas_en": [
+            "Urochordates (tunicates)",
+            "Cephalochordates",
+            "Vertebrates and their classes"
+          ],
+          "keywords_ar": [
+            "تصنيف الحبليات",
+            "الفقاريات",
+            "حبليات الذيل",
+            "الزقيات"
+          ],
+          "keywords_en": [
+            "classification of chordates",
+            "vertebrates",
+            "urochordates",
+            "tunicates"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 80
+    }
+  ]
+}

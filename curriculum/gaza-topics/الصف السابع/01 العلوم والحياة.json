@@ -1,0 +1,1045 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 7,
+  "track": null,
+  "section": "الصف السابع",
+  "subject": "العلوم والحياة",
+  "subject_en": "Science and Life",
+  "language": "ar",
+  "book_title": "العلوم والحياة - الصف السابع - الرزمة التعليمية",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/m/4078",
+  "pdf": "gaza/الصف السابع/01 العلوم والحياة.pdf",
+  "page_count": 93,
+  "same_book_as": [],
+  "notes": "Units are untitled (الوحدة الأولى ... الرابعة); TOC on page 2, printed page = PDF page. Units mix subjects: unit 1 = characteristics of living things (lessons 1-7) + atoms, elements and reactions (8-11); unit 2 = motion/Newton's laws + atmosphere; unit 3 = density/pressure + solutions; unit 4 = nervous/endocrine systems + heat.",
+  "units": [
+    {
+      "number": 1,
+      "title": null,
+      "title_en": "Unit 1",
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "التغذية",
+          "title_en": "Nutrition",
+          "start_page": 4,
+          "end_page": 6,
+          "summary_ar": "طرق حصول الكائنات الحية على غذائها: التغذية الذاتية بالبناء الضوئي والتغذية غير الذاتية.",
+          "summary_en": "How living things get food: self-feeding (autotrophic) through photosynthesis and feeding on others (heterotrophic).",
+          "key_ideas_ar": [
+            "التغذية الذاتية وتحويل الماء وثاني أكسيد الكربون بضوء الشمس إلى كربوهيدرات",
+            "التغذية غير الذاتية",
+            "أمثلة على أنماط التغذية"
+          ],
+          "key_ideas_en": [
+            "Autotrophs turn water and CO2 into carbohydrates using sunlight",
+            "Heterotrophic nutrition",
+            "Examples of feeding types"
+          ],
+          "keywords_ar": [
+            "التغذية",
+            "التغذية الذاتية",
+            "التغذية غير الذاتية",
+            "علوم سابع"
+          ],
+          "keywords_en": [
+            "nutrition",
+            "autotrophic",
+            "heterotrophic",
+            "grade 7 science"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "الأيض",
+          "title_en": "Metabolism",
+          "start_page": 7,
+          "end_page": 7,
+          "summary_ar": "الأيض: مجموعة التفاعلات الكيميائية في جسم الكائن الحي، منها البناء الذي يحول المواد البسيطة إلى معقدة والهدم الذي يحرر الطاقة.",
+          "summary_en": "Metabolism: the chemical reactions in an organism, including building simple substances into complex ones and breaking them down to release energy.",
+          "key_ideas_ar": [
+            "تعريف الأيض",
+            "عمليات البناء",
+            "عمليات الهدم وإنتاج الطاقة"
+          ],
+          "key_ideas_en": [
+            "Definition of metabolism",
+            "Building-up (anabolic) reactions",
+            "Breaking-down (catabolic) reactions and energy"
+          ],
+          "keywords_ar": [
+            "الأيض",
+            "البناء والهدم",
+            "التمثيل الغذائي",
+            "علوم سابع"
+          ],
+          "keywords_en": [
+            "metabolism",
+            "anabolism and catabolism",
+            "energy production",
+            "grade 7 science"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "النمو",
+          "title_en": "Growth",
+          "start_page": 8,
+          "end_page": 8,
+          "summary_ar": "النمو كزيادة في كتلة الكائن الحي وحجمه نتيجة انقسام الخلايا وزيادة المادة الحية.",
+          "summary_en": "Growth as an increase in an organism's mass and size from cell division and more living matter.",
+          "key_ideas_ar": [
+            "تعريف النمو",
+            "انقسام الخلايا أثناء النمو",
+            "مراحل نمو الكائنات"
+          ],
+          "key_ideas_en": [
+            "Definition of growth",
+            "Cell division during growth",
+            "Stages of growth in organisms"
+          ],
+          "keywords_ar": [
+            "النمو",
+            "انقسام الخلايا",
+            "نمو الكائنات الحية",
+            "علوم سابع"
+          ],
+          "keywords_en": [
+            "growth",
+            "cell division",
+            "growth of organisms",
+            "grade 7 science"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "الحركة",
+          "title_en": "Movement",
+          "start_page": 9,
+          "end_page": 10,
+          "summary_ar": "وسائل الحركة المختلفة في الكائنات الحية الدقيقة والنباتات والحيوانات، مثل الأهداب والأسواط.",
+          "summary_en": "The different ways living things move, from microorganisms with cilia and flagella to plants and animals.",
+          "key_ideas_ar": [
+            "حركة الكائنات الدقيقة بالأهداب والأسواط والأقدام الكاذبة",
+            "الحركة في النبات",
+            "الحركة في الحيوان"
+          ],
+          "key_ideas_en": [
+            "Microbes move with cilia, flagella, pseudopodia",
+            "Movement in plants",
+            "Movement in animals"
+          ],
+          "keywords_ar": [
+            "الحركة في الكائنات الحية",
+            "الأهداب والأسواط",
+            "علوم سابع",
+            "حركة الأميبا"
+          ],
+          "keywords_en": [
+            "movement in living things",
+            "cilia and flagella",
+            "amoeba",
+            "grade 7 science"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "الإخراج",
+          "title_en": "Excretion",
+          "start_page": 11,
+          "end_page": 11,
+          "summary_ar": "الإخراج والتخلص من الفضلات في الكائنات الحية، ووسائل الإخراج في جسم الإنسان كالتعرق والتنفس.",
+          "summary_en": "Excretion, how living things remove waste, and excretory organs in humans such as sweating and breathing.",
+          "key_ideas_ar": [
+            "أهمية الإخراج",
+            "التعرق ومكونات العرق",
+            "دور الجهاز التنفسي في الإخراج",
+            "وسائل الإخراج في الكائنات المختلفة"
+          ],
+          "key_ideas_en": [
+            "Why excretion matters",
+            "Sweat and its components",
+            "The respiratory system's role in excretion",
+            "Excretion in different organisms"
+          ],
+          "keywords_ar": [
+            "الإخراج",
+            "التعرق",
+            "الفضلات",
+            "علوم سابع"
+          ],
+          "keywords_en": [
+            "excretion",
+            "sweating",
+            "removing waste",
+            "grade 7 science"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 6,
+          "title": "الاستجابة",
+          "title_en": "Response",
+          "start_page": 12,
+          "end_page": 12,
+          "summary_ar": "الاستجابة كقدرة الكائن الحي على التكيف مع مؤثرات البيئة، مثل انجذاب الأميبا للضوء.",
+          "summary_en": "Response, a living thing's ability to react to stimuli in its environment, such as amoeba moving toward light.",
+          "key_ideas_ar": [
+            "تعريف الاستجابة",
+            "المؤثرات البيئية مثل الضوء والحرارة",
+            "أمثلة على الاستجابة في الكائنات"
+          ],
+          "key_ideas_en": [
+            "Definition of response",
+            "Environmental stimuli such as light and heat",
+            "Examples of responses in organisms"
+          ],
+          "keywords_ar": [
+            "الاستجابة",
+            "المؤثرات",
+            "الأميبا",
+            "علوم سابع"
+          ],
+          "keywords_en": [
+            "response to stimuli",
+            "stimulus",
+            "amoeba",
+            "grade 7 science"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 7,
+          "title": "التكاثر",
+          "title_en": "Reproduction",
+          "start_page": 13,
+          "end_page": 15,
+          "summary_ar": "طرق تكاثر الكائنات الحية: التكاثر اللاجنسي كالانشطار والتبرعم والتجزئة، والتكاثر الجنسي.",
+          "summary_en": "How living things reproduce: asexual reproduction such as fission, budding and fragmentation, and sexual reproduction.",
+          "key_ideas_ar": [
+            "التكاثر اللاجنسي لا يحتاج زوجين",
+            "الانشطار في الأميبا والتبرعم في الخميرة",
+            "التجزئة في نجم البحر",
+            "التكاثر الجنسي"
+          ],
+          "key_ideas_en": [
+            "Asexual reproduction needs one parent",
+            "Fission in amoeba, budding in yeast",
+            "Fragmentation in starfish",
+            "Sexual reproduction"
+          ],
+          "keywords_ar": [
+            "التكاثر",
+            "التكاثر اللاجنسي",
+            "التبرعم",
+            "الانشطار"
+          ],
+          "keywords_en": [
+            "reproduction",
+            "asexual reproduction",
+            "budding",
+            "binary fission"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 8,
+          "title": "تركيب الذرة",
+          "title_en": "Atomic structure",
+          "start_page": 16,
+          "end_page": 17,
+          "summary_ar": "تركيب الذرة من بروتونات ونيوترونات وإلكترونات، والتمييز بين العناصر والمركبات.",
+          "summary_en": "The structure of the atom (protons, neutrons, electrons) and distinguishing elements from compounds.",
+          "key_ideas_ar": [
+            "تصنيف المواد إلى عناصر ومركبات",
+            "النواة: البروتونات والنيوترونات",
+            "الإلكترونات حول النواة",
+            "الرموز والصيغ الكيميائية"
+          ],
+          "key_ideas_en": [
+            "Classifying substances as elements or compounds",
+            "Nucleus: protons and neutrons",
+            "Electrons around the nucleus",
+            "Chemical symbols and formulas"
+          ],
+          "keywords_ar": [
+            "تركيب الذرة",
+            "البروتون والنيوترون والإلكترون",
+            "العناصر والمركبات",
+            "علوم سابع"
+          ],
+          "keywords_en": [
+            "atomic structure",
+            "protons neutrons electrons",
+            "elements and compounds",
+            "grade 7 science"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 9,
+          "title": "هوية العنصر",
+          "title_en": "Identity of an element",
+          "start_page": 18,
+          "end_page": 20,
+          "summary_ar": "هوية العنصر التي تميزه عن غيره، مثل العدد الذري والعدد الكتلي، وتشبيهها بجواز السفر.",
+          "summary_en": "An element's identity that distinguishes it, such as atomic number and mass number, compared to a passport.",
+          "key_ideas_ar": [
+            "العدد الذري",
+            "العدد الكتلي",
+            "حساب عدد البروتونات والنيوترونات والإلكترونات",
+            "كل عنصر له هوية خاصة"
+          ],
+          "key_ideas_en": [
+            "Atomic number",
+            "Mass number",
+            "Finding numbers of protons, neutrons, electrons",
+            "Each element has its own identity"
+          ],
+          "keywords_ar": [
+            "هوية العنصر",
+            "العدد الذري",
+            "العدد الكتلي",
+            "علوم سابع"
+          ],
+          "keywords_en": [
+            "identity of an element",
+            "atomic number",
+            "mass number",
+            "grade 7 science"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 10,
+          "title": "مركبات مهمة في حياتنا",
+          "title_en": "Important compounds in our lives",
+          "start_page": 21,
+          "end_page": 21,
+          "summary_ar": "مركبات كيميائية مهمة نستخدمها في الطب والغذاء والزراعة وغيرها، مع صيغها واستخداماتها.",
+          "summary_en": "Important chemical compounds we use in medicine, food, agriculture and more, with their formulas and uses.",
+          "key_ideas_ar": [
+            "أمثلة على مركبات في حياتنا",
+            "الصيغ الكيميائية للمركبات",
+            "استخدامات المركبات في المجالات المختلفة"
+          ],
+          "key_ideas_en": [
+            "Examples of everyday compounds",
+            "Chemical formulas of compounds",
+            "Uses in different fields"
+          ],
+          "keywords_ar": [
+            "مركبات مهمة في حياتنا",
+            "المركبات الكيميائية",
+            "استخدامات المركبات",
+            "علوم سابع"
+          ],
+          "keywords_en": [
+            "important compounds",
+            "chemical compounds",
+            "uses of compounds",
+            "grade 7 science"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 11,
+          "title": "التفاعلات الكيميائية",
+          "title_en": "Chemical reactions",
+          "start_page": 22,
+          "end_page": 25,
+          "summary_ar": "التمييز بين التغيرات الفيزيائية والكيميائية، والتفاعلات الكيميائية ودلائل حدوثها مثل صدأ الحديد واحتراق السكر.",
+          "summary_en": "Distinguishing physical from chemical changes, and chemical reactions and signs they occur such as rusting and burning sugar.",
+          "key_ideas_ar": [
+            "التغير الفيزيائي والتغير الكيميائي",
+            "أمثلة: صدأ الحديد وذوبان الجليد واحتراق السكر",
+            "دلائل حدوث التفاعل الكيميائي",
+            "المواد المتفاعلة والناتجة"
+          ],
+          "key_ideas_en": [
+            "Physical vs chemical change",
+            "Examples: rusting, melting ice, burning sugar",
+            "Signs of a chemical reaction",
+            "Reactants and products"
+          ],
+          "keywords_ar": [
+            "التفاعلات الكيميائية",
+            "التغير الفيزيائي والكيميائي",
+            "صدأ الحديد",
+            "علوم سابع"
+          ],
+          "keywords_en": [
+            "chemical reactions",
+            "physical and chemical changes",
+            "rusting",
+            "grade 7 science"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 25
+    },
+    {
+      "number": 2,
+      "title": null,
+      "title_en": "Unit 2",
+      "start_page": 26,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "الحركة الانتقالية",
+          "title_en": "Translational motion",
+          "start_page": 26,
+          "end_page": 27,
+          "summary_ar": "الحركة الانتقالية وحساب المسافة والإزاحة والسرعة من خلال أمثلة على مسار حركة.",
+          "summary_en": "Translational motion and calculating distance, displacement and speed using examples of a path.",
+          "key_ideas_ar": [
+            "الفرق بين المسافة والإزاحة",
+            "حساب السرعة",
+            "تحليل مسار الحركة"
+          ],
+          "key_ideas_en": [
+            "Distance vs displacement",
+            "Calculating speed",
+            "Analysing a motion path"
+          ],
+          "keywords_ar": [
+            "الحركة الانتقالية",
+            "المسافة والإزاحة",
+            "السرعة",
+            "علوم سابع"
+          ],
+          "keywords_en": [
+            "translational motion",
+            "distance and displacement",
+            "speed",
+            "grade 7 science"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "التسارع الثابت",
+          "title_en": "Constant acceleration",
+          "start_page": 28,
+          "end_page": 29,
+          "summary_ar": "التسارع الثابت وتمثيل تغير سرعة السيارة بيانياً من قراءات عداد السرعة خلال رحلة.",
+          "summary_en": "Constant acceleration and graphing a car's changing speed from speedometer readings on a trip.",
+          "key_ideas_ar": [
+            "تعريف التسارع",
+            "التسارع الثابت",
+            "رسم منحنى السرعة - الزمن",
+            "حساب التسارع"
+          ],
+          "key_ideas_en": [
+            "Definition of acceleration",
+            "Constant acceleration",
+            "Plotting velocity-time graphs",
+            "Calculating acceleration"
+          ],
+          "keywords_ar": [
+            "التسارع الثابت",
+            "التسارع",
+            "منحنى السرعة والزمن",
+            "علوم سابع"
+          ],
+          "keywords_en": [
+            "constant acceleration",
+            "acceleration",
+            "velocity-time graph",
+            "grade 7 science"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "القانون الأول لنيوتن",
+          "title_en": "Newton's first law",
+          "start_page": 30,
+          "end_page": 30,
+          "summary_ar": "القانون الأول لنيوتن (القصور الذاتي): الجسم يبقى ساكناً أو متحركاً ما لم تؤثر فيه قوة.",
+          "summary_en": "Newton's first law (inertia): an object stays at rest or in motion unless a force acts on it.",
+          "key_ideas_ar": [
+            "الجسم الساكن يبقى ساكناً",
+            "الجسم المتحرك يستمر في حركته",
+            "القصور الذاتي",
+            "تجارب على الكرة والكتاب"
+          ],
+          "key_ideas_en": [
+            "A body at rest stays at rest",
+            "A moving body keeps moving",
+            "Inertia",
+            "Experiments with a ball and a book"
+          ],
+          "keywords_ar": [
+            "القانون الأول لنيوتن",
+            "القصور الذاتي",
+            "قوانين نيوتن",
+            "علوم سابع"
+          ],
+          "keywords_en": [
+            "Newton's first law",
+            "inertia",
+            "laws of motion",
+            "grade 7 science"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "القانون الثاني لنيوتن",
+          "title_en": "Newton's second law",
+          "start_page": 31,
+          "end_page": 33,
+          "summary_ar": "القانون الثاني لنيوتن: العلاقة بين القوة المؤثرة في الجسم وكتلته وتسارعه.",
+          "summary_en": "Newton's second law: the relation between force, mass and acceleration.",
+          "key_ideas_ar": [
+            "القوة = الكتلة × التسارع",
+            "أثر الكتلة على التسارع",
+            "تجربة الكرات مختلفة الكتل"
+          ],
+          "key_ideas_en": [
+            "Force = mass × acceleration",
+            "Effect of mass on acceleration",
+            "Experiment with balls of different mass"
+          ],
+          "keywords_ar": [
+            "القانون الثاني لنيوتن",
+            "F=ma",
+            "القوة والكتلة والتسارع",
+            "قوانين نيوتن"
+          ],
+          "keywords_en": [
+            "Newton's second law",
+            "F = ma",
+            "force mass acceleration",
+            "grade 7 science"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "القانون الثالث لنيوتن",
+          "title_en": "Newton's third law",
+          "start_page": 34,
+          "end_page": 37,
+          "summary_ar": "القانون الثالث لنيوتن: لكل فعل رد فعل مساوٍ له ومعاكس في الاتجاه، مع تجربة صاروخ البالون.",
+          "summary_en": "Newton's third law: every action has an equal and opposite reaction, with a balloon rocket experiment.",
+          "key_ideas_ar": [
+            "الفعل ورد الفعل",
+            "القوتان متساويتان ومتعاكستان",
+            "تطبيقات مثل الصاروخ والسباحة"
+          ],
+          "key_ideas_en": [
+            "Action and reaction",
+            "Equal and opposite forces",
+            "Applications such as rockets and swimming"
+          ],
+          "keywords_ar": [
+            "القانون الثالث لنيوتن",
+            "الفعل ورد الفعل",
+            "صاروخ البالون",
+            "قوانين نيوتن"
+          ],
+          "keywords_en": [
+            "Newton's third law",
+            "action and reaction",
+            "balloon rocket",
+            "grade 7 science"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 6,
+          "title": "الغلاف الجوي",
+          "title_en": "The atmosphere",
+          "start_page": 38,
+          "end_page": 40,
+          "summary_ar": "الغلاف الجوي ومكوناته من الغازات ونسبها وأهمية كل غاز وطبقاته.",
+          "summary_en": "The atmosphere, its gases and their proportions, the importance of each gas, and its layers.",
+          "key_ideas_ar": [
+            "مكونات الغلاف الجوي: النيتروجين والأكسجين وغيرها",
+            "أهمية غازات الغلاف الجوي",
+            "طبقات الغلاف الجوي"
+          ],
+          "key_ideas_en": [
+            "Atmospheric composition: nitrogen, oxygen and others",
+            "Importance of atmospheric gases",
+            "Layers of the atmosphere"
+          ],
+          "keywords_ar": [
+            "الغلاف الجوي",
+            "مكونات الهواء",
+            "طبقات الغلاف الجوي",
+            "علوم سابع"
+          ],
+          "keywords_en": [
+            "atmosphere",
+            "composition of air",
+            "layers of the atmosphere",
+            "grade 7 science"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 7,
+          "title": "الضغط الجوي",
+          "title_en": "Atmospheric pressure",
+          "start_page": 41,
+          "end_page": 46,
+          "summary_ar": "الضغط الجوي كوزن عمود الهواء على وحدة المساحة، وتغيره مع الارتفاع كما بين رام الله وأريحا.",
+          "summary_en": "Atmospheric pressure as the weight of an air column per unit area, and how it changes with altitude, e.g. Ramallah vs Jericho.",
+          "key_ideas_ar": [
+            "تعريف الضغط الجوي",
+            "الضغط يزداد كلما انخفضنا عن سطح البحر",
+            "قياس الضغط الجوي",
+            "تطبيقات الضغط الجوي"
+          ],
+          "key_ideas_en": [
+            "Definition of atmospheric pressure",
+            "Pressure rises at lower altitude",
+            "Measuring atmospheric pressure",
+            "Applications"
+          ],
+          "keywords_ar": [
+            "الضغط الجوي",
+            "البارومتر",
+            "الضغط والارتفاع",
+            "علوم سابع"
+          ],
+          "keywords_en": [
+            "atmospheric pressure",
+            "barometer",
+            "pressure and altitude",
+            "grade 7 science"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 46
+    },
+    {
+      "number": 3,
+      "title": null,
+      "title_en": "Unit 3",
+      "start_page": 47,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "الكثافة",
+          "title_en": "Density",
+          "start_page": 47,
+          "end_page": 48,
+          "summary_ar": "الكثافة: حسابها بقسمة الكتلة على الحجم من خلال قياس قطع خشبية منتظمة.",
+          "summary_en": "Density: calculating it by dividing mass by volume, by measuring regular wooden blocks.",
+          "key_ideas_ar": [
+            "الكثافة = الكتلة ÷ الحجم",
+            "حساب حجم الأجسام المنتظمة",
+            "وحدة الكثافة",
+            "الكثافة خاصية مميزة للمادة"
+          ],
+          "key_ideas_en": [
+            "Density = mass ÷ volume",
+            "Volume of regular objects",
+            "Unit of density",
+            "Density as a property of a material"
+          ],
+          "keywords_ar": [
+            "الكثافة",
+            "قانون الكثافة",
+            "الكتلة والحجم",
+            "علوم سابع"
+          ],
+          "keywords_en": [
+            "density",
+            "density formula",
+            "mass and volume",
+            "grade 7 science"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "الضغط",
+          "title_en": "Pressure",
+          "start_page": 49,
+          "end_page": 51,
+          "summary_ar": "الضغط كقوة مؤثرة عمودياً على وحدة المساحة، وعلاقته بمساحة السطح من خلال تجربة الرخام والإسفنج.",
+          "summary_en": "Pressure as force per unit area and its relation to surface area, through a marble block and sponge experiment.",
+          "key_ideas_ar": [
+            "الضغط = القوة ÷ المساحة",
+            "الضغط يقل بزيادة المساحة",
+            "وحدة الضغط باسكال",
+            "تطبيقات من الحياة"
+          ],
+          "key_ideas_en": [
+            "Pressure = force ÷ area",
+            "Larger area means lower pressure",
+            "Unit: pascal",
+            "Everyday applications"
+          ],
+          "keywords_ar": [
+            "الضغط",
+            "قانون الضغط",
+            "القوة والمساحة",
+            "علوم سابع"
+          ],
+          "keywords_en": [
+            "pressure",
+            "pressure formula",
+            "force and area",
+            "grade 7 science"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "الضغط في السوائل",
+          "title_en": "Pressure in liquids",
+          "start_page": 52,
+          "end_page": 56,
+          "summary_ar": "الضغط في السوائل وعلاقته بالعمق وكثافة السائل، وأن الضغط عند نقطة يؤثر في جميع الاتجاهات.",
+          "summary_en": "Pressure in liquids, its dependence on depth and density, and that pressure at a point acts in all directions.",
+          "key_ideas_ar": [
+            "حالات المادة وحركة دقائقها",
+            "ضغط السائل يزداد بالعمق",
+            "الضغط يعتمد على كثافة السائل",
+            "الضغط يؤثر في جميع الاتجاهات"
+          ],
+          "key_ideas_en": [
+            "States of matter and particle motion",
+            "Liquid pressure increases with depth",
+            "Depends on liquid density",
+            "Acts in all directions"
+          ],
+          "keywords_ar": [
+            "الضغط في السوائل",
+            "ضغط السائل والعمق",
+            "علوم سابع",
+            "ضغط الماء"
+          ],
+          "keywords_en": [
+            "pressure in liquids",
+            "liquid pressure and depth",
+            "water pressure",
+            "grade 7 science"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "قاعدة أرخميدس",
+          "title_en": "Archimedes' principle",
+          "start_page": 57,
+          "end_page": 59,
+          "summary_ar": "قاعدة أرخميدس وقوة الطفو، وقصة أرخميدس وتاج الملك.",
+          "summary_en": "Archimedes' principle and buoyant force, with the story of Archimedes and the king's crown.",
+          "key_ideas_ar": [
+            "قوة الطفو تساوي وزن السائل المزاح",
+            "قصة تاج الملك هيرو",
+            "طفو الأجسام وغرقها"
+          ],
+          "key_ideas_en": [
+            "Buoyant force equals weight of displaced liquid",
+            "Story of King Hiero's crown",
+            "Floating and sinking"
+          ],
+          "keywords_ar": [
+            "قاعدة أرخميدس",
+            "قوة الطفو",
+            "وجدتها",
+            "الطفو والغرق"
+          ],
+          "keywords_en": [
+            "Archimedes' principle",
+            "buoyancy",
+            "Eureka",
+            "floating and sinking"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "المحاليل",
+          "title_en": "Solutions",
+          "start_page": 60,
+          "end_page": 64,
+          "summary_ar": "المحاليل ومكوناتها من مذيب ومذاب، وأنواعها.",
+          "summary_en": "Solutions, their components (solvent and solute), and types of solutions.",
+          "key_ideas_ar": [
+            "تعريف المحلول",
+            "المذيب والمذاب",
+            "أنواع المحاليل"
+          ],
+          "key_ideas_en": [
+            "Definition of a solution",
+            "Solvent and solute",
+            "Types of solutions"
+          ],
+          "keywords_ar": [
+            "المحاليل",
+            "المذيب والمذاب",
+            "المحلول",
+            "علوم سابع"
+          ],
+          "keywords_en": [
+            "solutions",
+            "solvent and solute",
+            "mixtures",
+            "grade 7 science"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": 6,
+          "title": "تركيز المحاليل",
+          "title_en": "Concentration of solutions",
+          "start_page": 65,
+          "end_page": 65,
+          "summary_ar": "تركيز المحلول وكيف يتغير بتغير كمية المذاب، من خلال تجربة إذابة السكر في الشاي.",
+          "summary_en": "Concentration of a solution and how it changes with the amount of solute, through dissolving sugar in tea.",
+          "key_ideas_ar": [
+            "تعريف التركيز",
+            "المحلول المركز والمخفف",
+            "حساب تركيز المحلول"
+          ],
+          "key_ideas_en": [
+            "Definition of concentration",
+            "Concentrated and dilute solutions",
+            "Calculating concentration"
+          ],
+          "keywords_ar": [
+            "تركيز المحاليل",
+            "المحلول المركز والمخفف",
+            "حساب التركيز",
+            "علوم سابع"
+          ],
+          "keywords_en": [
+            "concentration of solutions",
+            "concentrated and dilute",
+            "calculating concentration",
+            "grade 7 science"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 7,
+          "title": "الذائبية",
+          "title_en": "Solubility",
+          "start_page": 66,
+          "end_page": 69,
+          "summary_ar": "الذائبية: أقصى كمية من المادة تذوب في كمية من الماء، والعوامل المؤثرة فيها مثل درجة الحرارة.",
+          "summary_en": "Solubility: the most of a substance that dissolves in a given amount of water, and factors affecting it such as temperature.",
+          "key_ideas_ar": [
+            "تعريف الذائبية",
+            "المحلول المشبع وغير المشبع",
+            "أثر درجة الحرارة على الذائبية",
+            "مقارنة ذائبية الملح والسكر"
+          ],
+          "key_ideas_en": [
+            "Definition of solubility",
+            "Saturated and unsaturated solutions",
+            "Effect of temperature",
+            "Comparing salt and sugar solubility"
+          ],
+          "keywords_ar": [
+            "الذائبية",
+            "المحلول المشبع",
+            "الذوبان ودرجة الحرارة",
+            "علوم سابع"
+          ],
+          "keywords_en": [
+            "solubility",
+            "saturated solution",
+            "dissolving and temperature",
+            "grade 7 science"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 69
+    },
+    {
+      "number": 4,
+      "title": null,
+      "title_en": "Unit 4",
+      "start_page": 70,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "الجهاز العصبي",
+          "title_en": "The nervous system",
+          "start_page": 70,
+          "end_page": 73,
+          "summary_ar": "الجهاز العصبي وأنواع الخلايا العصبية (العصبونات) وتركيبها ووظائفها.",
+          "summary_en": "The nervous system and the types, structure and functions of nerve cells (neurons).",
+          "key_ideas_ar": [
+            "العصبون وحدة البناء والوظيفة",
+            "أنواع الخلايا العصبية: حسية وحركية وموصلة",
+            "أجزاء الجهاز العصبي"
+          ],
+          "key_ideas_en": [
+            "The neuron as the basic unit",
+            "Types: sensory, motor, relay",
+            "Parts of the nervous system"
+          ],
+          "keywords_ar": [
+            "الجهاز العصبي",
+            "الخلايا العصبية",
+            "العصبون",
+            "علوم سابع"
+          ],
+          "keywords_en": [
+            "nervous system",
+            "neurons",
+            "nerve cells",
+            "grade 7 science"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "جهاز الغدد الصماء",
+          "title_en": "The endocrine system",
+          "start_page": 74,
+          "end_page": 76,
+          "summary_ar": "جهاز الغدد الصماء والهرمونات، وأثر الغدة النخامية في النمو كما في حالة العملقة.",
+          "summary_en": "The endocrine system and hormones, and the pituitary gland's effect on growth as in gigantism.",
+          "key_ideas_ar": [
+            "الغدد الصماء تفرز الهرمونات في الدم",
+            "الغدة النخامية وهرمون النمو",
+            "العملقة والقزامة",
+            "غدد أخرى ووظائفها"
+          ],
+          "key_ideas_en": [
+            "Endocrine glands secrete hormones into blood",
+            "Pituitary gland and growth hormone",
+            "Gigantism and dwarfism",
+            "Other glands and functions"
+          ],
+          "keywords_ar": [
+            "الغدد الصماء",
+            "الهرمونات",
+            "الغدة النخامية",
+            "علوم سابع"
+          ],
+          "keywords_en": [
+            "endocrine system",
+            "hormones",
+            "pituitary gland",
+            "grade 7 science"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "المستقبلات الحسية",
+          "title_en": "Sensory receptors",
+          "start_page": 77,
+          "end_page": 84,
+          "summary_ar": "المستقبلات الحسية في الجسم مثل الأذن وأجزائها الثلاثة ووظيفة كل جزء، وأعضاء الحس الأخرى.",
+          "summary_en": "Sensory receptors such as the ear and its three parts and their functions, and other sense organs.",
+          "key_ideas_ar": [
+            "أجزاء الأذن: الخارجية والوسطى والداخلية",
+            "عظيمات الأذن",
+            "المستقبلات الحسية في أعضاء الحس",
+            "المحافظة على أعضاء الحس"
+          ],
+          "key_ideas_en": [
+            "Parts of the ear: outer, middle, inner",
+            "Ear ossicles",
+            "Receptors in sense organs",
+            "Caring for sense organs"
+          ],
+          "keywords_ar": [
+            "المستقبلات الحسية",
+            "الأذن",
+            "أعضاء الحس",
+            "علوم سابع"
+          ],
+          "keywords_en": [
+            "sensory receptors",
+            "the ear",
+            "sense organs",
+            "grade 7 science"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "الحرارة",
+          "title_en": "Heat",
+          "start_page": 85,
+          "end_page": 88,
+          "summary_ar": "الحرارة والإحساس بسخونة الأجسام، والفرق بين الحرارة ودرجة الحرارة وقياسها بميزان الحرارة.",
+          "summary_en": "Heat and sensing how hot objects are, the difference between heat and temperature, and measuring with a thermometer.",
+          "key_ideas_ar": [
+            "الإحساس بالسخونة ليس دقيقاً",
+            "الفرق بين الحرارة ودرجة الحرارة",
+            "ميزان الحرارة",
+            "انتقال الحرارة من الساخن إلى البارد"
+          ],
+          "key_ideas_en": [
+            "Touch is not an accurate guide",
+            "Heat vs temperature",
+            "The thermometer",
+            "Heat flows from hot to cold"
+          ],
+          "keywords_ar": [
+            "الحرارة",
+            "درجة الحرارة",
+            "ميزان الحرارة",
+            "علوم سابع"
+          ],
+          "keywords_en": [
+            "heat",
+            "temperature",
+            "thermometer",
+            "grade 7 science"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "المواد الموصلة والمواد العازلة للحرارة",
+          "title_en": "Thermal conductors and insulators",
+          "start_page": 89,
+          "end_page": 93,
+          "summary_ar": "المواد الموصلة للحرارة والمواد العازلة لها، واستخداماتها في الحياة اليومية.",
+          "summary_en": "Materials that conduct heat and materials that insulate, and their everyday uses.",
+          "key_ideas_ar": [
+            "المواد الموصلة للحرارة مثل الفلزات",
+            "المواد العازلة مثل الزجاج والخشب",
+            "تطبيقات الموصلات والعوازل"
+          ],
+          "key_ideas_en": [
+            "Heat conductors such as metals",
+            "Insulators such as glass and wood",
+            "Uses of conductors and insulators"
+          ],
+          "keywords_ar": [
+            "المواد الموصلة والعازلة للحرارة",
+            "التوصيل الحراري",
+            "العوازل",
+            "علوم سابع"
+          ],
+          "keywords_en": [
+            "thermal conductors and insulators",
+            "heat conduction",
+            "insulators",
+            "grade 7 science"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 93
+    }
+  ]
+}

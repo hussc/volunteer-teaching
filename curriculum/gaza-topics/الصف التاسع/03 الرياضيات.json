@@ -1,0 +1,1053 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 9,
+  "track": null,
+  "section": "الصف التاسع",
+  "subject": "الرياضيات",
+  "subject_en": "Mathematics",
+  "language": "ar",
+  "book_title": "الرياضيات - الصف التاسع (الرزمة التعليمية)",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/m/4091",
+  "pdf": "gaza/الصف التاسع/03 الرياضيات.pdf",
+  "page_count": 104,
+  "same_book_as": [],
+  "notes": "Units are numbered only (no unit titles printed). Lessons numbered unit-lesson in the book (e.g. 1-5); here number = lesson index within unit. Lesson 1-5 also contains part (2) \"قوانين الأسس (2)\" from page 18. Each unit ends with a worksheet (ورقة عمل) and unit test (excluded). PDF page = printed page + 2.",
+  "units": [
+    {
+      "number": 1,
+      "title": null,
+      "title_en": null,
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "الأعداد الحقيقية",
+          "title_en": "Real numbers",
+          "start_page": 4,
+          "end_page": 6,
+          "summary_ar": "التعرّف على مجموعة الأعداد الحقيقية بوصفها اتحاد الأعداد النسبية وغير النسبية، وتصنيف الأعداد وتمثيلها على خط الأعداد.",
+          "summary_en": "The set of real numbers as the union of rational and irrational numbers, classifying numbers and placing them on the number line.",
+          "key_ideas_ar": [
+            "الأعداد الحقيقية = النسبية ∪ غير النسبية",
+            "تصنيف العدد إلى طبيعي وصحيح ونسبي وغير نسبي",
+            "تمثيل الأعداد تقريبياً على خط الأعداد",
+            "المقارنة بين عددين حقيقيين"
+          ],
+          "key_ideas_en": [
+            "Real numbers = rationals ∪ irrationals",
+            "Classifying numbers as natural, integer, rational, irrational",
+            "Placing numbers approximately on the number line",
+            "Comparing two real numbers"
+          ],
+          "keywords_ar": [
+            "الأعداد الحقيقية",
+            "الأعداد غير النسبية",
+            "مجموعات الأعداد",
+            "خط الأعداد",
+            "تاسع رياضيات"
+          ],
+          "keywords_en": [
+            "real numbers",
+            "irrational numbers",
+            "number sets",
+            "number line",
+            "grade 9 math"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "جمع الأعداد الحقيقية وطرحها",
+          "title_en": "Adding and subtracting real numbers",
+          "start_page": 7,
+          "end_page": 8,
+          "summary_ar": "جمع الأعداد الحقيقية وطرحها، بما فيها الجذور، بجمع الحدود المتشابهة بعد تبسيطها.",
+          "summary_en": "Adding and subtracting real numbers, including roots, by combining like terms after simplifying.",
+          "key_ideas_ar": [
+            "تعريف الطرح بجمع النظير",
+            "تبسيط الجذور قبل الجمع",
+            "جمع الجذور المتشابهة"
+          ],
+          "key_ideas_en": [
+            "Subtraction as adding the opposite",
+            "Simplifying roots before adding",
+            "Combining like roots"
+          ],
+          "keywords_ar": [
+            "جمع الجذور",
+            "طرح الأعداد الحقيقية",
+            "تبسيط الجذور",
+            "الحدود المتشابهة"
+          ],
+          "keywords_en": [
+            "adding real numbers",
+            "adding square roots",
+            "simplifying radicals",
+            "like terms"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "ضرب الأعداد الحقيقية وقسمتها",
+          "title_en": "Multiplying and dividing real numbers",
+          "start_page": 9,
+          "end_page": 11,
+          "summary_ar": "ضرب الأعداد الحقيقية وقسمتها، بما فيها الجذور، وخصائص عملية الضرب على الأعداد الحقيقية.",
+          "summary_en": "Multiplying and dividing real numbers, including roots, and the properties of multiplication.",
+          "key_ideas_ar": [
+            "ضرب الجذور وقسمتها",
+            "خصائص الضرب: الانغلاق والإبدال والتجميع والتوزيع",
+            "إنطاق المقام"
+          ],
+          "key_ideas_en": [
+            "Multiplying and dividing roots",
+            "Properties: closure, commutative, associative, distributive",
+            "Rationalising the denominator"
+          ],
+          "keywords_ar": [
+            "ضرب الجذور",
+            "قسمة الجذور",
+            "خصائص الضرب",
+            "إنطاق المقام"
+          ],
+          "keywords_en": [
+            "multiplying radicals",
+            "dividing real numbers",
+            "properties of multiplication",
+            "rationalize denominator"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "القيمة المطلقة",
+          "title_en": "Absolute value",
+          "start_page": 12,
+          "end_page": 14,
+          "summary_ar": "القيمة المطلقة للعدد الحقيقي بوصفها بُعده عن الصفر على خط الأعداد، وإيجادها وتبسيط تعابير فيها.",
+          "summary_en": "Absolute value of a real number as its distance from zero on the number line, finding it and simplifying expressions.",
+          "key_ideas_ar": [
+            "تعريف القيمة المطلقة |س|",
+            "القيمة المطلقة دائماً غير سالبة",
+            "العلاقة بين الجذر التربيعي لمربع العدد والقيمة المطلقة"
+          ],
+          "key_ideas_en": [
+            "Definition of |x|",
+            "Absolute value is never negative",
+            "Link between √(x²) and |x|"
+          ],
+          "keywords_ar": [
+            "القيمة المطلقة",
+            "المسافة عن الصفر",
+            "|س|",
+            "تاسع"
+          ],
+          "keywords_en": [
+            "absolute value",
+            "distance from zero",
+            "|x|",
+            "modulus"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "الأسس وقوانينها",
+          "title_en": "Exponents and their laws",
+          "start_page": 15,
+          "end_page": 20,
+          "summary_ar": "الأسس وقوانينها: كتابة الأعداد بصورة أسية، وقوانين ضرب وقسمة القوى، والأسس السالبة والصفرية.",
+          "summary_en": "Exponents and their laws: writing numbers in exponent form, laws for multiplying and dividing powers, and zero and negative exponents.",
+          "key_ideas_ar": [
+            "الأساس والأس",
+            "ضرب القوى المتساوية الأساسات وقسمتها",
+            "القوة للقوة",
+            "الأس الصفري والسالب"
+          ],
+          "key_ideas_en": [
+            "Base and exponent",
+            "Multiplying and dividing powers with the same base",
+            "Power of a power",
+            "Zero and negative exponents"
+          ],
+          "keywords_ar": [
+            "الأسس",
+            "قوانين الأسس",
+            "الأس السالب",
+            "القوى",
+            "تحليل العدد لعوامله الأولية"
+          ],
+          "keywords_en": [
+            "exponents",
+            "laws of exponents",
+            "negative exponents",
+            "powers"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 6,
+          "title": "المسافة بين نقطتين",
+          "title_en": "Distance between two points",
+          "start_page": 21,
+          "end_page": 22,
+          "summary_ar": "إيجاد المسافة بين نقطتين في المستوى الديكارتي باستخدام قانون المسافة المبني على نظرية فيثاغورس.",
+          "summary_en": "Finding the distance between two points in the coordinate plane using the distance formula based on Pythagoras.",
+          "key_ideas_ar": [
+            "قانون المسافة بين نقطتين",
+            "الربط بنظرية فيثاغورس",
+            "تطبيقات على أطوال الأضلاع"
+          ],
+          "key_ideas_en": [
+            "Distance formula",
+            "Link to Pythagoras' theorem",
+            "Applications to side lengths"
+          ],
+          "keywords_ar": [
+            "المسافة بين نقطتين",
+            "قانون المسافة",
+            "المستوى الديكارتي",
+            "فيثاغورس"
+          ],
+          "keywords_en": [
+            "distance between two points",
+            "distance formula",
+            "coordinate plane",
+            "Pythagoras"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 7,
+          "title": "إحداثيات منتصف القطعة المستقيمة",
+          "title_en": "Midpoint of a line segment",
+          "start_page": 23,
+          "end_page": 24,
+          "summary_ar": "إيجاد إحداثيات نقطة منتصف قطعة مستقيمة بمعلومية إحداثيات طرفيها.",
+          "summary_en": "Finding the coordinates of the midpoint of a line segment from its endpoints.",
+          "key_ideas_ar": [
+            "قانون نقطة المنتصف",
+            "إيجاد طرف القطعة بمعلومية المنتصف",
+            "التمثيل في المستوى الديكارتي"
+          ],
+          "key_ideas_en": [
+            "Midpoint formula",
+            "Finding an endpoint from the midpoint",
+            "Plotting in the coordinate plane"
+          ],
+          "keywords_ar": [
+            "نقطة المنتصف",
+            "منتصف القطعة المستقيمة",
+            "الإحداثيات",
+            "قانون المنتصف"
+          ],
+          "keywords_en": [
+            "midpoint",
+            "midpoint formula",
+            "line segment",
+            "coordinates"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 8,
+          "title": "ميل الخط المستقيم",
+          "title_en": "Slope of a straight line",
+          "start_page": 25,
+          "end_page": 27,
+          "summary_ar": "ميل الخط المستقيم بوصفه نسبة التغير الرأسي إلى الأفقي، وإيجاده من نقطتين، مع تطبيقات مثل منحدرات ذوي الإعاقة.",
+          "summary_en": "Slope of a straight line as vertical change over horizontal change, finding it from two points, with uses like wheelchair ramps.",
+          "key_ideas_ar": [
+            "الميل = فرق الصادات ÷ فرق السينات",
+            "الميل الموجب والسالب والصفري وغير المعرّف",
+            "ميل المستقيمات المتوازية"
+          ],
+          "key_ideas_en": [
+            "Slope = change in y ÷ change in x",
+            "Positive, negative, zero and undefined slope",
+            "Slopes of parallel lines"
+          ],
+          "keywords_ar": [
+            "ميل الخط المستقيم",
+            "قانون الميل",
+            "الميل",
+            "المنحدر"
+          ],
+          "keywords_en": [
+            "slope",
+            "gradient",
+            "slope formula",
+            "rise over run"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 9,
+          "title": "معادلة الخط المستقيم",
+          "title_en": "Equation of a straight line",
+          "start_page": 28,
+          "end_page": 34,
+          "summary_ar": "كتابة معادلة الخط المستقيم بصيغ مختلفة مثل ص = م س + ب، وإيجادها من الميل ونقطة أو من نقطتين.",
+          "summary_en": "Writing the equation of a straight line in forms like y = mx + b, from a slope and a point or from two points.",
+          "key_ideas_ar": [
+            "الصيغة ص = م س + ب",
+            "المقطع الصادي",
+            "إيجاد المعادلة بمعلومية الميل ونقطة",
+            "تمثيل المستقيم بيانياً"
+          ],
+          "key_ideas_en": [
+            "Form y = mx + b",
+            "y-intercept",
+            "Finding the equation from slope and a point",
+            "Graphing a line"
+          ],
+          "keywords_ar": [
+            "معادلة الخط المستقيم",
+            "ص = م س + ب",
+            "المقطع الصادي",
+            "معادلة المستقيم"
+          ],
+          "keywords_en": [
+            "equation of a line",
+            "y = mx + b",
+            "y-intercept",
+            "linear equation"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 34
+    },
+    {
+      "number": 2,
+      "title": null,
+      "title_en": null,
+      "start_page": 35,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "الضرب الديكارتي",
+          "title_en": "Cartesian product",
+          "start_page": 35,
+          "end_page": 36,
+          "summary_ar": "الضرب الديكارتي لمجموعتين بوصفه مجموعة كل الأزواج المرتبة، وتمثيله بجدول أو مخطط.",
+          "summary_en": "The Cartesian product of two sets as the set of all ordered pairs, and showing it as a table or diagram.",
+          "key_ideas_ar": [
+            "الزوج المرتب ومسقطاه",
+            "تعريف أ × ب",
+            "عدد عناصر الضرب الديكارتي",
+            "أ × ب ≠ ب × أ"
+          ],
+          "key_ideas_en": [
+            "Ordered pair and its components",
+            "Definition of A × B",
+            "Number of elements in A × B",
+            "A × B ≠ B × A"
+          ],
+          "keywords_ar": [
+            "الضرب الديكارتي",
+            "الأزواج المرتبة",
+            "أ × ب",
+            "المجموعات"
+          ],
+          "keywords_en": [
+            "Cartesian product",
+            "ordered pairs",
+            "A x B",
+            "sets"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "العلاقة",
+          "title_en": "Relations",
+          "start_page": 37,
+          "end_page": 39,
+          "summary_ar": "العلاقة بوصفها مجموعة جزئية من الضرب الديكارتي، وتمثيلها بأزواج مرتبة أو مخطط سهمي أو بيانياً، وتحديد مجالها ومداها.",
+          "summary_en": "A relation as a subset of a Cartesian product, represented by ordered pairs, arrow diagrams or graphs, with its domain and range.",
+          "key_ideas_ar": [
+            "تعريف العلاقة",
+            "طرق تمثيل العلاقة",
+            "المجال والمدى"
+          ],
+          "key_ideas_en": [
+            "Definition of a relation",
+            "Ways to represent a relation",
+            "Domain and range"
+          ],
+          "keywords_ar": [
+            "العلاقة",
+            "المجال والمدى",
+            "المخطط السهمي",
+            "رياضيات تاسع"
+          ],
+          "keywords_en": [
+            "relations",
+            "domain and range",
+            "arrow diagram",
+            "ordered pairs"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "الاقتران",
+          "title_en": "Functions",
+          "start_page": 40,
+          "end_page": 42,
+          "summary_ar": "الاقتران (الدالة) بوصفه علاقة يرتبط فيها كل عنصر في المجال بعنصر واحد فقط في المجال المقابل، والتمييز بينه وبين العلاقة.",
+          "summary_en": "A function as a relation where each element of the domain maps to exactly one element of the codomain, and telling functions from relations.",
+          "key_ideas_ar": [
+            "شرط الاقتران",
+            "المجال والمجال المقابل والمدى",
+            "صورة العنصر ق(س)",
+            "التمييز بين العلاقة والاقتران"
+          ],
+          "key_ideas_en": [
+            "The function condition",
+            "Domain, codomain and range",
+            "Image of an element f(x)",
+            "Relation vs function"
+          ],
+          "keywords_ar": [
+            "الاقتران",
+            "الدالة",
+            "المجال المقابل",
+            "ق(س)",
+            "هل العلاقة اقتران"
+          ],
+          "keywords_en": [
+            "function",
+            "domain codomain range",
+            "f(x)",
+            "is it a function"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "الاقتران الخطي",
+          "title_en": "Linear functions",
+          "start_page": 43,
+          "end_page": 45,
+          "summary_ar": "الاقتران الخطي ق(س) = أس + ب، وتمثيله بيانياً وإيجاد قيمه وتطبيقاته الحياتية.",
+          "summary_en": "The linear function f(x) = ax + b, its graph, finding its values and real-life uses.",
+          "key_ideas_ar": [
+            "تعريف الاقتران الخطي",
+            "تمثيله بخط مستقيم",
+            "الاقتران الثابت والمحايد",
+            "إيجاد ق(س) لقيم مختلفة"
+          ],
+          "key_ideas_en": [
+            "Definition of a linear function",
+            "Its graph is a straight line",
+            "Constant and identity functions",
+            "Evaluating f(x)"
+          ],
+          "keywords_ar": [
+            "الاقتران الخطي",
+            "الدالة الخطية",
+            "ق(س) = أس + ب",
+            "التمثيل البياني"
+          ],
+          "keywords_en": [
+            "linear function",
+            "f(x) = ax + b",
+            "graph of a line",
+            "linear graph"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "تركيب الاقترانات",
+          "title_en": "Composition of functions",
+          "start_page": 46,
+          "end_page": 47,
+          "summary_ar": "تركيب اقترانين (ق∘هـ)(س) وإيجاد قيمته وقاعدته، مع مثال تحويل العملات.",
+          "summary_en": "Composing two functions (f∘g)(x), finding its value and rule, with a currency conversion example.",
+          "key_ideas_ar": [
+            "معنى تركيب الاقترانات",
+            "إيجاد (ق∘هـ)(س) بالتعويض",
+            "التركيب غير إبدالي عموماً"
+          ],
+          "key_ideas_en": [
+            "Meaning of composition",
+            "Finding (f∘g)(x) by substitution",
+            "Composition is generally not commutative"
+          ],
+          "keywords_ar": [
+            "تركيب الاقترانات",
+            "ق∘هـ",
+            "تركيب الدوال",
+            "اقتران مركب"
+          ],
+          "keywords_en": [
+            "composition of functions",
+            "f∘g",
+            "composite function",
+            "function composition"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 6,
+          "title": "الجداول التكرارية",
+          "title_en": "Frequency tables",
+          "start_page": 48,
+          "end_page": 50,
+          "summary_ar": "بناء الجدول التكراري ذي الفئات وتمثيله، من بيانات إحصائية فلسطينية.",
+          "summary_en": "Building a grouped frequency table and representing it, using Palestinian statistical data.",
+          "key_ideas_ar": [
+            "تحديد المدى وطول الفئة",
+            "بناء جدول تكراري ذي فئات",
+            "مركز الفئة",
+            "المدرج والمضلع التكراري"
+          ],
+          "key_ideas_en": [
+            "Range and class width",
+            "Building a grouped frequency table",
+            "Class midpoint",
+            "Histogram and frequency polygon"
+          ],
+          "keywords_ar": [
+            "الجدول التكراري",
+            "الفئات",
+            "مركز الفئة",
+            "المدرج التكراري",
+            "إحصاء"
+          ],
+          "keywords_en": [
+            "frequency table",
+            "class intervals",
+            "class midpoint",
+            "histogram",
+            "statistics"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 7,
+          "title": "مقاييس النزعة المركزية للجداول التكرارية",
+          "title_en": "Measures of central tendency for frequency tables",
+          "start_page": 51,
+          "end_page": 53,
+          "summary_ar": "حساب مقاييس النزعة المركزية (الوسط الحسابي والوسيط والمنوال) للبيانات وللجداول التكرارية.",
+          "summary_en": "Calculating measures of central tendency (mean, median, mode) for data and frequency tables.",
+          "key_ideas_ar": [
+            "الوسط الحسابي للجدول التكراري باستخدام مراكز الفئات",
+            "الوسيط",
+            "المنوال"
+          ],
+          "key_ideas_en": [
+            "Mean of a frequency table using class midpoints",
+            "Median",
+            "Mode"
+          ],
+          "keywords_ar": [
+            "الوسط الحسابي",
+            "الوسيط",
+            "المنوال",
+            "مقاييس النزعة المركزية"
+          ],
+          "keywords_en": [
+            "mean median mode",
+            "central tendency",
+            "frequency table mean",
+            "average"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 8,
+          "title": "الانحراف المعياري للجداول التكرارية",
+          "title_en": "Standard deviation for frequency tables",
+          "start_page": 54,
+          "end_page": 57,
+          "summary_ar": "الانحراف المعياري للجداول التكرارية كمقياس لتشتت البيانات حول الوسط الحسابي.",
+          "summary_en": "Standard deviation for frequency tables as a measure of how spread out data are around the mean.",
+          "key_ideas_ar": [
+            "معنى التشتت",
+            "قانون الانحراف المعياري للجدول التكراري",
+            "تفسير قيمة الانحراف المعياري"
+          ],
+          "key_ideas_en": [
+            "Meaning of spread",
+            "Standard deviation formula for frequency tables",
+            "Interpreting the value"
+          ],
+          "keywords_ar": [
+            "الانحراف المعياري",
+            "التشتت",
+            "مقاييس التشتت",
+            "الإحصاء"
+          ],
+          "keywords_en": [
+            "standard deviation",
+            "dispersion",
+            "spread of data",
+            "statistics"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 57
+    },
+    {
+      "number": 3,
+      "title": null,
+      "title_en": null,
+      "start_page": 58,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "النسب المثلثية",
+          "title_en": "Trigonometric ratios",
+          "start_page": 58,
+          "end_page": 59,
+          "summary_ar": "النسب المثلثية الأساسية (الجيب وجيب التمام والظل) في المثلث القائم الزاوية.",
+          "summary_en": "The basic trigonometric ratios (sine, cosine, tangent) in a right-angled triangle.",
+          "key_ideas_ar": [
+            "المقابل والمجاور والوتر",
+            "جا = المقابل/الوتر، جتا = المجاور/الوتر، ظا = المقابل/المجاور",
+            "إيجاد أطوال الأضلاع والزوايا"
+          ],
+          "key_ideas_en": [
+            "Opposite, adjacent, hypotenuse",
+            "sin = opp/hyp, cos = adj/hyp, tan = opp/adj",
+            "Finding sides and angles"
+          ],
+          "keywords_ar": [
+            "النسب المثلثية",
+            "جا جتا ظا",
+            "حساب المثلثات",
+            "المثلث القائم"
+          ],
+          "keywords_en": [
+            "trigonometric ratios",
+            "sin cos tan",
+            "SOH CAH TOA",
+            "right triangle"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "النسب المثلثية الثانوية",
+          "title_en": "Reciprocal trigonometric ratios",
+          "start_page": 60,
+          "end_page": 63,
+          "summary_ar": "النسب المثلثية الثانوية (القاطع وقاطع التمام وظل التمام) بوصفها مقلوبات النسب الأساسية.",
+          "summary_en": "The reciprocal trigonometric ratios (secant, cosecant, cotangent) as reciprocals of the basic ratios.",
+          "key_ideas_ar": [
+            "قا = 1/جتا",
+            "قتا = 1/جا",
+            "ظتا = 1/ظا",
+            "استخدام فيثاغورس لإيجاد الأضلاع"
+          ],
+          "key_ideas_en": [
+            "sec = 1/cos",
+            "csc = 1/sin",
+            "cot = 1/tan",
+            "Using Pythagoras to find sides"
+          ],
+          "keywords_ar": [
+            "النسب المثلثية الثانوية",
+            "قا قتا ظتا",
+            "القاطع",
+            "مقلوب النسب"
+          ],
+          "keywords_en": [
+            "reciprocal trig ratios",
+            "sec csc cot",
+            "secant cosecant",
+            "cotangent"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "الفترات",
+          "title_en": "Intervals",
+          "start_page": 64,
+          "end_page": 67,
+          "summary_ar": "الفترات المفتوحة والمغلقة ونصف المفتوحة وغير المحدودة، وكتابتها وتمثيلها على خط الأعداد.",
+          "summary_en": "Open, closed, half-open and unbounded intervals, writing them and showing them on the number line.",
+          "key_ideas_ar": [
+            "أنواع الفترات ورموزها",
+            "التمثيل على خط الأعداد",
+            "التحويل بين الفترة والمتباينة",
+            "تقاطع الفترات واتحادها"
+          ],
+          "key_ideas_en": [
+            "Types of intervals and notation",
+            "Number line representation",
+            "Converting between intervals and inequalities",
+            "Intersection and union of intervals"
+          ],
+          "keywords_ar": [
+            "الفترات",
+            "فترة مفتوحة مغلقة",
+            "خط الأعداد",
+            "الفترات غير المحدودة"
+          ],
+          "keywords_en": [
+            "intervals",
+            "open closed interval",
+            "interval notation",
+            "number line"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "المتباينات الخطية بمتغير واحد",
+          "title_en": "Linear inequalities in one variable",
+          "start_page": 68,
+          "end_page": 71,
+          "summary_ar": "حل المتباينات الخطية بمتغير واحد وتمثيل الحل على خط الأعداد أو بفترة، مع تطبيقات صحية.",
+          "summary_en": "Solving linear inequalities in one variable and showing the solution on a number line or as an interval, with health applications.",
+          "key_ideas_ar": [
+            "خصائص المتباينات",
+            "قلب إشارة المتباينة عند الضرب أو القسمة على سالب",
+            "كتابة الحل بفترة"
+          ],
+          "key_ideas_en": [
+            "Properties of inequalities",
+            "Flipping the sign when multiplying/dividing by a negative",
+            "Writing the solution as an interval"
+          ],
+          "keywords_ar": [
+            "المتباينات الخطية",
+            "حل المتباينة",
+            "متغير واحد",
+            "تمثيل الحل"
+          ],
+          "keywords_en": [
+            "linear inequalities",
+            "solving inequalities",
+            "one variable",
+            "inequality sign"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "المتباينات الخطية بمتغيرين",
+          "title_en": "Linear inequalities in two variables",
+          "start_page": 72,
+          "end_page": 75,
+          "summary_ar": "المتباينات الخطية بمتغيرين وتمثيل منطقة حلها بيانياً في المستوى الديكارتي.",
+          "summary_en": "Linear inequalities in two variables and graphing their solution region in the coordinate plane.",
+          "key_ideas_ar": [
+            "رسم الخط الحدودي المتصل أو المتقطع",
+            "تحديد منطقة الحل بنقطة اختبار",
+            "تطبيقات حياتية مثل الأسعار"
+          ],
+          "key_ideas_en": [
+            "Drawing the boundary line solid or dashed",
+            "Choosing the solution region with a test point",
+            "Real-life uses like prices"
+          ],
+          "keywords_ar": [
+            "المتباينات بمتغيرين",
+            "منطقة الحل",
+            "التمثيل البياني للمتباينة",
+            "خط حدودي"
+          ],
+          "keywords_en": [
+            "inequalities in two variables",
+            "graphing inequalities",
+            "solution region",
+            "boundary line"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 6,
+          "title": "كثيرات الحدود",
+          "title_en": "Polynomials",
+          "start_page": 76,
+          "end_page": 78,
+          "summary_ar": "تعريف الاقتران كثير الحدود وتحديد درجته ومعاملاته وحده الثابت.",
+          "summary_en": "Defining a polynomial function and finding its degree, coefficients and constant term.",
+          "key_ideas_ar": [
+            "تعريف كثير الحدود",
+            "درجة كثير الحدود",
+            "المعامل الرئيس والحد الثابت",
+            "التمييز بين كثير الحدود وغيره"
+          ],
+          "key_ideas_en": [
+            "Definition of a polynomial",
+            "Degree of a polynomial",
+            "Leading coefficient and constant term",
+            "Telling polynomials from non-polynomials"
+          ],
+          "keywords_ar": [
+            "كثيرات الحدود",
+            "درجة كثير الحدود",
+            "الحد الثابت",
+            "المعامل الرئيس"
+          ],
+          "keywords_en": [
+            "polynomials",
+            "degree of polynomial",
+            "leading coefficient",
+            "constant term"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 7,
+          "title": "جمع كثيرات الحدود وطرحها",
+          "title_en": "Adding and subtracting polynomials",
+          "start_page": 79,
+          "end_page": 83,
+          "summary_ar": "جمع كثيرات الحدود وطرحها بجمع الحدود المتشابهة، مع تطبيقات على المساحات والمحيطات.",
+          "summary_en": "Adding and subtracting polynomials by combining like terms, with area and perimeter applications.",
+          "key_ideas_ar": [
+            "الحدود المتشابهة",
+            "جمع كثيرات الحدود",
+            "طرح كثيرات الحدود بتوزيع الإشارة"
+          ],
+          "key_ideas_en": [
+            "Like terms",
+            "Adding polynomials",
+            "Subtracting polynomials by distributing the sign"
+          ],
+          "keywords_ar": [
+            "جمع كثيرات الحدود",
+            "طرح كثيرات الحدود",
+            "الحدود المتشابهة",
+            "مقادير جبرية"
+          ],
+          "keywords_en": [
+            "adding polynomials",
+            "subtracting polynomials",
+            "like terms",
+            "algebraic expressions"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 83
+    },
+    {
+      "number": 4,
+      "title": null,
+      "title_en": null,
+      "start_page": 84,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "ضرب كثيرات الحدود وقسمتها",
+          "title_en": "Multiplying and dividing polynomials",
+          "start_page": 84,
+          "end_page": 87,
+          "summary_ar": "ضرب كثيرات الحدود باستخدام خاصية التوزيع، وقسمة كثير حدود على آخر بالقسمة الطويلة.",
+          "summary_en": "Multiplying polynomials using the distributive property, and dividing one polynomial by another with long division.",
+          "key_ideas_ar": [
+            "ضرب حد في كثير حدود",
+            "ضرب كثيري حدود",
+            "القسمة الطويلة لكثيرات الحدود",
+            "خارج القسمة والباقي"
+          ],
+          "key_ideas_en": [
+            "Monomial × polynomial",
+            "Polynomial × polynomial",
+            "Polynomial long division",
+            "Quotient and remainder"
+          ],
+          "keywords_ar": [
+            "ضرب كثيرات الحدود",
+            "قسمة كثيرات الحدود",
+            "القسمة الطويلة",
+            "التوزيع"
+          ],
+          "keywords_en": [
+            "multiplying polynomials",
+            "dividing polynomials",
+            "long division",
+            "distributive property"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "الاقتران التربيعي",
+          "title_en": "Quadratic functions",
+          "start_page": 88,
+          "end_page": 90,
+          "summary_ar": "الاقتران التربيعي ق(س) = أس² + ب س + جـ، وتمثيله بيانياً كقطع مكافئ وتحديد رأسه واتجاه فتحته.",
+          "summary_en": "The quadratic function f(x) = ax² + bx + c, graphing it as a parabola and finding its vertex and direction of opening.",
+          "key_ideas_ar": [
+            "تعريف الاقتران التربيعي",
+            "شكل القطع المكافئ",
+            "اتجاه الفتحة حسب إشارة أ",
+            "رأس المنحنى ومحور التماثل"
+          ],
+          "key_ideas_en": [
+            "Definition of a quadratic",
+            "Parabola shape",
+            "Opening up or down by sign of a",
+            "Vertex and axis of symmetry"
+          ],
+          "keywords_ar": [
+            "الاقتران التربيعي",
+            "القطع المكافئ",
+            "رأس المنحنى",
+            "محور التماثل"
+          ],
+          "keywords_en": [
+            "quadratic function",
+            "parabola",
+            "vertex",
+            "axis of symmetry"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "الاقتران النسبي",
+          "title_en": "Rational functions",
+          "start_page": 91,
+          "end_page": 92,
+          "summary_ar": "الاقتران النسبي بوصفه ناتج قسمة كثيري حدود، وتحديد مجاله.",
+          "summary_en": "A rational function as the quotient of two polynomials, and finding its domain.",
+          "key_ideas_ar": [
+            "تعريف الاقتران النسبي ل(س)/هـ(س)",
+            "استثناء أصفار المقام من المجال",
+            "إيجاد قيم الاقتران"
+          ],
+          "key_ideas_en": [
+            "Definition of a rational function p(x)/q(x)",
+            "Excluding zeros of the denominator from the domain",
+            "Evaluating the function"
+          ],
+          "keywords_ar": [
+            "الاقتران النسبي",
+            "مجال الاقتران النسبي",
+            "أصفار المقام",
+            "كسر جبري"
+          ],
+          "keywords_en": [
+            "rational function",
+            "domain of rational function",
+            "denominator zero",
+            "algebraic fraction"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "قوانين الاحتمالات",
+          "title_en": "Probability laws",
+          "start_page": 93,
+          "end_page": 96,
+          "summary_ar": "قوانين الاحتمالات: الفضاء العيني والحوادث واحتمال الحادث، وقوانين الاتحاد والتقاطع والمتممة.",
+          "summary_en": "Probability laws: sample space, events, the probability of an event, and rules for union, intersection and complement.",
+          "key_ideas_ar": [
+            "الفضاء العيني لتجربة",
+            "احتمال الحادث",
+            "قانون الاتحاد",
+            "الحادث المتمم والحوادث المتنافية"
+          ],
+          "key_ideas_en": [
+            "Sample space of an experiment",
+            "Probability of an event",
+            "Addition rule for union",
+            "Complement and mutually exclusive events"
+          ],
+          "keywords_ar": [
+            "الاحتمالات",
+            "الفضاء العيني",
+            "قوانين الاحتمال",
+            "الحادث المتمم"
+          ],
+          "keywords_en": [
+            "probability",
+            "sample space",
+            "probability rules",
+            "complement event"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "الدائرة",
+          "title_en": "The circle",
+          "start_page": 97,
+          "end_page": 99,
+          "summary_ar": "الدائرة وعناصرها: المركز ونصف القطر والقطر والوتر والقوس.",
+          "summary_en": "The circle and its parts: centre, radius, diameter, chord and arc.",
+          "key_ideas_ar": [
+            "تعريف الدائرة كمحل نقاط على بعد ثابت من المركز",
+            "نصف القطر والقطر والوتر",
+            "القوس",
+            "أوضاع النقطة بالنسبة للدائرة"
+          ],
+          "key_ideas_en": [
+            "Circle as points at a fixed distance from the centre",
+            "Radius, diameter, chord",
+            "Arc",
+            "Position of a point relative to a circle"
+          ],
+          "keywords_ar": [
+            "الدائرة",
+            "نصف القطر",
+            "الوتر",
+            "القوس",
+            "عناصر الدائرة"
+          ],
+          "keywords_en": [
+            "circle",
+            "radius diameter",
+            "chord",
+            "arc",
+            "parts of a circle"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 6,
+          "title": "الزوايا المركزية والزوايا المحيطية",
+          "title_en": "Central and inscribed angles",
+          "start_page": 100,
+          "end_page": 104,
+          "summary_ar": "الزوايا المركزية والزوايا المحيطية في الدائرة والعلاقة بينهما وبين الأقواس.",
+          "summary_en": "Central and inscribed angles in a circle and how they relate to each other and to arcs.",
+          "key_ideas_ar": [
+            "الزاوية المركزية رأسها المركز",
+            "الزاوية المحيطية رأسها على الدائرة",
+            "المحيطية = نصف المركزية المشتركة معها في القوس",
+            "المحيطية المرسومة على قطر قائمة"
+          ],
+          "key_ideas_en": [
+            "Central angle has its vertex at the centre",
+            "Inscribed angle has its vertex on the circle",
+            "Inscribed = half the central angle on the same arc",
+            "Angle in a semicircle is a right angle"
+          ],
+          "keywords_ar": [
+            "الزاوية المركزية",
+            "الزاوية المحيطية",
+            "الدائرة",
+            "قياس القوس"
+          ],
+          "keywords_en": [
+            "central angle",
+            "inscribed angle",
+            "circle theorems",
+            "arc measure"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 104
+    }
+  ]
+}

@@ -1,0 +1,416 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 4,
+  "track": null,
+  "section": "الصف الرابع",
+  "subject": "لغتنا الجميلة",
+  "subject_en": "Arabic Language (Our Beautiful Language)",
+  "language": "ar",
+  "book_title": "لغتنا الجميلة - الرزمة التعليمية",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/storage/app/gaza/subjects/%D8%B9%D8%B1%D8%A8%D9%8A%20%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9%20%D8%BA%D8%B2%D8%A9.pdf",
+  "pdf": "gaza/الصف الرابع/04 لغتنا الجميلة.pdf",
+  "page_count": 119,
+  "same_book_as": [],
+  "notes": "Grade 4, 2024 learning package. 12 lessons, no units; each lesson covers listening/speaking, reading, vocabulary, grammar/spelling, handwriting and writing. Printed page numbers equal PDF pages.",
+  "units": [
+    {
+      "number": null,
+      "title": null,
+      "title_en": null,
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "السمكة والحرية",
+          "title_en": "The fish and freedom",
+          "start_page": 4,
+          "end_page": 12,
+          "summary_ar": "قصة سمكة صغيرة اصطادها صبي وتركها في إناء، فساعدها البلبل وسرب الحمام على العودة إلى البحر، وتبين قيمة الحرية.",
+          "summary_en": "A story of a small fish trapped in a jar by a boy; a bulbul and a flock of pigeons help her back to the sea, showing the value of freedom.",
+          "key_ideas_ar": [
+            "فهم أحداث النص والإجابة عن أسئلته",
+            "قيمة الحرية",
+            "التعاون في مساعدة الآخرين"
+          ],
+          "key_ideas_en": [
+            "Understanding the text and answering questions",
+            "The value of freedom",
+            "Cooperating to help others"
+          ],
+          "keywords_ar": [
+            "السمكة والحرية",
+            "قصة السمكة",
+            "الحرية",
+            "لغتنا الجميلة"
+          ],
+          "keywords_en": [
+            "the fish and freedom",
+            "fish story",
+            "freedom",
+            "Arabic reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "يا رمز العطاء والصمود",
+          "title_en": "O symbol of giving and steadfastness",
+          "start_page": 13,
+          "end_page": 22,
+          "summary_ar": "نص عن شجرة الزيتون رمز العطاء والصمود، وفوائدها من ثمر وزيت وخشب للتدفئة وصابون، وارتباطها بالأجداد والأرض.",
+          "summary_en": "A text about the olive tree as a symbol of giving and steadfastness: its fruit, oil, wood for warmth and soap, and its link to ancestors and the land.",
+          "key_ideas_ar": [
+            "فهم أحداث النص والإجابة عن أسئلته",
+            "فوائد شجرة الزيتون",
+            "الزيتون رمز الصمود والتمسك بالأرض"
+          ],
+          "key_ideas_en": [
+            "Understanding the text and answering questions",
+            "Benefits of the olive tree",
+            "The olive as a symbol of steadfastness"
+          ],
+          "keywords_ar": [
+            "شجرة الزيتون",
+            "رمز العطاء والصمود",
+            "الزيتون",
+            "لغتنا الجميلة"
+          ],
+          "keywords_en": [
+            "olive tree",
+            "symbol of steadfastness",
+            "olives",
+            "Arabic reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "زهرة الحنون",
+          "title_en": "The anemone flower",
+          "start_page": 23,
+          "end_page": 31,
+          "summary_ar": "قصة ليلى التي رأت زهرة حنون وحيدة خلف الجدار، فطارت مع الفراشات لترى سهل مرج ابن عامر وجبل الكرمل في حيفا.",
+          "summary_en": "A story of Layla, who sees a lonely anemone behind the wall and flies with butterflies to see the Marj Ibn Amer plain and Mount Carmel in Haifa.",
+          "key_ideas_ar": [
+            "فهم أحداث النص والإجابة عن أسئلته",
+            "التعرف إلى أماكن من فلسطين",
+            "الجدار الذي يفصل بين الأهل والأرض"
+          ],
+          "key_ideas_en": [
+            "Understanding the text and answering questions",
+            "Places in Palestine",
+            "The wall that separates people from land"
+          ],
+          "keywords_ar": [
+            "زهرة الحنون",
+            "مرج ابن عامر",
+            "حيفا",
+            "لغتنا الجميلة"
+          ],
+          "keywords_en": [
+            "anemone flower",
+            "Marj Ibn Amer",
+            "Haifa",
+            "Arabic reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "جولة في أسواق القدس",
+          "title_en": "A tour of Jerusalem's markets",
+          "start_page": 32,
+          "end_page": 41,
+          "summary_ar": "رحلة طفل مع جده إلى أسواق البلدة القديمة في القدس مثل سوق خان الزيت وسوق العطارين وسوق اللحامين وسوق الدباغة وسوق القطانين.",
+          "summary_en": "A boy's trip with his grandfather to the Old City markets of Jerusalem, such as Khan al-Zeit, the spice, butchers', tanners' and cotton markets.",
+          "key_ideas_ar": [
+            "فهم أحداث النص والإجابة عن أسئلته",
+            "أسواق القدس القديمة وما تشتهر به",
+            "باب العامود والمسجد الأقصى"
+          ],
+          "key_ideas_en": [
+            "Understanding the text and answering questions",
+            "Old Jerusalem markets and what they sell",
+            "Damascus Gate and Al-Aqsa Mosque"
+          ],
+          "keywords_ar": [
+            "أسواق القدس",
+            "القدس",
+            "باب العامود",
+            "البلدة القديمة",
+            "لغتنا الجميلة"
+          ],
+          "keywords_en": [
+            "Jerusalem markets",
+            "Jerusalem",
+            "Damascus Gate",
+            "Old City",
+            "Arabic reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "دمية حسنة",
+          "title_en": "Hasna's doll",
+          "start_page": 42,
+          "end_page": 49,
+          "summary_ar": "الحاجة حسنة تحكي لأحفادها في مخيم عين الحلوة عن النكبة ودميتها التي تركتها في يافا، وأملها في العودة.",
+          "summary_en": "Hajja Hasna tells her grandchildren in Ein el-Hilweh camp about the Nakba and the doll she left in Jaffa, and her hope of return.",
+          "key_ideas_ar": [
+            "فهم أحداث النص والإجابة عن أسئلته",
+            "قصة النكبة واللجوء",
+            "التمسك بحق العودة"
+          ],
+          "key_ideas_en": [
+            "Understanding the text and answering questions",
+            "The story of the Nakba and refuge",
+            "Holding on to the right of return"
+          ],
+          "keywords_ar": [
+            "دمية حسنة",
+            "النكبة",
+            "يافا",
+            "حق العودة",
+            "لغتنا الجميلة"
+          ],
+          "keywords_en": [
+            "Hasna's doll",
+            "Nakba",
+            "Jaffa",
+            "right of return",
+            "Arabic reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 6,
+          "title": "رسائل بلا ساعٍ",
+          "title_en": "Letters without a messenger",
+          "start_page": 50,
+          "end_page": 59,
+          "summary_ar": "مقارنة بين إرسال الرسائل قديما عبر البريد العادي وساعي البريد، وإرسالها اليوم بالبريد الإلكتروني.",
+          "summary_en": "Comparing sending letters in the past by ordinary post and the postman with sending them today by email.",
+          "key_ideas_ar": [
+            "فهم أحداث النص والإجابة عن أسئلته",
+            "البريد العادي وصعوباته",
+            "مزايا البريد الإلكتروني"
+          ],
+          "key_ideas_en": [
+            "Understanding the text and answering questions",
+            "Ordinary post and its difficulties",
+            "Advantages of email"
+          ],
+          "keywords_ar": [
+            "رسائل بلا ساع",
+            "البريد الإلكتروني",
+            "ساعي البريد",
+            "لغتنا الجميلة"
+          ],
+          "keywords_en": [
+            "letters without a messenger",
+            "email",
+            "postman",
+            "Arabic reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 7,
+          "title": "وطني أغلى",
+          "title_en": "My homeland is more precious",
+          "start_page": 60,
+          "end_page": 69,
+          "summary_ar": "قصة جود الذي سافر للعمل في الغربة فصار تاجرا غنيا، ثم شعر بالوحدة فعاد إلى وطنه وأنشأ مصنعا لتشغيل أبناء قريته.",
+          "summary_en": "The story of Jood, who worked abroad and became a rich trader, then felt lonely, returned home and built a factory to employ his village.",
+          "key_ideas_ar": [
+            "فهم أحداث النص والإجابة عن أسئلته",
+            "حب الوطن والحنين إليه",
+            "خدمة أبناء الوطن"
+          ],
+          "key_ideas_en": [
+            "Understanding the text and answering questions",
+            "Love of and longing for the homeland",
+            "Serving one's community"
+          ],
+          "keywords_ar": [
+            "وطني أغلى",
+            "الغربة",
+            "حب الوطن",
+            "لغتنا الجميلة"
+          ],
+          "keywords_en": [
+            "my homeland is more precious",
+            "living abroad",
+            "love of homeland",
+            "Arabic reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 8,
+          "title": "كن كالطيور",
+          "title_en": "Be like the birds",
+          "start_page": 70,
+          "end_page": 80,
+          "summary_ar": "حوار بين أب وابنه عن العمل وكسب الرزق، يتعلم فيه الابن من الطيور التي تخرج كل صباح بحثا عن رزقها أن من جد وجد.",
+          "summary_en": "A conversation between a father and son about working for a living; the son learns from birds that leave each morning to seek food that effort brings reward.",
+          "key_ideas_ar": [
+            "فهم أحداث النص والإجابة عن أسئلته",
+            "قيمة العمل والاعتماد على النفس",
+            "الحكمة: من جد وجد"
+          ],
+          "key_ideas_en": [
+            "Understanding the text and answering questions",
+            "The value of work and self-reliance",
+            "The saying: whoever strives succeeds"
+          ],
+          "keywords_ar": [
+            "كن كالطيور",
+            "العمل",
+            "من جد وجد",
+            "لغتنا الجميلة"
+          ],
+          "keywords_en": [
+            "be like the birds",
+            "work",
+            "hard work",
+            "Arabic reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 9,
+          "title": "الدفء الحقيقي",
+          "title_en": "True warmth",
+          "start_page": 81,
+          "end_page": 88,
+          "summary_ar": "قصة سمير الذي رأى طفلا فقيرا يرتجف من البرد، فاشترى له مع أمه معطفا، وعرف معنى الدفء الحقيقي.",
+          "summary_en": "The story of Samir, who sees a poor child shivering and, with his mother, buys him a coat, learning the meaning of true warmth.",
+          "key_ideas_ar": [
+            "فهم أحداث النص والإجابة عن أسئلته",
+            "مساعدة الفقراء",
+            "الشعور بالآخرين"
+          ],
+          "key_ideas_en": [
+            "Understanding the text and answering questions",
+            "Helping the poor",
+            "Empathy for others"
+          ],
+          "keywords_ar": [
+            "الدفء الحقيقي",
+            "مساعدة الفقراء",
+            "معطف",
+            "لغتنا الجميلة"
+          ],
+          "keywords_en": [
+            "true warmth",
+            "helping the poor",
+            "kindness",
+            "Arabic reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 10,
+          "title": "جزاء الإحسان",
+          "title_en": "The reward of kindness",
+          "start_page": 89,
+          "end_page": 99,
+          "summary_ar": "قصة رجل غني وضع حجرا في الطريق وتحته مكافأة، فلم يزحه إلا شاب متعب حرصا على المارة، فنال المكافأة.",
+          "summary_en": "A story of a rich man who put a rock in the road with a reward under it; only a tired young man moved it to protect passers-by and won the reward.",
+          "key_ideas_ar": [
+            "فهم أحداث النص والإجابة عن أسئلته",
+            "إماطة الأذى عن الطريق",
+            "جزاء الإحسان إحسان"
+          ],
+          "key_ideas_en": [
+            "Understanding the text and answering questions",
+            "Removing harm from the road",
+            "Kindness is rewarded"
+          ],
+          "keywords_ar": [
+            "جزاء الإحسان",
+            "الإحسان",
+            "الحجر في الطريق",
+            "لغتنا الجميلة"
+          ],
+          "keywords_en": [
+            "reward of kindness",
+            "kindness",
+            "good deeds",
+            "Arabic reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 11,
+          "title": "من حكم الآباء",
+          "title_en": "From the wisdom of our fathers",
+          "start_page": 100,
+          "end_page": 108,
+          "summary_ar": "حكيم يخرج مع ابنه في نزهة، فيتعلم الابن من صدى صوته في الوادي أن الحياة صدى لأقواله وأفعاله.",
+          "summary_en": "A wise man walks with his son; from the echo in the valley the son learns that life echoes what we say and do.",
+          "key_ideas_ar": [
+            "فهم أحداث النص والإجابة عن أسئلته",
+            "الكلمة الطيبة تعود بالخير",
+            "التعلم من التجارب"
+          ],
+          "key_ideas_en": [
+            "Understanding the text and answering questions",
+            "Kind words come back to us",
+            "Learning from experience"
+          ],
+          "keywords_ar": [
+            "من حكم الآباء",
+            "الصدى",
+            "الحكمة",
+            "لغتنا الجميلة"
+          ],
+          "keywords_en": [
+            "wisdom of fathers",
+            "echo",
+            "wisdom",
+            "Arabic reading"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 12,
+          "title": "الكوفية",
+          "title_en": "The keffiyeh",
+          "start_page": 109,
+          "end_page": 119,
+          "summary_ar": "حوار بين جد وأحفاده حول الكوفية الفلسطينية كرمز وطني للنضال وجزء أصيل من التراث.",
+          "summary_en": "A conversation between a grandfather and grandchildren about the Palestinian keffiyeh as a national symbol and part of heritage.",
+          "key_ideas_ar": [
+            "فهم أحداث النص والإجابة عن أسئلته",
+            "الكوفية رمز وطني",
+            "المحافظة على التراث"
+          ],
+          "key_ideas_en": [
+            "Understanding the text and answering questions",
+            "The keffiyeh as a national symbol",
+            "Preserving heritage"
+          ],
+          "keywords_ar": [
+            "الكوفية",
+            "التراث الفلسطيني",
+            "رمز وطني",
+            "لغتنا الجميلة"
+          ],
+          "keywords_en": [
+            "keffiyeh",
+            "Palestinian heritage",
+            "national symbol",
+            "Arabic reading"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 119
+    }
+  ]
+}

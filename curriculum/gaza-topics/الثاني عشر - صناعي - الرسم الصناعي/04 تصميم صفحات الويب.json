@@ -1,0 +1,565 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 12,
+  "track": "صناعي - الرسم الصناعي",
+  "section": "الثاني عشر - صناعي - الرسم الصناعي",
+  "subject": "تصميم صفحات الويب",
+  "subject_en": "Industrial Drawing (Electronics family) - Web Page Design track",
+  "language": "ar",
+  "book_title": "الرسم الصناعي - عائلة الإلكترونيات - المسار المهني، الفرع الصناعي (الصف الثاني عشر)",
+  "year": 2023,
+  "source_url": "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Industrial/Industrial_drawing/web_page_design.pdf",
+  "pdf": "gaza/الثاني عشر - صناعي - الرسم الصناعي/04 تصميم صفحات الويب.pdf",
+  "page_count": 44,
+  "same_book_as": [],
+  "notes": "Excerpt of the full 12th-grade industrial-drawing book (electronics family) selected for the Web Page Design specialisation: contains only unit 1 (common to all specialisations, with some printed pages omitted, e.g. the sine-wave section, printed pp. 5-8 and 34-36) and the start of unit 2 (algorithms and flowcharts, printed pp. 48-53). Pages 34-36 (op-amp applications) are marked 'for reading only' for Graphic Design and Web Applications. Lessons are section headings from the body (no lesson-level TOC). 2023 trial edition.",
+  "units": [
+    {
+      "number": 1,
+      "title": "وحدة مجموعة الإلكترونيات",
+      "title_en": "Electronics group unit (common to all specialisations)",
+      "start_page": 6,
+      "lessons": [
+        {
+          "number": null,
+          "title": "رسم إشارة التيار المستمر",
+          "title_en": "Drawing the DC signal",
+          "start_page": 7,
+          "end_page": 8,
+          "summary_ar": "تمثيل الإشارات الكهربائية بالرسم البياني ورسم إشارة التيار المستمر مع اختيار مقياس الرسم وتدريج المحاور.",
+          "summary_en": "Representing electrical signals graphically and drawing a DC signal, choosing the scale and axis divisions.",
+          "key_ideas_ar": [
+            "تمثيل الإشارة كعلاقة رياضية أو رسم بياني",
+            "عوامل دقة الرسم: مقياس الرسم وعدد النقاط وتدريج المحاور",
+            "رسم إشارة التيار المستمر"
+          ],
+          "key_ideas_en": [
+            "Representing a signal as a formula or graph",
+            "Accuracy factors: scale, sample points, axis divisions",
+            "Drawing a DC signal"
+          ],
+          "keywords_ar": [
+            "إشارة التيار المستمر",
+            "رسم الإشارات",
+            "الرسم الصناعي",
+            "DC"
+          ],
+          "keywords_en": [
+            "DC signal",
+            "drawing signals",
+            "industrial drawing",
+            "signal graph"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الموجة المربعة",
+          "title_en": "The square wave",
+          "start_page": 9,
+          "end_page": 12,
+          "summary_ar": "الموجة المربعة والمستطيلة: تعريفها كموجة غير جيبية تتغير بين مستويين ثابتين، ورسمها في حالات مختلفة.",
+          "summary_en": "The square and rectangular wave: a non-sinusoidal wave switching between two fixed levels, and drawing it in different cases.",
+          "key_ideas_ar": [
+            "تعريف الموجة المربعة",
+            "القيمة العليا V1 والقيمة الدنيا V2",
+            "موجة فوق الصفر أو تحته أو حوله"
+          ],
+          "key_ideas_en": [
+            "Definition of a square wave",
+            "Upper value V1 and lower value V2",
+            "Waves above, below or around zero"
+          ],
+          "keywords_ar": [
+            "الموجة المربعة",
+            "رسم الموجة المربعة",
+            "square wave",
+            "الإشارات الكهربائية"
+          ],
+          "keywords_en": [
+            "square wave",
+            "rectangular wave",
+            "drawing waveforms",
+            "electrical signals"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "رسم الموجة المثلثة وموجة سن المنشار",
+          "title_en": "Drawing triangular and sawtooth waves",
+          "start_page": 13,
+          "end_page": 18,
+          "summary_ar": "رسم الموجة المثلثة وموجة سن المنشار، والفرق بينهما في زمن الصعود والهبوط.",
+          "summary_en": "Drawing triangular and sawtooth waves and the difference in their rise and fall times.",
+          "key_ideas_ar": [
+            "شكل الموجة المثلثة",
+            "موجة سن المنشار يختلف فيها زمن الصعود عن الهبوط",
+            "إشارات موجبة وسالبة"
+          ],
+          "key_ideas_en": [
+            "Shape of a triangular wave",
+            "Sawtooth: rise time differs from fall time",
+            "Positive and negative signals"
+          ],
+          "keywords_ar": [
+            "الموجة المثلثة",
+            "موجة سن المنشار",
+            "sawtooth",
+            "رسم الموجات"
+          ],
+          "keywords_en": [
+            "triangular wave",
+            "sawtooth wave",
+            "drawing waveforms",
+            "signals"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الدارات التماثلية",
+          "title_en": "Analog circuits",
+          "start_page": 19,
+          "end_page": 19,
+          "summary_ar": "الدارات التماثلية وأهمية التعرف على رموز العناصر الإلكترونية وأنظمة المعايير العالمية لقراءة المخططات.",
+          "summary_en": "Analog circuits and the importance of knowing electronic component symbols and international standards for reading diagrams.",
+          "key_ideas_ar": [
+            "قراءة المخططات الإلكترونية ومخططات الصيانة",
+            "أنظمة رموز معيارية مختلفة حسب الدولة",
+            "رموز العناصر الإلكترونية"
+          ],
+          "key_ideas_en": [
+            "Reading electronic and service diagrams",
+            "Different standard symbol systems by country",
+            "Electronic component symbols"
+          ],
+          "keywords_ar": [
+            "الدارات التماثلية",
+            "رموز العناصر الإلكترونية",
+            "المخططات الإلكترونية",
+            "analog"
+          ],
+          "keywords_en": [
+            "analog circuits",
+            "electronic symbols",
+            "circuit diagrams",
+            "schematic symbols"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "المقاومات",
+          "title_en": "Resistors",
+          "start_page": 20,
+          "end_page": 21,
+          "summary_ar": "أنواع المقاومات الثابتة والمتغيرة، وترميز الألوان لمعرفة قيمتها، ورسم رموزها.",
+          "summary_en": "Types of fixed and variable resistors, colour coding to read their values, and drawing their symbols.",
+          "key_ideas_ar": [
+            "مقاومات ثابتة: كربونية وسلكية",
+            "نظام ترميز الألوان",
+            "مقاومات متغيرة خطية ولوغاريتمية",
+            "رسم رموز المقاومات"
+          ],
+          "key_ideas_en": [
+            "Fixed resistors: carbon and wire-wound",
+            "Colour code system",
+            "Linear and logarithmic variable resistors",
+            "Drawing resistor symbols"
+          ],
+          "keywords_ar": [
+            "المقاومات",
+            "ألوان المقاومة",
+            "رموز المقاومة",
+            "المقاومة المتغيرة"
+          ],
+          "keywords_en": [
+            "resistors",
+            "resistor colour code",
+            "resistor symbols",
+            "variable resistor"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "المكثفات",
+          "title_en": "Capacitors",
+          "start_page": 22,
+          "end_page": 23,
+          "summary_ar": "تركيب المكثف وأنواع المكثفات الثابتة والمتغيرة والقطبية حسب المادة العازلة، ورسم رموزها.",
+          "summary_en": "Capacitor structure, types of fixed, variable and polarised capacitors by dielectric, and drawing their symbols.",
+          "key_ideas_ar": [
+            "المكثف صفيحتان بينهما عازل",
+            "تصنيف حسب العازل: مايكا وسيراميك وهواء",
+            "المكثفات الإلكتروليتية القطبية",
+            "رسم رموز المكثفات"
+          ],
+          "key_ideas_en": [
+            "A capacitor is two plates with a dielectric",
+            "Classification by dielectric: mica, ceramic, air",
+            "Polarised electrolytic capacitors",
+            "Drawing capacitor symbols"
+          ],
+          "keywords_ar": [
+            "المكثفات",
+            "رموز المكثف",
+            "المكثف الإلكتروليتي",
+            "capacitor"
+          ],
+          "keywords_en": [
+            "capacitors",
+            "capacitor symbols",
+            "electrolytic capacitor",
+            "dielectric"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الملفات",
+          "title_en": "Coils",
+          "start_page": 24,
+          "end_page": 24,
+          "summary_ar": "تركيب الملفات وأنواع قلوبها (حديدي وفرايت وهوائي) حسب التردد، ورسم رموزها.",
+          "summary_en": "Coil construction, core types (iron, ferrite, air) by frequency, and drawing their symbols.",
+          "key_ideas_ar": [
+            "الملف لفات من السلك على قلب",
+            "القلب الحديدي للترددات المنخفضة",
+            "قلب الفرايت للترددات العالية",
+            "ملفات ثابتة ومتغيرة"
+          ],
+          "key_ideas_en": [
+            "A coil is wire turns on a core",
+            "Iron core for low frequencies",
+            "Ferrite core for high frequencies",
+            "Fixed and variable coils"
+          ],
+          "keywords_ar": [
+            "الملفات",
+            "رموز الملف",
+            "المحث",
+            "coils"
+          ],
+          "keywords_en": [
+            "coils",
+            "inductors",
+            "inductor symbols",
+            "ferrite core"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "المحولات",
+          "title_en": "Transformers",
+          "start_page": 25,
+          "end_page": 25,
+          "summary_ar": "المحولات الرافعة والخافضة للجهد وتركيبها من ملف ابتدائي وثانوي، ورسم رموزها.",
+          "summary_en": "Step-up and step-down transformers, their primary and secondary windings, and drawing their symbols.",
+          "key_ideas_ar": [
+            "محولات رافعة وخافضة للجهد",
+            "الملف الابتدائي والثانوي",
+            "أنواع القلب حسب التطبيق",
+            "رسم رموز المحولات"
+          ],
+          "key_ideas_en": [
+            "Step-up and step-down transformers",
+            "Primary and secondary windings",
+            "Core types by application",
+            "Drawing transformer symbols"
+          ],
+          "keywords_ar": [
+            "المحولات",
+            "رموز المحول",
+            "محول رافع",
+            "محول خافض"
+          ],
+          "keywords_en": [
+            "transformers",
+            "transformer symbols",
+            "step-up transformer",
+            "step-down transformer"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الثنائيات",
+          "title_en": "Diodes",
+          "start_page": 26,
+          "end_page": 28,
+          "summary_ar": "الثنائيات المصنوعة من أشباه الموصلات وطرفاها المصعد والمهبط، وأنواعها ورسم رموزها.",
+          "summary_en": "Semiconductor diodes, their anode and cathode, types and drawing their symbols.",
+          "key_ideas_ar": [
+            "الثنائي من الجرمانيوم أو السليكون",
+            "المصعد والمهبط",
+            "أنواع الثنائيات واستخداماتها",
+            "رسم رموز الثنائيات"
+          ],
+          "key_ideas_en": [
+            "Diodes made of germanium or silicon",
+            "Anode and cathode",
+            "Types and uses of diodes",
+            "Drawing diode symbols"
+          ],
+          "keywords_ar": [
+            "الثنائيات",
+            "الدايود",
+            "رموز الثنائي",
+            "diode"
+          ],
+          "keywords_en": [
+            "diodes",
+            "diode symbols",
+            "anode cathode",
+            "semiconductors"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الترانزستورات",
+          "title_en": "Transistors",
+          "start_page": 29,
+          "end_page": 30,
+          "summary_ar": "الترانزستورات وأنواعها واستخداماتها كمكبرات للترددات المنخفضة والعالية، ورسم رموزها.",
+          "summary_en": "Transistors, their types and uses as amplifiers for low and high frequencies, and drawing their symbols.",
+          "key_ideas_ar": [
+            "الترانزستور من مواد شبه موصلة",
+            "الترانزستور ثنائي القطبية وترانزستور تأثير المجال",
+            "استخدام الترانزستور كمكبر",
+            "رسم رموز الترانزستورات"
+          ],
+          "key_ideas_en": [
+            "Transistors are semiconductors",
+            "Bipolar and field-effect transistors",
+            "Transistor as an amplifier",
+            "Drawing transistor symbols"
+          ],
+          "keywords_ar": [
+            "الترانزستور",
+            "رموز الترانزستور",
+            "ترانزستور تأثير المجال",
+            "transistor"
+          ],
+          "keywords_en": [
+            "transistors",
+            "transistor symbols",
+            "BJT FET",
+            "amplifier"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الإلكترونيات الضوئية",
+          "title_en": "Optoelectronics",
+          "start_page": 31,
+          "end_page": 31,
+          "summary_ar": "العناصر الضوئية التي تتغير خواصها بالضوء واستخدامها كمجسات في دارات التحكم والإرسال، ورسم رموزها.",
+          "summary_en": "Optoelectronic components whose properties change with light, their use as sensors in control and transmission circuits, and their symbols.",
+          "key_ideas_ar": [
+            "عناصر تتغير مقاومتها أو موصليتها بالضوء",
+            "استخدامها كمجسات",
+            "العناصر الباعثة للضوء",
+            "رسم رموز العناصر الضوئية"
+          ],
+          "key_ideas_en": [
+            "Components whose resistance or conductivity changes with light",
+            "Use as sensors",
+            "Light-emitting components",
+            "Drawing their symbols"
+          ],
+          "keywords_ar": [
+            "الإلكترونيات الضوئية",
+            "المجسات الضوئية",
+            "LED",
+            "رموز العناصر الضوئية"
+          ],
+          "keywords_en": [
+            "optoelectronics",
+            "light sensors",
+            "LED",
+            "photo components"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "عناصر الدارات الإلكترونية",
+          "title_en": "Electronic circuit elements",
+          "start_page": 32,
+          "end_page": 33,
+          "summary_ar": "استكمال رموز عناصر الدارة الإلكترونية مثل نقاط التقاطع ومصادر الجهد والأرضي والمفاتيح وأجهزة القياس.",
+          "summary_en": "Completing electronic circuit symbols such as junction points, voltage sources, ground, switches and measuring instruments.",
+          "key_ideas_ar": [
+            "رسم نقاط التقاطع",
+            "مصادر الجهد المستمر والمتغير",
+            "الأرضي والمفتاح",
+            "رموز أجهزة القياس مثل الفولتميتر"
+          ],
+          "key_ideas_en": [
+            "Drawing junction points",
+            "DC and AC voltage sources",
+            "Ground and switch",
+            "Measuring instrument symbols such as the voltmeter"
+          ],
+          "keywords_ar": [
+            "عناصر الدارة الإلكترونية",
+            "رموز الدارات",
+            "الأرضي",
+            "فولتميتر"
+          ],
+          "keywords_en": [
+            "circuit element symbols",
+            "ground symbol",
+            "voltage source",
+            "voltmeter"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "تطبيقات مكبر العمليات",
+          "title_en": "Operational amplifier applications",
+          "start_page": 34,
+          "end_page": 36,
+          "summary_ar": "مكبر العمليات وخصائصه وأهم تطبيقاته العملية في الدارات (للاطلاع لتخصص الويب).",
+          "summary_en": "The operational amplifier, its properties and main practical applications (for reference in the web specialisation).",
+          "key_ideas_ar": [
+            "خواص مكبر العمليات: التكبير وممانعة الدخل والخرج",
+            "سبب التسمية",
+            "تطبيقات مكبر العمليات"
+          ],
+          "key_ideas_en": [
+            "Op-amp properties: gain, input and output impedance",
+            "Origin of the name",
+            "Applications of op-amps"
+          ],
+          "keywords_ar": [
+            "مكبر العمليات",
+            "op amp",
+            "تطبيقات مكبر العمليات",
+            "المكبرات"
+          ],
+          "keywords_en": [
+            "operational amplifier",
+            "op-amp",
+            "op-amp applications",
+            "amplifiers"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 36
+    },
+    {
+      "number": 2,
+      "title": "الخوارزميات ومخططات سير العمليات",
+      "title_en": "Algorithms and flowcharts",
+      "start_page": 37,
+      "lessons": [
+        {
+          "number": null,
+          "title": "الخوارزمية ومخططات سير العمليات",
+          "title_en": "Algorithms and flowcharts",
+          "start_page": 38,
+          "end_page": 38,
+          "summary_ar": "تعريف الخوارزمية كخطوات متسلسلة لحل مسألة، ومخطط سير العمليات وأشكاله الرمزية.",
+          "summary_en": "Defining an algorithm as ordered steps to solve a problem, and the flowchart with its standard symbols.",
+          "key_ideas_ar": [
+            "تعريف الخوارزمية",
+            "مخطط سير العمليات Flowchart",
+            "الأشكال الرمزية الاصطلاحية للمخطط"
+          ],
+          "key_ideas_en": [
+            "Definition of an algorithm",
+            "The flowchart",
+            "Standard flowchart symbols"
+          ],
+          "keywords_ar": [
+            "الخوارزمية",
+            "مخطط سير العمليات",
+            "flowchart",
+            "رموز المخطط"
+          ],
+          "keywords_en": [
+            "algorithm",
+            "flowchart",
+            "flowchart symbols",
+            "problem solving"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "خرائط التتابع البسيط",
+          "title_en": "Simple sequential flowcharts",
+          "start_page": 39,
+          "end_page": 40,
+          "summary_ar": "أنواع خرائط سير العمليات، ورسم خرائط التتابع البسيط التي لا تحتوي تفرعات ولا تكرار.",
+          "summary_en": "Types of flowcharts, and drawing simple sequential flowcharts without branches or loops.",
+          "key_ideas_ar": [
+            "أنواع الخرائط: تتابع وتفرع ودوران ودوران متداخل",
+            "خرائط التتابع البسيط",
+            "رسم مخطط لحل مسألة حسابية"
+          ],
+          "key_ideas_en": [
+            "Flowchart types: sequential, branched, loop, nested",
+            "Simple sequential flowcharts",
+            "Drawing a flowchart for a calculation"
+          ],
+          "keywords_ar": [
+            "خرائط التتابع البسيط",
+            "أنواع مخططات سير العمليات",
+            "sequential flowchart",
+            "مخطط"
+          ],
+          "keywords_en": [
+            "simple sequential flowchart",
+            "types of flowcharts",
+            "flowchart exercises",
+            "algorithms"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "خرائط التفرع",
+          "title_en": "Branched flowcharts",
+          "start_page": 41,
+          "end_page": 44,
+          "summary_ar": "خرائط التفرع في مخططات سير العمليات واستخدام الشرط لاتخاذ القرار، مع تمارين.",
+          "summary_en": "Branched flowcharts and using conditions for decisions, with exercises.",
+          "key_ideas_ar": [
+            "رمز القرار والشرط",
+            "التفرع إلى مسارين أو أكثر",
+            "تمارين على رسم خرائط التفرع"
+          ],
+          "key_ideas_en": [
+            "Decision symbol and condition",
+            "Branching into two or more paths",
+            "Exercises drawing branched flowcharts"
+          ],
+          "keywords_ar": [
+            "خرائط التفرع",
+            "مخطط التفرع",
+            "branched flowchart",
+            "الشرط في المخطط"
+          ],
+          "keywords_en": [
+            "branched flowchart",
+            "decision in flowchart",
+            "if condition",
+            "flowchart exercises"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 44
+    }
+  ]
+}

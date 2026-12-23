@@ -1,0 +1,593 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 12,
+  "track": "العلوم الإنسانية",
+  "section": "الثاني عشر - العلوم الإنسانية",
+  "subject": "اللغة العربية- الأدب والبلاغة",
+  "subject_en": "Arabic Language (2): Literature and Rhetoric",
+  "language": "ar",
+  "book_title": "اللغة العربية (2) - الأدب والبلاغة - خاص بالفرعين الأدبي والشرعي - الرزمة التعليمية",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/storage/app/gaza/subjects/12l/%D8%B9%D8%B1%D8%A8%D9%8A%20%D9%A1%D9%A2%20%D8%A7%D8%AF%D8%A8%20%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9%20%D8%BA%D8%B2%D8%A9.pdf",
+  "pdf": "gaza/الثاني عشر - العلوم الإنسانية/02 اللغة العربية- الأدب والبلاغة.pdf",
+  "page_count": 62,
+  "same_book_as": [],
+  "notes": "Grade 12 humanities (literary and Sharia streams), 2024 learning package. Units 1-2 have no printed title (unit 1 covers modern poetry schools; unit 2 contemporary and Palestinian poetry). Printed page = PDF page. In unit 3 the TOC numbering (1-8) differs from the body (lessons 1-6 plus an unnumbered introduction); body numbering used. Formative tests (pp18, 33, 60) and worksheets (from p58) are not listed.",
+  "units": [
+    {
+      "number": 1,
+      "title": null,
+      "title_en": null,
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "المدارس الشعرية الحديثة",
+          "title_en": "Modern schools of poetry",
+          "start_page": 4,
+          "end_page": 4,
+          "summary_ar": "التعرف إلى عوامل ظهور المدارس الشعرية الحديثة في الوطن العربي منذ القرن التاسع عشر، ومنها الاحتكاك بالثقافة الأوروبية.",
+          "summary_en": "Learning the factors behind the rise of modern schools of Arabic poetry since the 19th century, including contact with European culture.",
+          "key_ideas_ar": [
+            "التحولات التاريخية في الوطن العربي منذ القرن التاسع عشر",
+            "أثر الاطلاع على الثقافة الأوروبية",
+            "نشأة المدارس الشعرية الحديثة"
+          ],
+          "key_ideas_en": [
+            "Historical changes in the Arab world since the 19th century",
+            "Impact of contact with European culture",
+            "Emergence of modern poetry schools"
+          ],
+          "keywords_ar": [
+            "المدارس الشعرية الحديثة",
+            "عوامل ظهور المدارس الشعرية",
+            "الشعر الحديث",
+            "أدب توجيهي"
+          ],
+          "keywords_en": [
+            "modern schools of Arabic poetry",
+            "modern Arabic poetry",
+            "literary movements",
+            "Arabic literature"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "مدرسة الإحياء",
+          "title_en": "The Revival school",
+          "start_page": 5,
+          "end_page": 6,
+          "summary_ar": "دراسة مدرسة الإحياء التي دعت إلى نظم القصيدة الحديثة على نهج القصائد العربية القديمة، وخصائصها.",
+          "summary_en": "Studying the Revival (neoclassical) school, which wrote modern poems in the style of classical Arabic poetry, and its features.",
+          "key_ideas_ar": [
+            "مفهوم مدرسة الإحياء",
+            "الالتزام بالبحور العروضية والقافية الواحدة والألفاظ الجزلة",
+            "موضوعات القصيدة: المدح والرثاء والوصف"
+          ],
+          "key_ideas_en": [
+            "Definition of the Revival school",
+            "Commitment to classical meters, single rhyme and strong diction",
+            "Themes: praise, elegy, description"
+          ],
+          "keywords_ar": [
+            "مدرسة الإحياء",
+            "الإحياء والبعث",
+            "خصائص مدرسة الإحياء",
+            "شعراء الإحياء"
+          ],
+          "keywords_en": [
+            "Revival school",
+            "neoclassical Arabic poetry",
+            "features of the Revival school",
+            "Ihya poets"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "مدرسة التفعيلة",
+          "title_en": "The free-verse (taf'ila) school",
+          "start_page": 7,
+          "end_page": 8,
+          "summary_ar": "دراسة نشأة شعر التفعيلة بوصفه تحولاً جذرياً في البناء الموسيقي للقصيدة العربية، وخصائصه.",
+          "summary_en": "Studying the rise of free verse (taf'ila poetry) as a radical change in the musical structure of the Arabic poem, and its features.",
+          "key_ideas_ar": [
+            "نشأة شعر التفعيلة على يد نازك الملائكة وبدر شاكر السياب",
+            "الخروج عن نظام الشطرين والقافية الموحدة",
+            "خصائص مدرسة التفعيلة"
+          ],
+          "key_ideas_en": [
+            "Origins of free verse with Nazik al-Malaika and Badr Shakir al-Sayyab",
+            "Break from the two-hemistich form and single rhyme",
+            "Features of the taf'ila school"
+          ],
+          "keywords_ar": [
+            "مدرسة التفعيلة",
+            "شعر التفعيلة",
+            "الشعر الحر",
+            "نازك الملائكة",
+            "السياب"
+          ],
+          "keywords_en": [
+            "free verse",
+            "taf'ila poetry",
+            "modern Arabic free verse",
+            "Nazik al-Malaika"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "اتجاهات الشعر المعاصر (الاتجاه الوطني)",
+          "title_en": "Trends in contemporary poetry: the patriotic trend",
+          "start_page": 9,
+          "end_page": 10,
+          "summary_ar": "التعرف إلى الاتجاه الوطني في الشعر المعاصر الذي نشأ في ظل احتلال البلاد العربية والدعوة إلى التحرر.",
+          "summary_en": "Learning about the patriotic trend in contemporary poetry, which arose under the occupation of Arab countries and called for liberation.",
+          "key_ideas_ar": [
+            "الاحتلال الأجنبي للبلاد العربية وأثره في الشعر",
+            "مضامين الاتجاه الوطني",
+            "خصائص الشعر الوطني"
+          ],
+          "key_ideas_en": [
+            "Foreign occupation of Arab countries and its effect on poetry",
+            "Themes of the patriotic trend",
+            "Features of patriotic poetry"
+          ],
+          "keywords_ar": [
+            "الاتجاه الوطني",
+            "الشعر الوطني",
+            "اتجاهات الشعر المعاصر",
+            "الشعر المعاصر"
+          ],
+          "keywords_en": [
+            "patriotic trend in poetry",
+            "nationalist poetry",
+            "contemporary Arabic poetry",
+            "trends in poetry"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "التشبيه المفرد",
+          "title_en": "Rhetoric: the simple simile",
+          "start_page": 11,
+          "end_page": 19,
+          "summary_ar": "دراسة التشبيه المفرد في البلاغة وأركانه وأنواعه من خلال أمثلة شعرية ونثرية.",
+          "summary_en": "Studying the simple simile in Arabic rhetoric, its components and types, through poetry and prose examples.",
+          "key_ideas_ar": [
+            "أركان التشبيه: المشبه والمشبه به والأداة ووجه الشبه",
+            "أنواع التشبيه: المرسل والمؤكد والمجمل والمفصل والبليغ",
+            "استخراج التشبيه من الأمثلة"
+          ],
+          "key_ideas_en": [
+            "Simile components: subject, object, tool and point of similarity",
+            "Simile types: explicit, implicit, brief, detailed, eloquent",
+            "Identifying similes in examples"
+          ],
+          "keywords_ar": [
+            "التشبيه المفرد",
+            "أركان التشبيه",
+            "التشبيه البليغ",
+            "أنواع التشبيه",
+            "بلاغة"
+          ],
+          "keywords_en": [
+            "simple simile",
+            "Arabic rhetoric simile",
+            "components of simile",
+            "eloquent simile",
+            "balagha"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 19
+    },
+    {
+      "number": 2,
+      "title": null,
+      "title_en": null,
+      "start_page": 20,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "اتجاهات الشعر المعاصر (الاتجاه القومي)",
+          "title_en": "Trends in contemporary poetry: the pan-Arab trend",
+          "start_page": 20,
+          "end_page": 20,
+          "summary_ar": "التعرف إلى الاتجاه القومي في الشعر المعاصر القائم على الروابط المشتركة للأمة العربية من لغة وتاريخ ومصير.",
+          "summary_en": "Learning about the pan-Arab (nationalist) trend in contemporary poetry, based on the shared language, history and destiny of the Arab nation.",
+          "key_ideas_ar": [
+            "مفهوم القومية العربية",
+            "نشأة المشاعر القومية عند الشعراء أواخر العهد العثماني",
+            "خصائص الاتجاه القومي"
+          ],
+          "key_ideas_en": [
+            "Concept of Arab nationalism",
+            "Rise of nationalist feeling among poets in the late Ottoman era",
+            "Features of the pan-Arab trend"
+          ],
+          "keywords_ar": [
+            "الاتجاه القومي",
+            "الشعر القومي",
+            "القومية العربية",
+            "اتجاهات الشعر المعاصر"
+          ],
+          "keywords_en": [
+            "pan-Arab trend",
+            "Arab nationalism poetry",
+            "contemporary Arabic poetry",
+            "nationalist poetry"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "ما لم تقله زرقاء اليمامة / محمد عبد الباري",
+          "title_en": "What Zarqa al-Yamama did not say (Muhammad Abd al-Bari)",
+          "start_page": 21,
+          "end_page": 23,
+          "summary_ar": "قراءة قصيدة «ما لم تقله زرقاء اليمامة» للشاعر السوداني محمد عبد الباري وشرح مفرداتها وتحليل أفكارها.",
+          "summary_en": "Reading the poem 'What Zarqa al-Yamama did not say' by Sudanese poet Muhammad Abd al-Bari, explaining its vocabulary and analysing its ideas.",
+          "key_ideas_ar": [
+            "التعريف بالشاعر محمد عبد الباري",
+            "شرح المفردات والمعاني",
+            "تحليل الأفكار والصور الفنية في القصيدة"
+          ],
+          "key_ideas_en": [
+            "About the poet Muhammad Abd al-Bari",
+            "Vocabulary and meanings",
+            "Analysing ideas and imagery in the poem"
+          ],
+          "keywords_ar": [
+            "ما لم تقله زرقاء اليمامة",
+            "محمد عبد الباري",
+            "زرقاء اليمامة",
+            "قصيدة"
+          ],
+          "keywords_en": [
+            "What Zarqa al-Yamama did not say",
+            "Muhammad Abd al-Bari",
+            "Zarqa al-Yamama poem",
+            "Arabic poem analysis"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "الشعر الفلسطيني الحديث",
+          "title_en": "Modern Palestinian poetry",
+          "start_page": 24,
+          "end_page": 25,
+          "summary_ar": "دراسة مراحل الشعر الفلسطيني الحديث منذ الاحتلال البريطاني وخصائص كل مرحلة.",
+          "summary_en": "Studying the stages of modern Palestinian poetry since the British occupation and the features of each stage.",
+          "key_ideas_ar": [
+            "الشعر الفلسطيني زمن الانتداب البريطاني 1917-1948",
+            "الشعر الفلسطيني بعد النكبة",
+            "خصائص الشعر الفلسطيني الحديث"
+          ],
+          "key_ideas_en": [
+            "Palestinian poetry under the British Mandate 1917-1948",
+            "Palestinian poetry after the Nakba",
+            "Features of modern Palestinian poetry"
+          ],
+          "keywords_ar": [
+            "الشعر الفلسطيني الحديث",
+            "مراحل الشعر الفلسطيني",
+            "شعراء فلسطين",
+            "شعر المقاومة"
+          ],
+          "keywords_en": [
+            "modern Palestinian poetry",
+            "stages of Palestinian poetry",
+            "Palestinian poets",
+            "resistance poetry"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "التشرد في الشعر الفلسطيني (أبد الصبار / محمود درويش)",
+          "title_en": "Displacement in Palestinian poetry: 'Eternity of the cactus' (Mahmoud Darwish)",
+          "start_page": 26,
+          "end_page": 28,
+          "summary_ar": "دراسة موضوع التشرد في الشعر الفلسطيني من خلال قصيدة «أبد الصبار» لمحمود درويش وتحليلها.",
+          "summary_en": "Studying the theme of displacement in Palestinian poetry through Mahmoud Darwish's poem 'Eternity of the cactus' and analysing it.",
+          "key_ideas_ar": [
+            "التشرد واللجوء موضوعاً في الشعر الفلسطيني",
+            "الحوار بين الأب والابن في القصيدة",
+            "تحليل الأفكار والصور الفنية"
+          ],
+          "key_ideas_en": [
+            "Displacement and refuge as a theme in Palestinian poetry",
+            "The father-son dialogue in the poem",
+            "Analysing ideas and imagery"
+          ],
+          "keywords_ar": [
+            "أبد الصبار",
+            "محمود درويش",
+            "التشرد في الشعر الفلسطيني",
+            "اللجوء"
+          ],
+          "keywords_en": [
+            "Eternity of the cactus",
+            "Mahmoud Darwish",
+            "displacement in Palestinian poetry",
+            "refugee poetry"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "التشبيه التمثيلي",
+          "title_en": "Rhetoric: the representational simile",
+          "start_page": 29,
+          "end_page": 34,
+          "summary_ar": "دراسة التشبيه التمثيلي الذي يكون فيه وجه الشبه صورة منتزعة من متعدد، والتمييز بينه وبين التشبيه المفرد.",
+          "summary_en": "Studying the representational simile, where the point of similarity is an image drawn from several elements, and distinguishing it from the simple simile.",
+          "key_ideas_ar": [
+            "مفهوم التشبيه التمثيلي",
+            "وجه الشبه صورة منتزعة من متعدد",
+            "الفرق بين التشبيه التمثيلي والمفرد"
+          ],
+          "key_ideas_en": [
+            "Concept of the representational simile",
+            "Point of similarity as a composite image",
+            "Difference from the simple simile"
+          ],
+          "keywords_ar": [
+            "التشبيه التمثيلي",
+            "تشبيه تمثيلي",
+            "وجه الشبه",
+            "بلاغة توجيهي"
+          ],
+          "keywords_en": [
+            "representational simile",
+            "compound simile",
+            "point of similarity",
+            "Arabic rhetoric"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 34
+    },
+    {
+      "number": 3,
+      "title": "من النثر الأدبي الحديث",
+      "title_en": "Modern literary prose",
+      "start_page": 35,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "القصة القصيرة",
+          "title_en": "The short story",
+          "start_page": 35,
+          "end_page": 36,
+          "summary_ar": "التعرف إلى القصة القصيرة مفهوماً ونشأةً وعناصر فنية.",
+          "summary_en": "Learning about the short story: its definition, origins and artistic elements.",
+          "key_ideas_ar": [
+            "مفهوم القصة القصيرة",
+            "نشأة القصة في الأدب العربي",
+            "عناصر القصة: الحدث والشخصيات والزمان والمكان"
+          ],
+          "key_ideas_en": [
+            "Definition of the short story",
+            "Origins of the story in Arabic literature",
+            "Story elements: plot, characters, time and place"
+          ],
+          "keywords_ar": [
+            "القصة القصيرة",
+            "عناصر القصة",
+            "نشأة القصة القصيرة",
+            "النثر الأدبي"
+          ],
+          "keywords_en": [
+            "short story",
+            "elements of a short story",
+            "Arabic short story",
+            "literary prose"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "نافخ الدواليب / سميرة عزام",
+          "title_en": "The tyre inflater (Samira Azzam)",
+          "start_page": 37,
+          "end_page": 40,
+          "summary_ar": "قراءة قصة «نافخ الدواليب» للكاتبة الفلسطينية سميرة عزام وشرح مفرداتها وتحليل عناصرها الفنية.",
+          "summary_en": "Reading the story 'The tyre inflater' by Palestinian writer Samira Azzam, explaining its vocabulary and analysing its elements.",
+          "key_ideas_ar": [
+            "التعريف بالكاتبة سميرة عزام",
+            "شرح المفردات والأحداث",
+            "تحليل الشخصيات والفكرة"
+          ],
+          "key_ideas_en": [
+            "About the writer Samira Azzam",
+            "Vocabulary and events",
+            "Analysing characters and theme"
+          ],
+          "keywords_ar": [
+            "نافخ الدواليب",
+            "سميرة عزام",
+            "قصة قصيرة فلسطينية",
+            "تحليل قصة"
+          ],
+          "keywords_en": [
+            "The tyre inflater",
+            "Samira Azzam",
+            "Palestinian short story",
+            "story analysis"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "مدخل: الحقيقة والمجاز",
+          "title_en": "Introduction: literal and figurative language",
+          "start_page": 41,
+          "end_page": 41,
+          "summary_ar": "التمييز بين الحقيقة والمجاز في استعمال الألفاظ، تمهيداً لدراسة الاستعارة.",
+          "summary_en": "Distinguishing literal from figurative use of words, as an introduction to metaphor.",
+          "key_ideas_ar": [
+            "مفهوم الحقيقة",
+            "مفهوم المجاز",
+            "القرينة المانعة من إرادة المعنى الحقيقي"
+          ],
+          "key_ideas_en": [
+            "Literal meaning",
+            "Figurative meaning",
+            "The clue that rules out the literal meaning"
+          ],
+          "keywords_ar": [
+            "الحقيقة والمجاز",
+            "المجاز",
+            "المعنى الحقيقي",
+            "المعنى المجازي"
+          ],
+          "keywords_en": [
+            "literal and figurative language",
+            "figurative meaning",
+            "majaz",
+            "Arabic rhetoric"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "الاستعارة المكنية",
+          "title_en": "Rhetoric: implicit metaphor",
+          "start_page": 42,
+          "end_page": 44,
+          "summary_ar": "دراسة الاستعارة المكنية التي يحذف فيها المشبه به ويرمز إليه بشيء من لوازمه، مع أمثلة.",
+          "summary_en": "Studying the implicit metaphor, where the compared-to object is omitted and hinted at by one of its attributes, with examples.",
+          "key_ideas_ar": [
+            "الاستعارة تشبيه حذف أحد طرفيه",
+            "حذف المشبه به والإبقاء على لازمة من لوازمه",
+            "إجراء الاستعارة المكنية وشرحها"
+          ],
+          "key_ideas_en": [
+            "A metaphor is a simile with one side omitted",
+            "Omitting the compared-to object and keeping an attribute",
+            "Explaining an implicit metaphor"
+          ],
+          "keywords_ar": [
+            "الاستعارة المكنية",
+            "استعارة مكنية",
+            "الاستعارة",
+            "بلاغة"
+          ],
+          "keywords_en": [
+            "implicit metaphor",
+            "istiara makniyya",
+            "metaphor in Arabic",
+            "Arabic rhetoric"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "المسرحية",
+          "title_en": "The play (drama)",
+          "start_page": 45,
+          "end_page": 47,
+          "summary_ar": "التعرف إلى المسرحية مفهوماً ونشأةً وعناصر فنية.",
+          "summary_en": "Learning about the play (drama): its definition, origins and artistic elements.",
+          "key_ideas_ar": [
+            "مفهوم المسرحية",
+            "نشأة المسرح عند اليونان وانتقاله إلى الأدب العربي",
+            "عناصر المسرحية: الحوار والشخصيات والصراع"
+          ],
+          "key_ideas_en": [
+            "Definition of a play",
+            "Origins of drama in ancient Greece and its arrival in Arabic literature",
+            "Elements: dialogue, characters, conflict"
+          ],
+          "keywords_ar": [
+            "المسرحية",
+            "المسرح",
+            "عناصر المسرحية",
+            "نشأة المسرح العربي"
+          ],
+          "keywords_en": [
+            "play",
+            "drama",
+            "elements of a play",
+            "Arabic theatre"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "من مسرحية مغامرة رأس المملوك جابر / سعد الله ونوس",
+          "title_en": "From the play 'The Adventure of Mamluk Jabir's Head' (Saadallah Wannous)",
+          "start_page": 48,
+          "end_page": 54,
+          "summary_ar": "قراءة مقطع من مسرحية «مغامرة رأس المملوك جابر» لسعد الله ونوس وتحليل شخصياتها وأفكارها.",
+          "summary_en": "Reading an excerpt from Saadallah Wannous's play 'The Adventure of Mamluk Jabir's Head' and analysing its characters and ideas.",
+          "key_ideas_ar": [
+            "التعريف بالكاتب سعد الله ونوس",
+            "شخصية جابر والوزير",
+            "تحليل الحوار والأفكار في المسرحية"
+          ],
+          "key_ideas_en": [
+            "About the playwright Saadallah Wannous",
+            "The characters of Jabir and the vizier",
+            "Analysing dialogue and ideas"
+          ],
+          "keywords_ar": [
+            "مغامرة رأس المملوك جابر",
+            "سعد الله ونوس",
+            "المملوك جابر",
+            "مسرحية"
+          ],
+          "keywords_en": [
+            "The Adventure of Mamluk Jabir's Head",
+            "Saadallah Wannous",
+            "Mamluk Jabir",
+            "Arabic play"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 6,
+          "title": "الاستعارة التصريحية",
+          "title_en": "Rhetoric: explicit metaphor",
+          "start_page": 55,
+          "end_page": 62,
+          "summary_ar": "دراسة الاستعارة التصريحية التي يصرح فيها بالمشبه به ويحذف المشبه، والتمييز بينها وبين المكنية.",
+          "summary_en": "Studying the explicit metaphor, where the compared-to object is stated and the subject omitted, and distinguishing it from the implicit metaphor.",
+          "key_ideas_ar": [
+            "مفهوم الاستعارة التصريحية",
+            "حذف المشبه والتصريح بالمشبه به",
+            "الفرق بين الاستعارة التصريحية والمكنية"
+          ],
+          "key_ideas_en": [
+            "Concept of the explicit metaphor",
+            "Omitting the subject and stating the compared-to object",
+            "Explicit vs implicit metaphor"
+          ],
+          "keywords_ar": [
+            "الاستعارة التصريحية",
+            "استعارة تصريحية",
+            "الفرق بين التصريحية والمكنية",
+            "بلاغة"
+          ],
+          "keywords_en": [
+            "explicit metaphor",
+            "istiara tasrihiyya",
+            "metaphor types",
+            "Arabic rhetoric"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 62
+    }
+  ]
+}

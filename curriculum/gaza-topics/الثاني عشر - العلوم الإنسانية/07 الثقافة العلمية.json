@@ -1,0 +1,250 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 12,
+  "track": "العلوم الإنسانية",
+  "section": "الثاني عشر - العلوم الإنسانية",
+  "subject": "الثقافة العلمية",
+  "subject_en": "Scientific Culture",
+  "language": "ar",
+  "book_title": "الثقافة العلمية - الثاني عشر - الأدبي والتكنولوجي - الرزمة التعليمية",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/storage/app/gaza/subjects/12l/%D8%AB%D9%82%D8%A7%D9%81%D8%A9%20%D8%B9%D9%84%D9%85%D9%8A%D8%A9%20%D9%A1%D9%A2%20%D8%A7%D9%84%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9%20%D8%BA%D8%B2%D8%A9.pdf",
+  "pdf": "gaza/الثاني عشر - العلوم الإنسانية/07 الثقافة العلمية.pdf",
+  "page_count": 52,
+  "same_book_as": [],
+  "notes": "TOC on page 2 (printed page + 2 = PDF page). Units have no opener pages; each unit starts with its first chapter. Lessons here are chapters (الفصل); no finer numbered lessons. Each chapter/unit ends with questions and a self-assessment (تقييم ذاتي), omitted. Book is for the literary (humanities) and technology streams.",
+  "units": [
+    {
+      "number": 1,
+      "title": "التقانة الكيميائية",
+      "title_en": "Chemical technology",
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "البوليمرات",
+          "title_en": "Polymers",
+          "start_page": 4,
+          "end_page": 11,
+          "summary_ar": "يتعرف الطالب على البوليمرات بوصفها جزيئات كبيرة تتكون باتحاد أعداد كبيرة من المونومرات بعملية البلمرة، وأنواعها واستخداماتها في الملابس والعبوات وقطع السيارات.",
+          "summary_en": "Students learn that polymers are large molecules formed by joining many monomers through polymerization, their types and uses in clothing, packaging and car parts.",
+          "key_ideas_ar": [
+            "مفهوم البلمرة والمونومر والبوليمر",
+            "أنواع البوليمرات الطبيعية والصناعية",
+            "استخدامات البوليمرات وأثرها البيئي"
+          ],
+          "key_ideas_en": [
+            "Polymerization, monomers and polymers",
+            "Natural and synthetic polymers",
+            "Uses of polymers and their environmental impact"
+          ],
+          "keywords_ar": [
+            "البوليمرات",
+            "البلمرة",
+            "البلاستيك",
+            "التقانة الكيميائية",
+            "ثقافة علمية"
+          ],
+          "keywords_en": [
+            "polymers",
+            "polymerization",
+            "plastics",
+            "chemical technology",
+            "scientific culture"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "المنظفات",
+          "title_en": "Detergents",
+          "start_page": 12,
+          "end_page": 19,
+          "summary_ar": "يتعرف الطالب على المنظفات: صناعة الصابون بالتصبن من الزيوت والقلويات (NaOH وKOH)، وطرق التصبن الباردة والساخنة، والمنظفات الصناعية وكيفية عملها.",
+          "summary_en": "Students learn about detergents: making soap by saponification of oils with alkalis (NaOH, KOH), cold and hot methods, and synthetic detergents and how they clean.",
+          "key_ideas_ar": [
+            "تفاعل التصبن وناتجه من الصابون والجليسرول",
+            "الصابون الصلب والطري",
+            "طرق صناعة الصابون",
+            "المنظفات الصناعية وآلية التنظيف"
+          ],
+          "key_ideas_en": [
+            "Saponification and its products (soap and glycerol)",
+            "Hard and soft soap",
+            "Soap-making methods",
+            "Synthetic detergents and how cleaning works"
+          ],
+          "keywords_ar": [
+            "المنظفات",
+            "الصابون",
+            "التصبن",
+            "صناعة الصابون"
+          ],
+          "keywords_en": [
+            "detergents",
+            "soap",
+            "saponification",
+            "soap making"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 19
+    },
+    {
+      "number": 2,
+      "title": "الفيزياء الطبية والتقانة الحيوية",
+      "title_en": "Medical physics and biotechnology",
+      "start_page": 20,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "التشخيص بالأشعة والأمواج فوق الصوتية",
+          "title_en": "Diagnosis with X-rays and ultrasound",
+          "start_page": 20,
+          "end_page": 28,
+          "summary_ar": "يتعرف الطالب على التشخيص الطبي بالأشعة السينية ومبدأ عملها القائم على اختلاف امتصاص الأنسجة للأشعة، والتشخيص بالأمواج فوق الصوتية.",
+          "summary_en": "Students learn about medical diagnosis with X-rays, based on different tissues absorbing radiation differently, and diagnosis with ultrasound.",
+          "key_ideas_ar": [
+            "خصائص الأشعة السينية",
+            "مبدأ التصوير بالأشعة السينية",
+            "التصوير بالأمواج فوق الصوتية",
+            "أضرار الأشعة والوقاية منها"
+          ],
+          "key_ideas_en": [
+            "Properties of X-rays",
+            "Principle of X-ray imaging",
+            "Ultrasound imaging",
+            "Radiation risks and protection"
+          ],
+          "keywords_ar": [
+            "الأشعة السينية",
+            "الأمواج فوق الصوتية",
+            "التشخيص الطبي",
+            "الفيزياء الطبية"
+          ],
+          "keywords_en": [
+            "X-rays",
+            "ultrasound",
+            "medical diagnosis",
+            "medical physics"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "التقانة الحيوية",
+          "title_en": "Biotechnology",
+          "start_page": 29,
+          "end_page": 38,
+          "summary_ar": "يتعرف الطالب على مفهوم التقانة الحيوية والهندسة الوراثية وتقنياتها في تحسين السلالات الحية، ويناقش فوائدها ومشكلاتها.",
+          "summary_en": "Students learn the concept of biotechnology and genetic engineering and its techniques for improving living strains, and discuss benefits and problems.",
+          "key_ideas_ar": [
+            "تعريف التقانة الحيوية",
+            "الهندسة الوراثية وتعديل المادة الوراثية",
+            "تقنيات تحسين السلالات",
+            "إيجابيات التقانة الحيوية وسلبياتها"
+          ],
+          "key_ideas_en": [
+            "Definition of biotechnology",
+            "Genetic engineering and modifying DNA",
+            "Techniques for improving strains",
+            "Pros and cons of biotechnology"
+          ],
+          "keywords_ar": [
+            "التقانة الحيوية",
+            "الهندسة الوراثية",
+            "هندسة الجينات",
+            "التعديل الوراثي"
+          ],
+          "keywords_en": [
+            "biotechnology",
+            "genetic engineering",
+            "gene modification",
+            "GMO"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 38
+    },
+    {
+      "number": 3,
+      "title": "تطبيقات التقانة الحيوية وغذاؤنا صحتنا",
+      "title_en": "Applications of biotechnology, and nutrition and health",
+      "start_page": 39,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "تطبيقات التقانة الحيوية",
+          "title_en": "Applications of biotechnology",
+          "start_page": 39,
+          "end_page": 42,
+          "summary_ar": "يتعرف الطالب على تطبيقات التقانة الحيوية قديمًا وحديثًا مثل التخمير والاستنساخ (النعجة دوللي)، واستخدامها في الطب والصيدلة والزراعة والصناعة.",
+          "summary_en": "Students learn old and modern applications of biotechnology such as fermentation and cloning (Dolly the sheep), and its uses in medicine, pharmacy, agriculture and industry.",
+          "key_ideas_ar": [
+            "التخمير كأقدم تطبيق للتقانة الحيوية",
+            "الاستنساخ",
+            "تطبيقات في الطب والصيدلة",
+            "تطبيقات في الزراعة والصناعة"
+          ],
+          "key_ideas_en": [
+            "Fermentation as the oldest biotech",
+            "Cloning",
+            "Applications in medicine and pharmacy",
+            "Applications in agriculture and industry"
+          ],
+          "keywords_ar": [
+            "تطبيقات التقانة الحيوية",
+            "الاستنساخ",
+            "النعجة دوللي",
+            "التخمير"
+          ],
+          "keywords_en": [
+            "biotechnology applications",
+            "cloning",
+            "Dolly the sheep",
+            "fermentation"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "العناصر الغذائية",
+          "title_en": "Nutrients",
+          "start_page": 43,
+          "end_page": 52,
+          "summary_ar": "يتعرف الطالب على العناصر الغذائية الستة (الكربوهيدرات والبروتينات والدهنيات والفيتامينات والأملاح المعدنية والماء) ووظائفها، والعلاقة بين الغذاء والصحة.",
+          "summary_en": "Students learn the six nutrients (carbohydrates, proteins, fats, vitamins, minerals and water), their functions, and the link between food and health.",
+          "key_ideas_ar": [
+            "العناصر الغذائية الستة",
+            "وظائف كل عنصر غذائي ومصادره",
+            "الغذاء المتوازن والتحكم بكتلة الجسم"
+          ],
+          "key_ideas_en": [
+            "The six nutrients",
+            "Function and sources of each nutrient",
+            "Balanced diet and body mass control"
+          ],
+          "keywords_ar": [
+            "العناصر الغذائية",
+            "الكربوهيدرات",
+            "البروتينات",
+            "الفيتامينات",
+            "الغذاء الصحي"
+          ],
+          "keywords_en": [
+            "nutrients",
+            "carbohydrates",
+            "proteins",
+            "vitamins",
+            "healthy diet"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 52
+    }
+  ]
+}

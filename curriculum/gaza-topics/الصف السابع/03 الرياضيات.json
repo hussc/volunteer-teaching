@@ -1,0 +1,1088 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 7,
+  "track": null,
+  "section": "الصف السابع",
+  "subject": "الرياضيات",
+  "subject_en": "Mathematics",
+  "language": "ar",
+  "book_title": "الرياضيات - الرزم التعليمية (الصف السابع)",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/m/4080",
+  "pdf": "gaza/الصف السابع/03 الرياضيات.pdf",
+  "page_count": 120,
+  "same_book_as": [],
+  "notes": "2024 condensed learning package; 35 numbered lessons with no units, so one unit with null title. TOC titles and page numbers are in separate columns in the extraction; matched by order and verified against body headings. Printed page = PDF page - 2.",
+  "units": [
+    {
+      "number": null,
+      "title": null,
+      "title_en": null,
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "الأعداد الصحيحة",
+          "title_en": "Integers",
+          "start_page": 4,
+          "end_page": 6,
+          "summary_ar": "الأعداد الصحيحة الموجبة والسالبة والصفر وتمثيلها على خط الأعداد واستخدامها في مواقف حياتية.",
+          "summary_en": "Positive and negative integers and zero, showing them on a number line and using them in real situations.",
+          "key_ideas_ar": [
+            "الأعداد الموجبة والسالبة",
+            "تمثيل الأعداد الصحيحة على خط الأعداد",
+            "المعكوس الجمعي للعدد"
+          ],
+          "key_ideas_en": [
+            "Positive and negative numbers",
+            "Integers on a number line",
+            "Opposite (additive inverse)"
+          ],
+          "keywords_ar": [
+            "الأعداد الصحيحة",
+            "الأعداد السالبة",
+            "خط الأعداد"
+          ],
+          "keywords_en": [
+            "integers",
+            "negative numbers",
+            "number line"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "المقارنة والترتيب",
+          "title_en": "Comparing and ordering",
+          "start_page": 7,
+          "end_page": 8,
+          "summary_ar": "مقارنة الأعداد الصحيحة وترتيبها تصاعدياً وتنازلياً باستخدام خط الأعداد، مثل درجات الحرارة.",
+          "summary_en": "Comparing and ordering integers using a number line, e.g. temperatures.",
+          "key_ideas_ar": [
+            "العدد الأيمن على خط الأعداد أكبر",
+            "مقارنة الأعداد السالبة",
+            "الترتيب التصاعدي والتنازلي"
+          ],
+          "key_ideas_en": [
+            "Numbers further right are greater",
+            "Comparing negative numbers",
+            "Ascending and descending order"
+          ],
+          "keywords_ar": [
+            "مقارنة الأعداد الصحيحة",
+            "ترتيب الأعداد",
+            "الأعداد السالبة"
+          ],
+          "keywords_en": [
+            "comparing integers",
+            "ordering integers",
+            "negative numbers"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "القيمة المطلقة للعدد الصحيح",
+          "title_en": "Absolute value of an integer",
+          "start_page": 9,
+          "end_page": 10,
+          "summary_ar": "القيمة المطلقة للعدد الصحيح كبعده عن الصفر على خط الأعداد.",
+          "summary_en": "The absolute value of an integer as its distance from zero on the number line.",
+          "key_ideas_ar": [
+            "تعريف القيمة المطلقة",
+            "|8| = |-8| = 8",
+            "القيمة المطلقة لا تكون سالبة"
+          ],
+          "key_ideas_en": [
+            "Definition of absolute value",
+            "|8| = |-8| = 8",
+            "Absolute value is never negative"
+          ],
+          "keywords_ar": [
+            "القيمة المطلقة",
+            "البعد عن الصفر",
+            "الأعداد الصحيحة"
+          ],
+          "keywords_en": [
+            "absolute value",
+            "distance from zero",
+            "integers"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "جمع الأعداد الصحيحة وطرحها",
+          "title_en": "Adding and subtracting integers",
+          "start_page": 11,
+          "end_page": 14,
+          "summary_ar": "جمع الأعداد الصحيحة وطرحها باستخدام خط الأعداد وقطع العد وقواعد الإشارات.",
+          "summary_en": "Adding and subtracting integers using a number line, counters and sign rules.",
+          "key_ideas_ar": [
+            "الجمع على خط الأعداد",
+            "جمع عددين بإشارتين متشابهتين أو مختلفتين",
+            "الطرح جمع المعكوس"
+          ],
+          "key_ideas_en": [
+            "Adding on a number line",
+            "Adding same-sign and different-sign numbers",
+            "Subtracting means adding the opposite"
+          ],
+          "keywords_ar": [
+            "جمع الأعداد الصحيحة",
+            "طرح الأعداد الصحيحة",
+            "قواعد الإشارات"
+          ],
+          "keywords_en": [
+            "adding integers",
+            "subtracting integers",
+            "sign rules"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "ضرب الأعداد الصحيحة وقسمتها",
+          "title_en": "Multiplying and dividing integers",
+          "start_page": 15,
+          "end_page": 18,
+          "summary_ar": "ضرب الأعداد الصحيحة وقسمتها وقاعدة إشارة الناتج.",
+          "summary_en": "Multiplying and dividing integers and the sign rules for the result.",
+          "key_ideas_ar": [
+            "موجب × سالب = سالب",
+            "سالب × سالب = موجب",
+            "قواعد إشارة القسمة"
+          ],
+          "key_ideas_en": [
+            "Positive × negative = negative",
+            "Negative × negative = positive",
+            "Sign rules for division"
+          ],
+          "keywords_ar": [
+            "ضرب الأعداد الصحيحة",
+            "قسمة الأعداد الصحيحة",
+            "إشارة الناتج"
+          ],
+          "keywords_en": [
+            "multiplying integers",
+            "dividing integers",
+            "sign rules"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 6,
+          "title": "خواص العمليات على الأعداد الصحيحة",
+          "title_en": "Properties of operations on integers",
+          "start_page": 19,
+          "end_page": 23,
+          "summary_ar": "خواص العمليات على الأعداد الصحيحة: التبديل والتجميع والتوزيع والعنصر المحايد.",
+          "summary_en": "Properties of operations on integers: commutative, associative, distributive and identity.",
+          "key_ideas_ar": [
+            "خاصية التبديل",
+            "خاصية التجميع",
+            "خاصية التوزيع",
+            "العنصر المحايد والمعكوس"
+          ],
+          "key_ideas_en": [
+            "Commutative property",
+            "Associative property",
+            "Distributive property",
+            "Identity and inverse"
+          ],
+          "keywords_ar": [
+            "خواص العمليات",
+            "خاصية التوزيع",
+            "خاصية التبديل"
+          ],
+          "keywords_en": [
+            "properties of operations",
+            "distributive property",
+            "commutative property"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 7,
+          "title": "المستوى الديكارتي",
+          "title_en": "The Cartesian plane",
+          "start_page": 24,
+          "end_page": 26,
+          "summary_ar": "المستوى الديكارتي: محور السينات ومحور الصادات ونقطة الأصل وتعيين النقاط بالأزواج المرتبة.",
+          "summary_en": "The Cartesian plane: x-axis, y-axis, origin and plotting points with ordered pairs.",
+          "key_ideas_ar": [
+            "محور السينات ومحور الصادات",
+            "نقطة الأصل",
+            "الزوج المرتب (س، ص)",
+            "الأرباع الأربعة"
+          ],
+          "key_ideas_en": [
+            "x-axis and y-axis",
+            "The origin",
+            "Ordered pair (x, y)",
+            "The four quadrants"
+          ],
+          "keywords_ar": [
+            "المستوى الديكارتي",
+            "الإحداثيات",
+            "تعيين النقاط"
+          ],
+          "keywords_en": [
+            "Cartesian plane",
+            "coordinates",
+            "plotting points"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 8,
+          "title": "الانعكاس والانسحاب",
+          "title_en": "Reflection and translation",
+          "start_page": 27,
+          "end_page": 34,
+          "summary_ar": "الانعكاس في محوري السينات والصادات والانسحاب للأشكال على المستوى الديكارتي.",
+          "summary_en": "Reflection in the x- and y-axes and translation of shapes on the coordinate plane.",
+          "key_ideas_ar": [
+            "الانعكاس في محور السينات",
+            "الانعكاس في محور الصادات",
+            "الانسحاب أفقياً ورأسياً",
+            "صورة النقطة بعد التحويل"
+          ],
+          "key_ideas_en": [
+            "Reflection in the x-axis",
+            "Reflection in the y-axis",
+            "Horizontal and vertical translation",
+            "Image of a point after a transformation"
+          ],
+          "keywords_ar": [
+            "الانعكاس",
+            "الانسحاب",
+            "التحويلات الهندسية"
+          ],
+          "keywords_en": [
+            "reflection",
+            "translation",
+            "transformations"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 9,
+          "title": "الهرم الرباعي",
+          "title_en": "The square pyramid",
+          "start_page": 35,
+          "end_page": 37,
+          "summary_ar": "الهرم الرباعي: قاعدته وأوجهه الجانبية ورؤوسه وأحرفه وارتفاعه.",
+          "summary_en": "The square pyramid: its base, side faces, vertices, edges and height.",
+          "key_ideas_ar": [
+            "قاعدة الهرم شكل رباعي",
+            "عدد الأوجه والأحرف والرؤوس",
+            "الارتفاع والارتفاع الجانبي"
+          ],
+          "key_ideas_en": [
+            "The base is a quadrilateral",
+            "Number of faces, edges and vertices",
+            "Height and slant height"
+          ],
+          "keywords_ar": [
+            "الهرم الرباعي",
+            "أوجه الهرم",
+            "المجسمات"
+          ],
+          "keywords_en": [
+            "square pyramid",
+            "faces of pyramid",
+            "3D shapes"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 10,
+          "title": "المساحة الجانبية والكلية للهرم الرباعي القائم المنتظم",
+          "title_en": "Lateral and total surface area of a regular right square pyramid",
+          "start_page": 38,
+          "end_page": 39,
+          "summary_ar": "حساب المساحة الجانبية والكلية للهرم الرباعي القائم المنتظم.",
+          "summary_en": "Calculating the lateral and total surface area of a regular right square pyramid.",
+          "key_ideas_ar": [
+            "المساحة الجانبية = 4 × مساحة مثلث جانبي",
+            "المساحة الكلية = الجانبية + مساحة القاعدة"
+          ],
+          "key_ideas_en": [
+            "Lateral area = 4 × area of one triangle",
+            "Total area = lateral area + base area"
+          ],
+          "keywords_ar": [
+            "مساحة الهرم",
+            "المساحة الجانبية",
+            "المساحة الكلية"
+          ],
+          "keywords_en": [
+            "pyramid surface area",
+            "lateral area",
+            "total surface area"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 11,
+          "title": "حجم الهرم الرباعي القائم",
+          "title_en": "Volume of a right square pyramid",
+          "start_page": 40,
+          "end_page": 41,
+          "summary_ar": "حساب حجم الهرم الرباعي القائم كثلث حجم متوازي المستطيلات المشترك معه في القاعدة والارتفاع.",
+          "summary_en": "Volume of a right square pyramid as one third of the matching cuboid with the same base and height.",
+          "key_ideas_ar": [
+            "حجم الهرم = ⅓ × مساحة القاعدة × الارتفاع",
+            "العلاقة بين حجم الهرم ومتوازي المستطيلات"
+          ],
+          "key_ideas_en": [
+            "Volume = ⅓ × base area × height",
+            "Link between pyramid and cuboid volume"
+          ],
+          "keywords_ar": [
+            "حجم الهرم",
+            "الهرم الرباعي",
+            "الحجم"
+          ],
+          "keywords_en": [
+            "pyramid volume",
+            "square pyramid",
+            "volume"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 12,
+          "title": "التناسب",
+          "title_en": "Proportion",
+          "start_page": 42,
+          "end_page": 44,
+          "summary_ar": "النسبة والتناسب وإيجاد الحد المجهول في تناسب باستخدام الضرب التبادلي.",
+          "summary_en": "Ratio and proportion, and finding a missing term using cross multiplication.",
+          "key_ideas_ar": [
+            "مفهوم النسبة",
+            "مفهوم التناسب",
+            "الضرب التبادلي",
+            "إيجاد الحد المجهول"
+          ],
+          "key_ideas_en": [
+            "Meaning of ratio",
+            "Meaning of proportion",
+            "Cross multiplication",
+            "Finding the missing term"
+          ],
+          "keywords_ar": [
+            "التناسب",
+            "النسبة",
+            "الضرب التبادلي"
+          ],
+          "keywords_en": [
+            "proportion",
+            "ratio",
+            "cross multiplication"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 13,
+          "title": "التناسب الطردي",
+          "title_en": "Direct proportion",
+          "start_page": 45,
+          "end_page": 47,
+          "summary_ar": "التناسب الطردي: زيادة أحد المتغيرين تؤدي إلى زيادة الآخر بالنسبة نفسها، وحل مسائل عليه.",
+          "summary_en": "Direct proportion: when one quantity increases the other increases at the same rate, and solving problems.",
+          "key_ideas_ar": [
+            "تعريف التناسب الطردي",
+            "ثابت التناسب",
+            "حل مسائل حياتية"
+          ],
+          "key_ideas_en": [
+            "Definition of direct proportion",
+            "Constant of proportionality",
+            "Real-life problems"
+          ],
+          "keywords_ar": [
+            "التناسب الطردي",
+            "تناسب طردي",
+            "ثابت التناسب"
+          ],
+          "keywords_en": [
+            "direct proportion",
+            "directly proportional",
+            "constant of proportionality"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 14,
+          "title": "التناسب العكسي",
+          "title_en": "Inverse proportion",
+          "start_page": 48,
+          "end_page": 49,
+          "summary_ar": "التناسب العكسي: زيادة أحد المتغيرين تؤدي إلى نقصان الآخر، مثل عدد العمال ومدة العمل.",
+          "summary_en": "Inverse proportion: when one quantity increases the other decreases, like workers and time.",
+          "key_ideas_ar": [
+            "تعريف التناسب العكسي",
+            "حاصل الضرب ثابت",
+            "مسائل العمال والزمن"
+          ],
+          "key_ideas_en": [
+            "Definition of inverse proportion",
+            "The product stays constant",
+            "Workers and time problems"
+          ],
+          "keywords_ar": [
+            "التناسب العكسي",
+            "تناسب عكسي",
+            "مسائل العمال"
+          ],
+          "keywords_en": [
+            "inverse proportion",
+            "inversely proportional",
+            "workers problems"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 15,
+          "title": "مقياس الرسم",
+          "title_en": "Scale drawing",
+          "start_page": 50,
+          "end_page": 52,
+          "summary_ar": "مقياس الرسم وحساب الأطوال الحقيقية من الرسم أو الخريطة والعكس.",
+          "summary_en": "Scale drawings and calculating real lengths from a drawing or map and vice versa.",
+          "key_ideas_ar": [
+            "تعريف مقياس الرسم",
+            "الطول في الرسم ÷ الطول الحقيقي",
+            "تحويل الوحدات"
+          ],
+          "key_ideas_en": [
+            "Definition of scale",
+            "Drawing length ÷ real length",
+            "Converting units"
+          ],
+          "keywords_ar": [
+            "مقياس الرسم",
+            "الخرائط",
+            "الطول الحقيقي"
+          ],
+          "keywords_en": [
+            "scale drawing",
+            "maps",
+            "actual length"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 16,
+          "title": "الوسط الحسابي",
+          "title_en": "The arithmetic mean",
+          "start_page": 53,
+          "end_page": 55,
+          "summary_ar": "الوسط الحسابي لمجموعة من القيم ورمز المجموع Σ.",
+          "summary_en": "The arithmetic mean of a set of values and the summation symbol Σ.",
+          "key_ideas_ar": [
+            "الوسط = مجموع القيم ÷ عددها",
+            "رمز المجموع Σ",
+            "حل مسائل على الوسط"
+          ],
+          "key_ideas_en": [
+            "Mean = sum ÷ count",
+            "Summation symbol Σ",
+            "Problems on the mean"
+          ],
+          "keywords_ar": [
+            "الوسط الحسابي",
+            "المعدل",
+            "المتوسط"
+          ],
+          "keywords_en": [
+            "mean",
+            "average",
+            "arithmetic mean"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 17,
+          "title": "الوسيط",
+          "title_en": "The median",
+          "start_page": 56,
+          "end_page": 59,
+          "summary_ar": "الوسيط: القيمة التي تتوسط القيم بعد ترتيبها، وإيجاده عندما يكون عدد القيم فردياً أو زوجياً.",
+          "summary_en": "The median: the middle value after ordering, for an odd or even number of values.",
+          "key_ideas_ar": [
+            "ترتيب القيم",
+            "الوسيط لعدد فردي من القيم",
+            "الوسيط لعدد زوجي من القيم"
+          ],
+          "key_ideas_en": [
+            "Ordering the values",
+            "Median for an odd count",
+            "Median for an even count"
+          ],
+          "keywords_ar": [
+            "الوسيط",
+            "مقاييس النزعة المركزية",
+            "ترتيب القيم"
+          ],
+          "keywords_en": [
+            "median",
+            "measures of central tendency",
+            "middle value"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 18,
+          "title": "المنوال",
+          "title_en": "The mode",
+          "start_page": 60,
+          "end_page": 64,
+          "summary_ar": "المنوال: القيمة الأكثر تكراراً، وقد يكون للبيانات أكثر من منوال أو لا منوال لها.",
+          "summary_en": "The mode: the most frequent value; data can have more than one mode or none.",
+          "key_ideas_ar": [
+            "تعريف المنوال",
+            "بيانات لها أكثر من منوال",
+            "المقارنة بين الوسط والوسيط والمنوال"
+          ],
+          "key_ideas_en": [
+            "Definition of mode",
+            "Data with more than one mode",
+            "Comparing mean, median and mode"
+          ],
+          "keywords_ar": [
+            "المنوال",
+            "القيمة الأكثر تكراراً",
+            "الإحصاء"
+          ],
+          "keywords_en": [
+            "mode",
+            "most frequent value",
+            "statistics"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 19,
+          "title": "المجموعات",
+          "title_en": "Sets",
+          "start_page": 65,
+          "end_page": 67,
+          "summary_ar": "مفهوم المجموعة وطرق التعبير عنها بذكر العناصر أو بالصفة المميزة.",
+          "summary_en": "The idea of a set and writing it by listing elements or by a describing rule.",
+          "key_ideas_ar": [
+            "تعريف المجموعة وعناصرها",
+            "طريقة ذكر العناصر",
+            "طريقة الصفة المميزة",
+            "المجموعة الخالية"
+          ],
+          "key_ideas_en": [
+            "Sets and elements",
+            "Listing method",
+            "Set-builder (rule) method",
+            "Empty set"
+          ],
+          "keywords_ar": [
+            "المجموعات",
+            "عناصر المجموعة",
+            "المجموعة الخالية"
+          ],
+          "keywords_en": [
+            "sets",
+            "elements of a set",
+            "empty set"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 20,
+          "title": "الانتماء والاحتواء",
+          "title_en": "Membership and inclusion",
+          "start_page": 68,
+          "end_page": 73,
+          "summary_ar": "الانتماء (∈) للعنصر والاحتواء (⊆) بين المجموعات وتساوي المجموعات.",
+          "summary_en": "Membership (∈) of an element and inclusion (⊆) between sets, and equal sets.",
+          "key_ideas_ar": [
+            "رمز الانتماء ∈ وعدم الانتماء",
+            "الاحتواء والمجموعة الجزئية",
+            "تساوي مجموعتين"
+          ],
+          "key_ideas_en": [
+            "Membership ∈ and ∉",
+            "Inclusion and subsets",
+            "Equal sets"
+          ],
+          "keywords_ar": [
+            "الانتماء",
+            "الاحتواء",
+            "رموز المجموعات"
+          ],
+          "keywords_en": [
+            "membership",
+            "subset",
+            "set symbols"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 21,
+          "title": "المجموعة الكلية والمجموعة الجزئية",
+          "title_en": "Universal set and subsets",
+          "start_page": 74,
+          "end_page": 75,
+          "summary_ar": "المجموعة الكلية والمجموعات الجزئية منها وتمثيلها بأشكال فن.",
+          "summary_en": "The universal set and its subsets, shown with Venn diagrams.",
+          "key_ideas_ar": [
+            "المجموعة الكلية",
+            "المجموعة الجزئية",
+            "أشكال فن"
+          ],
+          "key_ideas_en": [
+            "Universal set",
+            "Subsets",
+            "Venn diagrams"
+          ],
+          "keywords_ar": [
+            "المجموعة الكلية",
+            "المجموعة الجزئية",
+            "أشكال فن"
+          ],
+          "keywords_en": [
+            "universal set",
+            "subsets",
+            "Venn diagram"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 22,
+          "title": "المجموعة المتممة",
+          "title_en": "Complement of a set",
+          "start_page": 76,
+          "end_page": 77,
+          "summary_ar": "المجموعة المتممة: عناصر المجموعة الكلية غير الموجودة في المجموعة.",
+          "summary_en": "The complement of a set: elements of the universal set not in the set.",
+          "key_ideas_ar": [
+            "تعريف المتممة",
+            "إيجاد المتممة من المجموعة الكلية",
+            "تمثيل المتممة بشكل فن"
+          ],
+          "key_ideas_en": [
+            "Definition of complement",
+            "Finding the complement",
+            "Showing it on a Venn diagram"
+          ],
+          "keywords_ar": [
+            "المجموعة المتممة",
+            "متممة المجموعة",
+            "المجموعات"
+          ],
+          "keywords_en": [
+            "complement of a set",
+            "set complement",
+            "sets"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 23,
+          "title": "الاتحاد والتقاطع",
+          "title_en": "Union and intersection",
+          "start_page": 78,
+          "end_page": 81,
+          "summary_ar": "اتحاد مجموعتين وتقاطعهما وتمثيلهما بأشكال فن.",
+          "summary_en": "Union and intersection of two sets and showing them on Venn diagrams.",
+          "key_ideas_ar": [
+            "الاتحاد ∪: كل العناصر",
+            "التقاطع ∩: العناصر المشتركة",
+            "المجموعتان المنفصلتان"
+          ],
+          "key_ideas_en": [
+            "Union ∪: all elements",
+            "Intersection ∩: common elements",
+            "Disjoint sets"
+          ],
+          "keywords_ar": [
+            "الاتحاد",
+            "التقاطع",
+            "أشكال فن"
+          ],
+          "keywords_en": [
+            "union",
+            "intersection",
+            "Venn diagram"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 24,
+          "title": "الفرق بين المجموعات",
+          "title_en": "Difference of sets",
+          "start_page": 82,
+          "end_page": 83,
+          "summary_ar": "الفرق بين مجموعتين: عناصر الأولى التي لا تنتمي للثانية.",
+          "summary_en": "Difference of two sets: elements in the first set but not in the second.",
+          "key_ideas_ar": [
+            "تعريف الفرق أ - ب",
+            "أ - ب لا تساوي ب - أ",
+            "تمثيل الفرق بشكل فن"
+          ],
+          "key_ideas_en": [
+            "Definition of A - B",
+            "A - B is not equal to B - A",
+            "Showing the difference on a Venn diagram"
+          ],
+          "keywords_ar": [
+            "الفرق بين المجموعات",
+            "أ - ب",
+            "المجموعات"
+          ],
+          "keywords_en": [
+            "set difference",
+            "A minus B",
+            "sets"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 25,
+          "title": "القيمة العددية للمقدار الجبري",
+          "title_en": "Evaluating algebraic expressions",
+          "start_page": 84,
+          "end_page": 84,
+          "summary_ar": "الحد الجبري والمقدار الجبري وإيجاد القيمة العددية للمقدار بالتعويض.",
+          "summary_en": "Algebraic terms and expressions, and evaluating an expression by substitution.",
+          "key_ideas_ar": [
+            "الحد الجبري والمعامل",
+            "المقدار الجبري",
+            "التعويض لإيجاد القيمة العددية"
+          ],
+          "key_ideas_en": [
+            "Algebraic terms and coefficients",
+            "Algebraic expressions",
+            "Substitution to evaluate"
+          ],
+          "keywords_ar": [
+            "المقدار الجبري",
+            "القيمة العددية",
+            "التعويض"
+          ],
+          "keywords_en": [
+            "algebraic expression",
+            "evaluate expression",
+            "substitution"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 26,
+          "title": "العمليات على الحدود والمقادير الجبرية",
+          "title_en": "Operations on algebraic terms and expressions",
+          "start_page": 85,
+          "end_page": 87,
+          "summary_ar": "جمع الحدود الجبرية المتشابهة وطرحها وضرب المقادير الجبرية وفك الأقواس.",
+          "summary_en": "Adding and subtracting like terms, multiplying algebraic expressions and expanding brackets.",
+          "key_ideas_ar": [
+            "الحدود المتشابهة",
+            "جمع وطرح الحدود المتشابهة",
+            "ضرب حد في مقدار وفك الأقواس"
+          ],
+          "key_ideas_en": [
+            "Like terms",
+            "Adding and subtracting like terms",
+            "Multiplying a term by an expression and expanding"
+          ],
+          "keywords_ar": [
+            "الحدود الجبرية",
+            "الحدود المتشابهة",
+            "فك الأقواس",
+            "تبسيط المقادير"
+          ],
+          "keywords_en": [
+            "algebraic terms",
+            "like terms",
+            "expanding brackets",
+            "simplifying expressions"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 27,
+          "title": "المعادلة الخطية (1)",
+          "title_en": "Linear equations (1)",
+          "start_page": 88,
+          "end_page": 90,
+          "summary_ar": "المعادلة الخطية بمتغير واحد وحلها بخطوة أو خطوتين باستخدام العمليات العكسية.",
+          "summary_en": "Linear equations in one variable and solving them in one or two steps using inverse operations.",
+          "key_ideas_ar": [
+            "تعريف المعادلة الخطية",
+            "حل المعادلة بالعمليات العكسية",
+            "التحقق من الحل"
+          ],
+          "key_ideas_en": [
+            "Definition of a linear equation",
+            "Solving with inverse operations",
+            "Checking the solution"
+          ],
+          "keywords_ar": [
+            "المعادلة الخطية",
+            "حل المعادلات",
+            "معادلة من الدرجة الأولى"
+          ],
+          "keywords_en": [
+            "linear equation",
+            "solving equations",
+            "one-step equations"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 28,
+          "title": "المعادلة الخطية (2)",
+          "title_en": "Linear equations (2)",
+          "start_page": 91,
+          "end_page": 95,
+          "summary_ar": "حل معادلات خطية أكثر تعقيداً فيها المتغير في الطرفين وأقواس، وحل مسائل كلامية.",
+          "summary_en": "Solving harder linear equations with the variable on both sides and brackets, and word problems.",
+          "key_ideas_ar": [
+            "تجميع الحدود المتشابهة في طرف",
+            "إضافة المعكوس للطرفين",
+            "كتابة معادلة من مسألة كلامية"
+          ],
+          "key_ideas_en": [
+            "Collecting like terms on one side",
+            "Adding the opposite to both sides",
+            "Writing an equation from a word problem"
+          ],
+          "keywords_ar": [
+            "حل المعادلات",
+            "المعادلة الخطية",
+            "مسائل كلامية"
+          ],
+          "keywords_en": [
+            "solving equations",
+            "linear equations",
+            "word problems"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 29,
+          "title": "الزوايا الناتجة من تقاطع مستقيمين",
+          "title_en": "Angles formed by two intersecting lines",
+          "start_page": 96,
+          "end_page": 97,
+          "summary_ar": "الزوايا الناتجة من تقاطع مستقيمين: المتقابلة بالرأس والمتجاورة والمتكاملة.",
+          "summary_en": "Angles formed by two intersecting lines: vertically opposite, adjacent and supplementary angles.",
+          "key_ideas_ar": [
+            "الزاويتان المتقابلتان بالرأس متساويتان",
+            "الزوايا المتجاورة على مستقيم",
+            "الزاويتان المتكاملتان مجموعهما 180°"
+          ],
+          "key_ideas_en": [
+            "Vertically opposite angles are equal",
+            "Adjacent angles on a line",
+            "Supplementary angles sum to 180°"
+          ],
+          "keywords_ar": [
+            "الزوايا المتقابلة بالرأس",
+            "الزوايا المتكاملة",
+            "تقاطع مستقيمين"
+          ],
+          "keywords_en": [
+            "vertically opposite angles",
+            "supplementary angles",
+            "intersecting lines"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 30,
+          "title": "الزوايا المتتامة",
+          "title_en": "Complementary angles",
+          "start_page": 98,
+          "end_page": 99,
+          "summary_ar": "الزوايا المتتامة التي مجموع قياسيهما 90° وإيجاد قياس الزاوية المجهولة.",
+          "summary_en": "Complementary angles that add up to 90° and finding a missing angle.",
+          "key_ideas_ar": [
+            "تعريف الزاويتين المتتامتين",
+            "إيجاد قياس الزاوية المتممة",
+            "الفرق بين المتتامة والمتكاملة"
+          ],
+          "key_ideas_en": [
+            "Definition of complementary angles",
+            "Finding the complement of an angle",
+            "Complementary vs supplementary"
+          ],
+          "keywords_ar": [
+            "الزوايا المتتامة",
+            "الزاوية القائمة",
+            "قياس الزوايا"
+          ],
+          "keywords_en": [
+            "complementary angles",
+            "right angle",
+            "angle measure"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 31,
+          "title": "العلاقات بين الزوايا الناتجة عن مستقيمين متوازيين يقطعهما ثالث",
+          "title_en": "Angles formed by two parallel lines and a transversal",
+          "start_page": 100,
+          "end_page": 104,
+          "summary_ar": "العلاقات بين الزوايا الناتجة عن مستقيمين متوازيين يقطعهما ثالث: المتبادلة والمتناظرة والداخلية.",
+          "summary_en": "Angles formed by parallel lines cut by a transversal: alternate, corresponding and co-interior angles.",
+          "key_ideas_ar": [
+            "الزوايا المتبادلة متساوية",
+            "الزوايا المتناظرة متساوية",
+            "الزاويتان الداخليتان في جهة واحدة متكاملتان"
+          ],
+          "key_ideas_en": [
+            "Alternate angles are equal",
+            "Corresponding angles are equal",
+            "Co-interior angles are supplementary"
+          ],
+          "keywords_ar": [
+            "المستقيمات المتوازية",
+            "الزوايا المتبادلة",
+            "الزوايا المتناظرة",
+            "القاطع"
+          ],
+          "keywords_en": [
+            "parallel lines",
+            "alternate angles",
+            "corresponding angles",
+            "transversal"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 32,
+          "title": "الزوايا الداخلية للمضلع",
+          "title_en": "Interior angles of a polygon",
+          "start_page": 105,
+          "end_page": 108,
+          "summary_ar": "مجموع قياسات الزوايا الداخلية للمضلع وإيجاده بتقسيم المضلع إلى مثلثات.",
+          "summary_en": "The sum of interior angles of a polygon, found by splitting it into triangles.",
+          "key_ideas_ar": [
+            "مجموع زوايا المثلث 180°",
+            "تقسيم المضلع إلى مثلثات",
+            "مجموع الزوايا = (ن - 2) × 180°"
+          ],
+          "key_ideas_en": [
+            "Triangle angles sum to 180°",
+            "Splitting a polygon into triangles",
+            "Sum = (n - 2) × 180°"
+          ],
+          "keywords_ar": [
+            "زوايا المضلع",
+            "مجموع الزوايا الداخلية",
+            "المضلعات"
+          ],
+          "keywords_en": [
+            "polygon angles",
+            "interior angles sum",
+            "polygons"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 33,
+          "title": "الحوادث وأنواعها",
+          "title_en": "Events and their types",
+          "start_page": 109,
+          "end_page": 111,
+          "summary_ar": "التجربة العشوائية والفضاء العيني والحوادث وأنواعها (البسيطة والمستحيلة والمؤكدة).",
+          "summary_en": "Random experiments, sample space and types of events (simple, impossible, certain).",
+          "key_ideas_ar": [
+            "الفضاء العيني Ω",
+            "الحادث كمجموعة جزئية من الفضاء العيني",
+            "الحادث المستحيل والمؤكد"
+          ],
+          "key_ideas_en": [
+            "Sample space Ω",
+            "An event as a subset of the sample space",
+            "Impossible and certain events"
+          ],
+          "keywords_ar": [
+            "الحوادث",
+            "الفضاء العيني",
+            "التجربة العشوائية"
+          ],
+          "keywords_en": [
+            "events",
+            "sample space",
+            "random experiment"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 34,
+          "title": "الاحتمال",
+          "title_en": "Probability",
+          "start_page": 112,
+          "end_page": 113,
+          "summary_ar": "حساب احتمال وقوع حادث كنسبة عدد عناصره إلى عدد عناصر الفضاء العيني.",
+          "summary_en": "Calculating the probability of an event as its number of outcomes divided by the size of the sample space.",
+          "key_ideas_ar": [
+            "قانون الاحتمال",
+            "قيمة الاحتمال بين 0 و1",
+            "حل مسائل احتمال بسيطة"
+          ],
+          "key_ideas_en": [
+            "Probability formula",
+            "Probability is between 0 and 1",
+            "Simple probability problems"
+          ],
+          "keywords_ar": [
+            "الاحتمال",
+            "حساب الاحتمال",
+            "الفضاء العيني"
+          ],
+          "keywords_en": [
+            "probability",
+            "calculate probability",
+            "sample space"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 35,
+          "title": "قوانين الاحتمالات",
+          "title_en": "Probability rules",
+          "start_page": 114,
+          "end_page": 120,
+          "summary_ar": "قوانين الاحتمالات مثل احتمال المتممة واحتمال اتحاد حادثين وتقاطعهما.",
+          "summary_en": "Probability rules such as the complement rule and the probability of union and intersection of events.",
+          "key_ideas_ar": [
+            "احتمال الحادث المتمم = 1 - الاحتمال",
+            "احتمال الاتحاد",
+            "الحوادث المتنافية"
+          ],
+          "key_ideas_en": [
+            "Complement rule: 1 - P(A)",
+            "Probability of a union",
+            "Mutually exclusive events"
+          ],
+          "keywords_ar": [
+            "قوانين الاحتمالات",
+            "الحادث المتمم",
+            "الحوادث المتنافية"
+          ],
+          "keywords_en": [
+            "probability rules",
+            "complement event",
+            "mutually exclusive events"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 120
+    }
+  ]
+}

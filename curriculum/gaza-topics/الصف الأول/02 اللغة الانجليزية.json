@@ -1,0 +1,1379 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 1,
+  "track": null,
+  "section": "الصف الأول",
+  "subject": "اللغة الانجليزية",
+  "subject_en": "English",
+  "language": "en",
+  "book_title": "English for Palestine 1 - Pupil's Book - Learning Modules (New Edition)",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/storage/app/gaza/subjects/%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%20%D9%A1%20%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9%20%D8%BA%D8%B2%D8%A9.pdf",
+  "pdf": "gaza/الصف الأول/02 اللغة الانجليزية.pdf",
+  "page_count": 70,
+  "same_book_as": [],
+  "notes": "Grade 1. Each unit has 3 one-page periods (lessons have no titles; unit 7 period 3 is misprinted 'Period 1'). Unit objectives (book p.3): U1 greetings and names; U2 food, numbers 1-3; U3 animals, numbers 4-6; U4 parts of the body, numbers 7-10; U5 classroom objects, 'What's this?'; U6 family, 'Who's this?'; U7 drinks; U8 toys, here/there; U9 transport, 'How many?' 1-10; U10 colours; U11 clothes with colours; U12 bedroom, prepositions of place; U13 things that grow in Palestine, sizes; U14 friends. Unit worksheets on pages 37-42 (units 5-7), 52-54 (units 8-10), 67-69 (units 11-13); stickers/cut-outs and an assessment record sheet on pages 16-27.",
+  "units": [
+    {
+      "number": 1,
+      "title": "Hello!",
+      "title_en": "Hello!",
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 4,
+          "end_page": 4,
+          "summary_ar": "التحية والتعارف بالإنجليزية: الاستماع وقول \"Hello\" والتعرف على شخصيات الكتاب، مع تتبّع الخطوط.",
+          "summary_en": "Greetings in English: listening and saying \"Hello\", meeting the book characters and tracing lines.",
+          "key_ideas_ar": [
+            "قول التحية Hello",
+            "التعرف على الشخصيات",
+            "تتبع الخطوط"
+          ],
+          "key_ideas_en": [
+            "Saying Hello",
+            "Meeting the characters",
+            "Tracing lines"
+          ],
+          "keywords_ar": [
+            "تحية بالانجليزي",
+            "هلو",
+            "انجليزي اول",
+            "Hello"
+          ],
+          "keywords_en": [
+            "hello",
+            "greetings",
+            "grade 1 English",
+            "unit 1"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 5,
+          "end_page": 5,
+          "summary_ar": "الاستماع والقول والتوصيل في وحدة التحية، مع تتبع الأشكال وأنشودة.",
+          "summary_en": "Listening, saying and matching in the greetings unit, with tracing and a song.",
+          "key_ideas_ar": [
+            "الاستماع والتوصيل",
+            "تتبع الأشكال",
+            "أنشودة التحية"
+          ],
+          "key_ideas_en": [
+            "Listen and match",
+            "Tracing shapes",
+            "Greeting song"
+          ],
+          "keywords_ar": [
+            "تحية",
+            "أنشودة انجليزي",
+            "توصيل",
+            "Hello"
+          ],
+          "keywords_en": [
+            "hello",
+            "song",
+            "listen and match",
+            "greetings"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 6,
+          "end_page": 6,
+          "summary_ar": "مراجعة التحية والتعارف بالاستماع والقول وتتبع الأشكال وإيجادها.",
+          "summary_en": "Review of greetings through listening, saying, tracing and finding.",
+          "key_ideas_ar": [
+            "التحية والتعارف",
+            "الاستماع والتكرار",
+            "تتبع وإيجاد"
+          ],
+          "key_ideas_en": [
+            "Greetings",
+            "Listen and repeat",
+            "Trace and find"
+          ],
+          "keywords_ar": [
+            "تحية",
+            "تعارف",
+            "مراجعة الوحدة الأولى"
+          ],
+          "keywords_en": [
+            "hello",
+            "greetings review",
+            "unit 1"
+          ],
+          "summary_low_confidence": true
+        }
+      ],
+      "end_page": 6
+    },
+    {
+      "number": 2,
+      "title": "Let’s eat!",
+      "title_en": "Let’s eat!",
+      "start_page": 7,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 7,
+          "end_page": 7,
+          "summary_ar": "كلمات الطعام وكتابة الأرقام 1 و2 و3 بالإنجليزية.",
+          "summary_en": "Food words and writing the numbers 1, 2 and 3 in English.",
+          "key_ideas_ar": [
+            "كلمات طعام",
+            "كتابة الأرقام 1-3",
+            "الاستماع والتوصيل"
+          ],
+          "key_ideas_en": [
+            "Food words",
+            "Writing numbers 1-3",
+            "Listen and match"
+          ],
+          "keywords_ar": [
+            "أرقام انجليزي",
+            "طعام",
+            "1 2 3",
+            "one two three"
+          ],
+          "keywords_en": [
+            "food",
+            "numbers 1-3",
+            "one two three",
+            "let's eat"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 8,
+          "end_page": 8,
+          "summary_ar": "الاستماع وكتابة الأرقام وتوصيلها بالطعام المناسب.",
+          "summary_en": "Listening and writing numbers and matching them with food.",
+          "key_ideas_ar": [
+            "إيجاد الصور وقولها",
+            "كتابة الأرقام بالاستماع",
+            "التوصيل"
+          ],
+          "key_ideas_en": [
+            "Find and say",
+            "Listen and write numbers",
+            "Matching"
+          ],
+          "keywords_ar": [
+            "أرقام",
+            "طعام",
+            "كتابة الأرقام"
+          ],
+          "keywords_en": [
+            "numbers",
+            "food",
+            "listen and write"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 9,
+          "end_page": 9,
+          "summary_ar": "عدّ الأشياء حتى 3 وكتابة العدد وتتبّع الكلمات والتوصيل.",
+          "summary_en": "Counting objects up to 3, writing the number, tracing and matching.",
+          "key_ideas_ar": [
+            "العد حتى 3",
+            "كتابة العدد",
+            "التتبع والتوصيل"
+          ],
+          "key_ideas_en": [
+            "Counting to 3",
+            "Writing the number",
+            "Trace and match"
+          ],
+          "keywords_ar": [
+            "عد",
+            "أرقام",
+            "طعام",
+            "count"
+          ],
+          "keywords_en": [
+            "count",
+            "numbers",
+            "trace and match"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 9
+    },
+    {
+      "number": 3,
+      "title": "Animals",
+      "title_en": "Animals",
+      "start_page": 10,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 10,
+          "end_page": 10,
+          "summary_ar": "أسماء الحيوانات وكتابة الأرقام 4 و5 و6.",
+          "summary_en": "Animal names and writing the numbers 4, 5 and 6.",
+          "key_ideas_ar": [
+            "أسماء حيوانات",
+            "كتابة الأرقام 4-6"
+          ],
+          "key_ideas_en": [
+            "Animal names",
+            "Writing numbers 4-6"
+          ],
+          "keywords_ar": [
+            "حيوانات بالانجليزي",
+            "أرقام 4 5 6",
+            "animals"
+          ],
+          "keywords_en": [
+            "animals",
+            "numbers 4-6",
+            "four five six"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 11,
+          "end_page": 11,
+          "summary_ar": "قول أسماء الحيوانات وعدّها وكتابة الأرقام 4 إلى 6.",
+          "summary_en": "Saying animal names, counting them and writing numbers 4 to 6.",
+          "key_ideas_ar": [
+            "قول وكتابة",
+            "العد وتتبع الأرقام"
+          ],
+          "key_ideas_en": [
+            "Say and write",
+            "Count and trace numbers"
+          ],
+          "keywords_ar": [
+            "حيوانات",
+            "عد",
+            "أرقام"
+          ],
+          "keywords_en": [
+            "animals",
+            "count",
+            "numbers"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 12,
+          "end_page": 12,
+          "summary_ar": "الاستماع والاختيار، وإكمال تسلسل الأرقام من 1 إلى 6.",
+          "summary_en": "Listening and circling, and completing the number sequence 1 to 6.",
+          "key_ideas_ar": [
+            "الاستماع والاختيار",
+            "إكمال تسلسل الأرقام 1-6"
+          ],
+          "key_ideas_en": [
+            "Listen and circle",
+            "Completing numbers 1-6"
+          ],
+          "keywords_ar": [
+            "تسلسل أرقام",
+            "حيوانات",
+            "مراجعة"
+          ],
+          "keywords_en": [
+            "number sequence",
+            "animals",
+            "listen and circle"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 12
+    },
+    {
+      "number": 4,
+      "title": "My body",
+      "title_en": "My body",
+      "start_page": 13,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 13,
+          "end_page": 13,
+          "summary_ar": "أجزاء الجسم بالإنجليزية وكتابة الأرقام 7 و8 و9 و10.",
+          "summary_en": "Parts of the body in English and writing the numbers 7, 8, 9 and 10.",
+          "key_ideas_ar": [
+            "أجزاء الجسم",
+            "كتابة الأرقام 7-10"
+          ],
+          "key_ideas_en": [
+            "Body parts",
+            "Writing numbers 7-10"
+          ],
+          "keywords_ar": [
+            "أجزاء الجسم بالانجليزي",
+            "أرقام 7 8 9 10",
+            "جسمي"
+          ],
+          "keywords_en": [
+            "body parts",
+            "my body",
+            "numbers 7-10"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 14,
+          "end_page": 14,
+          "summary_ar": "تلوين أجزاء الجسم وقولها والاستماع والكتابة، مع أنشودة.",
+          "summary_en": "Colouring and naming body parts, listening and writing, with a song.",
+          "key_ideas_ar": [
+            "تسمية أجزاء الجسم",
+            "الاستماع والكتابة",
+            "أنشودة"
+          ],
+          "key_ideas_en": [
+            "Naming body parts",
+            "Listen and write",
+            "Song"
+          ],
+          "keywords_ar": [
+            "جسمي",
+            "أجزاء الجسم",
+            "أنشودة"
+          ],
+          "keywords_en": [
+            "my body",
+            "body parts",
+            "song"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 15,
+          "end_page": 27,
+          "summary_ar": "إكمال الأرقام وعدّ الأشياء حتى 10، ومراجعة الوحدات 1-4.",
+          "summary_en": "Completing numbers and counting objects up to 10, with a review of units 1-4.",
+          "key_ideas_ar": [
+            "العد حتى 10",
+            "إكمال الأرقام",
+            "مراجعة"
+          ],
+          "key_ideas_en": [
+            "Counting to 10",
+            "Completing numbers",
+            "Review"
+          ],
+          "keywords_ar": [
+            "عد حتى 10",
+            "أرقام",
+            "مراجعة"
+          ],
+          "keywords_en": [
+            "count to 10",
+            "numbers",
+            "review units 1-4"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 27
+    },
+    {
+      "number": 5,
+      "title": "My classroom",
+      "title_en": "My classroom",
+      "start_page": 28,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 28,
+          "end_page": 28,
+          "summary_ar": "أدوات الصف بالإنجليزية وكتابة الحرفين a وc.",
+          "summary_en": "Classroom objects in English and writing the letters a and c.",
+          "key_ideas_ar": [
+            "أدوات الصف",
+            "كتابة حرف a وc"
+          ],
+          "key_ideas_en": [
+            "Classroom objects",
+            "Writing a and c"
+          ],
+          "keywords_ar": [
+            "أدوات المدرسة بالانجليزي",
+            "حرف a",
+            "حرف c"
+          ],
+          "keywords_en": [
+            "classroom",
+            "letter a",
+            "letter c",
+            "school things"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 29,
+          "end_page": 29,
+          "summary_ar": "السؤال \"What's this?\" والإجابة \"It's a bag\" عن أدوات الصف.",
+          "summary_en": "Asking \"What's this?\" and answering \"It's a bag\" about classroom objects.",
+          "key_ideas_ar": [
+            "سؤال What's this",
+            "الإجابة It's a ...",
+            "كتابة كلمات"
+          ],
+          "key_ideas_en": [
+            "Asking What's this?",
+            "Answering It's a ...",
+            "Writing words"
+          ],
+          "keywords_ar": [
+            "ما هذا بالانجليزي",
+            "أدوات الصف",
+            "حقيبة"
+          ],
+          "keywords_en": [
+            "what's this",
+            "it's a bag",
+            "classroom"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 30,
+          "end_page": 30,
+          "summary_ar": "عدّ أدوات الصف وكتابة العدد والتوصيل.",
+          "summary_en": "Counting classroom objects, writing the number and matching.",
+          "key_ideas_ar": [
+            "العد والكتابة",
+            "التفكير والتوصيل"
+          ],
+          "key_ideas_en": [
+            "Count and write",
+            "Think and match"
+          ],
+          "keywords_ar": [
+            "عد",
+            "أدوات الصف",
+            "توصيل"
+          ],
+          "keywords_en": [
+            "count",
+            "classroom",
+            "match"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 30
+    },
+    {
+      "number": 6,
+      "title": "My family",
+      "title_en": "My family",
+      "start_page": 31,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 31,
+          "end_page": 31,
+          "summary_ar": "أفراد العائلة بالإنجليزية وكتابة الحرفين e وo.",
+          "summary_en": "Family members in English and writing the letters e and o.",
+          "key_ideas_ar": [
+            "أفراد العائلة",
+            "كتابة حرف e وo"
+          ],
+          "key_ideas_en": [
+            "Family members",
+            "Writing e and o"
+          ],
+          "keywords_ar": [
+            "العائلة بالانجليزي",
+            "حرف e",
+            "حرف o"
+          ],
+          "keywords_en": [
+            "family",
+            "letter e",
+            "letter o"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 32,
+          "end_page": 32,
+          "summary_ar": "السؤال \"Who's this?\" والإجابة \"This is ...\" والتمييز بين الحروف a c e o.",
+          "summary_en": "Asking \"Who's this?\", answering \"This is ...\", and telling apart the letters a, c, e, o.",
+          "key_ideas_ar": [
+            "سؤال Who's this",
+            "This is ...",
+            "مطابقة الحروف"
+          ],
+          "key_ideas_en": [
+            "Asking Who's this?",
+            "This is ...",
+            "Matching letters"
+          ],
+          "keywords_ar": [
+            "من هذا بالانجليزي",
+            "عائلتي",
+            "حروف"
+          ],
+          "keywords_en": [
+            "who's this",
+            "this is",
+            "family",
+            "letters"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 33,
+          "end_page": 33,
+          "summary_ar": "تقديم أفراد العائلة مثل \"This is my mum\" ومراجعة الحروف.",
+          "summary_en": "Introducing family members such as \"This is my mum\" and reviewing letters.",
+          "key_ideas_ar": [
+            "تقديم أفراد العائلة",
+            "مراجعة الحروف"
+          ],
+          "key_ideas_en": [
+            "Introducing family",
+            "Reviewing letters"
+          ],
+          "keywords_ar": [
+            "عائلتي",
+            "أمي بالانجليزي",
+            "مراجعة"
+          ],
+          "keywords_en": [
+            "my family",
+            "this is my mum",
+            "review"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 33
+    },
+    {
+      "number": 7,
+      "title": "Let’s drink!",
+      "title_en": "Let’s drink!",
+      "start_page": 34,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 34,
+          "end_page": 34,
+          "summary_ar": "المشروبات بالإنجليزية وكتابة الحروف d وg وq.",
+          "summary_en": "Drinks in English and writing the letters d, g and q.",
+          "key_ideas_ar": [
+            "أسماء مشروبات",
+            "كتابة d وg وq"
+          ],
+          "key_ideas_en": [
+            "Drink names",
+            "Writing d, g, q"
+          ],
+          "keywords_ar": [
+            "مشروبات بالانجليزي",
+            "حرف d",
+            "حرف g",
+            "حرف q"
+          ],
+          "keywords_en": [
+            "drinks",
+            "letter d",
+            "letter g",
+            "letter q"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 35,
+          "end_page": 35,
+          "summary_ar": "السؤال \"What's this?\" والإجابة \"It's apple juice\" ومطابقة الحروف.",
+          "summary_en": "Asking \"What's this?\", answering \"It's apple juice\", and matching letters.",
+          "key_ideas_ar": [
+            "What's this? It's ...",
+            "مطابقة الحروف"
+          ],
+          "key_ideas_en": [
+            "What's this? It's ...",
+            "Matching letters"
+          ],
+          "keywords_ar": [
+            "عصير",
+            "ما هذا",
+            "مشروبات"
+          ],
+          "keywords_en": [
+            "juice",
+            "what's this",
+            "drinks"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 36,
+          "end_page": 42,
+          "summary_ar": "التوصيل والعد حتى 10 ومراجعة الوحدات 5-7.",
+          "summary_en": "Matching and counting up to 10, with a review of units 5-7.",
+          "key_ideas_ar": [
+            "العد والتوصيل",
+            "مراجعة"
+          ],
+          "key_ideas_en": [
+            "Count and match",
+            "Review"
+          ],
+          "keywords_ar": [
+            "عد",
+            "مراجعة",
+            "مشروبات"
+          ],
+          "keywords_en": [
+            "count and match",
+            "review",
+            "drinks"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 42
+    },
+    {
+      "number": 8,
+      "title": "Let’s play!",
+      "title_en": "Let’s play!",
+      "start_page": 43,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 43,
+          "end_page": 43,
+          "summary_ar": "الألعاب بالإنجليزية والسؤال \"Where's my kite?\" والرد \"Here! Thank you.\"",
+          "summary_en": "Toys in English, asking \"Where's my kite?\" and replying \"Here! Thank you.\"",
+          "key_ideas_ar": [
+            "أسماء الألعاب",
+            "سؤال Where's my ...",
+            "قول شكرًا"
+          ],
+          "key_ideas_en": [
+            "Toy names",
+            "Asking Where's my ...?",
+            "Saying thank you"
+          ],
+          "keywords_ar": [
+            "ألعاب بالانجليزي",
+            "طائرة ورقية",
+            "أين"
+          ],
+          "keywords_en": [
+            "toys",
+            "kite",
+            "where's my",
+            "thank you"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 44,
+          "end_page": 44,
+          "summary_ar": "أسماء الألعاب وأصوات حروفها الأولى مثل kite وyo-yo وballoon وdoll وball.",
+          "summary_en": "Toy names and their first letter sounds: kite, yo-yo, balloon, doll, ball.",
+          "key_ideas_ar": [
+            "أسماء الألعاب",
+            "الحرف الأول للكلمة"
+          ],
+          "key_ideas_en": [
+            "Toy names",
+            "First letter of a word"
+          ],
+          "keywords_ar": [
+            "ألعاب",
+            "دمية",
+            "كرة",
+            "بالون"
+          ],
+          "keywords_en": [
+            "toys",
+            "doll",
+            "ball",
+            "balloon"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 45,
+          "end_page": 45,
+          "summary_ar": "عدّ الألعاب وجمع الكلمات مثل kites وdolls وقراءتها وكتابتها.",
+          "summary_en": "Counting toys and plural words such as kites and dolls, reading and writing them.",
+          "key_ideas_ar": [
+            "العد",
+            "الجمع بإضافة s",
+            "القراءة والكتابة"
+          ],
+          "key_ideas_en": [
+            "Counting",
+            "Plurals with s",
+            "Reading and writing"
+          ],
+          "keywords_ar": [
+            "جمع بالانجليزي",
+            "ألعاب",
+            "عد"
+          ],
+          "keywords_en": [
+            "plurals",
+            "toys",
+            "count"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 45
+    },
+    {
+      "number": 9,
+      "title": "Transport",
+      "title_en": "Transport",
+      "start_page": 46,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 46,
+          "end_page": 46,
+          "summary_ar": "وسائل المواصلات بالإنجليزية وكتابة الحروف i وl وt.",
+          "summary_en": "Means of transport in English and writing the letters i, l and t.",
+          "key_ideas_ar": [
+            "وسائل المواصلات",
+            "كتابة i وl وt"
+          ],
+          "key_ideas_en": [
+            "Transport",
+            "Writing i, l, t"
+          ],
+          "keywords_ar": [
+            "مواصلات بالانجليزي",
+            "سيارة",
+            "حرف t"
+          ],
+          "keywords_en": [
+            "transport",
+            "car",
+            "letter t",
+            "letter i"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 47,
+          "end_page": 47,
+          "summary_ar": "السؤال \"How many?\" وعدّ المركبات وجمعها وكتابة الناتج.",
+          "summary_en": "Asking \"How many?\", counting vehicles, adding and writing the answer.",
+          "key_ideas_ar": [
+            "سؤال How many",
+            "الجمع البسيط"
+          ],
+          "key_ideas_en": [
+            "Asking How many?",
+            "Simple addition"
+          ],
+          "keywords_ar": [
+            "كم عدد",
+            "جمع",
+            "مواصلات"
+          ],
+          "keywords_en": [
+            "how many",
+            "adding",
+            "transport"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 48,
+          "end_page": 48,
+          "summary_ar": "كتابة كلمات المواصلات: car وbus وtaxi وvan وbike.",
+          "summary_en": "Writing transport words: car, bus, taxi, van, bike.",
+          "key_ideas_ar": [
+            "إكمال الكلمات",
+            "كلمات المواصلات"
+          ],
+          "key_ideas_en": [
+            "Completing words",
+            "Transport words"
+          ],
+          "keywords_ar": [
+            "باص",
+            "تاكسي",
+            "دراجة",
+            "مواصلات"
+          ],
+          "keywords_en": [
+            "car",
+            "bus",
+            "taxi",
+            "bike",
+            "van"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 48
+    },
+    {
+      "number": 10,
+      "title": "Colours",
+      "title_en": "Colours",
+      "start_page": 49,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 49,
+          "end_page": 49,
+          "summary_ar": "الألوان بالإنجليزية والسؤال \"What colour?\" وكتابة الحروف b وh وp.",
+          "summary_en": "Colours in English, asking \"What colour?\" and writing the letters b, h and p.",
+          "key_ideas_ar": [
+            "أسماء الألوان",
+            "سؤال What colour",
+            "كتابة b وh وp"
+          ],
+          "key_ideas_en": [
+            "Colour names",
+            "Asking What colour?",
+            "Writing b, h, p"
+          ],
+          "keywords_ar": [
+            "الألوان بالانجليزي",
+            "ما اللون",
+            "حرف b"
+          ],
+          "keywords_en": [
+            "colours",
+            "what colour",
+            "letter b",
+            "letter p"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 50,
+          "end_page": 50,
+          "summary_ar": "الألوان وكلمات تبدأ بحروف مثل v وb وu وw وr.",
+          "summary_en": "Colours and words that begin with letters such as v, b, u, w and r.",
+          "key_ideas_ar": [
+            "الحرف الأول للكلمة",
+            "الألوان"
+          ],
+          "key_ideas_en": [
+            "First letter of a word",
+            "Colours"
+          ],
+          "keywords_ar": [
+            "ألوان",
+            "أبيض",
+            "أحمر",
+            "حروف"
+          ],
+          "keywords_en": [
+            "colours",
+            "white",
+            "red",
+            "first letter"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 51,
+          "end_page": 54,
+          "summary_ar": "قراءة عبارات مثل \"blue book\" وتلوينها، ومراجعة الوحدات 8-10.",
+          "summary_en": "Reading phrases like \"blue book\" and colouring them, with a review of units 8-10.",
+          "key_ideas_ar": [
+            "قراءة لون مع اسم",
+            "التلوين",
+            "مراجعة"
+          ],
+          "key_ideas_en": [
+            "Reading colour + noun",
+            "Colouring",
+            "Review"
+          ],
+          "keywords_ar": [
+            "ألوان",
+            "قراءة",
+            "مراجعة"
+          ],
+          "keywords_en": [
+            "colours",
+            "read and colour",
+            "review"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 54
+    },
+    {
+      "number": 11,
+      "title": "My clothes",
+      "title_en": "My clothes",
+      "start_page": 55,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 55,
+          "end_page": 55,
+          "summary_ar": "الملابس بالإنجليزية وكتابة الحروف m وn وr.",
+          "summary_en": "Clothes in English and writing the letters m, n and r.",
+          "key_ideas_ar": [
+            "أسماء الملابس",
+            "كتابة m وn وr"
+          ],
+          "key_ideas_en": [
+            "Clothes words",
+            "Writing m, n, r"
+          ],
+          "keywords_ar": [
+            "ملابس بالانجليزي",
+            "حرف m",
+            "حرف n"
+          ],
+          "keywords_en": [
+            "clothes",
+            "letter m",
+            "letter n",
+            "letter r"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 56,
+          "end_page": 56,
+          "summary_ar": "أسماء الملابس مثل jeans وskirt وdress وshoes وshorts وt-shirt.",
+          "summary_en": "Clothes words such as jeans, skirt, dress, shoes, shorts and t-shirt.",
+          "key_ideas_ar": [
+            "أسماء الملابس",
+            "الحرف الأول"
+          ],
+          "key_ideas_en": [
+            "Clothes words",
+            "First letters"
+          ],
+          "keywords_ar": [
+            "ملابس",
+            "حذاء",
+            "فستان",
+            "قميص"
+          ],
+          "keywords_en": [
+            "clothes",
+            "shoes",
+            "dress",
+            "t-shirt"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 57,
+          "end_page": 57,
+          "summary_ar": "قراءة وصف الملابس بالألوان وتلوينها مثل \"blue jeans\".",
+          "summary_en": "Reading descriptions of clothes with colours and colouring them, like \"blue jeans\".",
+          "key_ideas_ar": [
+            "وصف الملابس بالألوان",
+            "القراءة والتلوين"
+          ],
+          "key_ideas_en": [
+            "Describing clothes by colour",
+            "Read and colour"
+          ],
+          "keywords_ar": [
+            "ملابس",
+            "ألوان",
+            "قراءة"
+          ],
+          "keywords_en": [
+            "clothes",
+            "colours",
+            "read and colour"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 57
+    },
+    {
+      "number": 12,
+      "title": "My bedroom",
+      "title_en": "My bedroom",
+      "start_page": 58,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 58,
+          "end_page": 58,
+          "summary_ar": "أثاث غرفة النوم والسؤال \"What's this? It's a bed\" وكتابة v وw وx.",
+          "summary_en": "Bedroom furniture, \"What's this? It's a bed\", and writing v, w and x.",
+          "key_ideas_ar": [
+            "أثاث غرفة النوم",
+            "كتابة v وw وx"
+          ],
+          "key_ideas_en": [
+            "Bedroom objects",
+            "Writing v, w, x"
+          ],
+          "keywords_ar": [
+            "غرفة النوم بالانجليزي",
+            "سرير",
+            "حرف x"
+          ],
+          "keywords_en": [
+            "bedroom",
+            "bed",
+            "letter w",
+            "letter x"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 59,
+          "end_page": 59,
+          "summary_ar": "حروف الجر in وon وunder والسؤال \"Where's the ...?\"",
+          "summary_en": "The prepositions in, on and under and asking \"Where's the ...?\"",
+          "key_ideas_ar": [
+            "حروف الجر in on under",
+            "سؤال Where"
+          ],
+          "key_ideas_en": [
+            "Prepositions in, on, under",
+            "Asking Where?"
+          ],
+          "keywords_ar": [
+            "أين",
+            "حروف الجر",
+            "في على تحت"
+          ],
+          "keywords_en": [
+            "in on under",
+            "prepositions",
+            "where is"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 60,
+          "end_page": 60,
+          "summary_ar": "قراءة in وon وunder وتوصيلها بالصور، والعد والجمع.",
+          "summary_en": "Reading in, on and under and matching them to pictures, plus counting and adding.",
+          "key_ideas_ar": [
+            "حروف الجر",
+            "العد والجمع"
+          ],
+          "key_ideas_en": [
+            "Prepositions",
+            "Counting and adding"
+          ],
+          "keywords_ar": [
+            "في على تحت",
+            "جمع",
+            "مراجعة"
+          ],
+          "keywords_en": [
+            "prepositions",
+            "counting",
+            "under"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 60
+    },
+    {
+      "number": 13,
+      "title": "In my country",
+      "title_en": "In my country",
+      "start_page": 61,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 61,
+          "end_page": 61,
+          "summary_ar": "أشياء من بلدي مثل التين والزيتون، وكتابة الحروف u وy وj.",
+          "summary_en": "Things from my country such as figs and olives, and writing u, y and j.",
+          "key_ideas_ar": [
+            "It's a fig / It's an olive",
+            "كتابة u وy وj"
+          ],
+          "key_ideas_en": [
+            "It's a fig / It's an olive",
+            "Writing u, y, j"
+          ],
+          "keywords_ar": [
+            "تين",
+            "زيتون",
+            "بلدي",
+            "حرف y"
+          ],
+          "keywords_en": [
+            "fig",
+            "olive",
+            "my country",
+            "letter u"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 62,
+          "end_page": 62,
+          "summary_ar": "الصفتان big وsmall، والعد وكتابة الناتج.",
+          "summary_en": "The adjectives big and small, counting and writing the answer.",
+          "key_ideas_ar": [
+            "كبير وصغير",
+            "العد والجمع"
+          ],
+          "key_ideas_en": [
+            "Big and small",
+            "Counting and adding"
+          ],
+          "keywords_ar": [
+            "كبير صغير بالانجليزي",
+            "عد",
+            "صفات"
+          ],
+          "keywords_en": [
+            "big",
+            "small",
+            "count"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 63,
+          "end_page": 63,
+          "summary_ar": "الاستماع والاختيار وتوصيل الصور بالكلمتين big وsmall.",
+          "summary_en": "Listening and circling, and matching pictures with big and small.",
+          "key_ideas_ar": [
+            "الاستماع والاختيار",
+            "كبير/صغير"
+          ],
+          "key_ideas_en": [
+            "Listen and circle",
+            "Big / small"
+          ],
+          "keywords_ar": [
+            "كبير",
+            "صغير",
+            "مراجعة"
+          ],
+          "keywords_en": [
+            "big small",
+            "match",
+            "review"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 63
+    },
+    {
+      "number": 14,
+      "title": "My friends",
+      "title_en": "My friends",
+      "start_page": 64,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 64,
+          "end_page": 64,
+          "summary_ar": "وصف الأصدقاء بـ tall وshort مثل \"He's tall\"، وكتابة f وk وs وz.",
+          "summary_en": "Describing friends as tall or short, like \"He's tall\", and writing f, k, s and z.",
+          "key_ideas_ar": [
+            "He's / I'm tall/short",
+            "كتابة f وk وs وz"
+          ],
+          "key_ideas_en": [
+            "He's / I'm tall/short",
+            "Writing f, k, s, z"
+          ],
+          "keywords_ar": [
+            "طويل قصير",
+            "أصدقائي",
+            "حرف z"
+          ],
+          "keywords_en": [
+            "tall",
+            "short",
+            "my friends",
+            "letter s"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 65,
+          "end_page": 65,
+          "summary_ar": "تنفيذ أوامر مثل Stand up وSit down وJump.",
+          "summary_en": "Following commands such as Stand up, Sit down and Jump.",
+          "key_ideas_ar": [
+            "الأوامر",
+            "الاستماع والتنفيذ"
+          ],
+          "key_ideas_en": [
+            "Commands",
+            "Listen and do"
+          ],
+          "keywords_ar": [
+            "قف",
+            "اجلس",
+            "أوامر بالانجليزي"
+          ],
+          "keywords_en": [
+            "stand up",
+            "sit down",
+            "commands"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 66,
+          "end_page": 70,
+          "summary_ar": "تقديم صديق \"This is my friend\" واستخدام he وshe، ومراجعة الوحدات 11-14.",
+          "summary_en": "Introducing a friend (\"This is my friend\"), using he and she, with a review of units 11-14.",
+          "key_ideas_ar": [
+            "This is my friend",
+            "he وshe",
+            "مراجعة"
+          ],
+          "key_ideas_en": [
+            "This is my friend",
+            "he and she",
+            "Review"
+          ],
+          "keywords_ar": [
+            "صديقي",
+            "هو هي",
+            "مراجعة"
+          ],
+          "keywords_en": [
+            "my friend",
+            "he she",
+            "review"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 70
+    }
+  ]
+}

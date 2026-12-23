@@ -1,0 +1,561 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 3,
+  "track": null,
+  "section": "الصف الثالث",
+  "subject": "العلوم والحياة",
+  "subject_en": "Science and Life",
+  "language": "ar",
+  "book_title": "العلوم والحياة - الرزمة التعليمية (الصف الثالث)",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/storage/app/gaza/subjects/%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D9%88%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D8%A9%20%D9%A3%20%D9%88%D8%AD%D8%AF%D8%A7%D8%AA%20%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9%20%D8%BA%D8%B2%D8%A9.pdf",
+  "pdf": "gaza/الصف الثالث/01 العلوم والحياة.pdf",
+  "page_count": 94,
+  "same_book_as": [],
+  "notes": "2024 condensed learning package (year not printed on the cover; same series as the other 2024 packages). Printed page = PDF page - 2. Each unit ends with unit questions (أسئلة الوحدة).",
+  "units": [
+    {
+      "number": 1,
+      "title": "النباتات",
+      "title_en": "Plants",
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "أجزاء النبات ووظائفها",
+          "title_en": "Plant parts and their functions",
+          "start_page": 5,
+          "end_page": 10,
+          "summary_ar": "أجزاء النبات (الجذر والساق والأوراق والأزهار والثمار) ووظيفة كل جزء، من خلال أنشطة في الحديقة.",
+          "summary_en": "Plant parts (root, stem, leaves, flowers, fruits) and what each does, through garden activities.",
+          "key_ideas_ar": [
+            "وظائف الجذر",
+            "وظائف الساق والأوراق",
+            "الأزهار والثمار"
+          ],
+          "key_ideas_en": [
+            "Functions of the root",
+            "Stem and leaves",
+            "Flowers and fruits"
+          ],
+          "keywords_ar": [
+            "أجزاء النبات",
+            "الجذر",
+            "الساق",
+            "وظائف النبات"
+          ],
+          "keywords_en": [
+            "plant parts",
+            "root",
+            "stem",
+            "leaves"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "البذور",
+          "title_en": "Seeds",
+          "start_page": 11,
+          "end_page": 15,
+          "summary_ar": "صفات البذور واختلافها في الشكل واللون والحجم، وطرق انتشارها.",
+          "summary_en": "Features of seeds, how they differ in shape, colour and size, and how they spread.",
+          "key_ideas_ar": [
+            "صفات البذور",
+            "تنوع البذور",
+            "انتشار البذور"
+          ],
+          "key_ideas_en": [
+            "Seed features",
+            "Variety of seeds",
+            "Seed dispersal"
+          ],
+          "keywords_ar": [
+            "البذور",
+            "انتشار البذور",
+            "صفات البذور"
+          ],
+          "keywords_en": [
+            "seeds",
+            "seed dispersal",
+            "seed features"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "الإنبات وشروطه",
+          "title_en": "Germination and its conditions",
+          "start_page": 16,
+          "end_page": 21,
+          "summary_ar": "تركيب البذرة وإنباتها والشروط اللازمة لذلك كالماء والهواء والحرارة المناسبة.",
+          "summary_en": "Seed structure, germination, and the conditions it needs such as water, air and suitable temperature.",
+          "key_ideas_ar": [
+            "تركيب البذرة",
+            "مراحل الإنبات",
+            "شروط الإنبات"
+          ],
+          "key_ideas_en": [
+            "Seed structure",
+            "Stages of germination",
+            "Conditions for germination"
+          ],
+          "keywords_ar": [
+            "الإنبات",
+            "شروط الإنبات",
+            "تركيب البذرة",
+            "بذرة الفول"
+          ],
+          "keywords_en": [
+            "germination",
+            "seed structure",
+            "conditions for germination"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "العناية بالنبات",
+          "title_en": "Caring for plants",
+          "start_page": 22,
+          "end_page": 28,
+          "summary_ar": "طرق العناية بالنبات والمحافظة عليه كالري والتسميد وإزالة الأعشاب.",
+          "summary_en": "Ways to care for and protect plants such as watering, fertilising and weeding.",
+          "key_ideas_ar": [
+            "أعمال العناية بالنبات",
+            "المحافظة على النباتات"
+          ],
+          "key_ideas_en": [
+            "Plant care tasks",
+            "Protecting plants"
+          ],
+          "keywords_ar": [
+            "العناية بالنبات",
+            "ري النبات",
+            "المحافظة على النبات"
+          ],
+          "keywords_en": [
+            "plant care",
+            "watering plants",
+            "protecting plants"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 28
+    },
+    {
+      "number": 2,
+      "title": "الأرض وثرواتها",
+      "title_en": "The Earth and its resources",
+      "start_page": 29,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "طبقات الأرض",
+          "title_en": "Layers of the Earth",
+          "start_page": 30,
+          "end_page": 30,
+          "summary_ar": "طبقات الأرض الثلاث: القشرة الأرضية والستار (الوشاح) واللب.",
+          "summary_en": "The three layers of the Earth: crust, mantle and core.",
+          "key_ideas_ar": [
+            "القشرة الأرضية",
+            "الستار (الوشاح)",
+            "اللب"
+          ],
+          "key_ideas_en": [
+            "Crust",
+            "Mantle",
+            "Core"
+          ],
+          "keywords_ar": [
+            "طبقات الأرض",
+            "القشرة الأرضية",
+            "اللب"
+          ],
+          "keywords_en": [
+            "layers of the Earth",
+            "crust",
+            "mantle",
+            "core"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "مكونات القشرة الأرضية",
+          "title_en": "Components of the Earth's crust",
+          "start_page": 31,
+          "end_page": 32,
+          "summary_ar": "مكونات القشرة الأرضية: اليابسة والماء، وتمثيلها على الخريطة بالألوان.",
+          "summary_en": "Components of the Earth's crust: land and water, and showing them on a map with colours.",
+          "key_ideas_ar": [
+            "اليابسة",
+            "المسطحات المائية",
+            "نسبة الماء إلى اليابسة"
+          ],
+          "key_ideas_en": [
+            "Land",
+            "Water bodies",
+            "Ratio of water to land"
+          ],
+          "keywords_ar": [
+            "مكونات القشرة الأرضية",
+            "اليابسة والماء",
+            "الخريطة"
+          ],
+          "keywords_en": [
+            "Earth's crust",
+            "land and water",
+            "map"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "الثروات الطبيعية",
+          "title_en": "Natural resources",
+          "start_page": 33,
+          "end_page": 37,
+          "summary_ar": "الثروات الطبيعية وأنواعها (متجددة وغير متجددة) والفرق بينها وبين الثروات الصناعية.",
+          "summary_en": "Natural resources, their types (renewable and non-renewable), and how they differ from man-made resources.",
+          "key_ideas_ar": [
+            "الثروات الطبيعية والصناعية",
+            "الثروات المتجددة وغير المتجددة",
+            "المحافظة على الثروات"
+          ],
+          "key_ideas_en": [
+            "Natural vs man-made resources",
+            "Renewable and non-renewable",
+            "Conserving resources"
+          ],
+          "keywords_ar": [
+            "الثروات الطبيعية",
+            "ثروات متجددة",
+            "ثروات غير متجددة"
+          ],
+          "keywords_en": [
+            "natural resources",
+            "renewable",
+            "non-renewable"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "دورة الماء في الطبيعة",
+          "title_en": "The water cycle",
+          "start_page": 38,
+          "end_page": 46,
+          "summary_ar": "دورة الماء في الطبيعة: التبخر والتكاثف والهطول، من خلال تجارب.",
+          "summary_en": "The water cycle: evaporation, condensation and precipitation, through experiments.",
+          "key_ideas_ar": [
+            "التبخر",
+            "التكاثف",
+            "الهطول"
+          ],
+          "key_ideas_en": [
+            "Evaporation",
+            "Condensation",
+            "Precipitation"
+          ],
+          "keywords_ar": [
+            "دورة الماء",
+            "التبخر",
+            "التكاثف",
+            "المطر"
+          ],
+          "keywords_en": [
+            "water cycle",
+            "evaporation",
+            "condensation",
+            "rain"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 46
+    },
+    {
+      "number": 3,
+      "title": "التكيف في الكائنات الحية",
+      "title_en": "Adaptation in living things",
+      "start_page": 47,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "البيئات",
+          "title_en": "Environments",
+          "start_page": 48,
+          "end_page": 51,
+          "summary_ar": "مفهوم البيئة ومكوناتها الحية وغير الحية، والتفاعل بينها.",
+          "summary_en": "The concept of an environment, its living and non-living parts, and how they interact.",
+          "key_ideas_ar": [
+            "مفهوم البيئة",
+            "المكونات الحية وغير الحية",
+            "أنواع البيئات"
+          ],
+          "key_ideas_en": [
+            "What an environment is",
+            "Living and non-living parts",
+            "Types of environments"
+          ],
+          "keywords_ar": [
+            "البيئة",
+            "مكونات البيئة",
+            "بيئات"
+          ],
+          "keywords_en": [
+            "environment",
+            "habitat",
+            "living and non-living"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "التكيف",
+          "title_en": "Adaptation",
+          "start_page": 52,
+          "end_page": 53,
+          "summary_ar": "مفهوم التكيف وكيف تحافظ الكائنات على حياتها في بيئتها، مثل الفقمة في البيئة الباردة.",
+          "summary_en": "What adaptation is and how living things survive in their environment, like the seal in cold places.",
+          "key_ideas_ar": [
+            "مفهوم التكيف",
+            "أمثلة على التكيف"
+          ],
+          "key_ideas_en": [
+            "What adaptation is",
+            "Examples of adaptation"
+          ],
+          "keywords_ar": [
+            "التكيف",
+            "الفقمة",
+            "تكيف الكائنات الحية"
+          ],
+          "keywords_en": [
+            "adaptation",
+            "seal",
+            "animal adaptation"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "التكيف عند النباتات",
+          "title_en": "Adaptation in plants",
+          "start_page": 54,
+          "end_page": 57,
+          "summary_ar": "تكيف النباتات مع بيئاتها مثل الصبار في البيئة الصحراوية.",
+          "summary_en": "How plants adapt to their environments, like cactus in the desert.",
+          "key_ideas_ar": [
+            "تكيف الصبار",
+            "تكيف نباتات البيئات المختلفة"
+          ],
+          "key_ideas_en": [
+            "Cactus adaptations",
+            "Plant adaptations in different environments"
+          ],
+          "keywords_ar": [
+            "تكيف النباتات",
+            "الصبار",
+            "نباتات الصحراء"
+          ],
+          "keywords_en": [
+            "plant adaptation",
+            "cactus",
+            "desert plants"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "التكيف عند الحيوانات",
+          "title_en": "Adaptation in animals",
+          "start_page": 58,
+          "end_page": 64,
+          "summary_ar": "تكيف الحيوانات مع بيئاتها مثل شكل السمكة وزعانفها للسباحة.",
+          "summary_en": "How animals adapt to their environments, like the fish's shape and fins for swimming.",
+          "key_ideas_ar": [
+            "تكيف السمكة",
+            "تكيف حيوانات أخرى"
+          ],
+          "key_ideas_en": [
+            "Fish adaptations",
+            "Other animal adaptations"
+          ],
+          "keywords_ar": [
+            "تكيف الحيوانات",
+            "السمكة",
+            "الزعانف"
+          ],
+          "keywords_en": [
+            "animal adaptation",
+            "fish",
+            "fins"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "التكيف عند الإنسان",
+          "title_en": "Adaptation in humans",
+          "start_page": 65,
+          "end_page": 65,
+          "summary_ar": "كيف يتكيف الإنسان مع ظروف بيئته المختلفة كالملابس والمسكن.",
+          "summary_en": "How humans adapt to different environmental conditions, for example through clothing and housing.",
+          "key_ideas_ar": [
+            "تكيف الإنسان",
+            "أمثلة من الحياة"
+          ],
+          "key_ideas_en": [
+            "Human adaptation",
+            "Everyday examples"
+          ],
+          "keywords_ar": [
+            "تكيف الإنسان",
+            "الملابس",
+            "المسكن"
+          ],
+          "keywords_en": [
+            "human adaptation",
+            "clothing",
+            "shelter"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 6,
+          "title": "أغراض التكيف",
+          "title_en": "Purposes of adaptation",
+          "start_page": 66,
+          "end_page": 73,
+          "summary_ar": "أغراض التكيف عند الكائنات الحية كالحصول على الغذاء والحماية، مثل رقبة الزرافة ولسان الضفدع.",
+          "summary_en": "Purposes of adaptation such as getting food and protection, like the giraffe's neck and the frog's tongue.",
+          "key_ideas_ar": [
+            "التكيف للحصول على الغذاء",
+            "التكيف للحماية",
+            "التكيف للحركة"
+          ],
+          "key_ideas_en": [
+            "Adapting to get food",
+            "Adapting for protection",
+            "Adapting for movement"
+          ],
+          "keywords_ar": [
+            "أغراض التكيف",
+            "التكيف للغذاء",
+            "رقبة الزرافة"
+          ],
+          "keywords_en": [
+            "purposes of adaptation",
+            "adaptation for food",
+            "giraffe neck"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 73
+    },
+    {
+      "number": 4,
+      "title": "المادة والحرارة",
+      "title_en": "Matter and heat",
+      "start_page": 74,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "الخصائص الطبيعية للمواد",
+          "title_en": "Physical properties of materials",
+          "start_page": 75,
+          "end_page": 81,
+          "summary_ar": "الخصائص الطبيعية للمواد كالحجم والصلابة واللون والملمس، والمقارنة بينها.",
+          "summary_en": "Physical properties of materials such as size, hardness, colour and texture, and comparing them.",
+          "key_ideas_ar": [
+            "الحجم",
+            "الصلابة والمرونة",
+            "اللون والملمس"
+          ],
+          "key_ideas_en": [
+            "Size",
+            "Hardness and flexibility",
+            "Colour and texture"
+          ],
+          "keywords_ar": [
+            "خصائص المواد",
+            "الخصائص الطبيعية",
+            "المواد"
+          ],
+          "keywords_en": [
+            "properties of materials",
+            "physical properties",
+            "materials"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "الحرارة وأهميتها",
+          "title_en": "Heat and its importance",
+          "start_page": 82,
+          "end_page": 84,
+          "summary_ar": "الحرارة وأهميتها في حياتنا، والتمييز بين الساخن والبارد.",
+          "summary_en": "Heat and its importance in our lives, and telling hot from cold.",
+          "key_ideas_ar": [
+            "الإحساس بالحرارة",
+            "أهمية الحرارة",
+            "مصادر الحرارة"
+          ],
+          "key_ideas_en": [
+            "Sensing heat",
+            "Importance of heat",
+            "Sources of heat"
+          ],
+          "keywords_ar": [
+            "الحرارة",
+            "ساخن وبارد",
+            "أهمية الحرارة"
+          ],
+          "keywords_en": [
+            "heat",
+            "hot and cold",
+            "sources of heat"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "أثر الحرارة على المواد",
+          "title_en": "Effect of heat on materials",
+          "start_page": 85,
+          "end_page": 94,
+          "summary_ar": "أثر الحرارة على المواد الصلبة والسائلة كالاحتراق والانصهار والتبخر.",
+          "summary_en": "The effect of heat on solids and liquids, such as burning, melting and evaporating.",
+          "key_ideas_ar": [
+            "تغيرات تنتج مادة جديدة كالاحتراق",
+            "الانصهار",
+            "التبخر"
+          ],
+          "key_ideas_en": [
+            "Changes making a new substance like burning",
+            "Melting",
+            "Evaporation"
+          ],
+          "keywords_ar": [
+            "أثر الحرارة",
+            "الانصهار",
+            "الاحتراق"
+          ],
+          "keywords_en": [
+            "effect of heat",
+            "melting",
+            "burning"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 94
+    }
+  ]
+}

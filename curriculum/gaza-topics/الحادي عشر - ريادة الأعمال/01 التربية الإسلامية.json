@@ -1,0 +1,905 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 11,
+  "track": "ريادة الأعمال",
+  "section": "الحادي عشر - ريادة الأعمال",
+  "subject": "التربية الإسلامية",
+  "subject_en": "Islamic Education",
+  "language": "ar",
+  "book_title": "التربية الإسلامية - الرزمة التعليمية (الصف الحادي عشر)",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/m/4118",
+  "pdf": "gaza/الحادي عشر - ريادة الأعمال/01 التربية الإسلامية.pdf",
+  "page_count": 51,
+  "same_book_as": [
+    "gaza/الحادي عشر - علمي/01 التربية الإسلامية.pdf",
+    "gaza/الحادي عشر - العلوم الإنسانية/01 التربية الإسلامية.pdf",
+    "gaza/الحادي عشر - صناعي/01 التربية الإسلامية.pdf"
+  ],
+  "notes": "2024 condensed learning package; the scientific and humanities streams share this book (file listed under the scientific stream). Units are numbered only (no unit titles). Printed page = PDF page - 2.",
+  "units": [
+    {
+      "number": 1,
+      "title": null,
+      "title_en": null,
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "التفسير وأنواعه",
+          "title_en": "Qur'anic exegesis (tafsir) and its types",
+          "start_page": 4,
+          "end_page": 5,
+          "summary_ar": "يتعرف الطالب على معنى علم التفسير وأهميته ومكانته بين العلوم الإسلامية، وعلى أنواع التفسير.",
+          "summary_en": "Students learn what Qur'anic exegesis (tafsir) is, why it matters among Islamic sciences, and its main types.",
+          "key_ideas_ar": [
+            "تعريف التفسير لغة واصطلاحًا",
+            "أهمية علم التفسير",
+            "أنواع التفسير"
+          ],
+          "key_ideas_en": [
+            "Definition of tafsir",
+            "Importance of exegesis",
+            "Types of tafsir"
+          ],
+          "keywords_ar": [
+            "التفسير",
+            "علم التفسير",
+            "أنواع التفسير",
+            "علوم القرآن"
+          ],
+          "keywords_en": [
+            "tafsir",
+            "Qur'anic exegesis",
+            "types of tafsir",
+            "Qur'an sciences"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "سورة الإسراء الآيات (1-10)",
+          "title_en": "Surat al-Isra, verses 1-10",
+          "start_page": 6,
+          "end_page": 6,
+          "summary_ar": "يفسر الطالب الآيات الأولى من سورة الإسراء ويحفظها، ويتعرف على معاني مفرداتها والدروس المستفادة منها.",
+          "summary_en": "Students study and memorise the opening verses (1-10) of Surat al-Isra, learning word meanings and the lessons drawn from them.",
+          "key_ideas_ar": [
+            "معاني المفردات والتراكيب",
+            "المعنى العام للآيات",
+            "حفظ الآيات وتلاوتها"
+          ],
+          "key_ideas_en": [
+            "Meanings of words and phrases",
+            "General meaning of the verses",
+            "Memorising and reciting the verses"
+          ],
+          "keywords_ar": [
+            "سورة الإسراء",
+            "تفسير سورة الإسراء",
+            "حفظ",
+            "آيات 1-10"
+          ],
+          "keywords_en": [
+            "Surat al-Isra",
+            "tafsir of al-Isra",
+            "Qur'an memorisation",
+            "verses 1-10"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "سورة الإسراء الآيات (11-22)",
+          "title_en": "Surat al-Isra, verses 11-22",
+          "start_page": 7,
+          "end_page": 7,
+          "summary_ar": "يفسر الطالب الآيات 11-22 من سورة الإسراء ويحفظها، ويتعرف على معاني مفرداتها كآيتي الليل والنهار ومسؤولية الإنسان عن عمله.",
+          "summary_en": "Students study and memorise verses 11-22 of Surat al-Isra, including word meanings such as the signs of night and day and each person's responsibility for their deeds.",
+          "key_ideas_ar": [
+            "معاني المفردات والتراكيب",
+            "آية الليل والنهار",
+            "مسؤولية الإنسان عن عمله"
+          ],
+          "key_ideas_en": [
+            "Meanings of words and phrases",
+            "Night and day as signs",
+            "Personal responsibility for deeds"
+          ],
+          "keywords_ar": [
+            "سورة الإسراء",
+            "تفسير",
+            "حفظ",
+            "آيات 11-22"
+          ],
+          "keywords_en": [
+            "Surat al-Isra",
+            "tafsir",
+            "memorisation",
+            "verses 11-22"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "العقيدة الإسلامية السمحة",
+          "title_en": "The tolerant Islamic creed",
+          "start_page": 8,
+          "end_page": 8,
+          "summary_ar": "يتعرف الطالب على مفهوم العقيدة الإسلامية السمحة القائمة على أركان الإيمان، وأهم خصائصها كالربانية واليسر.",
+          "summary_en": "Students learn the concept of the tolerant Islamic creed based on the pillars of faith, and its main features such as divine origin and ease.",
+          "key_ideas_ar": [
+            "مفهوم العقيدة السمحة",
+            "أركان الإيمان الستة",
+            "خصائص العقيدة الإسلامية"
+          ],
+          "key_ideas_en": [
+            "Concept of the tolerant creed",
+            "The six pillars of faith",
+            "Features of Islamic creed"
+          ],
+          "keywords_ar": [
+            "العقيدة الإسلامية",
+            "العقيدة السمحة",
+            "أركان الإيمان",
+            "خصائص العقيدة"
+          ],
+          "keywords_en": [
+            "Islamic creed",
+            "aqida",
+            "pillars of faith",
+            "features of creed"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "عقيدة الولاء والبراء",
+          "title_en": "The doctrine of loyalty and disavowal (al-wala' wal-bara')",
+          "start_page": 9,
+          "end_page": 9,
+          "summary_ar": "يتعرف الطالب على مفهوم الولاء والبراء في الإسلام وواجبات المسلم المتعلقة بهما.",
+          "summary_en": "Students learn the concept of loyalty and disavowal (al-wala' wal-bara') in Islam and the related duties of a Muslim.",
+          "key_ideas_ar": [
+            "تعريف الولاء والبراء",
+            "واجب المسلم تجاه عقيدة الولاء",
+            "الثبات على المبادئ"
+          ],
+          "key_ideas_en": [
+            "Definition of wala' and bara'",
+            "A Muslim's duties regarding loyalty",
+            "Holding firm to principles"
+          ],
+          "keywords_ar": [
+            "الولاء والبراء",
+            "عقيدة الولاء",
+            "العقيدة",
+            "تربية إسلامية"
+          ],
+          "keywords_en": [
+            "wala and bara",
+            "loyalty and disavowal",
+            "Islamic creed",
+            "Islamic education"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 6,
+          "title": "العلم والإيمان (أدلة علمية وعقلية)",
+          "title_en": "Science and faith (scientific and rational evidence)",
+          "start_page": 10,
+          "end_page": 10,
+          "summary_ar": "يتعرف الطالب على الأدلة العقلية والعلمية على وجود الله تعالى، كدليل الخلق والإيجاد.",
+          "summary_en": "Students study rational and scientific evidence for the existence of God, such as the argument from creation.",
+          "key_ideas_ar": [
+            "دليل الخلق والإيجاد",
+            "الأدلة العقلية على وجود الخالق",
+            "العلاقة بين العلم والإيمان"
+          ],
+          "key_ideas_en": [
+            "The argument from creation",
+            "Rational proofs for a Creator",
+            "Relationship between science and faith"
+          ],
+          "keywords_ar": [
+            "العلم والإيمان",
+            "أدلة وجود الله",
+            "الأدلة العقلية",
+            "العقيدة"
+          ],
+          "keywords_en": [
+            "science and faith",
+            "evidence for God",
+            "rational proofs",
+            "creed"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 7,
+          "title": "منزلة السنة من القرآن الكريم",
+          "title_en": "The status of the Sunnah relative to the Qur'an",
+          "start_page": 11,
+          "end_page": 11,
+          "summary_ar": "يتعرف الطالب على منزلة السنة النبوية من القرآن الكريم، وأنواع بيانها له كتفصيل الصلاة والزكاة.",
+          "summary_en": "Students learn the status of the Sunnah relative to the Qur'an and how it explains it, for example by detailing prayer and zakat.",
+          "key_ideas_ar": [
+            "السنة مبينة للقرآن",
+            "أنواع بيان السنة للقرآن",
+            "تفصيل العبادات في السنة"
+          ],
+          "key_ideas_en": [
+            "The Sunnah explains the Qur'an",
+            "Ways the Sunnah clarifies the Qur'an",
+            "Details of worship in the Sunnah"
+          ],
+          "keywords_ar": [
+            "منزلة السنة",
+            "السنة النبوية",
+            "السنة والقرآن",
+            "الحديث"
+          ],
+          "keywords_en": [
+            "status of the Sunnah",
+            "Sunnah and Qur'an",
+            "hadith",
+            "Prophetic tradition"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 8,
+          "title": "الرقابة الذاتية (حديث شريف)",
+          "title_en": "Self-monitoring (hadith)",
+          "start_page": 12,
+          "end_page": 12,
+          "summary_ar": "يتعرف الطالب من خلال حديث شريف على مفهوم الرقابة الذاتية وأهميتها في إتقان العمل دون حاجة إلى رقيب.",
+          "summary_en": "Through a hadith, students learn the concept of self-monitoring and its importance for doing work well without needing a supervisor.",
+          "key_ideas_ar": [
+            "مفهوم الرقابة الذاتية",
+            "استشعار رقابة الله في العمل",
+            "أثر الرقابة الذاتية في إتقان العمل"
+          ],
+          "key_ideas_en": [
+            "Meaning of self-monitoring",
+            "Awareness of God's watch at work",
+            "Effect on doing work well"
+          ],
+          "keywords_ar": [
+            "الرقابة الذاتية",
+            "مراقبة الله",
+            "إتقان العمل",
+            "حديث شريف"
+          ],
+          "keywords_en": [
+            "self-monitoring",
+            "conscience",
+            "doing work well",
+            "hadith"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 9,
+          "title": "المنهج النبوي في التربية",
+          "title_en": "The Prophet's approach to education",
+          "start_page": 13,
+          "end_page": 13,
+          "summary_ar": "يتعرف الطالب على أساليب المنهج النبوي في التربية مثل القدوة الحسنة والقصة والموعظة والإقناع وضرب الأمثال.",
+          "summary_en": "Students learn the Prophet's teaching methods, such as good role models, stories, advice, persuasion and giving examples.",
+          "key_ideas_ar": [
+            "التربية بالقدوة والقصة",
+            "الموعظة والإقناع العقلي",
+            "التعليم بالتكرار واستثمار المواقف"
+          ],
+          "key_ideas_en": [
+            "Teaching by example and story",
+            "Advice and rational persuasion",
+            "Teaching by repetition and using situations"
+          ],
+          "keywords_ar": [
+            "المنهج النبوي في التربية",
+            "أساليب التربية",
+            "القدوة الحسنة",
+            "التربية الإسلامية"
+          ],
+          "keywords_en": [
+            "Prophetic teaching methods",
+            "education in Islam",
+            "role model",
+            "teaching methods"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 10,
+          "title": "من علماء المسلمين",
+          "title_en": "Muslim scholars (al-Shafi'i, Ibn Hajar al-Asqalani, Hafs)",
+          "start_page": 14,
+          "end_page": 14,
+          "summary_ar": "يتعرف الطالب على سيرة ثلاثة من علماء المسلمين: الإمام الشافعي المولود في غزة، وابن حجر العسقلاني، وحفص.",
+          "summary_en": "Students learn about three Muslim scholars: Imam al-Shafi'i, who was born in Gaza, Ibn Hajar al-Asqalani and Hafs.",
+          "key_ideas_ar": [
+            "سيرة الإمام الشافعي ومكانته الفقهية",
+            "ابن حجر العسقلاني وعلمه",
+            "حفص وقراءته"
+          ],
+          "key_ideas_en": [
+            "Life and legal standing of al-Shafi'i",
+            "Ibn Hajar al-Asqalani and his scholarship",
+            "Hafs and his recitation"
+          ],
+          "keywords_ar": [
+            "علماء المسلمين",
+            "الإمام الشافعي",
+            "ابن حجر العسقلاني",
+            "حفص"
+          ],
+          "keywords_en": [
+            "Muslim scholars",
+            "Imam Shafi'i",
+            "Ibn Hajar al-Asqalani",
+            "Hafs"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 11,
+          "title": "الزواج",
+          "title_en": "Marriage",
+          "start_page": 15,
+          "end_page": 15,
+          "summary_ar": "يتعرف الطالب على معنى الزواج في الإسلام وحكمة مشروعيته كحفظ الأنساب وتنظيم العلاقة بين الرجل والمرأة.",
+          "summary_en": "Students learn the meaning of marriage in Islam and the wisdom behind it, such as protecting lineage and organising the relationship between men and women.",
+          "key_ideas_ar": [
+            "تعريف الزواج",
+            "حكمة مشروعية الزواج",
+            "تكوين الأسرة"
+          ],
+          "key_ideas_en": [
+            "Definition of marriage",
+            "Wisdom behind marriage",
+            "Building a family"
+          ],
+          "keywords_ar": [
+            "الزواج",
+            "الزواج في الإسلام",
+            "حكمة الزواج",
+            "فقه الأسرة"
+          ],
+          "keywords_en": [
+            "marriage",
+            "marriage in Islam",
+            "family",
+            "Islamic family law"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 12,
+          "title": "المحرمات من النساء",
+          "title_en": "Women one is forbidden to marry",
+          "start_page": 16,
+          "end_page": 17,
+          "summary_ar": "يتعرف الطالب على المحرمات من النساء في الزواج ونوعيهن: المحرمات حرمة مؤبدة والمحرمات حرمة مؤقتة، والحكمة من ذلك.",
+          "summary_en": "Students learn which women a man may not marry, divided into permanent and temporary prohibitions, and the wisdom behind them.",
+          "key_ideas_ar": [
+            "المحرمات حرمة مؤبدة",
+            "المحرمات حرمة مؤقتة",
+            "الحكمة من التحريم"
+          ],
+          "key_ideas_en": [
+            "Permanent prohibitions",
+            "Temporary prohibitions",
+            "Wisdom of the prohibitions"
+          ],
+          "keywords_ar": [
+            "المحرمات من النساء",
+            "التحريم المؤبد",
+            "التحريم المؤقت",
+            "الزواج"
+          ],
+          "keywords_en": [
+            "prohibited marriages",
+            "permanent prohibition",
+            "temporary prohibition",
+            "marriage rules"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 13,
+          "title": "الزواج المدني",
+          "title_en": "Civil marriage",
+          "start_page": 18,
+          "end_page": 19,
+          "summary_ar": "يتعرف الطالب على مفهوم الزواج المدني وخصائصه، وموقف الشريعة الإسلامية منه.",
+          "summary_en": "Students learn what civil marriage is, its features, and the position of Islamic law on it.",
+          "key_ideas_ar": [
+            "تعريف الزواج المدني",
+            "خصائص الزواج المدني",
+            "موقف الإسلام من الزواج المدني"
+          ],
+          "key_ideas_en": [
+            "Definition of civil marriage",
+            "Features of civil marriage",
+            "Islam's position on it"
+          ],
+          "keywords_ar": [
+            "الزواج المدني",
+            "الزواج",
+            "فقه الأسرة",
+            "تربية إسلامية"
+          ],
+          "keywords_en": [
+            "civil marriage",
+            "marriage",
+            "family law",
+            "Islamic education"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 14,
+          "title": "الميراث",
+          "title_en": "Inheritance",
+          "start_page": 20,
+          "end_page": 20,
+          "summary_ar": "يتعرف الطالب على معنى الميراث في الإسلام وأسبابه كالقرابة والزوجية، وشروط تقسيم التركة.",
+          "summary_en": "Students learn the meaning of inheritance in Islam, its causes such as kinship and marriage, and the conditions for dividing an estate.",
+          "key_ideas_ar": [
+            "تعريف الميراث",
+            "أسباب الميراث",
+            "شروط الميراث"
+          ],
+          "key_ideas_en": [
+            "Definition of inheritance",
+            "Causes of inheritance",
+            "Conditions of inheritance"
+          ],
+          "keywords_ar": [
+            "الميراث",
+            "التركة",
+            "أسباب الميراث",
+            "المواريث"
+          ],
+          "keywords_en": [
+            "inheritance",
+            "estate",
+            "inheritance in Islam",
+            "heirs"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 15,
+          "title": "السلم والحرب في الفكر الإسلامي",
+          "title_en": "Peace and war in Islamic thought",
+          "start_page": 21,
+          "end_page": 21,
+          "summary_ar": "يتعرف الطالب على مفهومي السلم والحرب في الفكر الإسلامي ونظرة الإسلام إليهما.",
+          "summary_en": "Students learn the concepts of peace and war in Islamic thought and how Islam views each.",
+          "key_ideas_ar": [
+            "مفهوم السلم",
+            "مفهوم الحرب",
+            "نظرة الإسلام إلى السلم والحرب"
+          ],
+          "key_ideas_en": [
+            "Concept of peace",
+            "Concept of war",
+            "Islamic view of peace and war"
+          ],
+          "keywords_ar": [
+            "السلم والحرب",
+            "السلام في الإسلام",
+            "الفكر الإسلامي",
+            "الحرب"
+          ],
+          "keywords_en": [
+            "peace and war",
+            "peace in Islam",
+            "Islamic thought",
+            "war"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 21
+    },
+    {
+      "number": 2,
+      "title": null,
+      "title_en": null,
+      "start_page": 22,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "سورة النور الآيات (1-10)",
+          "title_en": "Surat an-Nur, verses 1-10 (exegesis and memorisation)",
+          "start_page": 22,
+          "end_page": 22,
+          "summary_ar": "يفسر الطالب الآيات الأولى من سورة النور ويحفظها، ويتعرف على معاني مفرداتها والأحكام الواردة فيها.",
+          "summary_en": "Students study and memorise verses 1-10 of Surat an-Nur, learning word meanings and the rulings mentioned.",
+          "key_ideas_ar": [
+            "معاني المفردات والتراكيب",
+            "الأحكام الواردة في الآيات",
+            "حفظ الآيات"
+          ],
+          "key_ideas_en": [
+            "Meanings of words and phrases",
+            "Rulings in the verses",
+            "Memorising the verses"
+          ],
+          "keywords_ar": [
+            "سورة النور",
+            "تفسير سورة النور",
+            "حفظ",
+            "آيات 1-10"
+          ],
+          "keywords_en": [
+            "Surat an-Nur",
+            "tafsir of an-Nur",
+            "memorisation",
+            "verses 1-10"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "سورة النور الآيات (53-57)",
+          "title_en": "Surat an-Nur, verses 53-57 (exegesis and memorisation)",
+          "start_page": 23,
+          "end_page": 23,
+          "summary_ar": "يفسر الطالب الآيات 53-57 من سورة النور ويحفظها، ويتعرف على معاني مفرداتها والدروس المستفادة منها.",
+          "summary_en": "Students study and memorise verses 53-57 of Surat an-Nur, learning word meanings and lessons from them.",
+          "key_ideas_ar": [
+            "معاني المفردات والتراكيب",
+            "المعنى العام للآيات",
+            "حفظ الآيات"
+          ],
+          "key_ideas_en": [
+            "Meanings of words and phrases",
+            "General meaning",
+            "Memorising the verses"
+          ],
+          "keywords_ar": [
+            "سورة النور",
+            "تفسير",
+            "حفظ",
+            "آيات 53-57"
+          ],
+          "keywords_en": [
+            "Surat an-Nur",
+            "tafsir",
+            "memorisation",
+            "verses 53-57"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "نبوة محمد ﷺ بين النقل والعقل",
+          "title_en": "The prophethood of Muhammad between revelation and reason",
+          "start_page": 24,
+          "end_page": 24,
+          "summary_ar": "يتعرف الطالب على الأدلة النقلية من القرآن والسنة والأدلة العقلية على نبوة محمد صلى الله عليه وسلم.",
+          "summary_en": "Students study textual evidence from the Qur'an and Sunnah and rational evidence for the prophethood of Muhammad.",
+          "key_ideas_ar": [
+            "الدليل النقلي والدليل العقلي",
+            "الأدلة من القرآن على النبوة",
+            "الأدلة العقلية على النبوة"
+          ],
+          "key_ideas_en": [
+            "Textual and rational evidence",
+            "Evidence from the Qur'an",
+            "Rational arguments for prophethood"
+          ],
+          "keywords_ar": [
+            "نبوة محمد",
+            "أدلة النبوة",
+            "النقل والعقل",
+            "العقيدة"
+          ],
+          "keywords_en": [
+            "prophethood of Muhammad",
+            "proofs of prophethood",
+            "revelation and reason",
+            "creed"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "البطانة: مفهومها ومزاياها (حديث شريف)",
+          "title_en": "Advisers (al-bitana): concept and qualities (hadith)",
+          "start_page": 25,
+          "end_page": 30,
+          "summary_ar": "يشرح الطالب حديثًا شريفًا عن البطانة، وهم أعوان الحاكم ومستشاروه، ويتعرف على نوعيها ومزايا البطانة الصالحة.",
+          "summary_en": "Students study a hadith about al-bitana, a ruler's advisers, learning its two kinds and the qualities of good advisers.",
+          "key_ideas_ar": [
+            "مفهوم البطانة",
+            "بطانة الخير وبطانة الشر",
+            "صفات البطانة الصالحة"
+          ],
+          "key_ideas_en": [
+            "Meaning of bitana",
+            "Good and bad advisers",
+            "Qualities of good advisers"
+          ],
+          "keywords_ar": [
+            "البطانة",
+            "بطانة الحاكم",
+            "حديث شريف",
+            "المستشارون"
+          ],
+          "keywords_en": [
+            "advisers",
+            "bitana",
+            "hadith",
+            "ruler's advisers"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "من صحابة رسول الله ﷺ",
+          "title_en": "Companions of the Prophet",
+          "start_page": 31,
+          "end_page": 31,
+          "summary_ar": "يتعرف الطالب على سيرة أربعة من الصحابة: عبد الله بن مسعود وعبد الله بن عمر وعبد الله بن الزبير وأسامة بن زيد.",
+          "summary_en": "Students learn about four Companions of the Prophet: Abdullah ibn Mas'ud, Abdullah ibn Umar, Abdullah ibn al-Zubayr and Usama ibn Zayd.",
+          "key_ideas_ar": [
+            "تعريف الصحابي",
+            "سيرة عبد الله بن مسعود",
+            "مواقف من حياة الصحابة"
+          ],
+          "key_ideas_en": [
+            "Who is a Companion",
+            "Life of Abdullah ibn Mas'ud",
+            "Episodes from the Companions' lives"
+          ],
+          "keywords_ar": [
+            "صحابة رسول الله",
+            "عبد الله بن مسعود",
+            "عبد الله بن عمر",
+            "أسامة بن زيد"
+          ],
+          "keywords_en": [
+            "Companions of the Prophet",
+            "Ibn Mas'ud",
+            "Ibn Umar",
+            "Usama ibn Zayd"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 6,
+          "title": "من صحابيات رسول الله ﷺ",
+          "title_en": "Female Companions of the Prophet",
+          "start_page": 32,
+          "end_page": 32,
+          "summary_ar": "يتعرف الطالب على سيرة عدد من الصحابيات: زينب بنت محمد وحفصة بنت عمر وخولة بنت ثعلبة وأم معبد.",
+          "summary_en": "Students learn about female Companions: Zaynab daughter of Muhammad, Hafsa bint Umar, Khawla bint Tha'laba and Umm Ma'bad.",
+          "key_ideas_ar": [
+            "سيرة زينب بنت محمد",
+            "سيرة حفصة وخولة بنت ثعلبة",
+            "أم معبد ومواقفها"
+          ],
+          "key_ideas_en": [
+            "Life of Zaynab daughter of Muhammad",
+            "Lives of Hafsa and Khawla",
+            "Umm Ma'bad"
+          ],
+          "keywords_ar": [
+            "الصحابيات",
+            "زينب بنت محمد",
+            "حفصة بنت عمر",
+            "خولة بنت ثعلبة"
+          ],
+          "keywords_en": [
+            "female Companions",
+            "Zaynab",
+            "Hafsa",
+            "Khawla bint Tha'laba"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 7,
+          "title": "من علماء فلسطين",
+          "title_en": "Scholars of Palestine",
+          "start_page": 33,
+          "end_page": 33,
+          "summary_ar": "يتعرف الطالب على سيرة علماء من فلسطين مثل ابن قدامة المقدسي والقاضي الفاضل والطبراني.",
+          "summary_en": "Students learn about scholars from Palestine such as Ibn Qudama al-Maqdisi, al-Qadi al-Fadil and al-Tabarani.",
+          "key_ideas_ar": [
+            "سيرة ابن قدامة المقدسي",
+            "القاضي الفاضل البيساني",
+            "إسهامات علماء فلسطين"
+          ],
+          "key_ideas_en": [
+            "Life of Ibn Qudama al-Maqdisi",
+            "Al-Qadi al-Fadil",
+            "Contributions of Palestinian scholars"
+          ],
+          "keywords_ar": [
+            "علماء فلسطين",
+            "ابن قدامة المقدسي",
+            "القاضي الفاضل",
+            "الطبراني"
+          ],
+          "keywords_en": [
+            "scholars of Palestine",
+            "Ibn Qudama",
+            "al-Qadi al-Fadil",
+            "al-Tabarani"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 8,
+          "title": "الطلاق في الإسلام",
+          "title_en": "Divorce in Islam",
+          "start_page": 34,
+          "end_page": 35,
+          "summary_ar": "يتعرف الطالب على مفهوم الطلاق لغة واصطلاحًا وحكمه في الإسلام، وأنه لا يُلجأ إليه إلا عند الحاجة.",
+          "summary_en": "Students learn the meaning of divorce in Islam, its ruling, and that it is a last resort used only when needed.",
+          "key_ideas_ar": [
+            "تعريف الطلاق",
+            "حكم الطلاق",
+            "الطلاق عند الحاجة أو الضرورة"
+          ],
+          "key_ideas_en": [
+            "Definition of divorce",
+            "Ruling on divorce",
+            "Divorce only when necessary"
+          ],
+          "keywords_ar": [
+            "الطلاق",
+            "الطلاق في الإسلام",
+            "حكم الطلاق",
+            "فقه الأسرة"
+          ],
+          "keywords_en": [
+            "divorce",
+            "divorce in Islam",
+            "family law",
+            "Islamic rulings"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 9,
+          "title": "العقوبات في الإسلام",
+          "title_en": "Penalties in Islam",
+          "start_page": 36,
+          "end_page": 37,
+          "summary_ar": "يتعرف الطالب على مفهوم الجريمة في الإسلام وطرق محاربتها، ونظام العقوبات الشرعية.",
+          "summary_en": "Students learn the concept of crime in Islam, how Islam works to prevent it, and its system of penalties.",
+          "key_ideas_ar": [
+            "مفهوم الجريمة",
+            "طرق محاربة الجريمة في الإسلام",
+            "أنواع العقوبات"
+          ],
+          "key_ideas_en": [
+            "Concept of crime",
+            "How Islam fights crime",
+            "Types of penalties"
+          ],
+          "keywords_ar": [
+            "العقوبات في الإسلام",
+            "الجريمة",
+            "الحدود",
+            "العقوبة"
+          ],
+          "keywords_en": [
+            "penalties in Islam",
+            "crime",
+            "punishment",
+            "Islamic law"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 10,
+          "title": "زراعة الأعضاء وعمليات التجميل وموقف الإسلام منها",
+          "title_en": "Organ transplants, cosmetic surgery and Islam's position",
+          "start_page": 38,
+          "end_page": 43,
+          "summary_ar": "يتعرف الطالب على موقف الإسلام من زراعة الأعضاء وعمليات التجميل في ضوء عناية الشريعة بصحة الإنسان.",
+          "summary_en": "Students learn Islam's position on organ transplants and cosmetic surgery, in light of the law's care for human health.",
+          "key_ideas_ar": [
+            "عناية الشريعة بصحة الإنسان",
+            "حكم زراعة الأعضاء",
+            "حكم عمليات التجميل"
+          ],
+          "key_ideas_en": [
+            "Islamic law's care for health",
+            "Ruling on organ transplants",
+            "Ruling on cosmetic surgery"
+          ],
+          "keywords_ar": [
+            "زراعة الأعضاء",
+            "عمليات التجميل",
+            "قضايا طبية معاصرة",
+            "فقه"
+          ],
+          "keywords_en": [
+            "organ transplant",
+            "cosmetic surgery",
+            "medical ethics in Islam",
+            "fiqh"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 11,
+          "title": "الاعتماد على النفس",
+          "title_en": "Self-reliance",
+          "start_page": 44,
+          "end_page": 48,
+          "summary_ar": "يتعرف الطالب على مفهوم الاعتماد على النفس وضرورته وأدلة مشروعيته، ودور الأسرة والمربين في غرسه.",
+          "summary_en": "Students learn what self-reliance means, why it is necessary, its basis in Islam, and the role of parents and educators in building it.",
+          "key_ideas_ar": [
+            "مفهوم الاعتماد على النفس",
+            "أهمية الاعتماد على النفس",
+            "دور الأسرة في غرسه"
+          ],
+          "key_ideas_en": [
+            "Meaning of self-reliance",
+            "Why self-reliance matters",
+            "Family's role in building it"
+          ],
+          "keywords_ar": [
+            "الاعتماد على النفس",
+            "الاستقلالية",
+            "تربية",
+            "أخلاق"
+          ],
+          "keywords_en": [
+            "self-reliance",
+            "independence",
+            "upbringing",
+            "morals"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 12,
+          "title": "مواقع التواصل الاجتماعي والمسؤولية التربوية",
+          "title_en": "Social media and educational responsibility",
+          "start_page": 49,
+          "end_page": 51,
+          "summary_ar": "يتعرف الطالب على مفهوم مواقع التواصل الاجتماعي ومميزاتها ومخاطرها، والمسؤولية التربوية في استخدامها.",
+          "summary_en": "Students learn what social media is, its advantages and dangers, and the educational responsibility in using it.",
+          "key_ideas_ar": [
+            "مفهوم مواقع التواصل الاجتماعي",
+            "مميزاتها وسلبياتها",
+            "الاستخدام المسؤول لها"
+          ],
+          "key_ideas_en": [
+            "What social media is",
+            "Advantages and disadvantages",
+            "Responsible use"
+          ],
+          "keywords_ar": [
+            "مواقع التواصل الاجتماعي",
+            "السوشال ميديا",
+            "المسؤولية التربوية",
+            "الإنترنت"
+          ],
+          "keywords_en": [
+            "social media",
+            "responsible use",
+            "internet",
+            "educational responsibility"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 51
+    }
+  ]
+}

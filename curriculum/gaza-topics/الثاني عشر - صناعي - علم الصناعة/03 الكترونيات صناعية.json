@@ -1,0 +1,359 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 12,
+  "track": "صناعي - علم الصناعة",
+  "section": "الثاني عشر - صناعي - علم الصناعة",
+  "subject": "الكترونيات صناعية",
+  "subject_en": "Industrial Electronics (Industrial Science, theory and practice)",
+  "language": "ar",
+  "book_title": "الإلكترونيات الصناعية (نظري وعملي) – الصف الثاني عشر",
+  "year": 2018,
+  "source_url": "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Industrial/Industrial_science/%D8%A7%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A7%D8%AA%20%D8%B5%D9%86%D8%A7%D8%B9%D9%8A%D8%A9.pdf",
+  "pdf": "gaza/الثاني عشر - صناعي - علم الصناعة/03 الكترونيات صناعية.pdf",
+  "page_count": 183,
+  "same_book_as": [],
+  "notes": "Full vocational textbook (4 modular units) organized as 'learning situations' (المواقف التعليمية التعلمية), each a practical workshop task. Lesson 1-3 is misprinted as 4-1 in the body. Printed page numbers equal PDF page indices.",
+  "units": [
+    {
+      "number": 1,
+      "title": "إلكترونيات القوى",
+      "title_en": "Power Electronics",
+      "start_page": 6,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "بناء دارة مذبذب التراخي باستخدام ترانزستور أحادي الوصلة (UJT)",
+          "title_en": "Building a relaxation oscillator circuit using a unijunction transistor (UJT)",
+          "start_page": 10,
+          "end_page": 18,
+          "summary_ar": "بناء دارة مذبذب التراخي باستخدام ترانزستور أحادي الوصلة (UJT) لعمل وماض تحذيري.",
+          "summary_en": "Building a relaxation oscillator with a unijunction transistor (UJT) to make a warning flasher.",
+          "key_ideas_ar": [
+            "تركيب الترانزستور أحادي الوصلة وعمله",
+            "مذبذب التراخي",
+            "تطبيق الوماض"
+          ],
+          "key_ideas_en": [
+            "UJT structure and operation",
+            "Relaxation oscillator",
+            "Flasher application"
+          ],
+          "keywords_ar": [
+            "UJT",
+            "مذبذب التراخي",
+            "ترانزستور أحادي الوصلة",
+            "وماض"
+          ],
+          "keywords_en": [
+            "UJT",
+            "relaxation oscillator",
+            "unijunction transistor",
+            "flasher"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "استخدام الثايرستور كمؤقت زمني",
+          "title_en": "Using the thyristor as a timer",
+          "start_page": 19,
+          "end_page": 28,
+          "summary_ar": "استخدام الثايرستور (SCR) في دارة مؤقت زمني لتشغيل مصابيح الدرج وفصلها تلقائيًا.",
+          "summary_en": "Using the thyristor (SCR) in a timer circuit that turns staircase lights on and off automatically.",
+          "key_ideas_ar": [
+            "تركيب الثايرستور وعمله",
+            "دارة المؤقت الزمني",
+            "التحكم بزمن التشغيل"
+          ],
+          "key_ideas_en": [
+            "Thyristor structure and operation",
+            "Timer circuit",
+            "Controlling on-time"
+          ],
+          "keywords_ar": [
+            "الثايرستور",
+            "SCR",
+            "مؤقت زمني"
+          ],
+          "keywords_en": [
+            "thyristor",
+            "SCR",
+            "timer circuit"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "تركيب وصيانة دارات التحكم بالقدرة المنقولة إلى الحمل باستخدام (الترياك والدياك)",
+          "title_en": "Installing and maintaining load power control circuits using TRIAC and DIAC",
+          "start_page": 29,
+          "end_page": 48,
+          "summary_ar": "تركيب وصيانة دارات التحكم بالقدرة المنقولة إلى الحمل باستخدام الترياك والدياك، مثل دارة التحكم بشدة الإضاءة.",
+          "summary_en": "Installing and maintaining load power control circuits with TRIAC and DIAC, such as a light dimmer.",
+          "key_ideas_ar": [
+            "الترياك والدياك",
+            "التحكم بزاوية القدح",
+            "دارة تعتيم الإضاءة"
+          ],
+          "key_ideas_en": [
+            "TRIAC and DIAC",
+            "Firing-angle control",
+            "Light dimmer circuit"
+          ],
+          "keywords_ar": [
+            "الترياك",
+            "الدياك",
+            "التحكم بالإضاءة",
+            "ديمر"
+          ],
+          "keywords_en": [
+            "TRIAC",
+            "DIAC",
+            "dimmer",
+            "power control"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 48
+    },
+    {
+      "number": 2,
+      "title": "الإلكترونيات الرقمية",
+      "title_en": "Digital Electronics",
+      "start_page": 49,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "تركيب البوابات المنطقية الأساسية",
+          "title_en": "Building basic logic gates",
+          "start_page": 53,
+          "end_page": 72,
+          "summary_ar": "تركيب البوابات المنطقية الأساسية وتطبيقها في دارة للتحكم بمستوى المياه في خزان.",
+          "summary_en": "Building basic logic gates and applying them in a water-tank level control circuit.",
+          "key_ideas_ar": [
+            "البوابات AND وOR وNOT",
+            "جداول الحقيقة",
+            "تطبيق التحكم بالمستوى"
+          ],
+          "key_ideas_en": [
+            "AND, OR, NOT gates",
+            "Truth tables",
+            "Level control application"
+          ],
+          "keywords_ar": [
+            "البوابات المنطقية",
+            "جدول الحقيقة",
+            "إلكترونيات رقمية"
+          ],
+          "keywords_en": [
+            "logic gates",
+            "truth table",
+            "digital electronics"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "تصميم الدارات المنطقية وتبسيطها",
+          "title_en": "Designing and simplifying logic circuits",
+          "start_page": 73,
+          "end_page": 85,
+          "summary_ar": "تصميم الدارات المنطقية وتبسيطها انطلاقًا من مسألة عملية كإنذار زيادة القدرة في مصنع.",
+          "summary_en": "Designing and simplifying logic circuits from a practical problem such as an overload warning in a factory.",
+          "key_ideas_ar": [
+            "اشتقاق المعادلة المنطقية",
+            "التبسيط بالجبر البولياني أو خرائط كارنو",
+            "تنفيذ الدارة"
+          ],
+          "key_ideas_en": [
+            "Deriving the logic expression",
+            "Simplifying with Boolean algebra or K-maps",
+            "Building the circuit"
+          ],
+          "keywords_ar": [
+            "تبسيط الدارات المنطقية",
+            "خرائط كارنو",
+            "الجبر البولياني"
+          ],
+          "keywords_en": [
+            "logic circuit simplification",
+            "Karnaugh map",
+            "Boolean algebra"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "إنشاء الدارات المنطقية التجميعية وتشغيلها",
+          "title_en": "Building and operating combinational logic circuits",
+          "start_page": 86,
+          "end_page": 99,
+          "summary_ar": "إنشاء الدارات المنطقية التجميعية مثل المفكك (Decoder) وتشغيلها للتحكم بعدة مصابيح من مفتاحين.",
+          "summary_en": "Building and operating combinational logic circuits such as decoders to control several lamps with two switches.",
+          "key_ideas_ar": [
+            "الدارات التجميعية",
+            "المفكك والمرمز",
+            "المجمع والموزع"
+          ],
+          "key_ideas_en": [
+            "Combinational circuits",
+            "Decoder and encoder",
+            "Multiplexer and demultiplexer"
+          ],
+          "keywords_ar": [
+            "الدارات التجميعية",
+            "ديكودر",
+            "المفكك"
+          ],
+          "keywords_en": [
+            "combinational circuits",
+            "decoder",
+            "multiplexer"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 99
+    },
+    {
+      "number": 3,
+      "title": "المجسات الصناعية وأنظمة التحكم الهوائية",
+      "title_en": "Industrial Sensors and Pneumatic Control Systems",
+      "start_page": 100,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "تركيب وتشغيل المجسات الضوئية",
+          "title_en": "Installing and operating optical sensors",
+          "start_page": 104,
+          "end_page": 116,
+          "summary_ar": "تركيب وتشغيل المجسات الضوئية والعوازل الضوئية للتحكم بحمل 220 فولت بجهد منخفض.",
+          "summary_en": "Installing and operating optical sensors and optocouplers to control a 220 V load from a low voltage.",
+          "key_ideas_ar": [
+            "أنواع المجسات الضوئية",
+            "العازل الضوئي",
+            "عزل دارة التحكم عن دارة القدرة"
+          ],
+          "key_ideas_en": [
+            "Types of optical sensors",
+            "Optocoupler",
+            "Isolating control from power"
+          ],
+          "keywords_ar": [
+            "المجسات الضوئية",
+            "العازل الضوئي",
+            "حساس ضوئي"
+          ],
+          "keywords_en": [
+            "optical sensors",
+            "optocoupler",
+            "light sensor"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "بناء دارات المجسات الحرارية وتشغيلها",
+          "title_en": "Building and operating thermal sensor circuits",
+          "start_page": 117,
+          "end_page": 137,
+          "summary_ar": "بناء دارات المجسات الحرارية وتشغيلها، مثل دارة إنذار حريق تعمل عند ارتفاع الحرارة.",
+          "summary_en": "Building and operating thermal sensor circuits, such as a fire alarm triggered by high temperature.",
+          "key_ideas_ar": [
+            "أنواع المجسات الحرارية",
+            "ضبط درجة الحرارة",
+            "دارة إنذار الحريق"
+          ],
+          "key_ideas_en": [
+            "Types of thermal sensors",
+            "Setting the threshold",
+            "Fire alarm circuit"
+          ],
+          "keywords_ar": [
+            "المجسات الحرارية",
+            "إنذار حريق",
+            "الثرمستور"
+          ],
+          "keywords_en": [
+            "thermal sensors",
+            "fire alarm",
+            "thermistor"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 137
+    },
+    {
+      "number": 4,
+      "title": "المتحكم المنطقي المبرمج",
+      "title_en": "Programmable Logic Controller (PLC)",
+      "start_page": 138,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "تشغيل المتحكم المنطقي المبرمج PLC",
+          "title_en": "Operating the programmable logic controller (PLC)",
+          "start_page": 142,
+          "end_page": 157,
+          "summary_ar": "تشغيل المتحكم المنطقي المبرمج PLC: مكوناته ومداخله ومخارجه واستبداله وتوصيله.",
+          "summary_en": "Operating a programmable logic controller (PLC): its parts, inputs and outputs, replacing and wiring it.",
+          "key_ideas_ar": [
+            "مكونات PLC",
+            "المداخل والمخارج",
+            "توصيل الجهاز وتشغيله"
+          ],
+          "key_ideas_en": [
+            "PLC components",
+            "Inputs and outputs",
+            "Wiring and running the PLC"
+          ],
+          "keywords_ar": [
+            "PLC",
+            "المتحكم المنطقي المبرمج",
+            "مداخل ومخارج"
+          ],
+          "keywords_en": [
+            "PLC",
+            "programmable logic controller",
+            "inputs outputs"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "برمجة دارات التحكم باستخدام الملامسات بواسطة المتحكم المنطقي المبرمج PLC",
+          "title_en": "Programming contactor control circuits with a PLC",
+          "start_page": 158,
+          "end_page": 183,
+          "summary_ar": "برمجة دارات التحكم بالملامسات باستخدام PLC وإضافة مجسات ومصابيح وأجراس إنذار.",
+          "summary_en": "Programming contactor control circuits on a PLC and adding sensors, warning lamps and alarm bells.",
+          "key_ideas_ar": [
+            "لغة السلم (Ladder)",
+            "ربط المجسات بالمداخل",
+            "برمجة دارات الإنذار"
+          ],
+          "key_ideas_en": [
+            "Ladder logic",
+            "Connecting sensors to inputs",
+            "Programming alarm circuits"
+          ],
+          "keywords_ar": [
+            "برمجة PLC",
+            "لغة السلم",
+            "الملامسات"
+          ],
+          "keywords_en": [
+            "PLC programming",
+            "ladder logic",
+            "contactors"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 183
+    }
+  ]
+}

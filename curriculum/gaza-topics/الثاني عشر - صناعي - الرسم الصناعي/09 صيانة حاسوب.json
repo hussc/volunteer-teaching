@@ -1,0 +1,400 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 12,
+  "track": "صناعي - الرسم الصناعي",
+  "section": "الثاني عشر - صناعي - الرسم الصناعي",
+  "subject": "صيانة حاسوب",
+  "subject_en": "Industrial Drawing (Electronics Family - Computer Maintenance)",
+  "language": "ar",
+  "book_title": "الرسم الصناعي - عائلة الإلكترونيات - المسار المهني - الفرع الصناعي",
+  "year": 2023,
+  "source_url": "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Industrial/Industrial_drawing/Computer_maintenance.pdf",
+  "pdf": "gaza/الثاني عشر - صناعي - الرسم الصناعي/09 صيانة حاسوب.pdf",
+  "page_count": 50,
+  "same_book_as": [],
+  "notes": "No lessons in the book; lessons are built from section headings. Units 1-2 are common to the electronics family; unit 3 (computer maintenance specialization) consists only of drawing exercises 3-1 to 3-9 (pages 41-49): JK flip-flop counters and timing diagrams, decoders, multiplexers, half/full adders and similar digital circuits. Most pages are drawing exercises (تمرين). Edition printed 2023 (trial edition).",
+  "units": [
+    {
+      "number": 1,
+      "title": "وحدة مجموعة الإلكترونيات",
+      "title_en": "Electronics Group Unit",
+      "start_page": 6,
+      "lessons": [
+        {
+          "number": null,
+          "title": "رسم إشارة التيار المستمر",
+          "title_en": "Drawing the DC Signal",
+          "start_page": 7,
+          "end_page": 8,
+          "summary_ar": "تمثيل الإشارات الكهربائية بالرسم البياني، ورسم إشارة التيار المستمر على محوري الجهد والزمن.",
+          "summary_en": "Representing electrical signals graphically and drawing a DC signal on voltage-time axes.",
+          "key_ideas_ar": [
+            "تمثيل الإشارة بعلاقة رياضية أو رسم",
+            "اختيار المحاور ومقياس الرسم",
+            "رسم إشارة التيار المستمر"
+          ],
+          "key_ideas_en": [
+            "Representing a signal by equation or graph",
+            "Choosing axes and scale",
+            "Drawing a DC signal"
+          ],
+          "keywords_ar": [
+            "إشارة التيار المستمر",
+            "رسم الإشارات",
+            "الرسم الصناعي",
+            "الجهد والزمن"
+          ],
+          "keywords_en": [
+            "DC signal",
+            "drawing signals",
+            "technical drawing",
+            "voltage time graph"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الموجة المربعة",
+          "title_en": "The Square Wave",
+          "start_page": 9,
+          "end_page": 12,
+          "summary_ar": "الموجة المربعة والمستطيلة: موجة غير جيبية تتغير دورياً بين مستويين ثابتين، وكيفية رسمها.",
+          "summary_en": "Square and rectangular waves: non-sinusoidal waves switching between two fixed levels, and how to draw them.",
+          "key_ideas_ar": [
+            "تعريف الموجة المربعة",
+            "المستوى الأعلى والأدنى",
+            "الزمن الدوري والتردد",
+            "رسم الموجة بمقياس رسم"
+          ],
+          "key_ideas_en": [
+            "Definition of a square wave",
+            "High and low levels",
+            "Period and frequency",
+            "Drawing the wave to scale"
+          ],
+          "keywords_ar": [
+            "الموجة المربعة",
+            "الموجة المستطيلة",
+            "الإشارات الإلكترونية",
+            "رسم الموجات"
+          ],
+          "keywords_en": [
+            "square wave",
+            "rectangular wave",
+            "electronic signals",
+            "drawing waveforms"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "رسم الموجة المثلثة",
+          "title_en": "Drawing the Triangular Wave",
+          "start_page": 13,
+          "end_page": 16,
+          "summary_ar": "رسم الموجة المثلثة بأشكالها الموجبة والسالبة وتطبيقاتها في الإلكترونيات.",
+          "summary_en": "Drawing triangular waves in positive and negative forms and their uses in electronics.",
+          "key_ideas_ar": [
+            "شكل الموجة المثلثة",
+            "الموجة الموجبة والسالبة",
+            "رسم الموجة المثلثة بدقة"
+          ],
+          "key_ideas_en": [
+            "Shape of a triangular wave",
+            "Positive and negative waves",
+            "Drawing it accurately"
+          ],
+          "keywords_ar": [
+            "الموجة المثلثة",
+            "رسم الإشارات",
+            "الموجات الإلكترونية",
+            "الإشارة المثلثة"
+          ],
+          "keywords_en": [
+            "triangular wave",
+            "signal drawing",
+            "waveforms",
+            "triangle signal"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الدارات التماثلية: المقاومات والمكثفات والترانزستورات",
+          "title_en": "Analog Circuits: Resistors, Capacitors and Transistors",
+          "start_page": 17,
+          "end_page": 24,
+          "summary_ar": "رموز العناصر الإلكترونية في الدارات التماثلية كالمقاومات والمكثفات والترانزستورات وقراءة المخططات.",
+          "summary_en": "Symbols of analog circuit components such as resistors, capacitors and transistors, and reading schematics.",
+          "key_ideas_ar": [
+            "أهمية قراءة المخططات الإلكترونية",
+            "رموز المقاومات",
+            "رموز المكثفات",
+            "رموز الترانزستورات"
+          ],
+          "key_ideas_en": [
+            "Why reading schematics matters",
+            "Resistor symbols",
+            "Capacitor symbols",
+            "Transistor symbols"
+          ],
+          "keywords_ar": [
+            "رموز العناصر الإلكترونية",
+            "المقاومات",
+            "المكثفات",
+            "الترانزستور"
+          ],
+          "keywords_en": [
+            "electronic symbols",
+            "resistors",
+            "capacitors",
+            "transistor"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "عناصر الدارات الإلكترونية",
+          "title_en": "Electronic Circuit Components",
+          "start_page": 25,
+          "end_page": 29,
+          "summary_ar": "رسم عناصر الدارة الإلكترونية الأخرى مثل نقاط التقاطع ومصادر الجهد المستمر والمتغير والأرضي.",
+          "summary_en": "Drawing other circuit elements such as junctions, DC and AC voltage sources and ground.",
+          "key_ideas_ar": [
+            "رسم نقاط التقاطع والتوصيل",
+            "رموز مصادر الجهد المستمر والمتغير",
+            "رمز الأرضي",
+            "رسم دارة كاملة"
+          ],
+          "key_ideas_en": [
+            "Drawing junctions",
+            "DC and AC source symbols",
+            "Ground symbol",
+            "Drawing a complete circuit"
+          ],
+          "keywords_ar": [
+            "عناصر الدارة الإلكترونية",
+            "مصدر الجهد",
+            "الأرضي",
+            "رسم الدارات"
+          ],
+          "keywords_en": [
+            "circuit components",
+            "voltage source",
+            "ground symbol",
+            "circuit drawing"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 29
+    },
+    {
+      "number": 2,
+      "title": "الخوارزميات ومخططات سير العمليات",
+      "title_en": "Algorithms and Flowcharts",
+      "start_page": 30,
+      "lessons": [
+        {
+          "number": null,
+          "title": "الخوارزمية",
+          "title_en": "The Algorithm",
+          "start_page": 31,
+          "end_page": 31,
+          "summary_ar": "الخوارزمية كخطوات متسلسلة لحل مسألة، ومخطط سير العمليات ورموزه.",
+          "summary_en": "The algorithm as ordered steps to solve a problem, and flowcharts and their symbols.",
+          "key_ideas_ar": [
+            "تعريف الخوارزمية",
+            "مخطط سير العمليات",
+            "رموز المخططات"
+          ],
+          "key_ideas_en": [
+            "Definition of an algorithm",
+            "Flowcharts",
+            "Flowchart symbols"
+          ],
+          "keywords_ar": [
+            "الخوارزمية",
+            "مخطط سير العمليات",
+            "رموز المخطط",
+            "فلوتشارت"
+          ],
+          "keywords_en": [
+            "algorithm",
+            "flowchart",
+            "flowchart symbols",
+            "problem solving"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 1,
+          "title": "خرائط التتابع البسيط",
+          "title_en": "Simple Sequential Flowcharts",
+          "start_page": 32,
+          "end_page": 33,
+          "summary_ar": "أنواع مخططات سير العمليات، ورسم مخططات التتابع البسيط التي تنفذ الخطوات بالتسلسل.",
+          "summary_en": "Types of flowcharts and drawing simple sequential flowcharts that run steps in order.",
+          "key_ideas_ar": [
+            "أنواع خرائط سير العمليات",
+            "خرائط التتابع البسيط",
+            "إدخال ومعالجة وإخراج"
+          ],
+          "key_ideas_en": [
+            "Types of flowcharts",
+            "Simple sequential flowcharts",
+            "Input, process, output"
+          ],
+          "keywords_ar": [
+            "خرائط التتابع البسيط",
+            "مخطط تتابعي",
+            "سير العمليات",
+            "الخوارزميات"
+          ],
+          "keywords_en": [
+            "sequential flowchart",
+            "simple flowchart",
+            "flow of operations",
+            "algorithms"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "خرائط التفرع",
+          "title_en": "Branched Flowcharts",
+          "start_page": 34,
+          "end_page": 36,
+          "summary_ar": "خرائط التفرع التي تستخدم الشروط لاتخاذ القرار، مثل إيجاد العدد الأكبر.",
+          "summary_en": "Branched flowcharts that use conditions to make decisions, such as finding the largest number.",
+          "key_ideas_ar": [
+            "رمز القرار (الشرط)",
+            "التفرع حسب الشرط",
+            "أمثلة: أكبر عدد واقتران متعدد القاعدة"
+          ],
+          "key_ideas_en": [
+            "Decision symbol",
+            "Branching on a condition",
+            "Examples: largest number, piecewise values"
+          ],
+          "keywords_ar": [
+            "خرائط التفرع",
+            "الشرط",
+            "مخطط القرار",
+            "التفرع"
+          ],
+          "keywords_en": [
+            "branched flowchart",
+            "condition",
+            "decision flowchart",
+            "branching"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "خرائط حلقات الدوران (التكرار) البسيط",
+          "title_en": "Simple Loop Flowcharts",
+          "start_page": 37,
+          "end_page": 38,
+          "summary_ar": "خرائط حلقات الدوران (التكرار) البسيط لتكرار مجموعة خطوات عدة مرات.",
+          "summary_en": "Simple loop flowcharts that repeat a set of steps several times.",
+          "key_ideas_ar": [
+            "مفهوم التكرار",
+            "بناء حلقة دوران",
+            "شرط إنهاء الحلقة"
+          ],
+          "key_ideas_en": [
+            "Concept of repetition",
+            "Building a loop",
+            "Loop exit condition"
+          ],
+          "keywords_ar": [
+            "حلقات التكرار",
+            "الدوران",
+            "مخطط التكرار",
+            "loop"
+          ],
+          "keywords_en": [
+            "loop flowchart",
+            "repetition",
+            "iteration",
+            "loop"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "العداد",
+          "title_en": "The Counter",
+          "start_page": 39,
+          "end_page": 39,
+          "summary_ar": "العداد في مخططات سير العمليات وكيفية استخدامه لعد مرات التكرار.",
+          "summary_en": "Using a counter in flowcharts to count repetitions.",
+          "key_ideas_ar": [
+            "مفهوم العداد",
+            "تهيئة العداد وزيادته",
+            "استخدام العداد لإنهاء الحلقة"
+          ],
+          "key_ideas_en": [
+            "What a counter is",
+            "Initialising and incrementing",
+            "Using a counter to end a loop"
+          ],
+          "keywords_ar": [
+            "العداد",
+            "عداد التكرار",
+            "مخطط سير العمليات",
+            "counter"
+          ],
+          "keywords_en": [
+            "counter",
+            "loop counter",
+            "flowchart",
+            "counting"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 39
+    },
+    {
+      "number": 3,
+      "title": "صيانة الحاسوب",
+      "title_en": "Computer Maintenance",
+      "start_page": 40,
+      "lessons": [],
+      "end_page": 50,
+      "summary_ar": "تمارين رسم مخططات دارات رقمية تُستخدم في صيانة الحاسوب، مثل العدادات ودارات فك الترميز ومنتخب البيانات والجامع الكامل.",
+      "summary_en": "Drawing exercises for digital circuits used in computer maintenance, such as counters, decoders, multiplexers and full adders.",
+      "key_ideas_ar": [
+        "رسم عداد بنطاطات JK ومخطط التوقيت",
+        "دارة فك الترميز وجدول الصواب",
+        "دارة منتخب البيانات",
+        "الجامع الكامل ونصف الجامع بالبوابات المنطقية"
+      ],
+      "key_ideas_en": [
+        "Drawing a JK flip-flop counter and timing diagram",
+        "Decoder circuit and truth table",
+        "Multiplexer circuit",
+        "Full adder and half adder with logic gates"
+      ],
+      "keywords_ar": [
+        "صيانة الحاسوب",
+        "الدارات الرقمية",
+        "فك الترميز",
+        "الجامع الكامل",
+        "البوابات المنطقية"
+      ],
+      "keywords_en": [
+        "computer maintenance",
+        "digital circuits",
+        "decoder",
+        "full adder",
+        "logic gates"
+      ],
+      "summary_low_confidence": false
+    }
+  ]
+}

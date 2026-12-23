@@ -1,0 +1,493 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 7,
+  "track": null,
+  "section": "الصف السابع",
+  "subject": "اللغة الانجليزية",
+  "subject_en": "English",
+  "language": "en",
+  "book_title": "English for Palestine 7 - Pupil's Book - Learning Modules (New Edition)",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/m/4079",
+  "pdf": "gaza/الصف السابع/02 اللغة الانجليزية.pdf",
+  "page_count": 79,
+  "same_book_as": [],
+  "notes": "Grade 7. Units are 3-8 pages of numbered 'Period' activities with no lesson titles (period numbering is inconsistent), so lessons are empty. Outcomes (book p.3) are given per unit group: units 1-4: adverbs of frequency, present continuous, stative verbs, class message board, telephone calls; units 5-7: radio sport news, present perfect, informal letter, instructions and advice, tourist information poster; units 8-10: reported statements, writing a report, question tags, brochure, asking for/giving directions, writing about a Palestinian craft; units 11-14: expressing intentions, modals of possibility/certainty (may/might, have to/must), planning a picnic, writing an advert.",
+  "units": [
+    {
+      "number": 1,
+      "title": "Oh, hello!",
+      "title_en": "Oh, hello!",
+      "start_page": 4,
+      "lessons": [],
+      "end_page": 8,
+      "summary_ar": "مفردات التحية والتعارف وقراءة نص عن طرق قول «مرحباً» في الدول المختلفة، مثل المصافحة والابتسامة والانحناء.",
+      "summary_en": "Vocabulary for greeting people and a reading about ways of saying hello in different countries, such as shaking hands, smiling and bowing.",
+      "key_ideas_ar": [
+        "مفردات مثل hug وsmile وsurprised وpleased",
+        "طرق التحية بدون كلمات",
+        "جمع الأسماء الشاذة man/men وwoman/women",
+        "فهم نص قرائي"
+      ],
+      "key_ideas_en": [
+        "Vocabulary such as hug, smile, surprised, pleased",
+        "Greeting without words",
+        "Irregular plurals man/men, woman/women",
+        "Reading comprehension"
+      ],
+      "keywords_ar": [
+        "Oh hello",
+        "التحية بالإنجليزي",
+        "انجليزي سابع الوحدة الأولى",
+        "greetings"
+      ],
+      "keywords_en": [
+        "Oh, hello",
+        "greetings",
+        "ways to say hello",
+        "grade 7 English unit 1"
+      ],
+      "summary_low_confidence": false
+    },
+    {
+      "number": 2,
+      "title": "World languages",
+      "title_en": "World languages",
+      "start_page": 9,
+      "lessons": [],
+      "end_page": 13,
+      "summary_ar": "مفردات عن لغات العالم وقراءة نص عن اللغة العربية كلغة عالمية وأهمية تعلم اللغات للتواصل.",
+      "summary_en": "Vocabulary about world languages and a reading about Arabic as a world language and why learning languages helps us communicate.",
+      "key_ideas_ar": [
+        "مفردات مثل communicate وstandard وUnited Nations",
+        "العربية الفصحى واللهجات",
+        "اللغة العربية لغة عالمية",
+        "فائدة تعلم اللغات"
+      ],
+      "key_ideas_en": [
+        "Vocabulary such as communicate, standard, United Nations",
+        "Standard Arabic and dialects",
+        "Arabic as a world language",
+        "Why learning languages is useful"
+      ],
+      "keywords_ar": [
+        "World languages",
+        "لغات العالم",
+        "اللغة العربية",
+        "انجليزي سابع"
+      ],
+      "keywords_en": [
+        "world languages",
+        "Arabic language",
+        "learning languages",
+        "grade 7 English unit 2"
+      ],
+      "summary_low_confidence": false
+    },
+    {
+      "number": 3,
+      "title": "Animal magic",
+      "title_en": "Animal magic",
+      "start_page": 14,
+      "lessons": [],
+      "end_page": 17,
+      "summary_ar": "مفردات عن الحيوانات وكيف تتواصل، وقراءة نص عن الغوريلا الذكية كوكو التي تفهم الإشارات والكلمات.",
+      "summary_en": "Vocabulary about animals and how they communicate, and a reading about Koko, an intelligent gorilla who understands signs and words.",
+      "key_ideas_ar": [
+        "مفردات مثل bark وtail وwarning وrub",
+        "طرق تواصل الحيوانات",
+        "جمع story/stories",
+        "فهم نص قرائي"
+      ],
+      "key_ideas_en": [
+        "Vocabulary such as bark, tail, warning, rub",
+        "How animals communicate",
+        "Plural story/stories",
+        "Reading comprehension"
+      ],
+      "keywords_ar": [
+        "Animal magic",
+        "الحيوانات",
+        "تواصل الحيوانات",
+        "انجليزي سابع"
+      ],
+      "keywords_en": [
+        "Animal magic",
+        "animal communication",
+        "animals vocabulary",
+        "grade 7 English unit 3"
+      ],
+      "summary_low_confidence": false
+    },
+    {
+      "number": 4,
+      "title": "Keep in touch!",
+      "title_en": "Keep in touch!",
+      "start_page": 18,
+      "lessons": [],
+      "end_page": 23,
+      "summary_ar": "مفردات التواصل مع الأصدقاء بالرسائل والبطاقات البريدية والهاتف، وقراءة بطاقة بريدية ودعوة صديقة للزيارة.",
+      "summary_en": "Vocabulary for keeping in touch by messages, postcards and phone, and reading a postcard inviting a friend to visit.",
+      "key_ideas_ar": [
+        "مفردات مثل postcard وmessage وchat وcome over",
+        "قراءة أرقام الهاتف (double, oh)",
+        "كتابة بطاقة بريدية ودعوة"
+      ],
+      "key_ideas_en": [
+        "Vocabulary such as postcard, message, chat, come over",
+        "Saying phone numbers (double, oh)",
+        "Writing a postcard and an invitation"
+      ],
+      "keywords_ar": [
+        "Keep in touch",
+        "بطاقة بريدية",
+        "رسالة",
+        "انجليزي سابع"
+      ],
+      "keywords_en": [
+        "keep in touch",
+        "postcard",
+        "phone message",
+        "grade 7 English unit 4"
+      ],
+      "summary_low_confidence": false
+    },
+    {
+      "number": 5,
+      "title": "Goal!",
+      "title_en": "Goal!",
+      "start_page": 24,
+      "lessons": [],
+      "end_page": 28,
+      "summary_ar": "مفردات كرة القدم وحوار عن مباراة، مع استخدام المضارع التام مع already وjust وyet، وصفات الجنسية مثل Egyptian.",
+      "summary_en": "Football vocabulary and a dialogue about a match, using the present perfect with already, just and yet, and nationality adjectives like Egyptian.",
+      "key_ideas_ar": [
+        "مفردات مثل goal وmatch وscore وteam",
+        "المضارع التام مع already وjust وyet",
+        "تكوين الكلمات Egypt/Egyptian وwin/won"
+      ],
+      "key_ideas_en": [
+        "Vocabulary such as goal, match, score, team",
+        "Present perfect with already, just, yet",
+        "Word formation Egypt/Egyptian, win/won"
+      ],
+      "keywords_ar": [
+        "Goal",
+        "كرة القدم",
+        "already just yet",
+        "المضارع التام"
+      ],
+      "keywords_en": [
+        "football",
+        "present perfect",
+        "already just yet",
+        "grade 7 English unit 5"
+      ],
+      "summary_low_confidence": false
+    },
+    {
+      "number": 6,
+      "title": "The craft show",
+      "title_en": "The craft show",
+      "start_page": 29,
+      "lessons": [],
+      "end_page": 34,
+      "summary_ar": "مفردات عن الحرف التقليدية وترتيب الصف، وقراءة تقرير عن معرض حرف لطلاب الصف مع الأفعال المركبة مثل tidy up وthrow away.",
+      "summary_en": "Vocabulary about traditional crafts and tidying up, and reading a class report on a craft show, with phrasal verbs such as tidy up and throw away.",
+      "key_ideas_ar": [
+        "الأفعال المركبة tidy up وsweep up وthrow away وput away",
+        "مفردات الحرف مثل ceramic وclay",
+        "قراءة تقرير وفهمه"
+      ],
+      "key_ideas_en": [
+        "Phrasal verbs tidy up, sweep up, throw away, put away",
+        "Craft words such as ceramic, clay",
+        "Reading and understanding a report"
+      ],
+      "keywords_ar": [
+        "The craft show",
+        "الحرف التقليدية",
+        "phrasal verbs",
+        "انجليزي سابع"
+      ],
+      "keywords_en": [
+        "craft show",
+        "traditional crafts",
+        "phrasal verbs tidy up",
+        "grade 7 English unit 6"
+      ],
+      "summary_low_confidence": false
+    },
+    {
+      "number": 7,
+      "title": "The hike",
+      "title_en": "The hike",
+      "start_page": 35,
+      "lessons": [],
+      "end_page": 42,
+      "summary_ar": "مفردات عن رحلة مشي وتعليمات السلامة، وقراءة قصة عن أولاد تأخروا في العودة من رحلتهم.",
+      "summary_en": "Vocabulary about a hike and safety instructions, and reading a story about boys late returning from their hike.",
+      "key_ideas_ar": [
+        "مفردات مثل instructions وshade وgroup وput on",
+        "إعطاء النصائح والتعليمات بـ should",
+        "فهم قصة قرائية"
+      ],
+      "key_ideas_en": [
+        "Vocabulary such as instructions, shade, group, put on",
+        "Giving advice and instructions with should",
+        "Understanding a story"
+      ],
+      "keywords_ar": [
+        "The hike",
+        "رحلة مشي",
+        "التعليمات",
+        "انجليزي سابع"
+      ],
+      "keywords_en": [
+        "the hike",
+        "hiking",
+        "instructions and advice",
+        "grade 7 English unit 7"
+      ],
+      "summary_low_confidence": false
+    },
+    {
+      "number": 8,
+      "title": "Technology",
+      "title_en": "Technology",
+      "start_page": 43,
+      "lessons": [],
+      "end_page": 46,
+      "summary_ar": "قراءة نص عن التكنولوجيا وكيف غيرت حياتنا وكيف ستغير حياة الأطفال والمدارس في المستقبل، مع استخدام will.",
+      "summary_en": "Reading about how technology has changed our lives and how it will change children's lives and schools in future, using will.",
+      "key_ideas_ar": [
+        "مفردات مثل century وdecade وprogram",
+        "التعبير عن المستقبل بـ will",
+        "تكوين الكلمات life/lives/live وteach/teacher"
+      ],
+      "key_ideas_en": [
+        "Vocabulary such as century, decade, program",
+        "Talking about the future with will",
+        "Word formation life/lives/live, teach/teacher"
+      ],
+      "keywords_ar": [
+        "Technology",
+        "التكنولوجيا",
+        "المستقبل will",
+        "انجليزي سابع"
+      ],
+      "keywords_en": [
+        "technology",
+        "future with will",
+        "schools of the future",
+        "grade 7 English unit 8"
+      ],
+      "summary_low_confidence": false
+    },
+    {
+      "number": 9,
+      "title": "Visiting a city",
+      "title_en": "Visiting a city",
+      "start_page": 47,
+      "lessons": [],
+      "end_page": 51,
+      "summary_ar": "حوار عن زيارة مدينة حديثة وزحمة المرور والزوار، مع مفردات المدينة واستخدام الأسئلة الذيلية مثل isn't it.",
+      "summary_en": "A dialogue about visiting a modern city with heavy traffic and visitors, with city vocabulary and question tags such as isn't it.",
+      "key_ideas_ar": [
+        "مفردات مثل traffic وbridge وvisitor وmodern",
+        "الأسئلة الذيلية",
+        "تكوين الكلمات tidy/untidy",
+        "أداء الحوار"
+      ],
+      "key_ideas_en": [
+        "Vocabulary such as traffic, bridge, visitor, modern",
+        "Question tags",
+        "Word formation tidy/untidy",
+        "Acting out the dialogue"
+      ],
+      "keywords_ar": [
+        "Visiting a city",
+        "زيارة مدينة",
+        "question tags",
+        "انجليزي سابع"
+      ],
+      "keywords_en": [
+        "visiting a city",
+        "question tags",
+        "city vocabulary",
+        "grade 7 English unit 9"
+      ],
+      "summary_low_confidence": false
+    },
+    {
+      "number": 10,
+      "title": "The arts and crafts of Palestine",
+      "title_en": "The arts and crafts of Palestine",
+      "start_page": 52,
+      "lessons": [],
+      "end_page": 56,
+      "summary_ar": "حوار عن السؤال عن الطريق ووصف الاتجاهات للوصول إلى محل هدايا، وعن الفنون والحرف الفلسطينية.",
+      "summary_en": "A dialogue about asking for and giving directions to a gift shop, linked to Palestinian arts and crafts.",
+      "key_ideas_ar": [
+        "عبارات الاتجاهات go along وturn left وstraight ahead",
+        "السؤال عن الطريق بأدب",
+        "الحرف والهدايا الفلسطينية"
+      ],
+      "key_ideas_en": [
+        "Directions: go along, turn left, straight ahead",
+        "Asking the way politely",
+        "Palestinian crafts and gifts"
+      ],
+      "keywords_ar": [
+        "The arts and crafts of Palestine",
+        "الاتجاهات",
+        "السؤال عن الطريق",
+        "انجليزي سابع"
+      ],
+      "keywords_en": [
+        "directions",
+        "asking the way",
+        "Palestinian crafts",
+        "grade 7 English unit 10"
+      ],
+      "summary_low_confidence": false
+    },
+    {
+      "number": 11,
+      "title": "Table manners",
+      "title_en": "Table manners",
+      "start_page": 57,
+      "lessons": [],
+      "end_page": 63,
+      "summary_ar": "قراءة نص عن آداب المائدة في الصين ومقارنتها ببلدان أخرى، مع استخدام however للمقارنة.",
+      "summary_en": "Reading about table manners in China compared with other countries, using however to contrast.",
+      "key_ideas_ar": [
+        "مفردات مثل acceptable وimpolite وraise وremain",
+        "الربط بـ however",
+        "تكوين الكلمات accept/acceptable وpolite/impolite",
+        "آداب المائدة في فلسطين"
+      ],
+      "key_ideas_en": [
+        "Vocabulary such as acceptable, impolite, raise, remain",
+        "Linking with however",
+        "Word formation accept/acceptable, polite/impolite",
+        "Table manners in Palestine"
+      ],
+      "keywords_ar": [
+        "Table manners",
+        "آداب المائدة",
+        "however",
+        "انجليزي سابع"
+      ],
+      "keywords_en": [
+        "table manners",
+        "however",
+        "polite impolite",
+        "grade 7 English unit 11"
+      ],
+      "summary_low_confidence": false
+    },
+    {
+      "number": 12,
+      "title": "Embroidery",
+      "title_en": "Embroidery",
+      "start_page": 64,
+      "lessons": [],
+      "end_page": 66,
+      "summary_ar": "قراءة نص عن التطريز الفلسطيني وتاريخه وتصاميم القرى وألوانه ومعانيها، وتحديد موضوع كل فقرة.",
+      "summary_en": "Reading about Palestinian embroidery, its history, village designs, colours and their meanings, and identifying the topic of each paragraph.",
+      "key_ideas_ar": [
+        "تاريخ التطريز الفلسطيني",
+        "تصاميم وألوان لها معانٍ",
+        "تحديد موضوع الفقرة",
+        "تكوين الكلمات strong/strength/strengthen"
+      ],
+      "key_ideas_en": [
+        "History of Palestinian embroidery",
+        "Designs and colours with meanings",
+        "Finding each paragraph's topic",
+        "Word formation strong/strength/strengthen"
+      ],
+      "keywords_ar": [
+        "Embroidery",
+        "التطريز الفلسطيني",
+        "الثوب الفلسطيني",
+        "انجليزي سابع"
+      ],
+      "keywords_en": [
+        "embroidery",
+        "Palestinian embroidery",
+        "traditional dress",
+        "grade 7 English unit 12"
+      ],
+      "summary_low_confidence": false
+    },
+    {
+      "number": 13,
+      "title": "The talking world",
+      "title_en": "The talking world",
+      "start_page": 67,
+      "lessons": [],
+      "end_page": 70,
+      "summary_ar": "مفردات عن الاتصال الحديث مثل مكالمات الفيديو، وقراءة نص عن تطور وسائل الاتصال وكيف تبقي الفلسطينيين حول العالم على تواصل.",
+      "summary_en": "Vocabulary about modern communication such as video calls, and a reading about how communication developed and keeps Palestinians around the world in touch.",
+      "key_ideas_ar": [
+        "مفردات مثل video call وmicrophone وcamera وalthough",
+        "تطور وسائل الاتصال",
+        "الربط بـ although"
+      ],
+      "key_ideas_en": [
+        "Vocabulary such as video call, microphone, camera, although",
+        "Development of communication",
+        "Linking with although"
+      ],
+      "keywords_ar": [
+        "The talking world",
+        "وسائل الاتصال",
+        "مكالمة فيديو",
+        "انجليزي سابع"
+      ],
+      "keywords_en": [
+        "the talking world",
+        "communication",
+        "video call",
+        "grade 7 English unit 13"
+      ],
+      "summary_low_confidence": false
+    },
+    {
+      "number": 14,
+      "title": "Let’s go for a picnic!",
+      "title_en": "Let’s go for a picnic!",
+      "start_page": 71,
+      "lessons": [],
+      "end_page": 79,
+      "summary_ar": "مفردات عن الرحلات والنزهات ونص عن نزهة عائلية في الطبيعة وحماية البيئة، مع تقديم الاقتراحات.",
+      "summary_en": "Vocabulary about picnics and a text about a family picnic in nature and protecting it, with making suggestions.",
+      "key_ideas_ar": [
+        "مفردات مثل picnic وsuggestion وweekend وcarry",
+        "تقديم الاقتراحات",
+        "الاستمتاع بالطبيعة وحمايتها"
+      ],
+      "key_ideas_en": [
+        "Vocabulary such as picnic, suggestion, weekend, carry",
+        "Making suggestions",
+        "Enjoying and protecting nature"
+      ],
+      "keywords_ar": [
+        "Let's go for a picnic",
+        "نزهة",
+        "الاقتراحات",
+        "انجليزي سابع"
+      ],
+      "keywords_en": [
+        "picnic",
+        "making suggestions",
+        "nature",
+        "grade 7 English unit 14"
+      ],
+      "summary_low_confidence": false
+    }
+  ]
+}

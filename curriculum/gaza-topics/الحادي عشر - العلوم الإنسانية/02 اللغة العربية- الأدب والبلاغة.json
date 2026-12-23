@@ -1,0 +1,714 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 11,
+  "track": "العلوم الإنسانية",
+  "section": "الحادي عشر - العلوم الإنسانية",
+  "subject": "اللغة العربية- الأدب والبلاغة",
+  "subject_en": "Arabic Language – Literature and Rhetoric",
+  "language": "ar",
+  "book_title": "اللغة العربية (2) – الأدب والبلاغة – الصف الحادي عشر – خاص بالفرعين الأدبي والشرعي – الرزمة التعليمية",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/m/4110",
+  "pdf": "gaza/الحادي عشر - العلوم الإنسانية/02 اللغة العربية- الأدب والبلاغة.pdf",
+  "page_count": 64,
+  "same_book_as": [],
+  "notes": "Units have no printed titles (TOC lists only 'الوحدة الأولى..الرابعة'); themes: unit 1 pre-Islamic literature, mu'allaqat, description + khabar; unit 2 hamasa and Abbasid innovation + types of khabar; unit 3 ghazal and elegy + insha'; unit 4 muwashshahat + imperative/prohibition. Self-tests and worksheets skipped (pp. 23-24, 37-38, 61-64). Printed page = PDF page - 2.",
+  "units": [
+    {
+      "number": 1,
+      "title": null,
+      "title_en": null,
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": null,
+          "title": "عصور الأدب العربي القديم",
+          "title_en": "Eras of classical Arabic literature",
+          "start_page": 5,
+          "end_page": 10,
+          "summary_ar": "تقسيم الأدب العربي القديم إلى عصور على أساس الزمن، وحدود كل عصر وأثر الظروف الدينية والسياسية والاجتماعية فيه.",
+          "summary_en": "How classical Arabic literature is divided into eras by time, the limits of each era, and the effect of religious, political and social conditions.",
+          "key_ideas_ar": [
+            "أسس تقسيم الأدب العربي إلى عصور",
+            "العصر الجاهلي والإسلامي والأموي والعباسي والأندلسي",
+            "أثر الظروف المختلفة في الأدب"
+          ],
+          "key_ideas_en": [
+            "Basis for dividing literature into eras",
+            "Pre-Islamic, Islamic, Umayyad, Abbasid and Andalusian eras",
+            "Influence of conditions on literature"
+          ],
+          "keywords_ar": [
+            "عصور الأدب العربي",
+            "العصر الجاهلي",
+            "العصر العباسي",
+            "تاريخ الأدب"
+          ],
+          "keywords_en": [
+            "eras of Arabic literature",
+            "pre-Islamic era",
+            "Abbasid era",
+            "literary history"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "المعلقات",
+          "title_en": "The Mu'allaqat",
+          "start_page": 11,
+          "end_page": 12,
+          "summary_ar": "المعلقات: مفهومها وسبب تسميتها ومكانتها في الشعر الجاهلي وتأثيرها في الشعراء اللاحقين.",
+          "summary_en": "The Mu'allaqat: what they are, why they were named so, their status in pre-Islamic poetry and their influence on later poets.",
+          "key_ideas_ar": [
+            "مفهوم المعلقات",
+            "سبب التسمية",
+            "مكانة المعلقات وأشهر شعرائها"
+          ],
+          "key_ideas_en": [
+            "What the Mu'allaqat are",
+            "Origin of the name",
+            "Their status and best-known poets"
+          ],
+          "keywords_ar": [
+            "المعلقات",
+            "الشعر الجاهلي",
+            "المعلقات السبع"
+          ],
+          "keywords_en": [
+            "Mu'allaqat",
+            "pre-Islamic poetry",
+            "suspended odes"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "من معلقة عنترة بن شداد",
+          "title_en": "From the Mu'allaqa of Antara ibn Shaddad",
+          "start_page": 13,
+          "end_page": 14,
+          "summary_ar": "قراءة أبيات من معلقة عنترة بن شداد وشرح معانيها وصورها الفنية، وربطها بـخصائص الشعر الجاهلي.",
+          "summary_en": "Reading verses from the Mu'allaqa of Antara ibn Shaddad, explaining their meanings and imagery, and linking them to features of pre-Islamic poetry.",
+          "key_ideas_ar": [
+            "فهم معاني الأبيات والمفردات",
+            "تحليل الصور الفنية والعاطفة",
+            "ربط القصيدة بـخصائص الشعر الجاهلي"
+          ],
+          "key_ideas_en": [
+            "Understanding the verses and vocabulary",
+            "Analysing imagery and emotion",
+            "Linking the poem to features of pre-Islamic poetry"
+          ],
+          "keywords_ar": [
+            "عنترة بن شداد",
+            "معلقة عنترة",
+            "شرح قصيدة",
+            "أدب عربي"
+          ],
+          "keywords_en": [
+            "Antara ibn Shaddad",
+            "Antara's Mu'allaqa",
+            "poem analysis",
+            "Arabic literature"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "فن الوصف",
+          "title_en": "The art of description",
+          "start_page": 15,
+          "end_page": 15,
+          "summary_ar": "فن الوصف في الشعر العربي القديم: مفهومه ومكانته بين أغراض الشعر كالمدح والهجاء والفخر والرثاء.",
+          "summary_en": "The art of description in classical Arabic poetry: its meaning and place among poetic genres such as praise, satire, pride and elegy.",
+          "key_ideas_ar": [
+            "أغراض الشعر العربي",
+            "مفهوم الوصف",
+            "موضوعات الوصف في الشعر القديم"
+          ],
+          "key_ideas_en": [
+            "Genres of Arabic poetry",
+            "What description (wasf) is",
+            "Topics of description in classical poetry"
+          ],
+          "keywords_ar": [
+            "فن الوصف",
+            "أغراض الشعر",
+            "الوصف في الشعر"
+          ],
+          "keywords_en": [
+            "descriptive poetry",
+            "wasf",
+            "poetic genres"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "وصف الليل لامرئ القيس",
+          "title_en": "Imru' al-Qais's description of the night",
+          "start_page": 16,
+          "end_page": 17,
+          "summary_ar": "قراءة أبيات امرئ القيس في وصف الليل وشرح معانيها وصورها الفنية، وربطها بـفن الوصف في الشعر الجاهلي.",
+          "summary_en": "Reading verses by Imru' al-Qais describing the night, explaining their meanings and imagery, and linking them to descriptive poetry of the pre-Islamic era.",
+          "key_ideas_ar": [
+            "فهم معاني الأبيات والمفردات",
+            "تحليل الصور الفنية والعاطفة",
+            "ربط القصيدة بـفن الوصف في الشعر الجاهلي"
+          ],
+          "key_ideas_en": [
+            "Understanding the verses and vocabulary",
+            "Analysing imagery and emotion",
+            "Linking the poem to descriptive poetry of the pre-Islamic era"
+          ],
+          "keywords_ar": [
+            "امرؤ القيس",
+            "وصف الليل",
+            "شرح قصيدة",
+            "أدب عربي"
+          ],
+          "keywords_en": [
+            "Imru' al-Qais",
+            "describing the night",
+            "poem analysis",
+            "Arabic literature"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "مدخل: مفهوم الخبر",
+          "title_en": "Introduction: the declarative sentence (khabar)",
+          "start_page": 18,
+          "end_page": 18,
+          "summary_ar": "مفهوم الخبر في البلاغة: الكلام الذي يحتمل الصدق أو الكذب لذاته.",
+          "summary_en": "The concept of the declarative sentence (khabar) in rhetoric: speech that can in itself be true or false.",
+          "key_ideas_ar": [
+            "تعريف الخبر",
+            "احتمال الصدق والكذب",
+            "التمييز بين الخبر وغيره"
+          ],
+          "key_ideas_en": [
+            "Definition of khabar",
+            "Can be true or false",
+            "Distinguishing khabar from other speech"
+          ],
+          "keywords_ar": [
+            "الخبر",
+            "علم المعاني",
+            "بلاغة",
+            "الأسلوب الخبري"
+          ],
+          "keywords_en": [
+            "declarative sentence",
+            "khabar",
+            "rhetoric",
+            "balagha"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "أغراض الخبر",
+          "title_en": "Purposes of the declarative",
+          "start_page": 19,
+          "end_page": 24,
+          "summary_ar": "أغراض الخبر الأصلية والبلاغية مثل إفادة السامع والفخر والمدح والتحسر، من خلال أمثلة شعرية ونثرية.",
+          "summary_en": "The original and rhetorical purposes of the declarative, such as informing, pride, praise and regret, through poetry and prose examples.",
+          "key_ideas_ar": [
+            "فائدة الخبر ولازم الفائدة",
+            "الأغراض البلاغية للخبر",
+            "استنتاج الغرض من السياق"
+          ],
+          "key_ideas_en": [
+            "Informing and implied knowledge",
+            "Rhetorical purposes of khabar",
+            "Inferring the purpose from context"
+          ],
+          "keywords_ar": [
+            "أغراض الخبر",
+            "الخبر",
+            "بلاغة",
+            "علم المعاني"
+          ],
+          "keywords_en": [
+            "purposes of khabar",
+            "declarative",
+            "rhetoric"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 24
+    },
+    {
+      "number": 2,
+      "title": null,
+      "title_en": null,
+      "start_page": 25,
+      "lessons": [
+        {
+          "number": null,
+          "title": "شعر الحماسة",
+          "title_en": "Heroic (hamasa) poetry",
+          "start_page": 26,
+          "end_page": 26,
+          "summary_ar": "شعر الحماسة: مفهومه والموضوعات التي تناولها من وصف المعارك والبطولات في العصور الأدبية القديمة.",
+          "summary_en": "Heroic (hamasa) poetry: what it is and its topics, such as describing battles and heroism in classical eras.",
+          "key_ideas_ar": [
+            "مفهوم شعر الحماسة",
+            "موضوعات شعر الحماسة",
+            "ارتباطه بالصراعات والمعارك"
+          ],
+          "key_ideas_en": [
+            "What hamasa poetry is",
+            "Its themes",
+            "Its link to wars and battles"
+          ],
+          "keywords_ar": [
+            "شعر الحماسة",
+            "الحماسة",
+            "شعر الحرب",
+            "البطولة"
+          ],
+          "keywords_en": [
+            "hamasa poetry",
+            "heroic poetry",
+            "war poetry"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "من قصيدة فتح عمورية لأبي تمام",
+          "title_en": "From Abu Tammam's 'The Conquest of Amorium'",
+          "start_page": 27,
+          "end_page": 29,
+          "summary_ar": "قراءة أبيات من قصيدة فتح عمورية لأبي تمام وشرح معانيها وصورها الفنية، وربطها بـشعر الحماسة في العصر العباسي.",
+          "summary_en": "Reading verses from Abu Tammam's poem on the conquest of Amorium, explaining their meanings and imagery, and linking them to heroic poetry of the Abbasid era.",
+          "key_ideas_ar": [
+            "فهم معاني الأبيات والمفردات",
+            "تحليل الصور الفنية والعاطفة",
+            "ربط القصيدة بـشعر الحماسة في العصر العباسي"
+          ],
+          "key_ideas_en": [
+            "Understanding the verses and vocabulary",
+            "Analysing imagery and emotion",
+            "Linking the poem to heroic poetry of the Abbasid era"
+          ],
+          "keywords_ar": [
+            "أبو تمام",
+            "فتح عمورية",
+            "شرح قصيدة",
+            "أدب عربي"
+          ],
+          "keywords_en": [
+            "Abu Tammam",
+            "Amorium",
+            "poem analysis",
+            "Arabic literature"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "التجديد في العصر العباسي",
+          "title_en": "Innovation in the Abbasid era",
+          "start_page": 30,
+          "end_page": 32,
+          "summary_ar": "التجديد في الشعر العباسي: عوامله وجوانبه في مضمون القصيدة وشكلها ومظاهره.",
+          "summary_en": "Innovation in Abbasid poetry: its causes and how it appeared in the content and form of the poem.",
+          "key_ideas_ar": [
+            "عوامل التجديد في العصر العباسي",
+            "التجديد في المضمون",
+            "التجديد في الشكل"
+          ],
+          "key_ideas_en": [
+            "Causes of Abbasid innovation",
+            "Innovation in content",
+            "Innovation in form"
+          ],
+          "keywords_ar": [
+            "التجديد في العصر العباسي",
+            "الشعر العباسي",
+            "تجديد"
+          ],
+          "keywords_en": [
+            "Abbasid innovation",
+            "Abbasid poetry",
+            "literary renewal"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "أضرب الخبر",
+          "title_en": "Types of the declarative",
+          "start_page": 33,
+          "end_page": 38,
+          "summary_ar": "أضرب الخبر الثلاثة: الابتدائي والطلبي والإنكاري، وعلاقتها بحال المخاطب وأدوات التوكيد.",
+          "summary_en": "The three types of declarative: plain, mildly emphasised and strongly emphasised, depending on the listener and use of emphasis tools.",
+          "key_ideas_ar": [
+            "الخبر الابتدائي",
+            "الخبر الطلبي",
+            "الخبر الإنكاري",
+            "أدوات التوكيد"
+          ],
+          "key_ideas_en": [
+            "Plain declarative",
+            "Mildly emphasised declarative",
+            "Strongly emphasised declarative",
+            "Emphasis particles"
+          ],
+          "keywords_ar": [
+            "أضرب الخبر",
+            "ابتدائي طلبي إنكاري",
+            "أدوات التوكيد",
+            "بلاغة"
+          ],
+          "keywords_en": [
+            "types of khabar",
+            "emphasis",
+            "rhetoric"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 38
+    },
+    {
+      "number": 3,
+      "title": null,
+      "title_en": null,
+      "start_page": 39,
+      "lessons": [
+        {
+          "number": null,
+          "title": "الغزل في العصور الأدبية العربية القديمة",
+          "title_en": "Love poetry in classical Arabic eras",
+          "start_page": 40,
+          "end_page": 40,
+          "summary_ar": "الغزل في العصور الأدبية العربية القديمة: مفهومه وأنواعه ومكانة المرأة مصدرا لإلهام الشعراء.",
+          "summary_en": "Love poetry (ghazal) in classical Arabic eras: its meaning, types and the woman as a source of poets' inspiration.",
+          "key_ideas_ar": [
+            "مفهوم الغزل",
+            "أنواع الغزل كالعذري والصريح",
+            "خصائص شعر الغزل"
+          ],
+          "key_ideas_en": [
+            "What ghazal is",
+            "Types such as chaste (udhri) love poetry",
+            "Features of love poetry"
+          ],
+          "keywords_ar": [
+            "الغزل",
+            "الغزل العذري",
+            "شعر الحب"
+          ],
+          "keywords_en": [
+            "ghazal",
+            "love poetry",
+            "udhri poetry"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "من قصيدة دعوني لقيس بن الملوح",
+          "title_en": "From 'Leave me' by Qais ibn al-Mulawwah",
+          "start_page": 41,
+          "end_page": 42,
+          "summary_ar": "قراءة أبيات من قصيدة دعوني لقيس بن الملوح وشرح معانيها وصورها الفنية، وربطها بـالغزل العذري.",
+          "summary_en": "Reading verses from 'Leave me' by Qais ibn al-Mulawwah, explaining their meanings and imagery, and linking them to chaste (udhri) love poetry.",
+          "key_ideas_ar": [
+            "فهم معاني الأبيات والمفردات",
+            "تحليل الصور الفنية والعاطفة",
+            "ربط القصيدة بـالغزل العذري"
+          ],
+          "key_ideas_en": [
+            "Understanding the verses and vocabulary",
+            "Analysing imagery and emotion",
+            "Linking the poem to chaste (udhri) love poetry"
+          ],
+          "keywords_ar": [
+            "قيس بن الملوح",
+            "مجنون ليلى",
+            "شرح قصيدة",
+            "أدب عربي"
+          ],
+          "keywords_en": [
+            "Qais ibn al-Mulawwah",
+            "Majnun Layla",
+            "poem analysis",
+            "Arabic literature"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الرثاء",
+          "title_en": "Elegy",
+          "start_page": 43,
+          "end_page": 43,
+          "summary_ar": "الرثاء: مفهومه ومضامينه مثل البكاء على الميت وذكر مناقبه وإظهار الحزن عليه.",
+          "summary_en": "Elegy (ritha'): its meaning and themes, such as mourning the dead, recalling their virtues and expressing grief.",
+          "key_ideas_ar": [
+            "مفهوم الرثاء",
+            "مضامين الرثاء",
+            "أنواع الرثاء"
+          ],
+          "key_ideas_en": [
+            "What elegy is",
+            "Themes of elegy",
+            "Types of elegy"
+          ],
+          "keywords_ar": [
+            "الرثاء",
+            "شعر الرثاء",
+            "أغراض الشعر"
+          ],
+          "keywords_en": [
+            "elegy",
+            "ritha",
+            "poetic genres"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "من بردة البوصيري",
+          "title_en": "From al-Busiri's Burda",
+          "start_page": 44,
+          "end_page": 45,
+          "summary_ar": "قراءة أبيات من بردة البوصيري وشرح معانيها وصورها الفنية، وربطها بـفن المدائح النبوية.",
+          "summary_en": "Reading verses from al-Busiri's Burda, explaining their meanings and imagery, and linking them to the genre of prophetic praise poetry.",
+          "key_ideas_ar": [
+            "فهم معاني الأبيات والمفردات",
+            "تحليل الصور الفنية والعاطفة",
+            "ربط القصيدة بـفن المدائح النبوية"
+          ],
+          "key_ideas_en": [
+            "Understanding the verses and vocabulary",
+            "Analysing imagery and emotion",
+            "Linking the poem to the genre of prophetic praise poetry"
+          ],
+          "keywords_ar": [
+            "البوصيري",
+            "البردة",
+            "المدائح النبوية",
+            "شرح قصيدة",
+            "أدب عربي"
+          ],
+          "keywords_en": [
+            "al-Busiri",
+            "Burda",
+            "prophetic praise poetry",
+            "poem analysis",
+            "Arabic literature"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "مدخل: مفهوم الإنشاء",
+          "title_en": "Introduction: the performative sentence (insha')",
+          "start_page": 46,
+          "end_page": 46,
+          "summary_ar": "مفهوم الإنشاء في البلاغة: الكلام الذي لا يحتمل الصدق أو الكذب لذاته، والفرق بينه وبين الخبر.",
+          "summary_en": "The concept of the performative (insha') in rhetoric: speech that cannot in itself be true or false, and how it differs from khabar.",
+          "key_ideas_ar": [
+            "تعريف الإنشاء",
+            "الفرق بين الخبر والإنشاء",
+            "أمثلة على الأسلوب الإنشائي"
+          ],
+          "key_ideas_en": [
+            "Definition of insha'",
+            "Difference between khabar and insha'",
+            "Examples of performative style"
+          ],
+          "keywords_ar": [
+            "الإنشاء",
+            "الأسلوب الإنشائي",
+            "الخبر والإنشاء",
+            "بلاغة"
+          ],
+          "keywords_en": [
+            "insha",
+            "performative sentence",
+            "rhetoric"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "أنواع الإنشاء",
+          "title_en": "Types of insha'",
+          "start_page": 47,
+          "end_page": 51,
+          "summary_ar": "أنواع الإنشاء: الطلبي كالأمر والنهي والاستفهام والتمني والنداء، وغير الطلبي.",
+          "summary_en": "Types of insha': requestive (command, prohibition, question, wish, vocative) and non-requestive.",
+          "key_ideas_ar": [
+            "الإنشاء الطلبي وأساليبه",
+            "الإنشاء غير الطلبي",
+            "التمييز بين النوعين"
+          ],
+          "key_ideas_en": [
+            "Requestive insha' and its forms",
+            "Non-requestive insha'",
+            "Telling the two apart"
+          ],
+          "keywords_ar": [
+            "أنواع الإنشاء",
+            "إنشاء طلبي",
+            "إنشاء غير طلبي",
+            "بلاغة"
+          ],
+          "keywords_en": [
+            "types of insha",
+            "requestive",
+            "non-requestive",
+            "rhetoric"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 51
+    },
+    {
+      "number": 4,
+      "title": null,
+      "title_en": null,
+      "start_page": 52,
+      "lessons": [
+        {
+          "number": null,
+          "title": "فن الموشحات",
+          "title_en": "The art of the muwashshah",
+          "start_page": 53,
+          "end_page": 54,
+          "summary_ar": "فن الموشحات في الأندلس: مفهومه وأسباب نشأته وموضوعاته وبنيته الفنية.",
+          "summary_en": "The muwashshah in al-Andalus: its meaning, origins, themes and structure.",
+          "key_ideas_ar": [
+            "مفهوم الموشح وسبب التسمية",
+            "أسباب نشأة الموشحات",
+            "البنية الفنية للموشح"
+          ],
+          "key_ideas_en": [
+            "What a muwashshah is",
+            "Why it arose",
+            "Its structure"
+          ],
+          "keywords_ar": [
+            "الموشحات",
+            "الأدب الأندلسي",
+            "الموشح",
+            "الزجل"
+          ],
+          "keywords_en": [
+            "muwashshah",
+            "Andalusian poetry",
+            "zajal"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "من موشح جادك الغيث للسان الدين بن الخطيب",
+          "title_en": "From Lisan al-Din ibn al-Khatib's muwashshah 'Jadaka al-Ghaythu'",
+          "start_page": 55,
+          "end_page": 56,
+          "summary_ar": "قراءة أبيات من موشح جادك الغيث للسان الدين بن الخطيب وشرح معانيها وصورها الفنية، وربطها بـفن الموشحات الأندلسية.",
+          "summary_en": "Reading verses from Lisan al-Din ibn al-Khatib's muwashshah 'Jadaka al-Ghaythu', explaining their meanings and imagery, and linking them to Andalusian muwashshah poetry.",
+          "key_ideas_ar": [
+            "فهم معاني الأبيات والمفردات",
+            "تحليل الصور الفنية والعاطفة",
+            "ربط القصيدة بـفن الموشحات الأندلسية"
+          ],
+          "key_ideas_en": [
+            "Understanding the verses and vocabulary",
+            "Analysing imagery and emotion",
+            "Linking the poem to Andalusian muwashshah poetry"
+          ],
+          "keywords_ar": [
+            "لسان الدين بن الخطيب",
+            "جادك الغيث",
+            "شرح قصيدة",
+            "أدب عربي"
+          ],
+          "keywords_en": [
+            "Lisan al-Din ibn al-Khatib",
+            "Jadaka al-Ghaythu",
+            "poem analysis",
+            "Arabic literature"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الأمر",
+          "title_en": "The imperative",
+          "start_page": 57,
+          "end_page": 58,
+          "summary_ar": "أسلوب الأمر: صيغه ومعناه الحقيقي ومعانيه البلاغية التي يخرج إليها كالدعاء والنصح.",
+          "summary_en": "The imperative style: its forms, real meaning and rhetorical meanings such as supplication and advice.",
+          "key_ideas_ar": [
+            "صيغ الأمر",
+            "المعنى الحقيقي للأمر",
+            "الأغراض البلاغية للأمر"
+          ],
+          "key_ideas_en": [
+            "Forms of the imperative",
+            "Its literal meaning",
+            "Rhetorical purposes of the imperative"
+          ],
+          "keywords_ar": [
+            "الأمر",
+            "أسلوب الأمر",
+            "الإنشاء الطلبي",
+            "بلاغة"
+          ],
+          "keywords_en": [
+            "imperative",
+            "command",
+            "rhetoric"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "النهي",
+          "title_en": "The prohibition",
+          "start_page": 59,
+          "end_page": 64,
+          "summary_ar": "أسلوب النهي: صيغته ومعناه الحقيقي ومعانيه البلاغية كالدعاء والنصح والإرشاد.",
+          "summary_en": "The prohibition style: its form, literal meaning and rhetorical meanings such as supplication and advice.",
+          "key_ideas_ar": [
+            "صيغة النهي (لا الناهية + المضارع)",
+            "المعنى الحقيقي للنهي",
+            "الأغراض البلاغية للنهي"
+          ],
+          "key_ideas_en": [
+            "Form of prohibition",
+            "Its literal meaning",
+            "Rhetorical purposes"
+          ],
+          "keywords_ar": [
+            "النهي",
+            "أسلوب النهي",
+            "الإنشاء الطلبي",
+            "بلاغة"
+          ],
+          "keywords_en": [
+            "prohibition",
+            "negative command",
+            "rhetoric"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 64
+    }
+  ]
+}

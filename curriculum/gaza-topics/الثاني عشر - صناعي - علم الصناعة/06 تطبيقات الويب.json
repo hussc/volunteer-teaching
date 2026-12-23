@@ -1,0 +1,304 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 12,
+  "track": "صناعي - علم الصناعة",
+  "section": "الثاني عشر - صناعي - علم الصناعة",
+  "subject": "تطبيقات الويب",
+  "subject_en": "Web Page Design (Industrial Science - Web Applications)",
+  "language": "ar",
+  "book_title": "تصميم صفحات الويب - عملي ونظري (الصف الثاني عشر)",
+  "year": 2021,
+  "source_url": "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Industrial/Industrial_science/%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D8%A7%D8%AA%20%D8%A7%D9%84%D9%88%D9%8A%D8%A8.pdf",
+  "pdf": "gaza/الثاني عشر - صناعي - علم الصناعة/06 تطبيقات الويب.pdf",
+  "page_count": 123,
+  "same_book_as": [],
+  "notes": "Full vocational textbook (2021 trial edition), but the PDF contains only units 1-2 (printed pp. 1-119); unit 3 (عولمة الموقع, printed pp. 166+) and the last TOC entry of unit 2 (الموقع التفاعلي, printed p. 120) are listed in the TOC but missing from the file, so their start_page is null. Lessons are 'learning situations' (الموقف التعليمي التعلمي) numbered as printed, e.g. 1-1, 2-1. Printed page = PDF page - 4. Each unit ends with unit questions and a unit project.",
+  "units": [
+    {
+      "number": 1,
+      "title": "لغة PHP",
+      "title_en": "The PHP language",
+      "start_page": 6,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "أساسيات لغة PHP",
+          "title_en": "PHP basics (syntax, variables, operators, forms GET/POST, conditionals, loops, functions, arrays)",
+          "start_page": 10,
+          "end_page": 47,
+          "summary_ar": "أساسيات لغة PHP لبرمجة صفحات الويب: الصياغة والمتغيرات والعمليات ونماذج GET وPOST والجمل الشرطية والحلقات والدوال والمصفوفات.",
+          "summary_en": "PHP basics for web pages: syntax, variables, operators, GET/POST forms, conditionals, loops, functions and arrays.",
+          "key_ideas_ar": [
+            "كتابة شيفرة PHP والمتغيرات",
+            "استقبال بيانات النماذج بـ GET وPOST",
+            "الجمل الشرطية والحلقات",
+            "الدوال والمصفوفات"
+          ],
+          "key_ideas_en": [
+            "Writing PHP code and variables",
+            "Handling form data with GET and POST",
+            "Conditionals and loops",
+            "Functions and arrays"
+          ],
+          "keywords_ar": [
+            "لغة PHP",
+            "أساسيات PHP",
+            "نماذج GET POST",
+            "برمجة الويب",
+            "المصفوفات في PHP"
+          ],
+          "keywords_en": [
+            "PHP",
+            "PHP basics",
+            "GET POST forms",
+            "web programming",
+            "PHP arrays"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "توظيف البرمجة كائنية التوجه في PHP",
+          "title_en": "Object-oriented programming in PHP",
+          "start_page": 48,
+          "end_page": 71,
+          "summary_ar": "البرمجة كائنية التوجه في PHP: الأصناف والكائنات والخصائص والدوال والوراثة.",
+          "summary_en": "Object-oriented programming in PHP: classes, objects, properties, methods and inheritance.",
+          "key_ideas_ar": [
+            "تعريف الصنف والكائن",
+            "الخصائص والدوال داخل الصنف",
+            "الباني (constructor)",
+            "الوراثة"
+          ],
+          "key_ideas_en": [
+            "Classes and objects",
+            "Properties and methods",
+            "Constructors",
+            "Inheritance"
+          ],
+          "keywords_ar": [
+            "البرمجة كائنية التوجه",
+            "الكائنات في PHP",
+            "الأصناف",
+            "الوراثة"
+          ],
+          "keywords_en": [
+            "object-oriented PHP",
+            "OOP",
+            "classes and objects",
+            "inheritance"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 71
+    },
+    {
+      "number": 2,
+      "title": "قواعد البيانات",
+      "title_en": "Databases",
+      "start_page": 72,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "مفاهيم أساسية في قواعد البيانات",
+          "title_en": "Basic database concepts (relational model, ERD, keys, phpMyAdmin)",
+          "start_page": 75,
+          "end_page": 94,
+          "summary_ar": "مفاهيم قواعد البيانات العلائقية: الجداول والحقول والسجلات والمفاتيح ومخطط الكيان والعلاقة واستخدام phpMyAdmin.",
+          "summary_en": "Relational database concepts: tables, fields, records, keys, ER diagrams and using phpMyAdmin.",
+          "key_ideas_ar": [
+            "قاعدة البيانات العلائقية",
+            "الجداول والحقول والسجلات",
+            "المفتاح الرئيسي والأجنبي",
+            "مخطط الكيان والعلاقة ERD"
+          ],
+          "key_ideas_en": [
+            "Relational databases",
+            "Tables, fields and records",
+            "Primary and foreign keys",
+            "Entity-relationship diagrams"
+          ],
+          "keywords_ar": [
+            "قواعد البيانات",
+            "المفتاح الرئيسي",
+            "مخطط ERD",
+            "phpMyAdmin",
+            "قاعدة بيانات علائقية"
+          ],
+          "keywords_en": [
+            "databases",
+            "primary key",
+            "ER diagram",
+            "phpMyAdmin",
+            "relational database"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "إنشاء وإدارة قواعد البيانات",
+          "title_en": "Creating and managing databases (SQL, constraints, queries, connecting PHP with mysqli)",
+          "start_page": 95,
+          "end_page": 123,
+          "summary_ar": "إنشاء قواعد البيانات وإدارتها بلغة SQL والقيود والاستعلامات، وربطها بـ PHP باستخدام mysqli.",
+          "summary_en": "Creating and managing databases with SQL, constraints and queries, and connecting PHP using mysqli.",
+          "key_ideas_ar": [
+            "أوامر إنشاء الجداول بـ SQL",
+            "القيود على الحقول",
+            "استعلامات الإضافة والتعديل والحذف والاستعلام",
+            "الاتصال بقاعدة البيانات من PHP"
+          ],
+          "key_ideas_en": [
+            "SQL commands to create tables",
+            "Field constraints",
+            "Insert, update, delete and select queries",
+            "Connecting to the database from PHP"
+          ],
+          "keywords_ar": [
+            "SQL",
+            "استعلامات قواعد البيانات",
+            "mysqli",
+            "ربط PHP بقاعدة البيانات",
+            "MySQL"
+          ],
+          "keywords_en": [
+            "SQL",
+            "database queries",
+            "mysqli",
+            "PHP database connection",
+            "MySQL"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الموقع التفاعلي",
+          "title_en": "The interactive website",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "بناء موقع ويب تفاعلي يتعامل مع قاعدة البيانات لعرض البيانات وإدخالها.",
+          "summary_en": "Building an interactive website that reads from and writes to a database.",
+          "key_ideas_ar": [
+            "ربط الصفحات بقاعدة البيانات",
+            "عرض البيانات وإدخالها من الموقع"
+          ],
+          "key_ideas_en": [
+            "Linking pages to the database",
+            "Displaying and entering data via the site"
+          ],
+          "keywords_ar": [
+            "الموقع التفاعلي",
+            "موقع ديناميكي",
+            "PHP وقواعد البيانات"
+          ],
+          "keywords_en": [
+            "interactive website",
+            "dynamic website",
+            "PHP and databases"
+          ],
+          "summary_low_confidence": true
+        }
+      ],
+      "end_page": 123
+    },
+    {
+      "number": 3,
+      "title": "عولمة الموقع",
+      "title_en": "Website globalisation (publishing)",
+      "start_page": null,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "خادمات الويب ولوحة التحكم بالموقع الإلكتروني",
+          "title_en": "Web servers and the website control panel",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "خادمات الويب ولوحة التحكم بالموقع الإلكتروني وإدارة ملفاته.",
+          "summary_en": "Web servers and the website control panel for managing site files.",
+          "key_ideas_ar": [
+            "مفهوم خادم الويب",
+            "لوحة التحكم بالموقع"
+          ],
+          "key_ideas_en": [
+            "What a web server is",
+            "Website control panel"
+          ],
+          "keywords_ar": [
+            "خادم الويب",
+            "لوحة التحكم",
+            "الاستضافة"
+          ],
+          "keywords_en": [
+            "web server",
+            "control panel",
+            "web hosting"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": 2,
+          "title": "حجز اسم مجال للموقع ونشره على خادم ويب مجاني، والتحديث عليه",
+          "title_en": "Registering a domain, publishing on a free web server and updating the site",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "حجز اسم مجال للموقع ونشره على خادم ويب مجاني وتحديثه.",
+          "summary_en": "Registering a domain name, publishing a site on a free web server and updating it.",
+          "key_ideas_ar": [
+            "حجز اسم النطاق",
+            "رفع الموقع على الخادم",
+            "تحديث الموقع"
+          ],
+          "key_ideas_en": [
+            "Registering a domain",
+            "Uploading the site to a server",
+            "Updating the site"
+          ],
+          "keywords_ar": [
+            "اسم المجال",
+            "نشر الموقع",
+            "استضافة مجانية",
+            "النطاق"
+          ],
+          "keywords_en": [
+            "domain name",
+            "publish website",
+            "free hosting",
+            "domain"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": 3,
+          "title": "إنشاء موقع من خلال نظام إدارة المحتوى ووردبريس",
+          "title_en": "Building a site with the WordPress content-management system",
+          "start_page": null,
+          "end_page": null,
+          "summary_ar": "إنشاء موقع إلكتروني باستخدام نظام إدارة المحتوى ووردبريس.",
+          "summary_en": "Building a website with the WordPress content management system.",
+          "key_ideas_ar": [
+            "مفهوم نظام إدارة المحتوى",
+            "إنشاء موقع بووردبريس"
+          ],
+          "key_ideas_en": [
+            "What a CMS is",
+            "Building a site with WordPress"
+          ],
+          "keywords_ar": [
+            "ووردبريس",
+            "نظام إدارة المحتوى",
+            "إنشاء موقع"
+          ],
+          "keywords_en": [
+            "WordPress",
+            "content management system",
+            "build a website"
+          ],
+          "summary_low_confidence": true
+        }
+      ],
+      "end_page": null
+    }
+  ]
+}

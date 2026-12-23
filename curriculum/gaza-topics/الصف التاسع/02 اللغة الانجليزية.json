@@ -1,0 +1,1410 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 9,
+  "track": null,
+  "section": "الصف التاسع",
+  "subject": "اللغة الانجليزية",
+  "subject_en": "English",
+  "language": "en",
+  "book_title": "English for Palestine - Pupil's Book 9 (Learning Modules)",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/m/4090",
+  "pdf": "gaza/الصف التاسع/02 اللغة الانجليزية.pdf",
+  "page_count": 67,
+  "same_book_as": [],
+  "notes": "Grade 9 English, 2024 learning modules. Each unit is a selection of 3-4 one-page periods from the full book; the period labels printed in the package are inconsistent, so lessons are numbered sequentially here. Printed page = PDF page - 2. A worksheet follows each unit and sample tests appear on pp17-19, 32-34, 49-51, 65-67 (not listed). Grammar targets per block (p3): present continuous/simple for future, present perfect (simple/continuous), comparatives; past perfect, articles, passive; conditionals 0-2, relative clauses, phrasal verbs with 'look'; tag questions, reported speech, writing an email.",
+  "units": [
+    {
+      "number": 1,
+      "title": "Getting to Palestine",
+      "title_en": "Getting to Palestine",
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 4,
+          "end_page": 4,
+          "summary_ar": "مفردات السفر بالطائرة إلى فلسطين مثل passport وlanding card وtake off وland، وتكوين الاسم flight من الفعل fly.",
+          "summary_en": "Air travel vocabulary for getting to Palestine, like passport, landing card, take off and land, and forming flight from fly.",
+          "key_ideas_ar": [
+            "مفردات المطار والطيران",
+            "الفرق بين fly وflight",
+            "استخدام الكلمات الجديدة في حوارات"
+          ],
+          "key_ideas_en": [
+            "Airport and flight vocabulary",
+            "fly (verb) vs flight (noun)",
+            "Using new words in dialogues"
+          ],
+          "keywords_ar": [
+            "السفر بالطائرة",
+            "المطار",
+            "جواز السفر",
+            "مفردات السفر"
+          ],
+          "keywords_en": [
+            "air travel",
+            "airport vocabulary",
+            "passport",
+            "flight"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 5,
+          "end_page": 5,
+          "summary_ar": "مفردات جولة سياحية في القدس مثل guide وsite وvillage وDamascus Gate، وتكوين religious من religion.",
+          "summary_en": "Vocabulary for a tour of Jerusalem, like guide, site, village and Damascus Gate, and forming religious from religion.",
+          "key_ideas_ar": [
+            "مفردات السياحة والمواقع",
+            "تكوين الصفة من الاسم religion/religious",
+            "الاسم cooking من الفعل cook"
+          ],
+          "key_ideas_en": [
+            "Tourism and site vocabulary",
+            "Adjective from noun: religion/religious",
+            "Noun cooking from verb cook"
+          ],
+          "keywords_ar": [
+            "جولة في القدس",
+            "باب العامود",
+            "مرشد سياحي",
+            "مفردات"
+          ],
+          "keywords_en": [
+            "Jerusalem tour",
+            "Damascus Gate",
+            "tour guide",
+            "vocabulary"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 6,
+          "end_page": 7,
+          "summary_ar": "استخدام المضارع البسيط للعادات والجداول الزمنية للسفر في المستقبل، والمقارنة مع المضارع المستمر.",
+          "summary_en": "Using the present simple for habits and for future travel timetables, compared with the present continuous.",
+          "key_ideas_ar": [
+            "المضارع البسيط للأمور المتكررة والثابتة",
+            "المضارع البسيط لمواعيد السفر المستقبلية",
+            "المضارع المستمر للخطط"
+          ],
+          "key_ideas_en": [
+            "Present simple for regular and permanent things",
+            "Present simple for future timetables",
+            "Present continuous for plans"
+          ],
+          "keywords_ar": [
+            "المضارع البسيط",
+            "المضارع المستمر",
+            "مواعيد الرحلات",
+            "present simple"
+          ],
+          "keywords_en": [
+            "present simple",
+            "timetable future",
+            "present continuous",
+            "tenses"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 7
+    },
+    {
+      "number": 2,
+      "title": "I feel at home already!",
+      "title_en": "I feel at home already!",
+      "start_page": 8,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 8,
+          "end_page": 8,
+          "summary_ar": "مفردات البيت والأثاث مثل carpet وcurtain وwardrobe وdining room، واستخدام by وover بمعانيهما المختلفة.",
+          "summary_en": "Home and furniture vocabulary like carpet, curtain, wardrobe and dining room, and the different meanings of by and over.",
+          "key_ideas_ar": [
+            "مفردات أجزاء البيت والأثاث",
+            "معاني by مثل by car وby next Saturday",
+            "معاني over مثل over the bridge وover a year"
+          ],
+          "key_ideas_en": [
+            "House and furniture words",
+            "Meanings of by (by car, by next Saturday)",
+            "Meanings of over (over the bridge, over a year)"
+          ],
+          "keywords_ar": [
+            "أثاث البيت",
+            "سجاد ستائر خزانة",
+            "by و over",
+            "مفردات البيت"
+          ],
+          "keywords_en": [
+            "furniture",
+            "carpet curtain wardrobe",
+            "by and over",
+            "home vocabulary"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 9,
+          "end_page": 9,
+          "summary_ar": "قراءة نص عن بيوت الشعوب واستخراج أزواج من الأسماء والصفات مثل danger/dangerous وsun/sunny.",
+          "summary_en": "Reading a passage about people's homes and forming noun–adjective pairs like danger/dangerous and sun/sunny.",
+          "key_ideas_ar": [
+            "تكوين الصفات من الأسماء بـ -y و-ous و-al",
+            "مفردات الطقس",
+            "استخدام الكلمة الصحيحة في الجملة"
+          ],
+          "key_ideas_en": [
+            "Forming adjectives from nouns with -y, -ous, -al",
+            "Weather words",
+            "Choosing the right word form"
+          ],
+          "keywords_ar": [
+            "الاسم والصفة",
+            "تكوين الصفات",
+            "مشمس ممطر",
+            "خطير"
+          ],
+          "keywords_en": [
+            "nouns and adjectives",
+            "word formation",
+            "sunny rainy",
+            "dangerous"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 10,
+          "end_page": 11,
+          "summary_ar": "المضارع التام مقابل الماضي البسيط، وكتابة تقرير تقدّم باستخدام أدوات الترتيب First وNext وFinally.",
+          "summary_en": "Present perfect vs past simple, and writing a progress report with the sequence markers First, Next and Finally.",
+          "key_ideas_ar": [
+            "الماضي البسيط لزمن منتهٍ",
+            "المضارع التام لما يستمر حتى الآن",
+            "أدوات الترتيب في الكتابة"
+          ],
+          "key_ideas_en": [
+            "Past simple for finished time",
+            "Present perfect for situations continuing to now",
+            "Sequence markers in writing"
+          ],
+          "keywords_ar": [
+            "المضارع التام",
+            "الماضي البسيط",
+            "for since",
+            "how long have you"
+          ],
+          "keywords_en": [
+            "present perfect",
+            "past simple",
+            "how long",
+            "progress report"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 11
+    },
+    {
+      "number": 3,
+      "title": "Be fit, but be safe",
+      "title_en": "Be fit, but be safe",
+      "start_page": 12,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 12,
+          "end_page": 12,
+          "summary_ar": "حوار عن لاعب انهار أثناء التدريب ومفردات الإسعافات الأولية مثل pulse وcollapse وfirst aid kit.",
+          "summary_en": "A dialogue about a player who collapses during training, and first aid vocabulary like pulse, collapse and first aid kit.",
+          "key_ideas_ar": [
+            "مفردات الإسعافات الأولية",
+            "خطورة التدريب بعد المرض",
+            "فهم الحوار"
+          ],
+          "key_ideas_en": [
+            "First aid vocabulary",
+            "The danger of training after being ill",
+            "Understanding a dialogue"
+          ],
+          "keywords_ar": [
+            "الإسعافات الأولية",
+            "النبض",
+            "اللياقة",
+            "السلامة في الرياضة"
+          ],
+          "keywords_en": [
+            "first aid",
+            "pulse",
+            "collapse",
+            "fitness safety"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 13,
+          "end_page": 13,
+          "summary_ar": "استخدام مفردات الصحة والإسعاف في حوارات قصيرة عن شخص مريض أو مصاب.",
+          "summary_en": "Using health and first aid vocabulary in short dialogues about someone who is ill or hurt.",
+          "key_ideas_ar": [
+            "مفردات مثل sweat وcalm down وlie",
+            "إكمال الحوارات بالكلمة المناسبة",
+            "وصف الأعراض"
+          ],
+          "key_ideas_en": [
+            "Words like sweat, calm down, lie",
+            "Completing dialogues with the right word",
+            "Describing symptoms"
+          ],
+          "keywords_ar": [
+            "مفردات الصحة",
+            "الأعراض",
+            "أشعر بالمرض",
+            "حوار"
+          ],
+          "keywords_en": [
+            "health vocabulary",
+            "symptoms",
+            "first aid words",
+            "dialogue"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 14,
+          "end_page": 14,
+          "summary_ar": "صيغ المقارنة والتفضيل مثل fitter وthe fittest وmore slowly وas strong as وnot as...as.",
+          "summary_en": "Comparatives and superlatives like fitter, the fittest, more slowly, as strong as and not as...as.",
+          "key_ideas_ar": [
+            "صيغة المقارنة -er وmore",
+            "صيغة التفضيل -est وthe most",
+            "as...as وnot as...as",
+            "better وthe best"
+          ],
+          "key_ideas_en": [
+            "Comparatives with -er and more",
+            "Superlatives with -est and the most",
+            "as...as and not as...as",
+            "better and the best"
+          ],
+          "keywords_ar": [
+            "المقارنة والتفضيل",
+            "as as",
+            "أفعل التفضيل",
+            "comparatives"
+          ],
+          "keywords_en": [
+            "comparatives",
+            "superlatives",
+            "as...as",
+            "better best"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "Period 4",
+          "title_en": "Period 4",
+          "start_page": 15,
+          "end_page": 19,
+          "summary_ar": "استخدام too وenough مع الصفات والظروف مثل too dangerous وnot fit enough.",
+          "summary_en": "Using too and enough with adjectives and adverbs, e.g. too dangerous, not fit enough.",
+          "key_ideas_ar": [
+            "too + صفة للدلالة على الزيادة",
+            "صفة + enough للكفاية",
+            "too...to وenough...to"
+          ],
+          "key_ideas_en": [
+            "too + adjective for excess",
+            "adjective + enough for sufficiency",
+            "too...to and enough...to"
+          ],
+          "keywords_ar": [
+            "too و enough",
+            "كفاية",
+            "أكثر من اللازم",
+            "too enough"
+          ],
+          "keywords_en": [
+            "too and enough",
+            "too dangerous",
+            "fit enough",
+            "grammar"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 19
+    },
+    {
+      "number": 4,
+      "title": "A great leader",
+      "title_en": "A great leader",
+      "start_page": 20,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 20,
+          "end_page": 20,
+          "summary_ar": "مفردات قصة القائد العظيم صلاح الدين مثل leader وruler وenemy وfair وbehave.",
+          "summary_en": "Vocabulary for the story of the great leader Salah Al-Din, like leader, ruler, enemy, fair and behave.",
+          "key_ideas_ar": [
+            "مفردات القيادة والحكم",
+            "صفات القائد العادل",
+            "استخدام الكلمات في حوارات"
+          ],
+          "key_ideas_en": [
+            "Leadership and ruling vocabulary",
+            "Qualities of a fair leader",
+            "Using words in dialogues"
+          ],
+          "keywords_ar": [
+            "صلاح الدين",
+            "القائد",
+            "مفردات",
+            "عادل"
+          ],
+          "keywords_en": [
+            "Salah Al-Din",
+            "great leader",
+            "ruler enemy",
+            "vocabulary"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 21,
+          "end_page": 21,
+          "summary_ar": "قراءة نص عن صلاح الدين وتحرير القدس بعد معركة حطين وتحديد العبارات الصحيحة والخاطئة.",
+          "summary_en": "Reading about Salah Al-Din and the liberation of Jerusalem after the Battle of Hittin, and marking statements true or false.",
+          "key_ideas_ar": [
+            "أحداث معركة حطين",
+            "فتح القدس",
+            "الفهم القرائي صح أو خطأ"
+          ],
+          "key_ideas_en": [
+            "Events of the Battle of Hittin",
+            "Taking Jerusalem",
+            "True/false reading comprehension"
+          ],
+          "keywords_ar": [
+            "صلاح الدين الأيوبي",
+            "معركة حطين",
+            "القدس",
+            "الحروب الصليبية"
+          ],
+          "keywords_en": [
+            "Salah Al-Din",
+            "Battle of Hittin",
+            "Jerusalem",
+            "crusades"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 22,
+          "end_page": 23,
+          "summary_ar": "استخدام الماضي التام مع الماضي البسيط لترتيب الأحداث، مثل After he had..., he turned to...",
+          "summary_en": "Using the past perfect with the past simple to order events, e.g. \"After he had..., he turned to...\".",
+          "key_ideas_ar": [
+            "تكوين had + اسم المفعول",
+            "الماضي التام لحدث سابق لحدث آخر",
+            "استخدام after وby"
+          ],
+          "key_ideas_en": [
+            "Form: had + past participle",
+            "Past perfect for the earlier event",
+            "Using after and by"
+          ],
+          "keywords_ar": [
+            "الماضي التام",
+            "past perfect",
+            "had done",
+            "ترتيب الأحداث"
+          ],
+          "keywords_en": [
+            "past perfect",
+            "had + past participle",
+            "sequence of events",
+            "grammar"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 23
+    },
+    {
+      "number": 5,
+      "title": "A day in Istanbul",
+      "title_en": "A day in Istanbul",
+      "start_page": 24,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 24,
+          "end_page": 24,
+          "summary_ar": "يوم في إسطنبول: مفردات التسوّق والمال والاتجاهات مثل coin وpurse وcustomer وcrossroads.",
+          "summary_en": "A day in Istanbul: shopping, money and directions vocabulary like coin, purse, customer and crossroads.",
+          "key_ideas_ar": [
+            "مفردات المال والشراء",
+            "مفردات الاتجاهات",
+            "تكوين كلمات مثل information centre وTurkish"
+          ],
+          "key_ideas_en": [
+            "Money and shopping words",
+            "Direction words",
+            "Forming words like information centre and Turkish"
+          ],
+          "keywords_ar": [
+            "إسطنبول",
+            "التسوق",
+            "النقود",
+            "مفردات"
+          ],
+          "keywords_en": [
+            "Istanbul",
+            "shopping vocabulary",
+            "money",
+            "directions"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 25,
+          "end_page": 25,
+          "summary_ar": "تطبيق مفردات السفر والتسوق في إسطنبول في حوارات قصيرة.",
+          "summary_en": "Practising travel and shopping vocabulary from Istanbul in short dialogues.",
+          "key_ideas_ar": [
+            "إكمال الحوارات بالكلمات الجديدة",
+            "مفردات مركز المعلومات السياحي",
+            "التعامل بالنقود"
+          ],
+          "key_ideas_en": [
+            "Completing dialogues with new words",
+            "Tourist information centre vocabulary",
+            "Dealing with money"
+          ],
+          "keywords_ar": [
+            "حوارات",
+            "مركز معلومات سياحي",
+            "محفظة",
+            "السفر"
+          ],
+          "keywords_en": [
+            "dialogues",
+            "tourist information centre",
+            "purse",
+            "travel"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 26,
+          "end_page": 27,
+          "summary_ar": "قراءة نص عن تاريخ إسطنبول والإمبراطورية العثمانية، وتعلّم الأضداد وكلمات مثل empire وsultan وtrade.",
+          "summary_en": "Reading about the history of Istanbul and the Ottoman Empire, and learning opposites and words like empire, sultan and trade.",
+          "key_ideas_ar": [
+            "تاريخ القسطنطينية والدولة العثمانية",
+            "أزواج الأضداد مثل ancient/modern",
+            "تكوين collection من collect"
+          ],
+          "key_ideas_en": [
+            "History of Constantinople and the Ottomans",
+            "Opposite pairs like ancient/modern",
+            "collection from collect"
+          ],
+          "keywords_ar": [
+            "الدولة العثمانية",
+            "القسطنطينية",
+            "الأضداد",
+            "تاريخ إسطنبول"
+          ],
+          "keywords_en": [
+            "Ottoman Empire",
+            "Constantinople",
+            "opposites",
+            "history of Istanbul"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 27
+    },
+    {
+      "number": 6,
+      "title": "Palestinian success stories",
+      "title_en": "Palestinian success stories",
+      "start_page": 28,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 28,
+          "end_page": 28,
+          "summary_ar": "قصص نجاح فلسطينية: مفردات مثل expert وidentity وindependent، وتكوين information technology.",
+          "summary_en": "Palestinian success stories: vocabulary like expert, identity and independent, and forming information technology.",
+          "key_ideas_ar": [
+            "مفردات النجاح والهوية",
+            "تكوين الظرف specially من special",
+            "الاسم والفعل cover"
+          ],
+          "key_ideas_en": [
+            "Vocabulary of success and identity",
+            "Adverb specially from special",
+            "cover as noun and verb"
+          ],
+          "keywords_ar": [
+            "قصص نجاح",
+            "فلسطين",
+            "الهوية",
+            "تكنولوجيا المعلومات"
+          ],
+          "keywords_en": [
+            "Palestinian success stories",
+            "identity",
+            "information technology",
+            "vocabulary"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 29,
+          "end_page": 29,
+          "summary_ar": "قراءة نص عن صناعة الحجر في فلسطين ومراكزها في الخليل وبيت لحم وتحديد العبارات الصحيحة والخاطئة.",
+          "summary_en": "Reading about the Palestinian stone industry and its centres in Hebron and Bethlehem, and marking statements true or false.",
+          "key_ideas_ar": [
+            "صناعة الحجر الفلسطيني",
+            "أثر التكنولوجيا على الإنتاج",
+            "الفهم القرائي"
+          ],
+          "key_ideas_en": [
+            "The Palestinian stone industry",
+            "Effect of technology on production",
+            "Reading comprehension"
+          ],
+          "keywords_ar": [
+            "صناعة الحجر",
+            "الخليل بيت لحم",
+            "المحاجر",
+            "فلسطين"
+          ],
+          "keywords_en": [
+            "stone industry",
+            "Hebron Bethlehem",
+            "quarries",
+            "Palestine"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 30,
+          "end_page": 34,
+          "summary_ar": "المبني للمجهول في الماضي البسيط مثل The cities were built by people، مع وبدون by.",
+          "summary_en": "The past simple passive, e.g. \"The cities were built by people\", with and without by + agent.",
+          "key_ideas_ar": [
+            "تكوين was/were + اسم المفعول",
+            "تحويل الجملة المبنية للمعلوم إلى مجهول",
+            "متى نحذف by"
+          ],
+          "key_ideas_en": [
+            "Form: was/were + past participle",
+            "Changing active to passive",
+            "When to leave out by + agent"
+          ],
+          "keywords_ar": [
+            "المبني للمجهول",
+            "الماضي المبني للمجهول",
+            "was were",
+            "passive"
+          ],
+          "keywords_en": [
+            "past simple passive",
+            "passive voice",
+            "was built",
+            "by + agent"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 34
+    },
+    {
+      "number": 7,
+      "title": "What if?",
+      "title_en": "What if?",
+      "start_page": 35,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 35,
+          "end_page": 35,
+          "summary_ar": "حوار بين هديل وخالتها عن تعلّم الطبخ ومساعدة الجيران، ومفردات مثل duty وlook after وgrow up.",
+          "summary_en": "A dialogue between Hadeel and her aunt about learning to cook and helping neighbours, with words like duty, look after and grow up.",
+          "key_ideas_ar": [
+            "قيمة مساعدة الجيران",
+            "مفردات look after وin trouble وduty",
+            "فهم الحوار"
+          ],
+          "key_ideas_en": [
+            "The value of helping neighbours",
+            "Words look after, in trouble, duty",
+            "Understanding the dialogue"
+          ],
+          "keywords_ar": [
+            "مساعدة الجيران",
+            "تعلم الطبخ",
+            "يعتني",
+            "مفردات"
+          ],
+          "keywords_en": [
+            "helping neighbours",
+            "learn to cook",
+            "look after",
+            "vocabulary"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 36,
+          "end_page": 36,
+          "summary_ar": "تطبيق المفردات الجديدة مثل look after وpiece وfridge في حوارات قصيرة.",
+          "summary_en": "Using the new vocabulary like look after, piece and fridge in short dialogues.",
+          "key_ideas_ar": [
+            "إكمال الحوارات بالكلمات المناسبة",
+            "مفردات البيت والمساعدة",
+            "إجراء التغييرات اللازمة على الكلمة"
+          ],
+          "key_ideas_en": [
+            "Completing dialogues with suitable words",
+            "Home and helping vocabulary",
+            "Changing word forms as needed"
+          ],
+          "keywords_ar": [
+            "مفردات",
+            "حوارات",
+            "يعتني بجدته",
+            "قطعة جبن"
+          ],
+          "keywords_en": [
+            "vocabulary practice",
+            "dialogues",
+            "look after",
+            "piece of"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 37,
+          "end_page": 37,
+          "summary_ar": "الجمل الشرطية من النوع الصفري والأول مثل If you learn to cook, it will be useful.",
+          "summary_en": "Zero and first conditional sentences, e.g. \"If you learn to cook, it will be useful\".",
+          "key_ideas_ar": [
+            "الشرط الصفري للحقائق والعادات",
+            "الشرط الأول للمستقبل المحتمل",
+            "المضارع في جملة if وwill في الجواب"
+          ],
+          "key_ideas_en": [
+            "Zero conditional for facts and habits",
+            "First conditional for likely future",
+            "Present in the if-clause, will in the result"
+          ],
+          "keywords_ar": [
+            "الجمل الشرطية",
+            "if",
+            "الشرط الأول",
+            "conditional"
+          ],
+          "keywords_en": [
+            "conditionals",
+            "first conditional",
+            "zero conditional",
+            "if clauses"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "Period 4",
+          "title_en": "Period 4",
+          "start_page": 38,
+          "end_page": 39,
+          "summary_ar": "مطابقة الأضداد مثل enemy/friend وsafe/dangerous وturn on/turn off واستخدامها في الجمل.",
+          "summary_en": "Matching opposites like enemy/friend, safe/dangerous and turn on/turn off, and using them in sentences.",
+          "key_ideas_ar": [
+            "أزواج الأضداد",
+            "إكمال الجمل بالضد المناسب",
+            "توسيع المفردات"
+          ],
+          "key_ideas_en": [
+            "Pairs of opposites",
+            "Completing sentences with the right opposite",
+            "Building vocabulary"
+          ],
+          "keywords_ar": [
+            "الأضداد",
+            "عكس الكلمة",
+            "opposites",
+            "مفردات"
+          ],
+          "keywords_en": [
+            "opposites",
+            "antonyms",
+            "turn on turn off",
+            "vocabulary"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 39
+    },
+    {
+      "number": 8,
+      "title": "Helping hands: making friends",
+      "title_en": "Helping hands: making friends",
+      "start_page": 40,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 40,
+          "end_page": 40,
+          "summary_ar": "مفردات تكوين الصداقات والمعسكر الصيفي مثل chance وget to know وsuggest وexpect.",
+          "summary_en": "Vocabulary for making friends at summer camp, like chance, get to know, suggest and expect.",
+          "key_ideas_ar": [
+            "مفردات التعارف والصداقة",
+            "استخدام get to know",
+            "إكمال الحوارات"
+          ],
+          "key_ideas_en": [
+            "Making-friends vocabulary",
+            "Using get to know",
+            "Completing dialogues"
+          ],
+          "keywords_ar": [
+            "تكوين صداقات",
+            "مخيم صيفي",
+            "مفردات",
+            "يتعرف على"
+          ],
+          "keywords_en": [
+            "making friends",
+            "summer camp",
+            "get to know",
+            "vocabulary"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 41,
+          "end_page": 41,
+          "summary_ar": "مفردات العمل التطوعي والكوارث مثل volunteer وdisaster وflood وearthquake وinternational organization.",
+          "summary_en": "Volunteering and disaster vocabulary like volunteer, disaster, flood, earthquake and international organization.",
+          "key_ideas_ar": [
+            "مفردات الكوارث الطبيعية",
+            "مفردات العمل التطوعي والمنظمات",
+            "volunteer كاسم وفعل وvoluntary كصفة"
+          ],
+          "key_ideas_en": [
+            "Natural disaster words",
+            "Volunteering and organisation words",
+            "volunteer (n/v) and voluntary (adj)"
+          ],
+          "keywords_ar": [
+            "التطوع",
+            "الكوارث",
+            "زلزال فيضان",
+            "منظمات دولية"
+          ],
+          "keywords_en": [
+            "volunteering",
+            "disasters",
+            "earthquake flood",
+            "volunteer voluntary"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 42,
+          "end_page": 42,
+          "summary_ar": "تحديد أقسام الكلام: الاسم والفعل والصفة لكلمات مثل choice وnatural وdanger وcollect.",
+          "summary_en": "Identifying parts of speech – noun, verb, adjective – for words like choice, natural, danger and collect.",
+          "key_ideas_ar": [
+            "أقسام الكلام noun وverb وadjective",
+            "تكوين الكلمات من بعضها",
+            "اختيار الصيغة الصحيحة"
+          ],
+          "key_ideas_en": [
+            "Parts of speech: noun, verb, adjective",
+            "Forming words from each other",
+            "Choosing the correct form"
+          ],
+          "keywords_ar": [
+            "أقسام الكلام",
+            "اسم فعل صفة",
+            "parts of speech",
+            "تكوين الكلمات"
+          ],
+          "keywords_en": [
+            "parts of speech",
+            "noun verb adjective",
+            "word formation",
+            "grammar"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "Period 4",
+          "title_en": "Period 4",
+          "start_page": 43,
+          "end_page": 44,
+          "summary_ar": "ربط جملتين بضمائر الوصل who وwhich وthat، مثل projects which help the local community.",
+          "summary_en": "Joining two sentences with the relative pronouns who, which and that, e.g. \"projects which help the local community\".",
+          "key_ideas_ar": [
+            "who للأشخاص",
+            "which للأشياء",
+            "that للاثنين",
+            "دمج جملتين في جملة واحدة"
+          ],
+          "key_ideas_en": [
+            "who for people",
+            "which for things",
+            "that for both",
+            "Combining two sentences"
+          ],
+          "keywords_ar": [
+            "ضمائر الوصل",
+            "who which",
+            "relative clauses",
+            "دمج الجمل"
+          ],
+          "keywords_en": [
+            "relative pronouns",
+            "who which that",
+            "relative clauses",
+            "joining sentences"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 44
+    },
+    {
+      "number": 9,
+      "title": "Wildlife in danger",
+      "title_en": "Wildlife in danger",
+      "start_page": 45,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 45,
+          "end_page": 45,
+          "summary_ar": "مفردات الأسعار والسكان مثل price وpopulation وgo up وcome down، والمبني للمجهول في المضارع المستمر.",
+          "summary_en": "Vocabulary for prices and population like price, population, go up and come down, and the present continuous passive.",
+          "key_ideas_ar": [
+            "مفردات الارتفاع والانخفاض",
+            "المبني للمجهول المستمر is/are being + اسم المفعول",
+            "وصف أنشطة تحدث الآن"
+          ],
+          "key_ideas_en": [
+            "Words for rising and falling",
+            "Present continuous passive is/are being + past participle",
+            "Describing things happening now"
+          ],
+          "keywords_ar": [
+            "المبني للمجهول المستمر",
+            "السكان",
+            "الأسعار",
+            "being done"
+          ],
+          "keywords_en": [
+            "present continuous passive",
+            "population",
+            "prices go up",
+            "is being done"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 46,
+          "end_page": 46,
+          "summary_ar": "قراءة نص عن الحياة البرية المهددة في المحيطات وأسباب ذلك مثل الصيد الجائر.",
+          "summary_en": "Reading about wildlife in danger in the oceans and the causes, such as overfishing.",
+          "key_ideas_ar": [
+            "الكائنات البحرية المهددة",
+            "أسباب المشكلة مثل الصيد",
+            "الفهم القرائي صح أو خطأ"
+          ],
+          "key_ideas_en": [
+            "Endangered ocean life",
+            "Causes such as fishing",
+            "True/false comprehension"
+          ],
+          "keywords_ar": [
+            "الحياة البرية",
+            "المحيطات",
+            "الصيد الجائر",
+            "الحيتان"
+          ],
+          "keywords_en": [
+            "wildlife in danger",
+            "oceans",
+            "overfishing",
+            "whales"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 47,
+          "end_page": 51,
+          "summary_ar": "المترادفات مثل huge/enormous وnear/close to، والمبني للمجهول في الماضي المستمر was/were being.",
+          "summary_en": "Synonyms like huge/enormous and near/close to, and the past continuous passive was/were being.",
+          "key_ideas_ar": [
+            "مطابقة الكلمات المترادفة",
+            "تجنب التكرار باستخدام المترادفات",
+            "المبني للمجهول الماضي المستمر"
+          ],
+          "key_ideas_en": [
+            "Matching synonyms",
+            "Avoiding repetition with synonyms",
+            "Past continuous passive"
+          ],
+          "keywords_ar": [
+            "المترادفات",
+            "المبني للمجهول",
+            "was being",
+            "synonyms"
+          ],
+          "keywords_en": [
+            "synonyms",
+            "past continuous passive",
+            "was being done",
+            "vocabulary"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 51
+    },
+    {
+      "number": 10,
+      "title": "A garden for all",
+      "title_en": "A garden for all",
+      "start_page": 52,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 52,
+          "end_page": 52,
+          "summary_ar": "قصة فتاتين تشاركان في مشروع حديقة للجميع، ومفردات مثل aim وrubbish وfence وwaste وcreate.",
+          "summary_en": "A story about two girls joining a project to build a garden for everyone, with words like aim, rubbish, fence, waste and create.",
+          "key_ideas_ar": [
+            "مشروع خدمة المجتمع",
+            "مفردات البيئة والنظافة",
+            "تكوين meeting من meet وbroken من break"
+          ],
+          "key_ideas_en": [
+            "A community project",
+            "Environment and cleaning vocabulary",
+            "meeting from meet, broken from break"
+          ],
+          "keywords_ar": [
+            "حديقة للجميع",
+            "مشروع مجتمعي",
+            "النفايات",
+            "مفردات"
+          ],
+          "keywords_en": [
+            "a garden for all",
+            "community project",
+            "rubbish",
+            "vocabulary"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 53,
+          "end_page": 53,
+          "summary_ar": "الأسئلة الذيلية في المضارع والمستقبل ومع can وshould، مثل It'll look lovely, won't it?",
+          "summary_en": "Question tags in the present, the future and with can and should, e.g. \"It'll look lovely, won't it?\".",
+          "key_ideas_ar": [
+            "جملة مثبتة وذيل منفي والعكس",
+            "الذيل بنفس الفعل المساعد",
+            "الإجابة عن السؤال الذيلي"
+          ],
+          "key_ideas_en": [
+            "Positive sentence + negative tag and vice versa",
+            "Tag uses the same auxiliary",
+            "Answering tag questions"
+          ],
+          "keywords_ar": [
+            "الأسئلة الذيلية",
+            "question tags",
+            "isn't it",
+            "won't it"
+          ],
+          "keywords_en": [
+            "question tags",
+            "tag questions",
+            "isn't it",
+            "won't it"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 54,
+          "end_page": 55,
+          "summary_ar": "الأضداد مثل busy/free وproud of/ashamed of، وتعبيرات do وmake، والأسئلة الذيلية مع do وdid.",
+          "summary_en": "Opposites like busy/free and proud of/ashamed of, expressions with do and make, and question tags with do and did.",
+          "key_ideas_ar": [
+            "أزواج الأضداد",
+            "التمييز بين do وmake",
+            "الذيل don't/didn't"
+          ],
+          "key_ideas_en": [
+            "Pairs of opposites",
+            "do vs make expressions",
+            "Tags with don't/didn't"
+          ],
+          "keywords_ar": [
+            "الأضداد",
+            "do و make",
+            "الأسئلة الذيلية",
+            "فخور خجلان"
+          ],
+          "keywords_en": [
+            "opposites",
+            "do or make",
+            "question tags did",
+            "proud of ashamed of"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 55
+    },
+    {
+      "number": 11,
+      "title": "Be Happy!",
+      "title_en": "Be Happy!",
+      "start_page": 56,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 56,
+          "end_page": 56,
+          "summary_ar": "مفردات المزاج والمشاعر مثل cheerful وdepressed وcheer up وbe down.",
+          "summary_en": "Mood and feelings vocabulary like cheerful, depressed, cheer up and be down.",
+          "key_ideas_ar": [
+            "مفردات المشاعر الإيجابية والسلبية",
+            "عبارات مثل how come وdo well/badly",
+            "إكمال الحوارات"
+          ],
+          "key_ideas_en": [
+            "Positive and negative feelings words",
+            "Phrases how come, do well/badly",
+            "Completing dialogues"
+          ],
+          "keywords_ar": [
+            "المشاعر",
+            "السعادة",
+            "مزاج",
+            "كن سعيدا"
+          ],
+          "keywords_en": [
+            "feelings",
+            "mood",
+            "be happy",
+            "cheer up"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 57,
+          "end_page": 57,
+          "summary_ar": "الموافقة باستخدام too وeither، وحروف الجر بعد الصفات، وربط السبب بـ because وas وsince وbecause of.",
+          "summary_en": "Agreeing with too and either, prepositions after adjectives, and giving reasons with because, as, since and because of.",
+          "key_ideas_ar": [
+            "too للموافقة على المثبت وeither على المنفي",
+            "حرف الجر المناسب بعد الصفة",
+            "أدوات السبب because وas وsince"
+          ],
+          "key_ideas_en": [
+            "too to agree with positives, either with negatives",
+            "Correct preposition after adjectives",
+            "Reason words because, as, since"
+          ],
+          "keywords_ar": [
+            "too either",
+            "because since as",
+            "أدوات السبب",
+            "حروف الجر"
+          ],
+          "keywords_en": [
+            "too and either",
+            "because as since",
+            "giving reasons",
+            "prepositions"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 58,
+          "end_page": 59,
+          "summary_ar": "كتابة بريد إلكتروني يطلب نصيحة في مشكلة شخصية، مثل قلق أخ من مغادرة أخيه البيت.",
+          "summary_en": "Writing an email asking for advice about a personal problem, such as worrying about an older brother leaving home.",
+          "key_ideas_ar": [
+            "تنظيم البريد الإلكتروني",
+            "شرح المشكلة بوضوح",
+            "طلب النصيحة"
+          ],
+          "key_ideas_en": [
+            "Organising an email",
+            "Explaining a problem clearly",
+            "Asking for advice"
+          ],
+          "keywords_ar": [
+            "كتابة ايميل",
+            "طلب نصيحة",
+            "رسالة",
+            "مشكلة"
+          ],
+          "keywords_en": [
+            "write an email",
+            "asking for advice",
+            "letter",
+            "problem"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 59
+    },
+    {
+      "number": 12,
+      "title": "Good news from the hospital",
+      "title_en": "Good news from the hospital",
+      "start_page": 60,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 60,
+          "end_page": 60,
+          "summary_ar": "مفردات قصة أخبار سارة من المستشفى مثل patient وsuccessful وable to، وتكوين الظروف مثل luckily وurgently.",
+          "summary_en": "Vocabulary for good news from the hospital, like patient, successful and able to, and forming adverbs like luckily and urgently.",
+          "key_ideas_ar": [
+            "مفردات المستشفى والصحة",
+            "تكوين الظرف بإضافة -ly",
+            "فهم الاستماع"
+          ],
+          "key_ideas_en": [
+            "Hospital and health vocabulary",
+            "Forming adverbs with -ly",
+            "Listening comprehension"
+          ],
+          "keywords_ar": [
+            "المستشفى",
+            "مريض",
+            "الظروف ly",
+            "مفردات"
+          ],
+          "keywords_en": [
+            "hospital",
+            "patient",
+            "adverbs -ly",
+            "vocabulary"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 61,
+          "end_page": 61,
+          "summary_ar": "تطبيق مفردات المستشفى والظروف في حوارات قصيرة مثل be able to وurgent.",
+          "summary_en": "Using the hospital vocabulary and adverbs in short dialogues, such as be able to and urgent.",
+          "key_ideas_ar": [
+            "استخدام be able to",
+            "الصفة والظرف urgent/urgently",
+            "إكمال الحوارات"
+          ],
+          "key_ideas_en": [
+            "Using be able to",
+            "Adjective vs adverb urgent/urgently",
+            "Completing dialogues"
+          ],
+          "keywords_ar": [
+            "be able to",
+            "عاجل",
+            "مفردات",
+            "حوار"
+          ],
+          "keywords_en": [
+            "be able to",
+            "urgent urgently",
+            "vocabulary practice"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 62,
+          "end_page": 62,
+          "summary_ar": "مفردات عن رياضيين من ذوي الإعاقة مثل artificial وathlete وdisability وrely on.",
+          "summary_en": "Vocabulary about athletes with disabilities, like artificial, athlete, disability and rely on.",
+          "key_ideas_ar": [
+            "مفردات الإعاقة والإرادة",
+            "تكوين disability من disabled",
+            "الفرق بين amazing وamazed"
+          ],
+          "key_ideas_en": [
+            "Disability and determination vocabulary",
+            "disability from disabled",
+            "amazing vs amazed"
+          ],
+          "keywords_ar": [
+            "ذوي الإعاقة",
+            "رياضي",
+            "أطراف صناعية",
+            "amazed amazing"
+          ],
+          "keywords_en": [
+            "disability",
+            "athlete",
+            "artificial leg",
+            "amazing amazed"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "Period 4",
+          "title_en": "Period 4",
+          "start_page": 63,
+          "end_page": 67,
+          "summary_ar": "تحويل الأسئلة المباشرة إلى أسئلة غير مباشرة مثل I ask if she was nervous وI want to find out how they feel.",
+          "summary_en": "Turning direct questions into indirect ones, e.g. \"I ask if she was nervous\" and \"I want to find out how they feel\".",
+          "key_ideas_ar": [
+            "استخدام if/whether لأسئلة نعم/لا",
+            "أداة السؤال wh + ترتيب الجملة الخبرية",
+            "عبارات مثل I want to find out"
+          ],
+          "key_ideas_en": [
+            "if/whether for yes/no questions",
+            "wh-word + statement word order",
+            "Phrases like \"I want to find out\""
+          ],
+          "keywords_ar": [
+            "الأسئلة غير المباشرة",
+            "indirect questions",
+            "if whether",
+            "السؤال المنقول"
+          ],
+          "keywords_en": [
+            "indirect questions",
+            "reported questions",
+            "if whether",
+            "grammar"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 67
+    }
+  ]
+}

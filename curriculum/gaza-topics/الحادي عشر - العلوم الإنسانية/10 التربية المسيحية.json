@@ -1,0 +1,480 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 11,
+  "track": "العلوم الإنسانية",
+  "section": "الحادي عشر - العلوم الإنسانية",
+  "subject": "التربية المسيحية",
+  "subject_en": "Christian Religious Education",
+  "language": "ar",
+  "book_title": "التربية المسيحية - الصف الحادي عشر: يسوع يجمعنا (الرزمة التعليمية)",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/m/4185",
+  "pdf": "gaza/الحادي عشر - العلوم الإنسانية/10 التربية المسيحية.pdf",
+  "page_count": 35,
+  "same_book_as": [
+    "gaza/الحادي عشر - علمي/09 التربية المسيحية.pdf",
+    "gaza/الحادي عشر - ريادة الأعمال/06 التربية المسيحية.pdf",
+    "gaza/الحادي عشر - صناعي/07 التربية المسيحية.pdf"
+  ],
+  "notes": "Lessons only (14), no units. Lesson numbering/titles follow body headings: the TOC lists \"رسالة المؤمن\" as a separate lesson 11 and merges الصوم/الأسبوع المقدس under 13, but in the body \"رسالة المؤمن\" is the subtitle of lesson 10. PDF page = printed page + 1.",
+  "units": [
+    {
+      "number": null,
+      "title": null,
+      "title_en": null,
+      "start_page": 3,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "الأسرار المقدسة",
+          "title_en": "The holy sacraments",
+          "start_page": 3,
+          "end_page": 6,
+          "summary_ar": "التعرف إلى مفهوم الأسرار المقدسة في الكنيسة ومكانتها في حياة المؤمن المسيحي.",
+          "summary_en": "Introducing the concept of the holy sacraments in the Church and their place in a Christian believer's life.",
+          "key_ideas_ar": [
+            "مفهوم الأسرار المقدسة",
+            "ارتباط الأسرار بالعمل الخلاصي في الإيمان المسيحي",
+            "دور الأسرار في بناء الكنيسة ومرافقة المؤمن"
+          ],
+          "key_ideas_en": [
+            "Concept of the holy sacraments",
+            "Link between sacraments and salvation in Christian belief",
+            "Role of sacraments in the Church and the believer's life"
+          ],
+          "keywords_ar": [
+            "الأسرار المقدسة",
+            "أسرار الكنيسة",
+            "الأسرار السبعة",
+            "تربية مسيحية"
+          ],
+          "keywords_en": [
+            "holy sacraments",
+            "sacraments of the Church",
+            "seven sacraments",
+            "Christian education"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "سر المعمودية والاحتفال به",
+          "title_en": "The sacrament of baptism and its celebration",
+          "start_page": 7,
+          "end_page": 9,
+          "summary_ar": "دراسة سر المعمودية ورموز الماء المرتبطة به وطريقة الاحتفال به في الكنيسة.",
+          "summary_en": "Studying the sacrament of baptism, the water symbols linked to it, and how it is celebrated in the Church.",
+          "key_ideas_ar": [
+            "رموز الماء في العهد القديم",
+            "معنى المعمودية في الإيمان المسيحي",
+            "طقوس الاحتفال بالمعمودية"
+          ],
+          "key_ideas_en": [
+            "Water symbols in the Old Testament",
+            "Meaning of baptism in Christian belief",
+            "Rites of celebrating baptism"
+          ],
+          "keywords_ar": [
+            "سر المعمودية",
+            "المعمودية",
+            "العماد",
+            "رموز الماء"
+          ],
+          "keywords_en": [
+            "sacrament of baptism",
+            "baptism",
+            "christening",
+            "water symbolism"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "سر الميرون المقدس (التثبيت)",
+          "title_en": "The sacrament of holy chrism (confirmation)",
+          "start_page": 10,
+          "end_page": 11,
+          "summary_ar": "التعرف إلى سر الميرون (التثبيت) ومعناه في الإيمان المسيحي ودوره في حياة المؤمن.",
+          "summary_en": "Learning about the sacrament of chrism (confirmation), its meaning in Christian belief and its role in a believer's life.",
+          "key_ideas_ar": [
+            "مفهوم سر التثبيت",
+            "الروح القدس في سر الميرون",
+            "الشهادة للإيمان في العالم"
+          ],
+          "key_ideas_en": [
+            "Meaning of confirmation",
+            "The Holy Spirit in the sacrament of chrism",
+            "Bearing witness to faith"
+          ],
+          "keywords_ar": [
+            "سر الميرون",
+            "التثبيت",
+            "الميرون المقدس",
+            "الروح القدس"
+          ],
+          "keywords_en": [
+            "sacrament of confirmation",
+            "chrism",
+            "confirmation",
+            "Holy Spirit"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "سر الشكر الإلهي (القربان الأقدس)",
+          "title_en": "The sacrament of the Eucharist (Holy Communion)",
+          "start_page": 12,
+          "end_page": 12,
+          "summary_ar": "التعرف إلى سر الشكر الإلهي (القربان الأقدس) وارتباطه بالعشاء الأخير ومعناه للمؤمنين.",
+          "summary_en": "Learning about the sacrament of the Eucharist (Holy Communion), its link to the Last Supper and its meaning for believers.",
+          "key_ideas_ar": [
+            "العشاء الأخير وعشاء الفصح",
+            "معنى القربان الأقدس في الإيمان المسيحي",
+            "الاتحاد بالمسيح من خلال المناولة"
+          ],
+          "key_ideas_en": [
+            "The Last Supper and the Passover meal",
+            "Meaning of the Eucharist in Christian belief",
+            "Communion with Christ"
+          ],
+          "keywords_ar": [
+            "سر الشكر",
+            "القربان الأقدس",
+            "الإفخارستيا",
+            "العشاء الأخير"
+          ],
+          "keywords_en": [
+            "Eucharist",
+            "Holy Communion",
+            "Last Supper",
+            "sacrament of thanksgiving"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "الخطيئة والتوبة",
+          "title_en": "Sin and repentance",
+          "start_page": 13,
+          "end_page": 14,
+          "summary_ar": "دراسة مفهوم الخطيئة ودور الضمير والتوبة في تجديد علاقة الإنسان بالله في التعليم المسيحي.",
+          "summary_en": "Studying the concepts of sin, conscience and repentance and how repentance renews the relationship with God in Christian teaching.",
+          "key_ideas_ar": [
+            "الضمير يدل على الخير والشر",
+            "تعريف الخطيئة وآثارها",
+            "التوبة وسر المصالحة"
+          ],
+          "key_ideas_en": [
+            "Conscience guides to good and away from evil",
+            "Definition and effects of sin",
+            "Repentance and reconciliation"
+          ],
+          "keywords_ar": [
+            "الخطيئة والتوبة",
+            "الضمير",
+            "سر التوبة",
+            "الاعتراف"
+          ],
+          "keywords_en": [
+            "sin and repentance",
+            "conscience",
+            "sacrament of penance",
+            "confession"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 6,
+          "title": "سر مسحة المرضى",
+          "title_en": "The sacrament of anointing of the sick",
+          "start_page": 15,
+          "end_page": 16,
+          "summary_ar": "التعرف إلى سر مسحة المرضى ومفاعيله في مرافقة المرضى وتقويتهم روحياً.",
+          "summary_en": "Learning about the sacrament of anointing of the sick and its effects in supporting and strengthening the sick spiritually.",
+          "key_ideas_ar": [
+            "معنى سر مسحة المرضى",
+            "مفاعيل المسحة للمريض",
+            "دور الكنيسة في مرافقة المرضى والمسنين"
+          ],
+          "key_ideas_en": [
+            "Meaning of anointing of the sick",
+            "Effects of the sacrament on the patient",
+            "The Church's care for the sick and elderly"
+          ],
+          "keywords_ar": [
+            "مسحة المرضى",
+            "سر مسحة المرضى",
+            "الزيت المقدس",
+            "المرضى"
+          ],
+          "keywords_en": [
+            "anointing of the sick",
+            "sacrament of the sick",
+            "holy oil",
+            "care for the sick"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 7,
+          "title": "سر الزواج المقدس (الحياة الأسرية)",
+          "title_en": "The sacrament of holy matrimony (family life)",
+          "start_page": 17,
+          "end_page": 18,
+          "summary_ar": "دراسة سر الزواج في المسيحية وصفات الزواج المسيحي ودوره في بناء حياة أسرية قائمة على المحبة.",
+          "summary_en": "Studying the sacrament of matrimony in Christianity, the features of Christian marriage, and its role in family life built on love.",
+          "key_ideas_ar": [
+            "صفات الزواج المسيحي: الوحدة والديمومة",
+            "المحبة والأمانة بين الزوجين",
+            "الحياة الأسرية المسيحية"
+          ],
+          "key_ideas_en": [
+            "Features of Christian marriage: unity and permanence",
+            "Love and faithfulness between spouses",
+            "Christian family life"
+          ],
+          "keywords_ar": [
+            "سر الزواج",
+            "الزواج المسيحي",
+            "الحياة الأسرية",
+            "الأسرة"
+          ],
+          "keywords_en": [
+            "sacrament of matrimony",
+            "Christian marriage",
+            "family life",
+            "holy marriage"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 8,
+          "title": "سر الكهنوت",
+          "title_en": "The sacrament of holy orders (priesthood)",
+          "start_page": 19,
+          "end_page": 21,
+          "summary_ar": "التعرف إلى سر الكهنوت وجذوره في العهد القديم ودور الكهنة في خدمة الكنيسة.",
+          "summary_en": "Learning about the sacrament of holy orders, its roots in the Old Testament, and the role of priests in serving the Church.",
+          "key_ideas_ar": [
+            "الكهنوت في العهد القديم",
+            "الكهنوت في الكنيسة",
+            "درجات الخدمة الكهنوتية ورسالتها"
+          ],
+          "key_ideas_en": [
+            "Priesthood in the Old Testament",
+            "Priesthood in the Church",
+            "Ranks and mission of the priesthood"
+          ],
+          "keywords_ar": [
+            "سر الكهنوت",
+            "الكهنوت",
+            "الكاهن",
+            "الخدمة الكهنوتية"
+          ],
+          "keywords_en": [
+            "holy orders",
+            "priesthood",
+            "priest",
+            "ordination"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 9,
+          "title": "صفات الكنيسة",
+          "title_en": "Attributes of the Church",
+          "start_page": 22,
+          "end_page": 23,
+          "summary_ar": "شرح صفات الكنيسة الأربع كما ترد في قانون الإيمان: واحدة ومقدسة وجامعة ورسولية.",
+          "summary_en": "Explaining the four attributes of the Church as stated in the Creed: one, holy, catholic and apostolic.",
+          "key_ideas_ar": [
+            "الكنيسة واحدة ووحدة في التنوع",
+            "الكنيسة مقدسة",
+            "الكنيسة جامعة ورسولية"
+          ],
+          "key_ideas_en": [
+            "The Church is one: unity in diversity",
+            "The Church is holy",
+            "The Church is catholic (universal) and apostolic"
+          ],
+          "keywords_ar": [
+            "صفات الكنيسة",
+            "قانون الإيمان",
+            "كنيسة واحدة مقدسة جامعة رسولية",
+            "الكنيسة"
+          ],
+          "keywords_en": [
+            "attributes of the Church",
+            "Nicene Creed",
+            "one holy catholic apostolic",
+            "marks of the Church"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 10,
+          "title": "العلماني في الكنيسة: رسالة المؤمن",
+          "title_en": "The layperson in the Church: the believer's mission",
+          "start_page": 24,
+          "end_page": 25,
+          "summary_ar": "التعرف إلى دور المؤمنين العلمانيين (غير الكهنة والرهبان) ورسالتهم في الكنيسة والمجتمع.",
+          "summary_en": "Learning about the role of lay believers (not clergy or monastics) and their mission in the Church and society.",
+          "key_ideas_ar": [
+            "تعريف العلمانيين في الكنيسة",
+            "رسالتهم التعليمية والتقديسية والرعوية",
+            "المشاركة في خدمة المجتمع"
+          ],
+          "key_ideas_en": [
+            "Who lay people are in the Church",
+            "Their teaching, sanctifying and pastoral mission",
+            "Serving society"
+          ],
+          "keywords_ar": [
+            "العلماني في الكنيسة",
+            "العلمانيون",
+            "رسالة المؤمن",
+            "الخدمة في الكنيسة"
+          ],
+          "keywords_en": [
+            "laity",
+            "lay people in the Church",
+            "mission of the believer",
+            "Church service"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 11,
+          "title": "الصلاة",
+          "title_en": "Prayer",
+          "start_page": 26,
+          "end_page": 27,
+          "summary_ar": "التعرف إلى مفهوم الصلاة في المسيحية وأهميتها وطرقها بوصفها تعبيراً عن العلاقة مع الله.",
+          "summary_en": "Learning the meaning of prayer in Christianity, its importance and forms, as an expression of the relationship with God.",
+          "key_ideas_ar": [
+            "تعريف الصلاة",
+            "لماذا نصلي",
+            "كيف نصلي وأنواع الصلاة"
+          ],
+          "key_ideas_en": [
+            "Definition of prayer",
+            "Why Christians pray",
+            "How to pray and kinds of prayer"
+          ],
+          "keywords_ar": [
+            "الصلاة",
+            "الصلاة في المسيحية",
+            "أنواع الصلاة",
+            "العبادة"
+          ],
+          "keywords_en": [
+            "prayer",
+            "Christian prayer",
+            "types of prayer",
+            "worship"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 12,
+          "title": "الصوم المقدس",
+          "title_en": "Holy fasting (Lent)",
+          "start_page": 28,
+          "end_page": 29,
+          "summary_ar": "دراسة الصوم في المسيحية ومعناه وأهدافه بوصفه طريقاً للتقرب من الله.",
+          "summary_en": "Studying fasting in Christianity, its meaning and purposes as a way to draw closer to God.",
+          "key_ideas_ar": [
+            "مفهوم الصوم في الأديان",
+            "الصوم في الكتاب المقدس",
+            "أهداف الصوم المسيحي"
+          ],
+          "key_ideas_en": [
+            "Fasting across religions",
+            "Fasting in the Bible",
+            "Purposes of Christian fasting"
+          ],
+          "keywords_ar": [
+            "الصوم المقدس",
+            "الصوم الكبير",
+            "الصوم في المسيحية",
+            "الصيام"
+          ],
+          "keywords_en": [
+            "holy fasting",
+            "Lent",
+            "Christian fasting",
+            "fasting"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 13,
+          "title": "الأسبوع المقدس",
+          "title_en": "Holy Week",
+          "start_page": 30,
+          "end_page": 32,
+          "summary_ar": "التعرف إلى الأسبوع المقدس من أحد الشعانين إلى عيد الفصح وأهم احتفالاته.",
+          "summary_en": "Learning about Holy Week, from Palm Sunday to Easter, and its main celebrations.",
+          "key_ideas_ar": [
+            "أحد الشعانين",
+            "الثلاثية الفصحية: خميس الأسرار والجمعة العظيمة وسبت النور",
+            "أهمية الأسبوع المقدس"
+          ],
+          "key_ideas_en": [
+            "Palm Sunday",
+            "The Easter Triduum: Holy Thursday, Good Friday, Holy Saturday",
+            "Significance of Holy Week"
+          ],
+          "keywords_ar": [
+            "الأسبوع المقدس",
+            "أسبوع الآلام",
+            "أحد الشعانين",
+            "الجمعة العظيمة"
+          ],
+          "keywords_en": [
+            "Holy Week",
+            "Palm Sunday",
+            "Good Friday",
+            "Easter Triduum"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 14,
+          "title": "الزمن الفصحي",
+          "title_en": "The Easter season",
+          "start_page": 33,
+          "end_page": 35,
+          "summary_ar": "دراسة عيد القيامة والزمن الفصحي ومعانيهما في الإيمان المسيحي.",
+          "summary_en": "Studying Easter and the Easter season and their meanings in Christian belief.",
+          "key_ideas_ar": [
+            "عيد القيامة ركيزة الإيمان المسيحي",
+            "معاني عيد الفصح",
+            "الزمن الفصحي أو الخمسيني"
+          ],
+          "key_ideas_en": [
+            "Resurrection as a foundation of Christian belief",
+            "Meanings of Easter",
+            "The Easter (Paschal) season"
+          ],
+          "keywords_ar": [
+            "الزمن الفصحي",
+            "عيد الفصح",
+            "عيد القيامة",
+            "القيامة"
+          ],
+          "keywords_en": [
+            "Easter season",
+            "Easter",
+            "resurrection",
+            "Paschal time"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 35
+    }
+  ]
+}

@@ -1,0 +1,1617 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 6,
+  "track": null,
+  "section": "الصف السادس",
+  "subject": "اللغة الانجليزية",
+  "subject_en": "English",
+  "language": "en",
+  "book_title": "English for Palestine - Pupil's Book 6 (Learning Modules)",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/m/4075",
+  "pdf": "gaza/الصف السادس/02 اللغة الانجليزية.pdf",
+  "page_count": 73,
+  "same_book_as": [],
+  "notes": "Grade 6 English, 2024 learning modules. Each unit has 3-4 one-page 'periods' (lessons). TOC printed page = PDF page - 2. Revision worksheets and model tests (pp17-22, 33-37, 42-44, 48, 52, 57-59, 69-73) are not listed. Some period labels are misprinted in the book (e.g. 'Unit 16 Period 53' on p65, 'Unit 17' on p68). Module outcomes on p3: past simple/continuous, present simple, conjunctions, giving advice, punctuation.",
+  "units": [
+    {
+      "number": 1,
+      "title": "My summer holiday",
+      "title_en": "My summer holiday",
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 4,
+          "end_page": 4,
+          "summary_ar": "يتعلم الطالب مفردات جديدة مثل accident وfall وsummer camp، ويستمع إلى حوار عن حادث تعرضت له إيمي في المخيم الصيفي.",
+          "summary_en": "Students learn new words such as accident, fall and summer camp and listen to a dialogue about Amy's accident at summer camp.",
+          "key_ideas_ar": [
+            "مفردات الوحدة: accident, awful, fall, stairs, crash",
+            "الاستماع والإجابة عن الأسئلة",
+            "الحديث عن العطلة الصيفية"
+          ],
+          "key_ideas_en": [
+            "Unit vocabulary: accident, awful, fall, stairs, crash",
+            "Listening and answering questions",
+            "Talking about the summer holiday"
+          ],
+          "keywords_ar": [
+            "My summer holiday",
+            "العطلة الصيفية",
+            "مفردات انجليزي سادس",
+            "استماع"
+          ],
+          "keywords_en": [
+            "my summer holiday",
+            "summer camp vocabulary",
+            "grade 6 English",
+            "listening"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 5,
+          "end_page": 5,
+          "summary_ar": "يقرأ الطالب نص الوحدة جهرًا مع زملائه ويختار الكلمات الصحيحة ليتحقق من فهمه لقصة إيمي في المخيم.",
+          "summary_en": "Students read the unit text aloud in groups and choose the correct words to check their understanding of Amy's story at camp.",
+          "key_ideas_ar": [
+            "القراءة الجهرية في مجموعات",
+            "فهم المقروء",
+            "اختيار الكلمة الصحيحة حسب النص"
+          ],
+          "key_ideas_en": [
+            "Reading aloud in groups",
+            "Reading comprehension",
+            "Choosing the correct word from the text"
+          ],
+          "keywords_ar": [
+            "قراءة انجليزي",
+            "فهم المقروء",
+            "My summer holiday",
+            "انجليزي سادس"
+          ],
+          "keywords_en": [
+            "reading comprehension",
+            "reading aloud",
+            "my summer holiday",
+            "grade 6 English"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 6,
+          "end_page": 6,
+          "summary_ar": "يستخدم الطالب الماضي البسيط للأفعال المنتظمة والشاذة مثل went وgot وfell لوصف أحداث العطلة.",
+          "summary_en": "Students use the past simple of regular and irregular verbs such as went, got and fell to describe holiday events.",
+          "key_ideas_ar": [
+            "الماضي البسيط",
+            "الأفعال الشاذة مثل go/went وfall/fell",
+            "إكمال الجمل بالصيغة الصحيحة"
+          ],
+          "key_ideas_en": [
+            "Past simple",
+            "Irregular verbs like go/went and fall/fell",
+            "Completing sentences with the correct form"
+          ],
+          "keywords_ar": [
+            "الماضي البسيط",
+            "past simple",
+            "الأفعال الشاذة",
+            "قواعد انجليزي"
+          ],
+          "keywords_en": [
+            "past simple",
+            "irregular verbs",
+            "past tense",
+            "English grammar"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 6
+    },
+    {
+      "number": 2,
+      "title": "Good friends",
+      "title_en": "Good friends",
+      "start_page": 7,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 7,
+          "end_page": 7,
+          "summary_ar": "يتعلم الطالب مفردات عن الصداقة مثل share وlend وargue وinvite، ويستمع إلى حوار عن مشكلة بين الأصدقاء.",
+          "summary_en": "Students learn friendship vocabulary such as share, lend, argue and invite and listen to a dialogue about a problem between friends.",
+          "key_ideas_ar": [
+            "مفردات الوحدة: share, lend, argue, invite, give back",
+            "الاستماع والإجابة عن الأسئلة",
+            "الحديث عن حل مشكلات الأصدقاء"
+          ],
+          "key_ideas_en": [
+            "Unit vocabulary: share, lend, argue, invite, give back",
+            "Listening and answering",
+            "Talking about solving problems with friends"
+          ],
+          "keywords_ar": [
+            "Good friends",
+            "الأصدقاء",
+            "الصداقة",
+            "مفردات انجليزي"
+          ],
+          "keywords_en": [
+            "good friends",
+            "friendship vocabulary",
+            "grade 6 English",
+            "listening"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 8,
+          "end_page": 8,
+          "summary_ar": "يقرأ الطالب نص الوحدة عن الأصدقاء جهرًا ويختار الكلمات الصحيحة مثل sharing وsomeone ليتحقق من فهمه.",
+          "summary_en": "Students read the unit passage about friends aloud and choose correct words such as sharing and someone to check understanding.",
+          "key_ideas_ar": [
+            "القراءة الجهرية",
+            "فهم المقروء",
+            "التمييز بين someone وanyone"
+          ],
+          "key_ideas_en": [
+            "Reading aloud",
+            "Reading comprehension",
+            "someone vs anyone"
+          ],
+          "keywords_ar": [
+            "Good friends",
+            "قراءة انجليزي",
+            "فهم المقروء",
+            "الصداقة"
+          ],
+          "keywords_en": [
+            "good friends",
+            "reading comprehension",
+            "someone anyone",
+            "friendship"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 9,
+          "end_page": 9,
+          "summary_ar": "يكمل الطالب جملًا بمفردات الوحدة مثل quiz وlend وshare وinvite في سياقات جديدة.",
+          "summary_en": "Students complete sentences using unit words such as quiz, lend, share and invite in new contexts.",
+          "key_ideas_ar": [
+            "استخدام المفردات في سياق",
+            "إكمال الجمل بالكلمة المناسبة",
+            "التعبير عن مواقف الصداقة"
+          ],
+          "key_ideas_en": [
+            "Using vocabulary in context",
+            "Completing sentences with the right word",
+            "Describing friendship situations"
+          ],
+          "keywords_ar": [
+            "مفردات Good friends",
+            "إكمال الجمل",
+            "انجليزي سادس",
+            "الصداقة"
+          ],
+          "keywords_en": [
+            "vocabulary practice",
+            "complete the sentences",
+            "good friends",
+            "grade 6 English"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "Period 4",
+          "title_en": "Period 4",
+          "start_page": 10,
+          "end_page": 10,
+          "summary_ar": "يتدرب الطالب على الماضي البسيط مع أفعال مثل tell وlend وshare وinvite لكتابة ما فعله الأصدقاء.",
+          "summary_en": "Students practise the past simple with verbs such as tell, lend, share and invite to write about what friends did.",
+          "key_ideas_ar": [
+            "الماضي البسيط",
+            "told وlent كأفعال شاذة",
+            "كتابة جمل عن أحداث ماضية"
+          ],
+          "key_ideas_en": [
+            "Past simple",
+            "Irregular forms told and lent",
+            "Writing sentences about past events"
+          ],
+          "keywords_ar": [
+            "الماضي البسيط",
+            "past simple",
+            "قواعد انجليزي",
+            "كتابة جمل"
+          ],
+          "keywords_en": [
+            "past simple",
+            "irregular verbs",
+            "English grammar",
+            "sentence writing"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 10
+    },
+    {
+      "number": 3,
+      "title": "Summer adventures",
+      "title_en": "Summer adventures",
+      "start_page": 11,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 11,
+          "end_page": 11,
+          "summary_ar": "يتعلم الطالب الأعداد الترتيبية من thirteenth إلى thirtieth ومفردات مثل adventure وchase وburst، ويستمع إلى قصة مغامرات صيفية.",
+          "summary_en": "Students learn ordinal numbers from thirteenth to thirtieth and words such as adventure, chase and burst, and listen to a summer adventure story.",
+          "key_ideas_ar": [
+            "الأعداد الترتيبية من 13 إلى 30",
+            "التواريخ",
+            "مفردات المغامرة"
+          ],
+          "key_ideas_en": [
+            "Ordinal numbers 13th to 30th",
+            "Dates",
+            "Adventure vocabulary"
+          ],
+          "keywords_ar": [
+            "Summer adventures",
+            "الأعداد الترتيبية",
+            "التواريخ بالانجليزي",
+            "مفردات"
+          ],
+          "keywords_en": [
+            "summer adventures",
+            "ordinal numbers",
+            "dates in English",
+            "vocabulary"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 12,
+          "end_page": 12,
+          "summary_ar": "يقرأ الطالب قصة عمر وعائلته في المزرعة عندما طارد الذئب الأغنام، ويحدد الجمل الصحيحة.",
+          "summary_en": "Students read about Omar's family on the farm when a wolf chased the sheep, and tick the correct sentences.",
+          "key_ideas_ar": [
+            "فهم المقروء",
+            "تحديد الجمل الصحيحة والخاطئة",
+            "ترتيب أحداث القصة بالتواريخ"
+          ],
+          "key_ideas_en": [
+            "Reading comprehension",
+            "True or false sentences",
+            "Ordering story events by date"
+          ],
+          "keywords_ar": [
+            "Summer adventures",
+            "قراءة انجليزي",
+            "فهم المقروء",
+            "قصة المزرعة"
+          ],
+          "keywords_en": [
+            "summer adventures",
+            "reading comprehension",
+            "farm story",
+            "true or false"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 13,
+          "end_page": 13,
+          "summary_ar": "يستخدم الطالب الماضي المستمر مع when لوصف حدث كان مستمرًا عندما وقع حدث آخر.",
+          "summary_en": "Students use the past continuous with when to describe an action in progress when another event happened.",
+          "key_ideas_ar": [
+            "الماضي المستمر was/were + ing",
+            "استخدام when مع الماضي البسيط",
+            "وصف حدثين في الماضي"
+          ],
+          "key_ideas_en": [
+            "Past continuous was/were + -ing",
+            "Using when with the past simple",
+            "Describing two past events"
+          ],
+          "keywords_ar": [
+            "الماضي المستمر",
+            "past continuous",
+            "when",
+            "قواعد انجليزي"
+          ],
+          "keywords_en": [
+            "past continuous",
+            "when clauses",
+            "past tense",
+            "English grammar"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 13
+    },
+    {
+      "number": 4,
+      "title": "Films I like",
+      "title_en": "Films I like",
+      "start_page": 14,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 14,
+          "end_page": 14,
+          "summary_ar": "يتعلم الطالب مفردات عن الأفلام مثل attack وdiver وfight وfunny، ويستمع إلى وصف مشاهد من أفلام.",
+          "summary_en": "Students learn vocabulary about films such as attack, diver, fight and funny and listen to descriptions of film scenes.",
+          "key_ideas_ar": [
+            "مفردات الوحدة: attack, diver, push, safe, funny",
+            "الاستماع لوصف مشهد",
+            "الحديث عن الأفلام المفضلة"
+          ],
+          "key_ideas_en": [
+            "Unit vocabulary: attack, diver, push, safe, funny",
+            "Listening to scene descriptions",
+            "Talking about favourite films"
+          ],
+          "keywords_ar": [
+            "Films I like",
+            "الأفلام",
+            "مفردات انجليزي",
+            "استماع"
+          ],
+          "keywords_en": [
+            "films I like",
+            "film vocabulary",
+            "grade 6 English",
+            "listening"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 15,
+          "end_page": 15,
+          "summary_ar": "يقرأ الطالب وصفًا لمشاهد أفلام ويجيب كتابيًا عن أسئلة مثل ماذا كان الدلفين يفعل للغواص.",
+          "summary_en": "Students read descriptions of film scenes and write answers to questions such as what the dolphin was doing to the diver.",
+          "key_ideas_ar": [
+            "فهم المقروء",
+            "الإجابة الكتابية عن الأسئلة",
+            "وصف ما كان يحدث في المشهد"
+          ],
+          "key_ideas_en": [
+            "Reading comprehension",
+            "Writing answers to questions",
+            "Describing what was happening in a scene"
+          ],
+          "keywords_ar": [
+            "Films I like",
+            "قراءة انجليزي",
+            "أسئلة وأجوبة",
+            "فهم المقروء"
+          ],
+          "keywords_en": [
+            "films I like",
+            "reading comprehension",
+            "answering questions",
+            "scene description"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 16,
+          "end_page": 22,
+          "summary_ar": "يتدرب الطالب على الماضي المستمر مع while والماضي البسيط لوصف حدثين وقعا في الوقت نفسه.",
+          "summary_en": "Students practise the past continuous with while and the past simple to describe two actions at the same time.",
+          "key_ideas_ar": [
+            "استخدام while مع الماضي المستمر",
+            "الربط بين الماضي البسيط والمستمر",
+            "إكمال الجمل بصيغة الفعل الصحيحة"
+          ],
+          "key_ideas_en": [
+            "Using while with past continuous",
+            "Combining past simple and past continuous",
+            "Completing sentences with the right verb form"
+          ],
+          "keywords_ar": [
+            "الماضي المستمر",
+            "while",
+            "past continuous",
+            "قواعد انجليزي"
+          ],
+          "keywords_en": [
+            "past continuous",
+            "while",
+            "past simple",
+            "English grammar"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 22
+    },
+    {
+      "number": 5,
+      "title": "Healthy food",
+      "title_en": "Healthy food",
+      "start_page": 23,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 23,
+          "end_page": 23,
+          "summary_ar": "يتعلم الطالب مفردات عن الغذاء الصحي مثل food pyramid وsoup وfizzy drink، ويستمع إلى حوار عن الهرم الغذائي.",
+          "summary_en": "Students learn healthy food vocabulary such as food pyramid, soup and fizzy drink and listen to a dialogue about the food pyramid.",
+          "key_ideas_ar": [
+            "الهرم الغذائي",
+            "مفردات الطعام الصحي وغير الصحي",
+            "الاستماع والإجابة عن الأسئلة"
+          ],
+          "key_ideas_en": [
+            "The food pyramid",
+            "Healthy and unhealthy food words",
+            "Listening and answering"
+          ],
+          "keywords_ar": [
+            "Healthy food",
+            "الغذاء الصحي",
+            "الهرم الغذائي",
+            "مفردات انجليزي"
+          ],
+          "keywords_en": [
+            "healthy food",
+            "food pyramid",
+            "food vocabulary",
+            "grade 6 English"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 24,
+          "end_page": 24,
+          "summary_ar": "يقرأ الطالب نصًا عن الهرم الغذائي ويحدد الجمل الصحيحة حول الأطعمة الصحية وغير الصحية.",
+          "summary_en": "Students read about the food pyramid and tick correct sentences about healthy and unhealthy food.",
+          "key_ideas_ar": [
+            "فهم المقروء",
+            "تمييز الطعام الصحي من غير الصحي",
+            "تحديد الجمل الصحيحة"
+          ],
+          "key_ideas_en": [
+            "Reading comprehension",
+            "Telling healthy from unhealthy food",
+            "Ticking correct sentences"
+          ],
+          "keywords_ar": [
+            "Healthy food",
+            "قراءة انجليزي",
+            "الهرم الغذائي",
+            "فهم المقروء"
+          ],
+          "keywords_en": [
+            "healthy food",
+            "reading comprehension",
+            "food pyramid",
+            "true or false"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 25,
+          "end_page": 25,
+          "summary_ar": "يستخدم الطالب should وshouldn't مع because لتقديم النصيحة حول الطعام وتعليلها.",
+          "summary_en": "Students use should and shouldn't with because to give and explain advice about food.",
+          "key_ideas_ar": [
+            "تقديم النصيحة بـ should وshouldn't",
+            "ذكر السبب بـ because",
+            "إكمال الجمل بالصيغة الصحيحة"
+          ],
+          "key_ideas_en": [
+            "Giving advice with should and shouldn't",
+            "Giving reasons with because",
+            "Completing sentences correctly"
+          ],
+          "keywords_ar": [
+            "should",
+            "shouldn't",
+            "النصيحة بالانجليزي",
+            "قواعد انجليزي"
+          ],
+          "keywords_en": [
+            "should and shouldn't",
+            "giving advice",
+            "because",
+            "English grammar"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 25
+    },
+    {
+      "number": 6,
+      "title": "The olive trees of Palestine",
+      "title_en": "The olive trees of Palestine",
+      "start_page": 26,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 26,
+          "end_page": 26,
+          "summary_ar": "يتعلم الطالب مفردات عن شجر الزيتون في فلسطين مثل harvest وoil وsoap، والأعداد الكبيرة hundred وthousand وmillion.",
+          "summary_en": "Students learn vocabulary about Palestine's olive trees such as harvest, oil and soap, and big numbers hundred, thousand and million.",
+          "key_ideas_ar": [
+            "مفردات الزيتون وموسم القطف",
+            "الأعداد الكبيرة: hundred, thousand, million",
+            "الاستماع لحوار مع الجد"
+          ],
+          "key_ideas_en": [
+            "Olive and harvest vocabulary",
+            "Big numbers: hundred, thousand, million",
+            "Listening to a dialogue with grandpa"
+          ],
+          "keywords_ar": [
+            "The olive trees of Palestine",
+            "شجر الزيتون",
+            "قطف الزيتون",
+            "الأعداد الكبيرة"
+          ],
+          "keywords_en": [
+            "olive trees of Palestine",
+            "olive harvest",
+            "big numbers",
+            "vocabulary"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 27,
+          "end_page": 27,
+          "summary_ar": "يقرأ الطالب نصًا عن أشجار الزيتون في فلسطين ويكمل جملًا تتعلق بالاستئذان والأعداد.",
+          "summary_en": "Students read about olive trees in Palestine and complete sentences about asking permission and numbers.",
+          "key_ideas_ar": [
+            "فهم المقروء",
+            "الاستئذان بـ May I",
+            "مقارنة الأعداد الكبيرة"
+          ],
+          "key_ideas_en": [
+            "Reading comprehension",
+            "Asking permission with May I",
+            "Comparing big numbers"
+          ],
+          "keywords_ar": [
+            "The olive trees of Palestine",
+            "قراءة انجليزي",
+            "May I",
+            "الزيتون"
+          ],
+          "keywords_en": [
+            "olive trees of Palestine",
+            "reading comprehension",
+            "may I",
+            "olives"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 28,
+          "end_page": 28,
+          "summary_ar": "يكمل الطالب جملًا بمفردات الوحدة مثل harvest وoil وmillions ويستخدم May I للاستئذان.",
+          "summary_en": "Students complete sentences with unit words such as harvest, oil and millions and use May I to ask permission.",
+          "key_ideas_ar": [
+            "استخدام مفردات الزيتون في جمل",
+            "طلب الإذن بـ May I",
+            "التعبير عن الحب بـ love"
+          ],
+          "key_ideas_en": [
+            "Using olive vocabulary in sentences",
+            "Asking permission with May I",
+            "Expressing liking with love"
+          ],
+          "keywords_ar": [
+            "May I",
+            "الاستئذان بالانجليزي",
+            "الزيتون",
+            "مفردات"
+          ],
+          "keywords_en": [
+            "may I",
+            "asking permission",
+            "olives",
+            "vocabulary practice"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 28
+    },
+    {
+      "number": 7,
+      "title": "Signs around us",
+      "title_en": "Signs around us",
+      "start_page": 29,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 29,
+          "end_page": 29,
+          "summary_ar": "يتعلم الطالب مفردات عن الإشارات والطبخ مثل sign وfire وboil وbe careful، ويستمع إلى حوار في نزهة عائلية.",
+          "summary_en": "Students learn vocabulary about signs and cooking such as sign, fire, boil and be careful, and listen to a dialogue on a family outing.",
+          "key_ideas_ar": [
+            "مفردات الإشارات والتحذير",
+            "مفردات الطبخ: boil, salt, pepper, garlic",
+            "الاستماع والإجابة"
+          ],
+          "key_ideas_en": [
+            "Sign and warning words",
+            "Cooking words: boil, salt, pepper, garlic",
+            "Listening and answering"
+          ],
+          "keywords_ar": [
+            "Signs around us",
+            "الإشارات",
+            "التحذيرات بالانجليزي",
+            "مفردات"
+          ],
+          "keywords_en": [
+            "signs around us",
+            "warning signs",
+            "cooking vocabulary",
+            "grade 6 English"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 30,
+          "end_page": 30,
+          "summary_ar": "يقرأ الطالب نصًا عن نزهة عائلتين في المزرعة والحديقة ويحدد الجمل الصحيحة حول ما يجب وما لا يجب فعله.",
+          "summary_en": "Students read about two families' trip to a farm and park and tick correct sentences about what you must and mustn't do.",
+          "key_ideas_ar": [
+            "فهم المقروء",
+            "تحديد الجمل الصحيحة",
+            "قواعد السلوك في الأماكن العامة"
+          ],
+          "key_ideas_en": [
+            "Reading comprehension",
+            "Ticking correct sentences",
+            "Rules in public places"
+          ],
+          "keywords_ar": [
+            "Signs around us",
+            "قراءة انجليزي",
+            "فهم المقروء",
+            "الإشارات"
+          ],
+          "keywords_en": [
+            "signs around us",
+            "reading comprehension",
+            "public rules",
+            "true or false"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 31,
+          "end_page": 31,
+          "summary_ar": "يميز الطالب بين صيغتي الماضي البسيط والفعل مع ing باختيار الصيغة الصحيحة في جمل عن أحداث النزهة.",
+          "summary_en": "Students choose between past simple and -ing forms to complete sentences about the trip's events.",
+          "key_ideas_ar": [
+            "الماضي البسيط للأفعال المنتظمة",
+            "تمييز صيغة -ed من -ing",
+            "اختيار الصيغة الصحيحة"
+          ],
+          "key_ideas_en": [
+            "Past simple of regular verbs",
+            "Telling -ed from -ing forms",
+            "Choosing the correct form"
+          ],
+          "keywords_ar": [
+            "الماضي البسيط",
+            "ed",
+            "قواعد انجليزي",
+            "اختيار الصيغة"
+          ],
+          "keywords_en": [
+            "past simple",
+            "-ed endings",
+            "verb forms",
+            "English grammar"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "Period 4",
+          "title_en": "Period 4",
+          "start_page": 32,
+          "end_page": 37,
+          "summary_ar": "يكتب الطالب جملًا عن الإشارات من حوله مستخدمًا must وmustn't، ويراجع مفردات الوحدة السابقة.",
+          "summary_en": "Students write sentences about the signs around them using must and mustn't, and revise earlier vocabulary.",
+          "key_ideas_ar": [
+            "التعبير عن الإلزام بـ must",
+            "التعبير عن المنع بـ mustn't",
+            "كتابة جمل عن الإشارات"
+          ],
+          "key_ideas_en": [
+            "Expressing obligation with must",
+            "Expressing prohibition with mustn't",
+            "Writing about signs"
+          ],
+          "keywords_ar": [
+            "must",
+            "mustn't",
+            "الإشارات",
+            "كتابة انجليزي"
+          ],
+          "keywords_en": [
+            "must and mustn't",
+            "rules",
+            "signs",
+            "writing sentences"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 37
+    },
+    {
+      "number": 8,
+      "title": "Where does rain come from?",
+      "title_en": "Where does rain come from?",
+      "start_page": 38,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 38,
+          "end_page": 38,
+          "summary_ar": "يتعلم الطالب مفردات عن دورة الماء مثل water cycle وrise وbecome وcloud، ويستمع إلى حوار عن مصدر المطر.",
+          "summary_en": "Students learn water cycle vocabulary such as water cycle, rise, become and cloud and listen to a dialogue about where rain comes from.",
+          "key_ideas_ar": [
+            "مفردات دورة الماء",
+            "الاستماع والإجابة عن الأسئلة",
+            "مصادر الماء: البحر والأنهار"
+          ],
+          "key_ideas_en": [
+            "Water cycle vocabulary",
+            "Listening and answering",
+            "Water sources: sea and rivers"
+          ],
+          "keywords_ar": [
+            "Where does rain come from",
+            "دورة الماء",
+            "المطر",
+            "مفردات انجليزي"
+          ],
+          "keywords_en": [
+            "where does rain come from",
+            "water cycle",
+            "rain",
+            "vocabulary"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 39,
+          "end_page": 39,
+          "summary_ar": "يقرأ الطالب نصًا عن مراحل دورة الماء: تسخين الشمس للماء وتحوله إلى بخار يرتفع ويبرد ويشكل الغيوم ثم يسقط مطرًا.",
+          "summary_en": "Students read about the stages of the water cycle: the sun heats water, it becomes vapour, rises, cools into clouds and falls as rain.",
+          "key_ideas_ar": [
+            "مراحل دورة الماء بالترتيب",
+            "التبخر والتكاثف",
+            "إكمال الجمل من النص"
+          ],
+          "key_ideas_en": [
+            "Water cycle stages in order",
+            "Evaporation and condensation",
+            "Completing sentences from the text"
+          ],
+          "keywords_ar": [
+            "دورة الماء",
+            "water cycle",
+            "قراءة انجليزي",
+            "المطر"
+          ],
+          "keywords_en": [
+            "water cycle",
+            "evaporation",
+            "reading comprehension",
+            "rain"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 40,
+          "end_page": 40,
+          "summary_ar": "يستخدم الطالب المضارع البسيط لوصف حقائق علمية مثل يأتي المطر من الغيوم ويرتفع الهواء الساخن.",
+          "summary_en": "Students use the present simple to describe scientific facts such as rain comes from clouds and hot air rises.",
+          "key_ideas_ar": [
+            "المضارع البسيط للحقائق",
+            "إضافة s للفاعل المفرد",
+            "إكمال الجمل بصيغة الفعل الصحيحة"
+          ],
+          "key_ideas_en": [
+            "Present simple for facts",
+            "Adding -s for singular subjects",
+            "Completing sentences with the right verb form"
+          ],
+          "keywords_ar": [
+            "المضارع البسيط",
+            "present simple",
+            "حقائق علمية",
+            "قواعد انجليزي"
+          ],
+          "keywords_en": [
+            "present simple",
+            "facts",
+            "third person s",
+            "English grammar"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "Period 4",
+          "title_en": "Period 4",
+          "start_page": 41,
+          "end_page": 44,
+          "summary_ar": "يرتب الطالب كلمات لتكوين جمل صحيحة عن دورة الماء مع مراعاة الحرف الكبير في البداية والنقطة في النهاية.",
+          "summary_en": "Students put words in order to write correct sentences about the water cycle, using a capital letter at the start and a full stop at the end.",
+          "key_ideas_ar": [
+            "ترتيب الكلمات لتكوين جملة",
+            "الحرف الكبير في بداية الجملة",
+            "النقطة في نهاية الجملة"
+          ],
+          "key_ideas_en": [
+            "Ordering words to make sentences",
+            "Capital letter at the start",
+            "Full stop at the end"
+          ],
+          "keywords_ar": [
+            "ترتيب الكلمات",
+            "كتابة جمل",
+            "علامات الترقيم",
+            "انجليزي"
+          ],
+          "keywords_en": [
+            "word order",
+            "sentence writing",
+            "punctuation",
+            "capital letters"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 44
+    },
+    {
+      "number": 9,
+      "title": "A visit to the Dead Sea",
+      "title_en": "A visit to the Dead Sea",
+      "start_page": 45,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 45,
+          "end_page": 45,
+          "summary_ar": "يتعلم الطالب مفردات عن البحر الميت والصحراء مثل below sea level وsalty وoasis وgazelle، ويستمع إلى حوار عن زيارته.",
+          "summary_en": "Students learn vocabulary about the Dead Sea and desert such as below sea level, salty, oasis and gazelle and listen to a dialogue about visiting it.",
+          "key_ideas_ar": [
+            "مفردات البحر الميت والصحراء",
+            "حيوانات الصحراء مثل الغزال والجربوع",
+            "السؤال بـ Have you ever"
+          ],
+          "key_ideas_en": [
+            "Dead Sea and desert vocabulary",
+            "Desert animals like gazelle and jerboa",
+            "Asking Have you ever...?"
+          ],
+          "keywords_ar": [
+            "A visit to the Dead Sea",
+            "البحر الميت",
+            "الصحراء",
+            "مفردات انجليزي"
+          ],
+          "keywords_en": [
+            "visit to the Dead Sea",
+            "desert vocabulary",
+            "oasis",
+            "grade 6 English"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 46,
+          "end_page": 46,
+          "summary_ar": "يقرأ الطالب نصًا عن البحر الميت والواحة وطين البحر الميت، ويحدد الجمل الصحيحة.",
+          "summary_en": "Students read about the Dead Sea, oases and Dead Sea mud and tick the correct sentences.",
+          "key_ideas_ar": [
+            "فهم المقروء",
+            "معلومات عن البحر الميت والواحة",
+            "تحديد الجمل الصحيحة"
+          ],
+          "key_ideas_en": [
+            "Reading comprehension",
+            "Facts about the Dead Sea and oases",
+            "Ticking correct sentences"
+          ],
+          "keywords_ar": [
+            "البحر الميت",
+            "قراءة انجليزي",
+            "الواحة",
+            "فهم المقروء"
+          ],
+          "keywords_en": [
+            "Dead Sea",
+            "reading comprehension",
+            "oasis",
+            "true or false"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 47,
+          "end_page": 48,
+          "summary_ar": "يستخدم الطالب المضارع التام مع ever في أسئلة عن التجارب مثل Have you ever floated in the Dead Sea.",
+          "summary_en": "Students use the present perfect with ever to ask about experiences, such as Have you ever floated in the Dead Sea?",
+          "key_ideas_ar": [
+            "المضارع التام have/has + التصريف الثالث",
+            "السؤال عن التجارب بـ Have you ever",
+            "التصريف الثالث للأفعال الشاذة"
+          ],
+          "key_ideas_en": [
+            "Present perfect have/has + past participle",
+            "Asking about experiences with Have you ever",
+            "Irregular past participles"
+          ],
+          "keywords_ar": [
+            "المضارع التام",
+            "present perfect",
+            "have you ever",
+            "قواعد انجليزي"
+          ],
+          "keywords_en": [
+            "present perfect",
+            "have you ever",
+            "past participle",
+            "English grammar"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 48
+    },
+    {
+      "number": 10,
+      "title": "Exciting things to do",
+      "title_en": "Exciting things to do",
+      "start_page": 49,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 49,
+          "end_page": 49,
+          "summary_ar": "يتعلم الطالب مفردات عن أنشطة ممتعة مثل sail وcave وcoral وgoggles وsunrise، ويستمع إلى حوار عن تجارب الأصدقاء.",
+          "summary_en": "Students learn vocabulary about exciting activities such as sail, cave, coral, goggles and sunrise and listen to friends talking about their experiences.",
+          "key_ideas_ar": [
+            "مفردات الأنشطة والرحلات",
+            "الإجابة بـ Yes I have وNo I haven't",
+            "الاستماع والإجابة"
+          ],
+          "key_ideas_en": [
+            "Activity and trip vocabulary",
+            "Answering Yes I have / No I haven't",
+            "Listening and answering"
+          ],
+          "keywords_ar": [
+            "Exciting things to do",
+            "أنشطة ممتعة",
+            "مفردات انجليزي",
+            "استماع"
+          ],
+          "keywords_en": [
+            "exciting things to do",
+            "activities vocabulary",
+            "grade 6 English",
+            "listening"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 50,
+          "end_page": 50,
+          "summary_ar": "يقرأ الطالب نصًا عن تجارب الأصدقاء مثل الإبحار والغوص ومشاهدة شروق الشمس وغروبها، ويجيب كتابيًا عن الأسئلة.",
+          "summary_en": "Students read about friends' experiences such as sailing, diving and watching sunrise and sunset, and write answers to questions.",
+          "key_ideas_ar": [
+            "فهم المقروء",
+            "الإجابة الكتابية",
+            "sunrise وsunset"
+          ],
+          "key_ideas_en": [
+            "Reading comprehension",
+            "Written answers",
+            "Sunrise and sunset"
+          ],
+          "keywords_ar": [
+            "Exciting things to do",
+            "قراءة انجليزي",
+            "أسئلة وأجوبة",
+            "فهم المقروء"
+          ],
+          "keywords_en": [
+            "exciting things to do",
+            "reading comprehension",
+            "answering questions",
+            "sunrise sunset"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 51,
+          "end_page": 52,
+          "summary_ar": "يتدرب الطالب على المضارع التام مع never للحديث عن أشياء فعلها أو لم يفعلها من قبل.",
+          "summary_en": "Students practise the present perfect with never to talk about things they have or have never done.",
+          "key_ideas_ar": [
+            "المضارع التام في الإثبات",
+            "استخدام never للنفي",
+            "التصريف الثالث مثل seen وsailed"
+          ],
+          "key_ideas_en": [
+            "Present perfect statements",
+            "Using never",
+            "Past participles like seen and sailed"
+          ],
+          "keywords_ar": [
+            "المضارع التام",
+            "never",
+            "present perfect",
+            "قواعد انجليزي"
+          ],
+          "keywords_en": [
+            "present perfect",
+            "never",
+            "past participle",
+            "English grammar"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 52
+    },
+    {
+      "number": 11,
+      "title": "At the clinic",
+      "title_en": "At the clinic",
+      "start_page": 53,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 53,
+          "end_page": 53,
+          "summary_ar": "يتعلم الطالب مفردات الأمراض مثل cold وcough وfever وsore throat وearache، ويستمع إلى حوار في العيادة.",
+          "summary_en": "Students learn illness vocabulary such as cold, cough, fever, sore throat and earache and listen to a dialogue at the clinic.",
+          "key_ideas_ar": [
+            "مفردات الأمراض والأعراض",
+            "السؤال بـ How long have you...",
+            "استخدام since وuntil"
+          ],
+          "key_ideas_en": [
+            "Illness and symptom vocabulary",
+            "Asking How long have you...?",
+            "Using since and until"
+          ],
+          "keywords_ar": [
+            "At the clinic",
+            "العيادة",
+            "الأمراض بالانجليزي",
+            "مفردات"
+          ],
+          "keywords_en": [
+            "at the clinic",
+            "illness vocabulary",
+            "symptoms",
+            "grade 6 English"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 54,
+          "end_page": 54,
+          "summary_ar": "يقرأ الطالب نصًا عن أطفال مرضى في العيادة ونصيحة الطبيب، ويحدد الجمل الصحيحة.",
+          "summary_en": "Students read about sick children at the clinic and the doctor's advice, and tick the correct sentences.",
+          "key_ideas_ar": [
+            "فهم المقروء",
+            "نصائح الطبيب",
+            "تحديد الجمل الصحيحة"
+          ],
+          "key_ideas_en": [
+            "Reading comprehension",
+            "The doctor's advice",
+            "Ticking correct sentences"
+          ],
+          "keywords_ar": [
+            "At the clinic",
+            "قراءة انجليزي",
+            "الطبيب",
+            "فهم المقروء"
+          ],
+          "keywords_en": [
+            "at the clinic",
+            "reading comprehension",
+            "doctor's advice",
+            "true or false"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 55,
+          "end_page": 55,
+          "summary_ar": "يختار الطالب بين has وhave في جمل المضارع التام عن المرض، ويسأل How long has...",
+          "summary_en": "Students choose between has and have in present perfect sentences about illness and ask How long has...?",
+          "key_ideas_ar": [
+            "has مع المفرد وhave مع الجمع",
+            "المضارع التام لوصف حالة مستمرة",
+            "السؤال بـ How long"
+          ],
+          "key_ideas_en": [
+            "has with singular, have with plural",
+            "Present perfect for ongoing states",
+            "Asking How long"
+          ],
+          "keywords_ar": [
+            "has have",
+            "المضارع التام",
+            "How long",
+            "قواعد انجليزي"
+          ],
+          "keywords_en": [
+            "has or have",
+            "present perfect",
+            "how long",
+            "English grammar"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "Period 4",
+          "title_en": "Period 4",
+          "start_page": 56,
+          "end_page": 59,
+          "summary_ar": "يستخرج الطالب أسماء الأمراض من سلسلة كلمات ويكتب جملًا عما يعاني منه كل طفل.",
+          "summary_en": "Students find illness words in a word snake and write sentences about what is wrong with each child.",
+          "key_ideas_ar": [
+            "التعرف على كلمات الأمراض وتهجئتها",
+            "كتابة جمل عن الأعراض",
+            "What's wrong with"
+          ],
+          "key_ideas_en": [
+            "Spotting and spelling illness words",
+            "Writing sentences about symptoms",
+            "What's wrong with...?"
+          ],
+          "keywords_ar": [
+            "الأمراض",
+            "كتابة انجليزي",
+            "تهجئة",
+            "What's wrong"
+          ],
+          "keywords_en": [
+            "illnesses",
+            "writing sentences",
+            "spelling",
+            "what's wrong"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 59
+    },
+    {
+      "number": 12,
+      "title": "Great explorers",
+      "title_en": "Great explorers",
+      "start_page": 60,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 60,
+          "end_page": 60,
+          "summary_ar": "يتعلم الطالب مفردات عن المستكشفين مثل compass وdirection وexplore والجهات الأربع، ويستمع إلى حوار عن خريطة الأرض.",
+          "summary_en": "Students learn explorer vocabulary such as compass, direction, explore and the four directions, and listen to a dialogue about a world map.",
+          "key_ideas_ar": [
+            "مفردات الاستكشاف",
+            "الجهات: north, south, east, west",
+            "البوصلة والخريطة"
+          ],
+          "key_ideas_en": [
+            "Exploration vocabulary",
+            "Directions: north, south, east, west",
+            "Compass and map"
+          ],
+          "keywords_ar": [
+            "Great explorers",
+            "المستكشفون",
+            "البوصلة",
+            "الاتجاهات بالانجليزي"
+          ],
+          "keywords_en": [
+            "great explorers",
+            "compass",
+            "directions",
+            "grade 6 English"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 61,
+          "end_page": 61,
+          "summary_ar": "يقرأ الطالب نصًا عن المستكشفين ومنهم ابن بطوطة، ويجيب كتابيًا عن آراء الأطفال حولهم.",
+          "summary_en": "Students read about explorers, including Ibn Battuta, and write answers about the children's opinions of them.",
+          "key_ideas_ar": [
+            "فهم المقروء",
+            "التعرف على الرحالة ابن بطوطة",
+            "الإجابة الكتابية عن الأسئلة"
+          ],
+          "key_ideas_en": [
+            "Reading comprehension",
+            "Learning about Ibn Battuta",
+            "Written answers"
+          ],
+          "keywords_ar": [
+            "ابن بطوطة",
+            "Great explorers",
+            "قراءة انجليزي",
+            "فهم المقروء"
+          ],
+          "keywords_en": [
+            "Ibn Battuta",
+            "great explorers",
+            "reading comprehension",
+            "answering questions"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 62,
+          "end_page": 62,
+          "summary_ar": "يستخدم الطالب أفعالًا مثل think وagree في المضارع والماضي للتعبير عن الآراء حول المستكشفين.",
+          "summary_en": "Students use verbs such as think and agree in the present and past to give opinions about explorers.",
+          "key_ideas_ar": [
+            "التعبير عن الرأي بـ think",
+            "الاتفاق بـ agree",
+            "إكمال الجمل بصيغة الفعل الصحيحة"
+          ],
+          "key_ideas_en": [
+            "Giving opinions with think",
+            "Agreeing with agree",
+            "Completing sentences with the right form"
+          ],
+          "keywords_ar": [
+            "التعبير عن الرأي",
+            "think agree",
+            "قواعد انجليزي",
+            "المستكشفون"
+          ],
+          "keywords_en": [
+            "giving opinions",
+            "think and agree",
+            "English grammar",
+            "explorers"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 62
+    },
+    {
+      "number": 13,
+      "title": "My friends and why I love them",
+      "title_en": "My friends and why I love them",
+      "start_page": 63,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 63,
+          "end_page": 63,
+          "summary_ar": "يتعلم الطالب صفات الأصدقاء مثل brave وkind وpolite وgenerous وfriendly، ويستمع إلى أطفال يتحدثون عن أصدقائهم.",
+          "summary_en": "Students learn adjectives for friends such as brave, kind, polite, generous and friendly and listen to children describing their friends.",
+          "key_ideas_ar": [
+            "صفات الشخصية",
+            "وصف الأصدقاء",
+            "الاستماع والإجابة"
+          ],
+          "key_ideas_en": [
+            "Personality adjectives",
+            "Describing friends",
+            "Listening and answering"
+          ],
+          "keywords_ar": [
+            "My friends and why I love them",
+            "صفات الأصدقاء",
+            "صفات بالانجليزي",
+            "مفردات"
+          ],
+          "keywords_en": [
+            "my friends",
+            "personality adjectives",
+            "describing people",
+            "grade 6 English"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 64,
+          "end_page": 64,
+          "summary_ar": "يقرأ الطالب نصًا يصف فيه أطفال أصدقاءهم ولماذا يحبونهم، ويجيب كتابيًا عن الأسئلة.",
+          "summary_en": "Students read a text in which children describe their friends and why they love them, and write answers to questions.",
+          "key_ideas_ar": [
+            "فهم المقروء",
+            "ربط الصفة بالسبب",
+            "الإجابة الكتابية"
+          ],
+          "key_ideas_en": [
+            "Reading comprehension",
+            "Linking a quality to a reason",
+            "Written answers"
+          ],
+          "keywords_ar": [
+            "My friends",
+            "قراءة انجليزي",
+            "صفات",
+            "فهم المقروء"
+          ],
+          "keywords_en": [
+            "my friends",
+            "reading comprehension",
+            "adjectives",
+            "answering questions"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 65,
+          "end_page": 65,
+          "summary_ar": "يتدرب الطالب على أفعال يتبعها مصدر مع to مثل agree to وwant to، وأفعال يتبعها فعل مع ing مثل hate وenjoy.",
+          "summary_en": "Students practise verbs followed by to-infinitive such as agree to and want to, and verbs followed by -ing such as hate and enjoy.",
+          "key_ideas_ar": [
+            "أفعال يتبعها to + فعل",
+            "أفعال يتبعها فعل + ing",
+            "إكمال الجمل بالصيغة الصحيحة"
+          ],
+          "key_ideas_en": [
+            "Verbs followed by to + verb",
+            "Verbs followed by -ing",
+            "Completing sentences correctly"
+          ],
+          "keywords_ar": [
+            "to infinitive",
+            "ing",
+            "قواعد انجليزي",
+            "enjoy hate"
+          ],
+          "keywords_en": [
+            "verb + to infinitive",
+            "verb + ing",
+            "gerunds",
+            "English grammar"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 65
+    },
+    {
+      "number": 14,
+      "title": "Good manners",
+      "title_en": "Good manners",
+      "start_page": 66,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 66,
+          "end_page": 66,
+          "summary_ar": "يتعلم الطالب مفردات عن الآداب العامة مثل queue وinterrupt وtake turns وlibrary، ويستمع إلى مواقف عن السلوك المهذب.",
+          "summary_en": "Students learn good manners vocabulary such as queue, interrupt, take turns and library, and listen to situations about polite behaviour.",
+          "key_ideas_ar": [
+            "مفردات الآداب والسلوك",
+            "الوقوف في الطابور وانتظار الدور",
+            "عدم المقاطعة"
+          ],
+          "key_ideas_en": [
+            "Manners vocabulary",
+            "Queuing and taking turns",
+            "Not interrupting"
+          ],
+          "keywords_ar": [
+            "Good manners",
+            "الآداب العامة",
+            "السلوك",
+            "مفردات انجليزي"
+          ],
+          "keywords_en": [
+            "good manners",
+            "polite behaviour",
+            "queue",
+            "grade 6 English"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 67,
+          "end_page": 67,
+          "summary_ar": "يقرأ الطالب نصًا عن قواعد السلوك المهذب في المكتبة والطابور ويحدد الجمل الصحيحة.",
+          "summary_en": "Students read about polite behaviour rules in the library and in queues and tick the correct sentences.",
+          "key_ideas_ar": [
+            "فهم المقروء",
+            "قواعد السلوك في المكتبة",
+            "must وmust not"
+          ],
+          "key_ideas_en": [
+            "Reading comprehension",
+            "Library behaviour rules",
+            "must and must not"
+          ],
+          "keywords_ar": [
+            "Good manners",
+            "قراءة انجليزي",
+            "المكتبة",
+            "فهم المقروء"
+          ],
+          "keywords_en": [
+            "good manners",
+            "reading comprehension",
+            "library rules",
+            "true or false"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 68,
+          "end_page": 73,
+          "summary_ar": "يحول الطالب الصفات إلى ظروف حال بإضافة ly مثل politely وrudely لوصف طريقة الفعل.",
+          "summary_en": "Students turn adjectives into adverbs with -ly, such as politely and rudely, to describe how actions are done.",
+          "key_ideas_ar": [
+            "تكوين ظرف الحال بإضافة ly",
+            "politely, rudely, quickly, clearly",
+            "وصف طريقة أداء الفعل"
+          ],
+          "key_ideas_en": [
+            "Forming adverbs with -ly",
+            "politely, rudely, quickly, clearly",
+            "Describing how something is done"
+          ],
+          "keywords_ar": [
+            "ظرف الحال",
+            "adverbs",
+            "ly",
+            "قواعد انجليزي"
+          ],
+          "keywords_en": [
+            "adverbs of manner",
+            "-ly adverbs",
+            "politely",
+            "English grammar"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 73
+    }
+  ]
+}

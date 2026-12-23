@@ -1,0 +1,1220 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 12,
+  "track": "صناعي - الرسم الصناعي",
+  "section": "الثاني عشر - صناعي - الرسم الصناعي",
+  "subject": "طاقة متجددة",
+  "subject_en": "Vocational Industrial: Technical Drawing (Electricity family)",
+  "language": "ar",
+  "book_title": "الرسم الصناعي - عائلة الكهرباء - الصف الثاني عشر - المسار المهني - الفرع الصناعي",
+  "year": 2020,
+  "source_url": "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Industrial/Industrial_drawing/Renewable_energy.pdf",
+  "pdf": "gaza/الثاني عشر - صناعي - الرسم الصناعي/06 طاقة متجددة.pdf",
+  "page_count": 321,
+  "same_book_as": [],
+  "notes": "Full vocational drawing book (trial edition 2019/2020) for the whole Electricity family; unit 1 is common, unit 5 (الطاقة المتجددة, PDF 139-164) is the renewable-energy specialisation, other units belong to other specialisations. Mostly drawing exercises (تمرين/مثال). TOC page offsets vary per unit, start pages taken from body. Units 4 and 6 have no numbered sections: lessons there are built from drawing-sheet headings (unnumbered). Unit 3 numbers two sections as 3 (as printed).",
+  "units": [
+    {
+      "number": 1,
+      "title": "كهرباء عام",
+      "title_en": "General electricity (common to all specialisations)",
+      "start_page": 6,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "الموجات الكهربائية",
+          "title_en": "Electrical waveforms",
+          "start_page": 7,
+          "end_page": 13,
+          "summary_ar": "يتعلم الطالب رسم الموجات الكهربائية مثل إشارة التيار المستمر والموجة الجيبية والإشارة المربعة، باختيار المحاور والوحدات ومقياس الرسم المناسب.",
+          "summary_en": "Students learn to draw electrical waveforms such as DC signals, sine waves and square waves, choosing axes, units and a suitable scale.",
+          "key_ideas_ar": [
+            "تسمية المحاور واختيار الوحدات",
+            "اختيار مقياس الرسم والتدريج",
+            "رسم إشارة التيار المستمر",
+            "رسم الموجة الجيبية والمربعة"
+          ],
+          "key_ideas_en": [
+            "Labelling axes and choosing units",
+            "Choosing scale and graduations",
+            "Drawing a DC signal",
+            "Drawing sine and square waves"
+          ],
+          "keywords_ar": [
+            "الموجات الكهربائية",
+            "الموجة الجيبية",
+            "الموجة المربعة",
+            "الرسم الصناعي",
+            "رسم الإشارات"
+          ],
+          "keywords_en": [
+            "electrical waveforms",
+            "sine wave",
+            "square wave",
+            "industrial drawing",
+            "signal drawing"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "الدارات التماثلية",
+          "title_en": "Analog circuits",
+          "start_page": 14,
+          "end_page": 21,
+          "summary_ar": "يتعرف الطالب على رموز العناصر الإلكترونية الأساسية حسب الأنظمة العالمية (DIN، ANSI) وطريقة رسمها، ورسم دارات التقويم وتنظيم الجهد التماثلية.",
+          "summary_en": "Students learn the symbols of basic electronic components under international standards (DIN, ANSI), how to draw them, and draw analog rectifier and regulator circuits.",
+          "key_ideas_ar": [
+            "أنظمة الرموز العالمية DIN وANSI",
+            "رموز العناصر الإلكترونية ورسمها",
+            "رسم دارات التقويم وأشكال الجهد فيها"
+          ],
+          "key_ideas_en": [
+            "International symbol standards DIN and ANSI",
+            "Electronic component symbols and drawing",
+            "Drawing rectifier circuits and their waveforms"
+          ],
+          "keywords_ar": [
+            "الدارات التماثلية",
+            "رموز العناصر الإلكترونية",
+            "دارات التقويم",
+            "الرسم الإلكتروني"
+          ],
+          "keywords_en": [
+            "analog circuits",
+            "electronic symbols",
+            "rectifier circuits",
+            "electronic drawing"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "دارات التغذية المستمرة (DC Power Supply)",
+          "title_en": "DC power supply circuits",
+          "start_page": 22,
+          "end_page": 24,
+          "summary_ar": "يتعلم الطالب مراحل دارات التغذية المستمرة (DC Power Supply): خفض الجهد أو رفعه، والتقويم، والتنعيم، والتنظيم، ورسم مخططاتها.",
+          "summary_en": "Students learn the stages of DC power supply circuits (stepping voltage down or up, rectification, smoothing, regulation) and draw their diagrams.",
+          "key_ideas_ar": [
+            "مراحل دارة التغذية المستمرة",
+            "التقويم والتنعيم",
+            "رسم مخطط دارة التغذية"
+          ],
+          "key_ideas_en": [
+            "Stages of a DC power supply",
+            "Rectification and smoothing",
+            "Drawing the power supply circuit"
+          ],
+          "keywords_ar": [
+            "دارات التغذية",
+            "مزود القدرة",
+            "DC Power Supply",
+            "التقويم"
+          ],
+          "keywords_en": [
+            "DC power supply",
+            "power supply circuit",
+            "rectification",
+            "smoothing"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 24
+    },
+    {
+      "number": 2,
+      "title": "تكنولوجيا المصاعد",
+      "title_en": "Elevator technology",
+      "start_page": 25,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "مخططات التمديدات الكهربائية",
+          "title_en": "Electrical installation drawings",
+          "start_page": 26,
+          "end_page": 48,
+          "summary_ar": "يتعلم الطالب رسم مخططات التمديدات الكهربائية لتخصص تكنولوجيا المصاعد: المخطط الرمزي أحادي الخط ومخطط مسار التيار والمخطط التفصيلي، مع تمارين على توصيل المصابيح والمفاتيح.",
+          "summary_en": "Students learn to draw electrical installation diagrams for the elevator technology specialisation: single-line, current-flow and assembled diagrams, with exercises on wiring lamps and switches.",
+          "key_ideas_ar": [
+            "المخطط الرمزي (أحادي الخط)",
+            "مخطط مسار التيار",
+            "المخطط التفصيلي (الدائرة التنفيذية)",
+            "رسم دوائر الإنارة بالمفاتيح المفردة والدرج"
+          ],
+          "key_ideas_en": [
+            "Single-line (symbolic) diagram",
+            "Current-flow diagram",
+            "Assembled (wiring) diagram",
+            "Drawing lighting circuits with single and two-way switches"
+          ],
+          "keywords_ar": [
+            "مخططات التمديدات الكهربائية",
+            "المخطط الرمزي",
+            "الرسم الصناعي",
+            "مصاعد"
+          ],
+          "keywords_en": [
+            "electrical installation drawings",
+            "single-line diagram",
+            "industrial drawing",
+            "elevators"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "دوائر التحكم المبنية باستخدام المتحكمات المنطقية (PLC)",
+          "title_en": "Control circuits built with programmable logic controllers (PLC)",
+          "start_page": 49,
+          "end_page": 56,
+          "summary_ar": "يتعرف الطالب على رموز دوائر التحكم المبنية بالمتحكمات المنطقية المبرمجة (PLC)، وتسمية أجهزة الإدخال والإخراج ورسم مخططات التوصيل.",
+          "summary_en": "Students learn the symbols of PLC-based control circuits, naming input and output devices, and drawing wiring diagrams.",
+          "key_ideas_ar": [
+            "الفرق بين رموز PLC ورموز دوائر المرحلات",
+            "تسمية أجهزة الإدخال والإخراج",
+            "رسم مخطط توصيل PLC"
+          ],
+          "key_ideas_en": [
+            "PLC symbols vs relay circuit symbols",
+            "Naming input and output devices",
+            "Drawing a PLC wiring diagram"
+          ],
+          "keywords_ar": [
+            "PLC",
+            "المتحكم المنطقي المبرمج",
+            "دوائر التحكم",
+            "مدخلات ومخرجات"
+          ],
+          "keywords_en": [
+            "PLC",
+            "programmable logic controller",
+            "control circuits",
+            "inputs and outputs"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 56
+    },
+    {
+      "number": 3,
+      "title": "كهرباء استعمال",
+      "title_en": "Domestic electrical installation",
+      "start_page": 57,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "رسم الموجة المثلثة",
+          "title_en": "Drawing the triangular wave",
+          "start_page": 58,
+          "end_page": 62,
+          "summary_ar": "يتعلم الطالب رسم الموجة المثلثة وإشارة سن المنشار وتطبيقاتها في الإلكترونيات، باستخدام مقياس رسم مناسب.",
+          "summary_en": "Students learn to draw the triangular wave and sawtooth signal and their uses in electronics, using a suitable scale.",
+          "key_ideas_ar": [
+            "خصائص الموجة المثلثة",
+            "إشارة سن المنشار",
+            "رسم الموجة بمقياس رسم مناسب"
+          ],
+          "key_ideas_en": [
+            "Features of the triangular wave",
+            "Sawtooth signal",
+            "Drawing the wave to scale"
+          ],
+          "keywords_ar": [
+            "الموجة المثلثة",
+            "سن المنشار",
+            "رسم الموجات"
+          ],
+          "keywords_en": [
+            "triangular wave",
+            "sawtooth wave",
+            "drawing waveforms"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "مخططات التمديدات الكهربائية",
+          "title_en": "Electrical installation drawings",
+          "start_page": 63,
+          "end_page": 83,
+          "summary_ar": "يتعلم الطالب رسم مخططات التمديدات الكهربائية لتخصص كهرباء الاستعمال (التمديدات المنزلية): المخطط الرمزي أحادي الخط ومخطط مسار التيار والمخطط التفصيلي، مع تمارين على توصيل المصابيح والمفاتيح.",
+          "summary_en": "Students learn to draw electrical installation diagrams for the domestic electrical installation specialisation: single-line, current-flow and assembled diagrams, with exercises on wiring lamps and switches.",
+          "key_ideas_ar": [
+            "المخطط الرمزي (أحادي الخط)",
+            "مخطط مسار التيار",
+            "المخطط التفصيلي (الدائرة التنفيذية)",
+            "رسم دوائر الإنارة بالمفاتيح المفردة والدرج"
+          ],
+          "key_ideas_en": [
+            "Single-line (symbolic) diagram",
+            "Current-flow diagram",
+            "Assembled (wiring) diagram",
+            "Drawing lighting circuits with single and two-way switches"
+          ],
+          "keywords_ar": [
+            "مخططات التمديدات الكهربائية",
+            "المخطط الرمزي",
+            "الرسم الصناعي",
+            "تمديدات منزلية"
+          ],
+          "keywords_en": [
+            "electrical installation drawings",
+            "single-line diagram",
+            "industrial drawing",
+            "house wiring"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "المخططات الكهربائية",
+          "title_en": "Electrical drawings",
+          "start_page": 84,
+          "end_page": 98,
+          "summary_ar": "يتعلم الطالب قواعد إعداد المخططات الكهربائية وإخراجها: الوضوح، وتمييز الرموز الكهربائية عن المعمارية، ومحتويات المخطط وجداول الرموز.",
+          "summary_en": "Students learn the rules for preparing and presenting electrical drawings: clarity, separating electrical from architectural symbols, drawing contents and symbol tables.",
+          "key_ideas_ar": [
+            "قواعد رسم المخططات الكهربائية وإخراجها",
+            "جدول الرموز والمصطلحات",
+            "محتويات المخطط الكهربائي"
+          ],
+          "key_ideas_en": [
+            "Rules for drawing and presenting electrical plans",
+            "Symbols and terms table",
+            "Contents of an electrical drawing"
+          ],
+          "keywords_ar": [
+            "المخططات الكهربائية",
+            "رموز كهربائية",
+            "الرسم الصناعي"
+          ],
+          "keywords_en": [
+            "electrical drawings",
+            "electrical symbols",
+            "industrial drawing"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "المحولات الكهربائية",
+          "title_en": "Electrical transformers",
+          "start_page": 99,
+          "end_page": 105,
+          "summary_ar": "يتعرف الطالب على المحول الكهربائي وملفيه الابتدائي والثانوي ووظيفته في رفع الجهد أو خفضه، ورسم الدائرة الرمزية للمحول.",
+          "summary_en": "Students learn about the electrical transformer, its primary and secondary windings, how it steps voltage up or down, and draw its symbolic circuit.",
+          "key_ideas_ar": [
+            "تركيب المحول: الملف الابتدائي والثانوي",
+            "وظيفة المحول في رفع الجهد وخفضه",
+            "رسم الدائرة الرمزية للمحول"
+          ],
+          "key_ideas_en": [
+            "Transformer structure: primary and secondary",
+            "Stepping voltage up or down",
+            "Drawing the transformer symbol circuit"
+          ],
+          "keywords_ar": [
+            "المحولات الكهربائية",
+            "المحول",
+            "الملف الابتدائي",
+            "رسم المحول"
+          ],
+          "keywords_en": [
+            "electrical transformers",
+            "transformer",
+            "primary winding",
+            "transformer diagram"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "دوائر التحكم",
+          "title_en": "Control circuits",
+          "start_page": 106,
+          "end_page": 121,
+          "summary_ar": "يتعلم الطالب رسم دوائر التحكم الكهربائية: الرسم أحادي الخط، ودائرة القدرة، ودائرة التحكم، وطريقة التوصيل والتشغيل لكل جهاز.",
+          "summary_en": "Students learn to draw electrical control circuits: single-line diagrams, power circuits, control circuits, and how each device is wired and operated.",
+          "key_ideas_ar": [
+            "الرسم أحادي الخط",
+            "دائرة القدرة ودائرة التحكم",
+            "رموز الكونتاكتور والمرحلات والحمايات"
+          ],
+          "key_ideas_en": [
+            "Single-line diagram",
+            "Power and control circuits",
+            "Contactor, relay and protection symbols"
+          ],
+          "keywords_ar": [
+            "دوائر التحكم",
+            "الكونتاكتور",
+            "دائرة القدرة",
+            "رسم دوائر التحكم"
+          ],
+          "keywords_en": [
+            "control circuits",
+            "contactor",
+            "power circuit",
+            "control circuit drawing"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 121
+    },
+    {
+      "number": 4,
+      "title": "صيانة الآلات المكتبية",
+      "title_en": "Office machine maintenance",
+      "start_page": 122,
+      "lessons": [
+        {
+          "number": null,
+          "title": "تطبيقات الآلات المكتبية",
+          "title_en": "Office machine applications (photocopier/printer mechanisms)",
+          "start_page": 123,
+          "end_page": 138,
+          "summary_ar": "يتعرف الطالب من خلال الرسوم والمخططات على مراحل عمل آلة التصوير الكهروستاتيكية: شحن الأسطوانة الحساسة والتعريض والتظهير ونقل الصورة إلى الورق.",
+          "summary_en": "Through drawings and diagrams, students learn the stages of an electrostatic photocopier: charging the photosensitive drum, exposure, developing and transferring the image to paper.",
+          "key_ideas_ar": [
+            "مراحل عملية التصوير الكهروستاتيكي",
+            "الأسطوانة العضوية الحساسة للضوء",
+            "التظهير ونقل الحبر إلى الورق",
+            "وحدة الماسح الضوئي"
+          ],
+          "key_ideas_en": [
+            "Stages of electrostatic copying",
+            "The organic photoconductor drum",
+            "Developing and toner transfer",
+            "Scanner unit"
+          ],
+          "keywords_ar": [
+            "آلة التصوير",
+            "الآلات المكتبية",
+            "الطابعة الليزرية",
+            "الأسطوانة الحساسة"
+          ],
+          "keywords_en": [
+            "photocopier",
+            "office machines",
+            "laser printer",
+            "photosensitive drum"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 138
+    },
+    {
+      "number": 5,
+      "title": "الطاقة المتجددة",
+      "title_en": "Renewable energy",
+      "start_page": 139,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "مخططات التمديدات الكهربائية",
+          "title_en": "Electrical installation drawings",
+          "start_page": 140,
+          "end_page": 152,
+          "summary_ar": "يتعلم الطالب رسم مخططات التمديدات الكهربائية لتخصص الطاقة المتجددة: المخطط الرمزي أحادي الخط ومخطط مسار التيار والمخطط التفصيلي، مع تمارين على توصيل المصابيح والمفاتيح.",
+          "summary_en": "Students learn to draw electrical installation diagrams for the renewable energy specialisation: single-line, current-flow and assembled diagrams, with exercises on wiring lamps and switches.",
+          "key_ideas_ar": [
+            "المخطط الرمزي (أحادي الخط)",
+            "مخطط مسار التيار",
+            "المخطط التفصيلي (الدائرة التنفيذية)",
+            "رسم دوائر الإنارة بالمفاتيح المفردة والدرج"
+          ],
+          "key_ideas_en": [
+            "Single-line (symbolic) diagram",
+            "Current-flow diagram",
+            "Assembled (wiring) diagram",
+            "Drawing lighting circuits with single and two-way switches"
+          ],
+          "keywords_ar": [
+            "مخططات التمديدات الكهربائية",
+            "المخطط الرمزي",
+            "الرسم الصناعي",
+            "الطاقة المتجددة"
+          ],
+          "keywords_en": [
+            "electrical installation drawings",
+            "single-line diagram",
+            "industrial drawing",
+            "renewable energy"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "مخططات الأنظمة المتجددة",
+          "title_en": "Renewable energy system diagrams",
+          "start_page": 153,
+          "end_page": 164,
+          "summary_ar": "يتعلم الطالب أنواع مخططات أنظمة الطاقة المتجددة (الصندوقي والوظيفي والتفصيلي) وتطبيقها على نظام الطاقة الشمسية المرتبط بالشبكة (On-Grid).",
+          "summary_en": "Students learn the types of renewable energy system diagrams (block, functional and schematic) and apply them to an on-grid solar PV system.",
+          "key_ideas_ar": [
+            "المخطط الصندوقي Block Diagram",
+            "المخطط الوظيفي",
+            "المخطط التفصيلي Schematic",
+            "نظام الطاقة الشمسية المرتبط بالشبكة"
+          ],
+          "key_ideas_en": [
+            "Block diagram",
+            "Functional diagram",
+            "Schematic diagram",
+            "On-grid solar PV system"
+          ],
+          "keywords_ar": [
+            "مخططات الطاقة المتجددة",
+            "الطاقة الشمسية",
+            "On-Grid",
+            "المخطط الصندوقي"
+          ],
+          "keywords_en": [
+            "renewable energy diagrams",
+            "solar PV",
+            "on-grid system",
+            "block diagram"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 164
+    },
+    {
+      "number": 6,
+      "title": "تكنولوجيا المباني الذكية",
+      "title_en": "Smart building technology",
+      "start_page": 165,
+      "lessons": [
+        {
+          "number": null,
+          "title": "جدول رموز المخططات الكهربائية",
+          "title_en": "Electrical drawing symbols table",
+          "start_page": 166,
+          "end_page": 166,
+          "summary_ar": "جدول برموز المخططات الكهربائية المستخدمة في رسم مخططات المباني الذكية والتمديدات الكهربائية.",
+          "summary_en": "A table of electrical drawing symbols used for smart building and electrical installation drawings.",
+          "key_ideas_ar": [
+            "التعرف على رموز المخططات الكهربائية",
+            "ربط الرمز بالعنصر الكهربائي"
+          ],
+          "key_ideas_en": [
+            "Recognising electrical drawing symbols",
+            "Matching symbols to components"
+          ],
+          "keywords_ar": [
+            "رموز المخططات الكهربائية",
+            "جدول الرموز",
+            "المباني الذكية"
+          ],
+          "keywords_en": [
+            "electrical drawing symbols",
+            "symbols table",
+            "smart buildings"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": null,
+          "title": "دوائر الإنارة باستخدام المفاتيح والمرحلات والمؤقتات",
+          "title_en": "Lighting circuits with switches, relays and timers",
+          "start_page": 167,
+          "end_page": 180,
+          "summary_ar": "يتعلم الطالب رسم دوائر الإنارة: إنارة مصباح بمفتاح مفرد، ومصباحين بمفتاح مزدوج، ومصباح من مكانين بمفتاحي درج، ومصباح فلورسنت، باستخدام المرحلات والمؤقتات.",
+          "summary_en": "Students draw lighting circuits: a lamp with a single switch, two lamps with a double switch, a lamp from two places with two-way switches, a fluorescent lamp, plus relays and timers.",
+          "key_ideas_ar": [
+            "إنارة مصباح بمفتاح مفرد ومزدوج",
+            "مفتاحا الدرج لإنارة مصباح من مكانين",
+            "دوائر الإنارة بالمرحلات والمؤقتات",
+            "المخطط الرمزي والتفصيلي"
+          ],
+          "key_ideas_en": [
+            "Single and double switch lighting",
+            "Two-way switches for a lamp from two places",
+            "Lighting with relays and timers",
+            "Symbolic and detailed diagrams"
+          ],
+          "keywords_ar": [
+            "دوائر الإنارة",
+            "مفتاح درج",
+            "مفتاح مزدوج",
+            "المؤقتات"
+          ],
+          "keywords_en": [
+            "lighting circuits",
+            "two-way switch",
+            "double switch",
+            "timers"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "توصيل مخارج القوى الكهربائية",
+          "title_en": "Wiring power outlets",
+          "start_page": 181,
+          "end_page": 182,
+          "summary_ar": "يتعلم الطالب رسم مخطط توصيل مخرج قوى كهربائي واحد ومخرجين.",
+          "summary_en": "Students draw wiring diagrams for one and two electrical power outlets.",
+          "key_ideas_ar": [
+            "توصيل مخرج قوى كهربائي",
+            "توصيل مخرجين من نفس الدائرة"
+          ],
+          "key_ideas_en": [
+            "Wiring a power outlet",
+            "Wiring two outlets on one circuit"
+          ],
+          "keywords_ar": [
+            "مخارج القوى",
+            "الأباريز",
+            "توصيل المقابس"
+          ],
+          "keywords_en": [
+            "power outlets",
+            "sockets",
+            "socket wiring"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": null,
+          "title": "دوائر توصيل الجرس الكهربائي",
+          "title_en": "Electric bell circuits",
+          "start_page": 183,
+          "end_page": 183,
+          "summary_ar": "يتعلم الطالب رسم دوائر توصيل الجرس الكهربائي.",
+          "summary_en": "Students draw electric bell wiring circuits.",
+          "key_ideas_ar": [
+            "رسم دائرة الجرس الكهربائي",
+            "توصيل الجرس بالمفتاح والمصدر"
+          ],
+          "key_ideas_en": [
+            "Drawing a bell circuit",
+            "Connecting the bell to switch and supply"
+          ],
+          "keywords_ar": [
+            "الجرس الكهربائي",
+            "دائرة الجرس",
+            "تمديدات"
+          ],
+          "keywords_en": [
+            "electric bell",
+            "bell circuit",
+            "wiring"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": null,
+          "title": "مخطط التأريض الكهربائي",
+          "title_en": "Electrical earthing diagram",
+          "start_page": 184,
+          "end_page": 184,
+          "summary_ar": "يتعلم الطالب قراءة ورسم مخطط تأريض كهربائي كامل لأحد المباني.",
+          "summary_en": "Students read and draw a complete electrical earthing (grounding) diagram for a building.",
+          "key_ideas_ar": [
+            "أهمية التأريض في المباني",
+            "رسم مخطط التأريض"
+          ],
+          "key_ideas_en": [
+            "Importance of earthing in buildings",
+            "Drawing an earthing diagram"
+          ],
+          "keywords_ar": [
+            "التأريض",
+            "الأرضي",
+            "مخطط التأريض"
+          ],
+          "keywords_en": [
+            "earthing",
+            "grounding",
+            "earthing diagram"
+          ],
+          "summary_low_confidence": true
+        },
+        {
+          "number": null,
+          "title": "المخطط التصاعدي ومخططات لوحات التوزيع",
+          "title_en": "Riser diagram and distribution board diagrams",
+          "start_page": 185,
+          "end_page": 187,
+          "summary_ar": "يتعلم الطالب رسم المخطط التصاعدي لكافة الأنظمة الكهربائية في مبنى، والمخطط أحادي الخط للوحة التوزيع الرئيسية والفرعية.",
+          "summary_en": "Students draw the riser diagram of all electrical systems in a building and single-line diagrams of the main and sub distribution boards.",
+          "key_ideas_ar": [
+            "المخطط التصاعدي للمبنى",
+            "مخطط لوحة التوزيع الرئيسية",
+            "مخطط لوحة التوزيع الفرعية"
+          ],
+          "key_ideas_en": [
+            "Building riser diagram",
+            "Main distribution board diagram",
+            "Sub distribution board diagram"
+          ],
+          "keywords_ar": [
+            "المخطط التصاعدي",
+            "لوحة التوزيع",
+            "مخطط أحادي الخط"
+          ],
+          "keywords_en": [
+            "riser diagram",
+            "distribution board",
+            "single-line diagram"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "مخططات توصيل المحركات",
+          "title_en": "Motor wiring diagrams",
+          "start_page": 188,
+          "end_page": 189,
+          "summary_ar": "يتعلم الطالب رسم مخططات توصيل المحركات: المحرك العام والتحكم بسرعته، ومحركات التيار المتردد أحادية الطور ذات مواسع البدء والتشغيل، وعكس اتجاه الدوران.",
+          "summary_en": "Students draw motor wiring diagrams: the universal motor and its speed control, single-phase AC motors with start/run capacitors, and reversing rotation.",
+          "key_ideas_ar": [
+            "توصيل المحرك العام والتحكم بسرعته",
+            "محرك أحادي الطور ذو مواسع البدء",
+            "محرك أحادي الطور ذو مواسع التشغيل",
+            "عكس اتجاه دوران المحرك"
+          ],
+          "key_ideas_en": [
+            "Universal motor wiring and speed control",
+            "Single-phase capacitor-start motor",
+            "Single-phase capacitor-run motor",
+            "Reversing motor rotation"
+          ],
+          "keywords_ar": [
+            "توصيل المحركات",
+            "محرك أحادي الطور",
+            "المحرك العام",
+            "مواسع البدء"
+          ],
+          "keywords_en": [
+            "motor wiring",
+            "single-phase motor",
+            "universal motor",
+            "start capacitor"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "نظام التحكم بالأبواب الكهربائية",
+          "title_en": "Electric door control system",
+          "start_page": 190,
+          "end_page": 193,
+          "summary_ar": "يتعلم الطالب رسم مخطط توصيل نظام التحكم بالأبواب الكهربائية ورموز عناصره.",
+          "summary_en": "Students draw the wiring diagram of an electric door control system and its component symbols.",
+          "key_ideas_ar": [
+            "مكونات نظام الأبواب الكهربائية",
+            "رسم مخطط التوصيل"
+          ],
+          "key_ideas_en": [
+            "Components of an electric door system",
+            "Drawing the wiring diagram"
+          ],
+          "keywords_ar": [
+            "الأبواب الكهربائية",
+            "نظام التحكم بالأبواب",
+            "المباني الذكية"
+          ],
+          "keywords_en": [
+            "electric doors",
+            "door control system",
+            "smart buildings"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "نظام كاميرات المراقبة",
+          "title_en": "CCTV system",
+          "start_page": 194,
+          "end_page": 195,
+          "summary_ar": "يتعلم الطالب رسم المخطط الصندوقي لنظام كاميرات المراقبة ومخطط توصيل الكاميرات التماثلية بالكوابل المجدولة.",
+          "summary_en": "Students draw the block diagram of a CCTV system and the wiring of analog cameras over twisted-pair cables.",
+          "key_ideas_ar": [
+            "المخطط الصندوقي لنظام المراقبة",
+            "توصيل الكاميرات التماثلية"
+          ],
+          "key_ideas_en": [
+            "Block diagram of a CCTV system",
+            "Wiring analog cameras"
+          ],
+          "keywords_ar": [
+            "كاميرات المراقبة",
+            "CCTV",
+            "المخطط الصندوقي"
+          ],
+          "keywords_en": [
+            "CCTV",
+            "security cameras",
+            "block diagram"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "نظام إنذار الحريق",
+          "title_en": "Fire alarm system",
+          "start_page": 196,
+          "end_page": 197,
+          "summary_ar": "يتعلم الطالب رسم المخطط الرمزي والتفصيلي لنظام إنذار الحريق وتوصيل الكواشف وأجهزة التنبيه في الأنظمة التقليدية.",
+          "summary_en": "Students draw symbolic and detailed diagrams of a fire alarm system, wiring detectors and sounders in conventional systems.",
+          "key_ideas_ar": [
+            "رموز عناصر إنذار الحريق",
+            "توصيل كواشف الحريق",
+            "توصيل أجهزة التنبيه"
+          ],
+          "key_ideas_en": [
+            "Fire alarm component symbols",
+            "Wiring fire detectors",
+            "Wiring alarm sounders"
+          ],
+          "keywords_ar": [
+            "إنذار الحريق",
+            "كواشف الدخان",
+            "نظام الحريق"
+          ],
+          "keywords_en": [
+            "fire alarm",
+            "smoke detectors",
+            "fire alarm system"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "نظام إنذار السرقة",
+          "title_en": "Intruder alarm system",
+          "start_page": 198,
+          "end_page": 200,
+          "summary_ar": "يتعلم الطالب رسم المخطط الرمزي والتفصيلي لنظام إنذار السرقة وتوصيل لوحات المفاتيح والكواشف بلوحة التحكم.",
+          "summary_en": "Students draw symbolic and detailed diagrams of an intruder alarm system, wiring keypads and detectors to the control panel.",
+          "key_ideas_ar": [
+            "المخطط الرمزي لنظام إنذار السرقة",
+            "توصيل كواشف السرقة بلوحة التحكم",
+            "توصيل لوحات المفاتيح"
+          ],
+          "key_ideas_en": [
+            "Symbolic diagram of an intruder alarm",
+            "Wiring detectors to the control panel",
+            "Wiring keypads"
+          ],
+          "keywords_ar": [
+            "إنذار السرقة",
+            "كواشف الحركة",
+            "أنظمة الأمان"
+          ],
+          "keywords_en": [
+            "intruder alarm",
+            "burglar alarm",
+            "security systems"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 200
+    },
+    {
+      "number": 7,
+      "title": "صيانة الآلات الصناعية",
+      "title_en": "Industrial machine maintenance",
+      "start_page": 201,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "الترانزستورات",
+          "title_en": "Transistors",
+          "start_page": 202,
+          "end_page": 207,
+          "summary_ar": "يتعرف الطالب على الترانزستورات المصنوعة من أشباه الموصلات وأنواعها ورموزها واستخدام كتب المكافئات لمعرفة خصائصها، ورسم دوائرها.",
+          "summary_en": "Students learn about semiconductor transistors, their types and symbols, using datasheets to find their properties, and drawing their circuits.",
+          "key_ideas_ar": [
+            "تركيب الترانزستور من أشباه الموصلات",
+            "أنواع الترانزستور ورموزه",
+            "قراءة كتب المكافئات Data Sheet"
+          ],
+          "key_ideas_en": [
+            "Transistor made of semiconductors",
+            "Transistor types and symbols",
+            "Reading datasheets"
+          ],
+          "keywords_ar": [
+            "الترانزستور",
+            "أشباه الموصلات",
+            "رموز الترانزستور"
+          ],
+          "keywords_en": [
+            "transistor",
+            "semiconductors",
+            "transistor symbols"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "دارة تنظيم الجهد وموجة ثلاثية الطور",
+          "title_en": "Voltage regulation circuit and three-phase wave",
+          "start_page": 208,
+          "end_page": 210,
+          "summary_ar": "يتعلم الطالب رسم دارة تنظيم الجهد التي تحافظ على جهد خرج ثابت رغم تغير المصدر أو الحمل، ورسم الموجة ثلاثية الطور.",
+          "summary_en": "Students draw a voltage regulation circuit that keeps output voltage constant despite supply or load changes, and draw a three-phase wave.",
+          "key_ideas_ar": [
+            "مشكلة تغير جهد الخرج",
+            "دارة تنظيم الجهد",
+            "رسم الموجة ثلاثية الطور"
+          ],
+          "key_ideas_en": [
+            "The output voltage variation problem",
+            "Voltage regulator circuit",
+            "Drawing a three-phase wave"
+          ],
+          "keywords_ar": [
+            "تنظيم الجهد",
+            "منظم الجهد",
+            "الموجة ثلاثية الطور"
+          ],
+          "keywords_en": [
+            "voltage regulation",
+            "voltage regulator",
+            "three-phase wave"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "أساسيات الكهرباء",
+          "title_en": "Electrical fundamentals",
+          "start_page": 211,
+          "end_page": 222,
+          "summary_ar": "يتعلم الطالب أساسيات المخططات الكهربائية في تخصص صيانة الآلات الصناعية: قواعد الرسم وجداول الرموز والمصطلحات الكهربائية.",
+          "summary_en": "Students learn the basics of electrical drawings for industrial machine maintenance: drawing rules and tables of electrical symbols and terms.",
+          "key_ideas_ar": [
+            "قواعد إعداد المخططات الكهربائية",
+            "جدول الرموز والمصطلحات الكهربائية",
+            "رسم دوائر كهربائية أساسية"
+          ],
+          "key_ideas_en": [
+            "Rules for electrical drawings",
+            "Electrical symbols and terms table",
+            "Drawing basic circuits"
+          ],
+          "keywords_ar": [
+            "أساسيات الكهرباء",
+            "الرموز الكهربائية",
+            "المخططات الكهربائية"
+          ],
+          "keywords_en": [
+            "electrical fundamentals",
+            "electrical symbols",
+            "electrical drawings"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "دوائر التحكم",
+          "title_en": "Control circuits",
+          "start_page": 223,
+          "end_page": 237,
+          "summary_ar": "يتعلم الطالب رموز ومصطلحات دوائر التحكم (المصهر، ملف الكونتاكتور، الملامس المفتوح والمغلق...) ورسم دوائر تشغيل المحركات.",
+          "summary_en": "Students learn control circuit symbols and terms (fuse, contactor coil, normally open/closed contacts...) and draw motor starting circuits.",
+          "key_ideas_ar": [
+            "رموز عناصر دوائر التحكم",
+            "الملامسات المفتوحة والمغلقة طبيعيًا",
+            "رسم دوائر تشغيل وإيقاف المحركات"
+          ],
+          "key_ideas_en": [
+            "Control circuit component symbols",
+            "Normally open and closed contacts",
+            "Drawing motor start/stop circuits"
+          ],
+          "keywords_ar": [
+            "دوائر التحكم",
+            "الكونتاكتور",
+            "الملامسات",
+            "تشغيل المحركات"
+          ],
+          "keywords_en": [
+            "control circuits",
+            "contactor",
+            "contacts",
+            "motor starting"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "المجسات الصناعية",
+          "title_en": "Industrial sensors",
+          "start_page": 238,
+          "end_page": 239,
+          "summary_ar": "يتعلم الطالب رسم دوائر تشغيل الأحمال الكهربائية بواسطة المجسات الصناعية مثل المجس التقاربي.",
+          "summary_en": "Students draw circuits that operate electrical loads using industrial sensors such as proximity sensors.",
+          "key_ideas_ar": [
+            "رموز المجسات الصناعية",
+            "دائرة تشغيل حمل بمجس تقاربي"
+          ],
+          "key_ideas_en": [
+            "Industrial sensor symbols",
+            "Operating a load with a proximity sensor"
+          ],
+          "keywords_ar": [
+            "المجسات الصناعية",
+            "المجس التقاربي",
+            "دوائر التحكم"
+          ],
+          "keywords_en": [
+            "industrial sensors",
+            "proximity sensor",
+            "control circuits"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 6,
+          "title": "الأنظمة الهوائية",
+          "title_en": "Pneumatic systems",
+          "start_page": 240,
+          "end_page": 247,
+          "summary_ar": "يتعرف الطالب على رموز الأنظمة الهوائية: وحدة إعداد الهواء (الضاغط، الخزان، الفلتر، المزيتة)، والأسطوانات والمحركات الهوائية والصمامات، ورسم دوائرها.",
+          "summary_en": "Students learn pneumatic system symbols: air preparation (compressor, tank, filter, lubricator), cylinders, air motors and valves, and draw pneumatic circuits.",
+          "key_ideas_ar": [
+            "رموز وحدة إعداد الهواء",
+            "الأسطوانات أحادية وثنائية الفعل",
+            "رموز الصمامات والمحركات الهوائية",
+            "رسم الدوائر الهوائية"
+          ],
+          "key_ideas_en": [
+            "Air preparation unit symbols",
+            "Single- and double-acting cylinders",
+            "Valve and air motor symbols",
+            "Drawing pneumatic circuits"
+          ],
+          "keywords_ar": [
+            "الأنظمة الهوائية",
+            "النيوماتيك",
+            "الأسطوانة الهوائية",
+            "رموز هوائية"
+          ],
+          "keywords_en": [
+            "pneumatic systems",
+            "pneumatics",
+            "pneumatic cylinder",
+            "pneumatic symbols"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 7,
+          "title": "تركيب أنظمة المتحكم المنطقي المبرمج وصيانتها",
+          "title_en": "Installing and maintaining PLC systems",
+          "start_page": 248,
+          "end_page": 254,
+          "summary_ar": "يتعلم الطالب رموز أنظمة المتحكم المنطقي المبرمج (PLC) وتسمية مداخلها ومخارجها ورسم مخططات تركيبها وصيانتها.",
+          "summary_en": "Students learn PLC system symbols, naming inputs and outputs, and drawing installation and maintenance diagrams.",
+          "key_ideas_ar": [
+            "رموز PLC مقارنة برموز الريليهات",
+            "تسمية المداخل والمخارج",
+            "رسم مخطط توصيل PLC"
+          ],
+          "key_ideas_en": [
+            "PLC symbols vs relay symbols",
+            "Naming inputs and outputs",
+            "Drawing PLC wiring"
+          ],
+          "keywords_ar": [
+            "PLC",
+            "المتحكم المنطقي المبرمج",
+            "تركيب PLC"
+          ],
+          "keywords_en": [
+            "PLC",
+            "programmable logic controller",
+            "PLC wiring"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 8,
+          "title": "تركيب أنظمة التحكم بسرعة المحركات الكهربائية وصيانتها",
+          "title_en": "Installing and maintaining electric motor speed control systems",
+          "start_page": 255,
+          "end_page": 259,
+          "summary_ar": "يتعلم الطالب رسم مخططات توصيل أنظمة التحكم بسرعة المحركات الكهربائية مثل بادئ التشغيل الناعم مع ضواغط التشغيل والإيقاف والحمايات.",
+          "summary_en": "Students draw wiring diagrams of motor speed control systems such as a soft starter with start/stop buttons and protections.",
+          "key_ideas_ar": [
+            "بادئ التشغيل الناعم",
+            "ضواغط التشغيل والإيقاف",
+            "حماية الدائرة بالفيوزات والأوفرلود"
+          ],
+          "key_ideas_en": [
+            "Soft starter",
+            "Start and stop push buttons",
+            "Protection with fuses and overload"
+          ],
+          "keywords_ar": [
+            "التحكم بسرعة المحركات",
+            "بادئ التشغيل الناعم",
+            "سوفت ستارتر"
+          ],
+          "keywords_en": [
+            "motor speed control",
+            "soft starter",
+            "motor control"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 259
+    },
+    {
+      "number": 8,
+      "title": "أوتوميكاترونكس السيارات",
+      "title_en": "Automotive mechatronics",
+      "start_page": 260,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "المخططات الكهربائية للأنظمة الكهربائية والإلكترونية الخاصة بالمركبات",
+          "title_en": "Electrical diagrams of vehicle electrical and electronic systems",
+          "start_page": 261,
+          "end_page": 274,
+          "summary_ar": "يتعلم الطالب رموز المخططات الكهربائية والإلكترونية الخاصة بالمركبات وقراءتها لفهم دارات السيارة.",
+          "summary_en": "Students learn the symbols of vehicle electrical and electronic diagrams and how to read them to understand car circuits.",
+          "key_ideas_ar": [
+            "رموز كهرباء المركبات",
+            "قراءة المخططات الكهربائية للسيارة",
+            "رسم دارات المركبة"
+          ],
+          "key_ideas_en": [
+            "Vehicle electrical symbols",
+            "Reading car wiring diagrams",
+            "Drawing vehicle circuits"
+          ],
+          "keywords_ar": [
+            "مخططات السيارات",
+            "رموز كهرباء السيارات",
+            "أوتوميكاترونكس"
+          ],
+          "keywords_en": [
+            "vehicle wiring diagrams",
+            "car electrical symbols",
+            "automotive mechatronics"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "الأنظمة الكهربائية والإلكترونية في المركبات",
+          "title_en": "Vehicle electrical and electronic systems",
+          "start_page": 275,
+          "end_page": 292,
+          "summary_ar": "يرسم الطالب المخططات الكهربائية لأنظمة المركبة مثل محرك بادئ الحركة والمولد ونظام شحن البطارية بمقياس رسم مناسب.",
+          "summary_en": "Students draw electrical diagrams of vehicle systems such as the starter motor, alternator and battery charging system to scale.",
+          "key_ideas_ar": [
+            "مخطط محرك بادئ الحركة",
+            "مخطط المولد",
+            "مخطط نظام شحن البطارية"
+          ],
+          "key_ideas_en": [
+            "Starter motor diagram",
+            "Alternator diagram",
+            "Battery charging system diagram"
+          ],
+          "keywords_ar": [
+            "مخطط بادئ الحركة",
+            "مخطط الشحن",
+            "كهرباء المركبات"
+          ],
+          "keywords_en": [
+            "starter motor diagram",
+            "charging system diagram",
+            "vehicle electrics"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 292
+    },
+    {
+      "number": 9,
+      "title": "كهرباء السيارات",
+      "title_en": "Automotive electricity",
+      "start_page": 293,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "مخططات التمديدات الكهربائية",
+          "title_en": "Electrical installation drawings",
+          "start_page": 294,
+          "end_page": 301,
+          "summary_ar": "يتعلم الطالب رسم مخططات التمديدات الكهربائية لتخصص كهرباء السيارات: المخطط الرمزي أحادي الخط ومخطط مسار التيار والمخطط التفصيلي، مع تمارين على توصيل المصابيح والمفاتيح.",
+          "summary_en": "Students learn to draw electrical installation diagrams for the automotive electricity specialisation: single-line, current-flow and assembled diagrams, with exercises on wiring lamps and switches.",
+          "key_ideas_ar": [
+            "المخطط الرمزي (أحادي الخط)",
+            "مخطط مسار التيار",
+            "المخطط التفصيلي (الدائرة التنفيذية)",
+            "رسم دوائر الإنارة بالمفاتيح المفردة والدرج"
+          ],
+          "key_ideas_en": [
+            "Single-line (symbolic) diagram",
+            "Current-flow diagram",
+            "Assembled (wiring) diagram",
+            "Drawing lighting circuits with single and two-way switches"
+          ],
+          "keywords_ar": [
+            "مخططات التمديدات الكهربائية",
+            "المخطط الرمزي",
+            "الرسم الصناعي",
+            "كهرباء السيارات"
+          ],
+          "keywords_en": [
+            "electrical installation drawings",
+            "single-line diagram",
+            "industrial drawing",
+            "auto electrics"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "كهرباء السيارات",
+          "title_en": "Automotive electricity",
+          "start_page": 302,
+          "end_page": 321,
+          "summary_ar": "يتعلم الطالب رموز كهرباء السيارات (البطارية، المرحل، المصباح، الزامور، شمعة الاحتراق، المفاتيح...) ورسم دارات السيارة الكهربائية.",
+          "summary_en": "Students learn automotive electrical symbols (battery, relay, lamp, horn, spark plug, switches...) and draw car electrical circuits.",
+          "key_ideas_ar": [
+            "رموز كهرباء السيارات",
+            "رسم دارات الإنارة والإشارات",
+            "رسم دارات الزامور والمرحلات"
+          ],
+          "key_ideas_en": [
+            "Automotive electrical symbols",
+            "Drawing lighting and signal circuits",
+            "Drawing horn and relay circuits"
+          ],
+          "keywords_ar": [
+            "رموز كهرباء السيارات",
+            "دارات السيارة",
+            "الرسم الصناعي"
+          ],
+          "keywords_en": [
+            "auto electrical symbols",
+            "car circuits",
+            "industrial drawing"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 321
+    }
+  ]
+}

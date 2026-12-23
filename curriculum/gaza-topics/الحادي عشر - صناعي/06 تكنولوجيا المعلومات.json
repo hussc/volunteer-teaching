@@ -1,0 +1,284 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 11,
+  "track": "صناعي",
+  "section": "الحادي عشر - صناعي",
+  "subject": "تكنولوجيا المعلومات",
+  "subject_en": "Information Technology",
+  "language": "ar",
+  "book_title": "التكنولوجيا - العلمي والصناعي - الرزمة التعليمية",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/m/4131",
+  "pdf": "gaza/الحادي عشر - صناعي/06 تكنولوجيا المعلومات.pdf",
+  "page_count": 72,
+  "same_book_as": [
+    "gaza/الحادي عشر - علمي/08 تكنولوجيا المعلومات.pdf"
+  ],
+  "notes": "Grade 11 (scientific and industrial streams), 2024 learning package. The TOC numbers the networks unit as 4 but the body labels it unit 3 (body used). The outcomes page also lists microprocessor objectives, but no microprocessor unit is included in the package. Lesson and unit questions are not listed.",
+  "units": [
+    {
+      "number": 1,
+      "title": "قواعد البيانات وبرمجتها",
+      "title_en": "Databases and their programming",
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "قواعد البيانات",
+          "title_en": "Databases",
+          "start_page": 5,
+          "end_page": 14,
+          "summary_ar": "يتعرف الطالب على مفهوم قواعد البيانات وأمثلتها في الحياة اليومية، والفرق بين نظام إدارة الملفات ونظام إدارة قواعد البيانات، وأساسيات قواعد البيانات العلائقية.",
+          "summary_en": "Students learn what databases are, everyday examples, the difference between file management systems and database management systems, and basics of relational databases.",
+          "key_ideas_ar": [
+            "مفهوم قاعدة البيانات ونظام إدارتها",
+            "مقارنة نظام الملفات بنظام قواعد البيانات",
+            "قواعد البيانات العلائقية والجداول"
+          ],
+          "key_ideas_en": [
+            "What a database and DBMS are",
+            "File system vs database system",
+            "Relational databases and tables"
+          ],
+          "keywords_ar": [
+            "قواعد البيانات",
+            "نظام إدارة قواعد البيانات",
+            "قاعدة بيانات علائقية",
+            "تكنولوجيا حادي عشر"
+          ],
+          "keywords_en": [
+            "databases",
+            "DBMS",
+            "relational database",
+            "grade 11 technology"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "تحليل قواعد البيانات",
+          "title_en": "Database analysis",
+          "start_page": 15,
+          "end_page": 26,
+          "summary_ar": "يتعلم الطالب تحليل نظام قاعدة البيانات قبل تصميمها: جمع البيانات بالمقابلة، وتحديد الكيانات وصفاتها والعلاقات بينها من خلال أمثلة مثل نظام مكتب هندسي.",
+          "summary_en": "Students learn to analyse a database system before design: collecting requirements through interviews and identifying entities, attributes and relationships, using examples like an engineering office.",
+          "key_ideas_ar": [
+            "جمع متطلبات النظام",
+            "تحديد الكيانات والصفات",
+            "أنواع العلاقات بين الكيانات",
+            "مخطط الكيانات والعلاقات"
+          ],
+          "key_ideas_en": [
+            "Gathering system requirements",
+            "Identifying entities and attributes",
+            "Types of relationships between entities",
+            "Entity-relationship diagram"
+          ],
+          "keywords_ar": [
+            "تحليل قواعد البيانات",
+            "الكيانات",
+            "العلاقات",
+            "مخطط ER",
+            "الصفات"
+          ],
+          "keywords_en": [
+            "database analysis",
+            "entities",
+            "relationships",
+            "ER diagram",
+            "attributes"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 26
+    },
+    {
+      "number": 2,
+      "title": "تطبيقات الأجهزة الذكية",
+      "title_en": "Smart device applications",
+      "start_page": 27,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "أجهزة الهواتف الذكية",
+          "title_en": "Smartphones",
+          "start_page": 28,
+          "end_page": 33,
+          "summary_ar": "يتعرف الطالب على أنواع الأجهزة الذكية (الهواتف والأجهزة اللوحية) وتصنيفها حسب الاستخدام ونظام التشغيل مثل أندرويد وiOS.",
+          "summary_en": "Students learn about types of smart devices (phones and tablets) and classify them by use and operating system such as Android and iOS.",
+          "key_ideas_ar": [
+            "الفرق بين الهاتف الذكي والجهاز اللوحي",
+            "أنظمة تشغيل الأجهزة الذكية",
+            "مكونات الأجهزة الذكية وخصائصها"
+          ],
+          "key_ideas_en": [
+            "Smartphones vs tablets",
+            "Mobile operating systems",
+            "Features of smart devices"
+          ],
+          "keywords_ar": [
+            "الهواتف الذكية",
+            "أنظمة التشغيل",
+            "أندرويد",
+            "الأجهزة اللوحية"
+          ],
+          "keywords_en": [
+            "smartphones",
+            "mobile operating systems",
+            "Android",
+            "tablets"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "تطبيقات الهواتف الذكية",
+          "title_en": "Smartphone applications (App Inventor)",
+          "start_page": 34,
+          "end_page": 40,
+          "summary_ar": "يتعلم الطالب تصميم تطبيقات بسيطة للهواتف الذكية وبرمجتها بأداة App Inventor دون كتابة شيفرة، وأهمية تعلم البرمجة مبكرًا.",
+          "summary_en": "Students design and program simple smartphone apps with App Inventor without writing code, and see why learning programming early matters.",
+          "key_ideas_ar": [
+            "مراحل تطوير تطبيق للهاتف",
+            "واجهة App Inventor والمكونات",
+            "البرمجة بالكتل (Blocks)"
+          ],
+          "key_ideas_en": [
+            "Stages of developing a mobile app",
+            "App Inventor interface and components",
+            "Block-based programming"
+          ],
+          "keywords_ar": [
+            "تطبيقات الهواتف",
+            "App Inventor",
+            "برمجة تطبيقات",
+            "البرمجة بالكتل"
+          ],
+          "keywords_en": [
+            "mobile apps",
+            "App Inventor",
+            "app programming",
+            "block programming"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 40
+    },
+    {
+      "number": 3,
+      "title": "شبكات الاتصال",
+      "title_en": "Communication networks",
+      "start_page": 41,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "الطبقة الثانية: طبقة ربط البيانات",
+          "title_en": "Layer 2: the data link layer",
+          "start_page": 42,
+          "end_page": 51,
+          "summary_ar": "يدرس الطالب الطبقة الثانية في نموذج OSI (طبقة ربط البيانات): تنظيم الإرسال على الوسيط المشترك، وبطاقة واجهة الشبكة، والمحول (Switch)، والعنونة الفيزيائية (MAC) والإطار.",
+          "summary_en": "Students study OSI layer 2 (data link): organising transmission on a shared medium, the network interface card, LAN switch, physical (MAC) addressing and frames.",
+          "key_ideas_ar": [
+            "وظيفة طبقة ربط البيانات",
+            "بطاقة واجهة الشبكة NIC",
+            "العنوان الفيزيائي MAC",
+            "عمل المحول Switch والإطار Frame"
+          ],
+          "key_ideas_en": [
+            "Role of the data link layer",
+            "Network interface card (NIC)",
+            "MAC physical address",
+            "How a switch works; frames"
+          ],
+          "keywords_ar": [
+            "طبقة ربط البيانات",
+            "عنوان MAC",
+            "المحول",
+            "نموذج OSI",
+            "الشبكات"
+          ],
+          "keywords_en": [
+            "data link layer",
+            "MAC address",
+            "switch",
+            "OSI model",
+            "networks"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "الطبقة الثالثة: طبقة الشبكة",
+          "title_en": "Layer 3: the network layer",
+          "start_page": 52,
+          "end_page": 65,
+          "summary_ar": "يدرس الطالب الطبقة الثالثة (طبقة الشبكة): العنونة المنطقية بعناوين IP، والحزمة، وتوجيه الرسائل بين الشبكات عبر الموجهات (Routers).",
+          "summary_en": "Students study OSI layer 3 (network): logical addressing with IP addresses, packets, and routing messages between networks through routers.",
+          "key_ideas_ar": [
+            "العنونة المنطقية وعنوان IP",
+            "بنية عنوان IP وأصنافه",
+            "الحزمة Packet",
+            "الموجه Router واختيار المسار"
+          ],
+          "key_ideas_en": [
+            "Logical addressing and IP addresses",
+            "Structure and classes of IP addresses",
+            "Packets",
+            "Routers and path selection"
+          ],
+          "keywords_ar": [
+            "طبقة الشبكة",
+            "عنوان IP",
+            "الموجه",
+            "التوجيه",
+            "الحزمة"
+          ],
+          "keywords_en": [
+            "network layer",
+            "IP address",
+            "router",
+            "routing",
+            "packet"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "الطبقة الرابعة: طبقة النقل",
+          "title_en": "Layer 4: the transport layer",
+          "start_page": 66,
+          "end_page": 72,
+          "summary_ar": "يدرس الطالب الطبقة الرابعة (طبقة النقل): تقسيم البيانات إلى قطع وإعادة تجميعها، وعنونة المنافذ (Ports)، وتنسيق الاتصال بين الطرفين.",
+          "summary_en": "Students study OSI layer 4 (transport): segmenting data and reassembling it, port addressing, and coordinating communication between both ends.",
+          "key_ideas_ar": [
+            "تقسيم البيانات إلى قطع Segments",
+            "عنونة المنافذ Port",
+            "بروتوكولات طبقة النقل ومهامها"
+          ],
+          "key_ideas_en": [
+            "Segmenting data",
+            "Port addressing",
+            "Transport protocols and their tasks"
+          ],
+          "keywords_ar": [
+            "طبقة النقل",
+            "المنافذ",
+            "عنونة المنافذ",
+            "نموذج OSI"
+          ],
+          "keywords_en": [
+            "transport layer",
+            "ports",
+            "port addressing",
+            "OSI model"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 72
+    }
+  ]
+}

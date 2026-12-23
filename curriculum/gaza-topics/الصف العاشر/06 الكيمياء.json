@@ -1,0 +1,455 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 10,
+  "track": null,
+  "section": "الصف العاشر",
+  "subject": "الكيمياء",
+  "subject_en": "Chemistry",
+  "language": "ar",
+  "book_title": "الكيمياء – الصف العاشر الأكاديمي – الرزمة التعليمية",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/m/4098",
+  "pdf": "gaza/الصف العاشر/06 الكيمياء.pdf",
+  "page_count": 53,
+  "same_book_as": [],
+  "notes": "Condensed learning package (academic stream). Unit 1 has one section (1-1) split into calcium (1-1-1) and silicon (1-1-2); these are listed as lessons 1-2. Unit questions and self-assessment pages skipped; periodic-table pages at pp. 12 and 26. Printed page = PDF page - 2.",
+  "units": [
+    {
+      "number": 1,
+      "title": "العناصر الكيميائية",
+      "title_en": "Chemical Elements",
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "العناصر الكيميائية في حياتنا: الكالسيوم",
+          "title_en": "Chemical elements in our life: calcium",
+          "start_page": 4,
+          "end_page": 7,
+          "summary_ar": "يتعرف الطالب على عنصر الكالسيوم: أهميته لجسم الإنسان (العظام والأسنان)، ووجوده في الطبيعة في خامات مثل كربونات الكالسيوم والجبس، واستخداماته.",
+          "summary_en": "Students study calcium: its importance for the body (bones and teeth), its natural ores such as calcium carbonate and gypsum, and its uses.",
+          "key_ideas_ar": [
+            "أهمية الكالسيوم في جسم الإنسان",
+            "خامات الكالسيوم في الطبيعة مثل CaCO3 والجبس",
+            "خصائص الكالسيوم واستخداماته"
+          ],
+          "key_ideas_en": [
+            "Role of calcium in the human body",
+            "Calcium ores such as CaCO3 and gypsum",
+            "Properties and uses of calcium"
+          ],
+          "keywords_ar": [
+            "الكالسيوم",
+            "العناصر الكيميائية",
+            "كربونات الكالسيوم",
+            "الجبس",
+            "كيمياء عاشر"
+          ],
+          "keywords_en": [
+            "calcium",
+            "chemical elements",
+            "calcium carbonate",
+            "gypsum",
+            "grade 10 chemistry"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "العناصر الكيميائية في حياتنا: السيليكون",
+          "title_en": "Chemical elements in our life: silicon",
+          "start_page": 8,
+          "end_page": 12,
+          "summary_ar": "يتعرف الطالب على عنصر السيليكون: وفرته في القشرة الأرضية على شكل سيليكا (الكوارتز)، واستخدامه في الزجاج والإسمنت والإلكترونيات مثل الترانزستورات والرقائق.",
+          "summary_en": "Students study silicon: its abundance in the Earth's crust as silica (quartz) and its use in glass, cement and electronics such as transistors and chips.",
+          "key_ideas_ar": [
+            "وجود السيليكون في القشرة الأرضية على شكل سيليكا",
+            "استخدامات السيليكون في الزجاج والإسمنت",
+            "دور السيليكون في الإلكترونيات وأشباه الموصلات"
+          ],
+          "key_ideas_en": [
+            "Silicon in the Earth's crust as silica",
+            "Uses of silicon in glass and cement",
+            "Silicon in electronics and semiconductors"
+          ],
+          "keywords_ar": [
+            "السيليكون",
+            "السيليكا",
+            "الكوارتز",
+            "أشباه الموصلات",
+            "العناصر الكيميائية"
+          ],
+          "keywords_en": [
+            "silicon",
+            "silica",
+            "quartz",
+            "semiconductors",
+            "chemical elements"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 12
+    },
+    {
+      "number": 2,
+      "title": "الحسابات الكيميائية",
+      "title_en": "Chemical Calculations",
+      "start_page": 13,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "قوانين الاتحاد الكيميائي",
+          "title_en": "Laws of chemical combination",
+          "start_page": 13,
+          "end_page": 14,
+          "summary_ar": "يدرس الطالب قوانين الاتحاد الكيميائي، وأهمها قانون حفظ الكتلة وقانون النسب الثابتة، من خلال تجربة تفاعل يوديد البوتاسيوم مع نترات الرصاص.",
+          "summary_en": "Students study the laws of chemical combination, mainly the law of conservation of mass and the law of definite proportions, using an experiment reacting potassium iodide with lead nitrate.",
+          "key_ideas_ar": [
+            "قانون حفظ الكتلة",
+            "قانون النسب الثابتة",
+            "التحقق من القوانين عمليًا بالتجربة"
+          ],
+          "key_ideas_en": [
+            "Law of conservation of mass",
+            "Law of definite proportions",
+            "Verifying the laws by experiment"
+          ],
+          "keywords_ar": [
+            "قانون حفظ الكتلة",
+            "قانون النسب الثابتة",
+            "قوانين الاتحاد الكيميائي",
+            "الحسابات الكيميائية"
+          ],
+          "keywords_en": [
+            "law of conservation of mass",
+            "law of definite proportions",
+            "laws of chemical combination",
+            "stoichiometry"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "المول، والكتلة المولية، والحجم المولي",
+          "title_en": "The mole, molar mass and molar volume",
+          "start_page": 15,
+          "end_page": 20,
+          "summary_ar": "يتعلم الطالب مفهوم المول وعدد أفوجادرو، وكيفية حساب الكتلة المولية والحجم المولي للغازات والتحويل بين الكتلة وعدد المولات وعدد الجسيمات.",
+          "summary_en": "Students learn the mole and Avogadro's number, how to calculate molar mass and the molar volume of gases, and convert between mass, moles and number of particles.",
+          "key_ideas_ar": [
+            "مفهوم المول وعدد أفوجادرو",
+            "حساب الكتلة المولية للمركبات",
+            "الحجم المولي للغازات",
+            "التحويل بين الكتلة وعدد المولات والجسيمات"
+          ],
+          "key_ideas_en": [
+            "The mole and Avogadro's number",
+            "Calculating molar mass of compounds",
+            "Molar volume of gases",
+            "Converting between mass, moles and particles"
+          ],
+          "keywords_ar": [
+            "المول",
+            "الكتلة المولية",
+            "الحجم المولي",
+            "عدد أفوجادرو",
+            "حساب عدد المولات"
+          ],
+          "keywords_en": [
+            "mole",
+            "molar mass",
+            "molar volume",
+            "Avogadro number",
+            "mole calculations"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "استخدام المعادلة الكيميائية الموزونة في الحسابات الكيميائية",
+          "title_en": "Using balanced equations in chemical calculations",
+          "start_page": 21,
+          "end_page": 26,
+          "summary_ar": "يتعلم الطالب استخدام المعادلة الكيميائية الموزونة لحساب كميات المواد المتفاعلة والناتجة بالمولات والكتلة.",
+          "summary_en": "Students use balanced chemical equations to calculate the amounts of reactants and products in moles and mass.",
+          "key_ideas_ar": [
+            "وزن المعادلات الكيميائية",
+            "العلاقة بين معاملات المعادلة ونسب المولات",
+            "حساب كتل المواد المتفاعلة والناتجة"
+          ],
+          "key_ideas_en": [
+            "Balancing chemical equations",
+            "Mole ratios from equation coefficients",
+            "Calculating masses of reactants and products"
+          ],
+          "keywords_ar": [
+            "المعادلة الموزونة",
+            "الحسابات الكيميائية",
+            "وزن المعادلات",
+            "نسب المولات"
+          ],
+          "keywords_en": [
+            "balanced equation",
+            "stoichiometry",
+            "balancing equations",
+            "mole ratio"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 26
+    },
+    {
+      "number": 3,
+      "title": "مدخل إلى الكيمياء العضوية",
+      "title_en": "Introduction to Organic Chemistry",
+      "start_page": 27,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "الهيدروكربونات",
+          "title_en": "Hydrocarbons",
+          "start_page": 27,
+          "end_page": 28,
+          "summary_ar": "مدخل إلى الكيمياء العضوية: يتعرف الطالب على الهيدروكربونات بوصفها مركبات من الكربون والهيدروجين، ومصادرها مثل النفط، واستخداماتها اليومية.",
+          "summary_en": "Introduction to organic chemistry: students learn that hydrocarbons are compounds of carbon and hydrogen, their sources such as petroleum, and their everyday uses.",
+          "key_ideas_ar": [
+            "مفهوم الكيمياء العضوية",
+            "تعريف الهيدروكربونات",
+            "مصادر الهيدروكربونات واستخداماتها"
+          ],
+          "key_ideas_en": [
+            "What organic chemistry is",
+            "Definition of hydrocarbons",
+            "Sources and uses of hydrocarbons"
+          ],
+          "keywords_ar": [
+            "الهيدروكربونات",
+            "الكيمياء العضوية",
+            "الكربون",
+            "النفط"
+          ],
+          "keywords_en": [
+            "hydrocarbons",
+            "organic chemistry",
+            "carbon compounds",
+            "petroleum"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "الألكانات",
+          "title_en": "Alkanes",
+          "start_page": 29,
+          "end_page": 35,
+          "summary_ar": "يدرس الطالب الألكانات: صيغتها العامة وروابطها الأحادية وتسميتها وخصائصها واستخداماتها كمصدر للطاقة.",
+          "summary_en": "Students study alkanes: their general formula, single bonds, naming, properties and use as an energy source.",
+          "key_ideas_ar": [
+            "الصيغة العامة للألكانات",
+            "الروابط الأحادية والهيدروكربونات المشبعة",
+            "تسمية الألكانات",
+            "خصائص الألكانات واستخداماتها"
+          ],
+          "key_ideas_en": [
+            "General formula of alkanes",
+            "Single bonds and saturated hydrocarbons",
+            "Naming alkanes",
+            "Properties and uses of alkanes"
+          ],
+          "keywords_ar": [
+            "الألكانات",
+            "الهيدروكربونات المشبعة",
+            "تسمية الألكانات",
+            "الميثان",
+            "الصيغة العامة"
+          ],
+          "keywords_en": [
+            "alkanes",
+            "saturated hydrocarbons",
+            "naming alkanes",
+            "methane",
+            "general formula"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "الألكينات",
+          "title_en": "Alkenes",
+          "start_page": 36,
+          "end_page": 40,
+          "summary_ar": "يدرس الطالب الألكينات بوصفها هيدروكربونات غير مشبعة تحتوي رابطة ثنائية، وصيغتها العامة وتسميتها والتمييز بينها وبين الألكانات.",
+          "summary_en": "Students study alkenes as unsaturated hydrocarbons with a double bond, their general formula, naming, and how to tell them apart from alkanes.",
+          "key_ideas_ar": [
+            "مفهوم الألكين والرابطة الثنائية",
+            "الصيغة العامة للألكينات",
+            "تسمية الألكينات",
+            "التمييز بين الألكان والألكين عمليًا"
+          ],
+          "key_ideas_en": [
+            "Alkenes and the double bond",
+            "General formula of alkenes",
+            "Naming alkenes",
+            "Distinguishing alkanes from alkenes"
+          ],
+          "keywords_ar": [
+            "الألكينات",
+            "الرابطة الثنائية",
+            "الهيدروكربونات غير المشبعة",
+            "الإيثين"
+          ],
+          "keywords_en": [
+            "alkenes",
+            "double bond",
+            "unsaturated hydrocarbons",
+            "ethene"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "البلمرة",
+          "title_en": "Polymerization",
+          "start_page": 41,
+          "end_page": 46,
+          "summary_ar": "يتعلم الطالب البلمرة: اتحاد أعداد كبيرة من جزيئات صغيرة (مونومرات) مثل الألكينات لتكوين بوليمرات تُصنع منها الأكياس والملابس والعبوات.",
+          "summary_en": "Students learn polymerization: joining many small molecules (monomers) such as alkenes into polymers used for bags, clothing fibres and bottles.",
+          "key_ideas_ar": [
+            "مفهوم البلمرة والمونومر والبوليمر",
+            "بلمرة الألكينات",
+            "استخدامات البوليمرات في الحياة اليومية"
+          ],
+          "key_ideas_en": [
+            "Polymerization, monomers and polymers",
+            "Polymerization of alkenes",
+            "Everyday uses of polymers"
+          ],
+          "keywords_ar": [
+            "البلمرة",
+            "البوليمرات",
+            "المونومر",
+            "البلاستيك",
+            "الألكينات"
+          ],
+          "keywords_en": [
+            "polymerization",
+            "polymers",
+            "monomer",
+            "plastics",
+            "alkenes"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 46
+    },
+    {
+      "number": 4,
+      "title": "الطاقة في التفاعلات الكيميائية",
+      "title_en": "Energy in Chemical Reactions",
+      "start_page": 47,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "تغيرات الطاقة في التفاعلات الكيميائية",
+          "title_en": "Energy changes in chemical reactions",
+          "start_page": 47,
+          "end_page": 49,
+          "summary_ar": "يتعرف الطالب على تغيرات الطاقة في التفاعلات الكيميائية، والتفاعلات الطاردة والماصة للحرارة، والمحتوى الحراري وقانون حفظ الطاقة.",
+          "summary_en": "Students study energy changes in chemical reactions, exothermic and endothermic reactions, enthalpy and the law of conservation of energy.",
+          "key_ideas_ar": [
+            "الطاقة الكيميائية المخزونة في الروابط",
+            "التفاعلات الطاردة والماصة للحرارة",
+            "المحتوى الحراري وقانون حفظ الطاقة"
+          ],
+          "key_ideas_en": [
+            "Chemical energy stored in bonds",
+            "Exothermic and endothermic reactions",
+            "Enthalpy and conservation of energy"
+          ],
+          "keywords_ar": [
+            "التفاعلات الطاردة للحرارة",
+            "التفاعلات الماصة للحرارة",
+            "المحتوى الحراري",
+            "الطاقة في التفاعلات"
+          ],
+          "keywords_en": [
+            "exothermic reactions",
+            "endothermic reactions",
+            "enthalpy",
+            "energy in reactions"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "المعادلة الكيميائية الحرارية",
+          "title_en": "Thermochemical equations",
+          "start_page": 50,
+          "end_page": 50,
+          "summary_ar": "يتعلم الطالب كتابة المعادلة الكيميائية الحرارية التي تبين كمية الحرارة المصاحبة للتفاعل، والتعبير عنها بالرمز ΔH.",
+          "summary_en": "Students learn to write thermochemical equations that show the heat of a reaction and express it using ΔH.",
+          "key_ideas_ar": [
+            "مفهوم المعادلة الكيميائية الحرارية",
+            "كتابة الحرارة في جهة المتفاعلات أو النواتج",
+            "التعبير عن حرارة التفاعل بـ ΔH وإشارتها"
+          ],
+          "key_ideas_en": [
+            "What a thermochemical equation is",
+            "Writing heat on the reactant or product side",
+            "Expressing reaction heat as ΔH and its sign"
+          ],
+          "keywords_ar": [
+            "المعادلة الحرارية",
+            "حرارة التفاعل",
+            "دلتا H",
+            "الكيمياء الحرارية"
+          ],
+          "keywords_en": [
+            "thermochemical equation",
+            "heat of reaction",
+            "delta H",
+            "thermochemistry"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "استخدام المعادلة الحرارية في الحسابات الكيميائية",
+          "title_en": "Using thermochemical equations in calculations",
+          "start_page": 51,
+          "end_page": 53,
+          "summary_ar": "يتعلم الطالب استخدام المعادلة الحرارية لحساب كمية الطاقة الناتجة أو الممتصة عند تفاعل كميات مختلفة من المواد.",
+          "summary_en": "Students use thermochemical equations to calculate the energy released or absorbed when different amounts of substances react.",
+          "key_ideas_ar": [
+            "حساب عدد المولات من الكتلة",
+            "ربط عدد المولات بكمية الحرارة في المعادلة",
+            "حل مسائل على الطاقة الناتجة من الاحتراق"
+          ],
+          "key_ideas_en": [
+            "Finding moles from mass",
+            "Relating moles to heat in the equation",
+            "Solving problems on energy from combustion"
+          ],
+          "keywords_ar": [
+            "حسابات حرارية",
+            "المعادلة الحرارية",
+            "كمية الطاقة",
+            "حرارة الاحتراق"
+          ],
+          "keywords_en": [
+            "thermochemical calculations",
+            "thermochemical equation",
+            "energy released",
+            "heat of combustion"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 53
+    }
+  ]
+}

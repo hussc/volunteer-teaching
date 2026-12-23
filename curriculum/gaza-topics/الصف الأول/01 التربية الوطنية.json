@@ -1,0 +1,670 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 1,
+  "track": null,
+  "section": "الصف الأول",
+  "subject": "التربية الوطنية",
+  "subject_en": "National and Life Education",
+  "language": "ar",
+  "book_title": "التربية الوطنية والحياتية - الصف الأول - كراس الطالب - الرزمة التعليمية",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/storage/app/gaza/subjects/%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9%20%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9%20%D9%A1%20%D8%AC%D9%85%D9%8A%D8%B9%20%D8%A7%D9%84%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9%20%D8%BA%D8%B2%D8%A9.pdf",
+  "pdf": "gaza/الصف الأول/01 التربية الوطنية.pdf",
+  "page_count": 92,
+  "same_book_as": [],
+  "notes": "Units are untitled in the book (الوحدة الأولى ... الرابعة); lessons from the TOC on page 2 (printed page + 2 = PDF page). Student workbook (كراس الطالب) format: activity-based.",
+  "units": [
+    {
+      "number": 1,
+      "title": null,
+      "title_en": "Unit 1",
+      "start_page": 3,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "الحواس الخمس",
+          "title_en": "The five senses",
+          "start_page": 4,
+          "end_page": 12,
+          "summary_ar": "يتعرف الطالب أجزاء جسمه كاليدين والقدمين والرأس وأعضاء الوجه، والحواس الخمس ووظيفة كل حاسة.",
+          "summary_en": "Students identify body parts such as hands, feet, head and facial features, and the five senses and what each one does.",
+          "key_ideas_ar": [
+            "أجزاء الجسم",
+            "التمييز بين اليمين واليسار",
+            "الحواس الخمس وأعضاؤها"
+          ],
+          "key_ideas_en": [
+            "Body parts",
+            "Right and left",
+            "The five senses and their organs"
+          ],
+          "keywords_ar": [
+            "الحواس الخمس",
+            "أجزاء الجسم",
+            "حاسة البصر",
+            "حاسة السمع"
+          ],
+          "keywords_en": [
+            "five senses",
+            "body parts",
+            "sight",
+            "hearing"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "أنا وأسرتي",
+          "title_en": "Me and my family",
+          "start_page": 13,
+          "end_page": 15,
+          "summary_ar": "يتعرف الطالب نفسه ولدًا أو بنتًا وأفراد أسرته: الأب والأم والأخ والأخت، ويرتّب أحداث قصة عن زيارة صديقة.",
+          "summary_en": "Students identify themselves as a boy or girl and their family members (father, mother, brother, sister), and order events in a story about a visit.",
+          "key_ideas_ar": [
+            "أنا ولد/بنت",
+            "أفراد الأسرة",
+            "ترتيب أحداث قصة"
+          ],
+          "key_ideas_en": [
+            "Boy or girl",
+            "Family members",
+            "Ordering story events"
+          ],
+          "keywords_ar": [
+            "أسرتي",
+            "أفراد الأسرة",
+            "أب أم أخ أخت"
+          ],
+          "keywords_en": [
+            "my family",
+            "family members",
+            "father mother"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "زيارة إلى بيت جدي",
+          "title_en": "A visit to grandfather's house",
+          "start_page": 16,
+          "end_page": 18,
+          "summary_ar": "يتعرف الطالب الأجداد من جهة الأب والأم ويعدّهم، ويرسم شجرة أقاربه.",
+          "summary_en": "Students learn about grandparents on the father's and mother's sides, count them, and draw a family tree of relatives.",
+          "key_ideas_ar": [
+            "الجد والجدة لأبي ولأمي",
+            "عدّ الأجداد",
+            "شجرة الأقارب"
+          ],
+          "key_ideas_en": [
+            "Paternal and maternal grandparents",
+            "Counting grandparents",
+            "Family tree"
+          ],
+          "keywords_ar": [
+            "جدي وجدتي",
+            "شجرة العائلة",
+            "الأقارب"
+          ],
+          "keywords_en": [
+            "grandparents",
+            "family tree",
+            "relatives"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "أنا ومدرستي",
+          "title_en": "Me and my school",
+          "start_page": 19,
+          "end_page": 21,
+          "summary_ar": "يتعرف الطالب مدرسته بيته الثاني ومرافقها من خلال نشيد وجولة في المدرسة.",
+          "summary_en": "Students get to know their school as a second home and its facilities through a song and a school tour.",
+          "key_ideas_ar": [
+            "المدرسة بيتي الثاني",
+            "مرافق المدرسة",
+            "نشيد المدرسة"
+          ],
+          "key_ideas_en": [
+            "School as a second home",
+            "School facilities",
+            "School song"
+          ],
+          "keywords_ar": [
+            "مدرستي",
+            "مرافق المدرسة",
+            "نشيد يا مدرستي"
+          ],
+          "keywords_en": [
+            "my school",
+            "school tour",
+            "school facilities"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "أنا ومجتمعي",
+          "title_en": "Me and my community",
+          "start_page": 22,
+          "end_page": 25,
+          "summary_ar": "يتعرف الطالب مباني الحي كالمدرسة والمسجد والكنيسة والمستشفى، وقواعد عبور الطريق بأمان.",
+          "summary_en": "Students learn the buildings of their neighbourhood such as the school, mosque, church and hospital, and how to cross the road safely.",
+          "key_ideas_ar": [
+            "مباني الحي",
+            "جولة حول المدرسة",
+            "عبور الطريق بأمان"
+          ],
+          "key_ideas_en": [
+            "Neighbourhood buildings",
+            "Tour around school",
+            "Crossing the road safely"
+          ],
+          "keywords_ar": [
+            "مجتمعي",
+            "الحي",
+            "عبور الشارع",
+            "قواعد المرور"
+          ],
+          "keywords_en": [
+            "my community",
+            "neighbourhood",
+            "crossing the road"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 25
+    },
+    {
+      "number": 2,
+      "title": null,
+      "title_en": "Unit 2",
+      "start_page": 26,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "أنا فلسطيني",
+          "title_en": "I am Palestinian",
+          "start_page": 27,
+          "end_page": 30,
+          "summary_ar": "يتعرف الطالب علم فلسطين ويلوّنه ويردد النشيد الوطني الفلسطيني.",
+          "summary_en": "Students learn about and colour the Palestinian flag and recite the Palestinian national anthem.",
+          "key_ideas_ar": [
+            "علم فلسطين وألوانه",
+            "النشيد الوطني",
+            "الانتماء للوطن"
+          ],
+          "key_ideas_en": [
+            "The Palestinian flag",
+            "The national anthem",
+            "Belonging to the homeland"
+          ],
+          "keywords_ar": [
+            "أنا فلسطيني",
+            "علم فلسطين",
+            "النشيد الوطني"
+          ],
+          "keywords_en": [
+            "Palestinian flag",
+            "national anthem",
+            "I am Palestinian"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "أكتشف بيئتي",
+          "title_en": "I explore my environment",
+          "start_page": 31,
+          "end_page": 34,
+          "summary_ar": "يستكشف الطالب بيئته في جولة، ويميز بين الكائنات الحية كالنباتات والحيوانات والمكونات غير الحية كالصخور والماء والتراب.",
+          "summary_en": "Students explore their environment on a walk and distinguish living things (plants, animals) from non-living things (rocks, water, soil).",
+          "key_ideas_ar": [
+            "جولة في البيئة",
+            "الكائنات الحية",
+            "المكونات غير الحية"
+          ],
+          "key_ideas_en": [
+            "Exploring the environment",
+            "Living things",
+            "Non-living things"
+          ],
+          "keywords_ar": [
+            "بيئتي",
+            "كائنات حية وغير حية",
+            "الطبيعة"
+          ],
+          "keywords_en": [
+            "environment",
+            "living and non-living",
+            "nature walk"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "أتنفس هواءً نظيفاً",
+          "title_en": "I breathe clean air",
+          "start_page": 35,
+          "end_page": 38,
+          "summary_ar": "يتعرف الطالب الهواء وأهمية الهواء النظيف، ويصنع مروحة ورقية.",
+          "summary_en": "Students learn about air and the importance of clean air, and make a paper fan.",
+          "key_ideas_ar": [
+            "الهواء من حولنا",
+            "أهمية الهواء النظيف",
+            "صنع مروحة ورقية"
+          ],
+          "key_ideas_en": [
+            "Air around us",
+            "Importance of clean air",
+            "Making a paper fan"
+          ],
+          "keywords_ar": [
+            "الهواء",
+            "هواء نظيف",
+            "تلوث الهواء",
+            "مروحة ورقية"
+          ],
+          "keywords_en": [
+            "air",
+            "clean air",
+            "air pollution",
+            "paper fan"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "في بيتنا بئر ماء",
+          "title_en": "There is a water well in our house",
+          "start_page": 39,
+          "end_page": 41,
+          "summary_ar": "يتعرف الطالب مصادر الماء كالأمطار والأنهار والآبار والبحار، وأهمية عدم هدر الماء.",
+          "summary_en": "Students learn the sources of water such as rain, rivers, wells and seas, and why water should not be wasted.",
+          "key_ideas_ar": [
+            "مصادر الماء",
+            "البئر",
+            "ترشيد استهلاك الماء"
+          ],
+          "key_ideas_en": [
+            "Sources of water",
+            "Wells",
+            "Saving water"
+          ],
+          "keywords_ar": [
+            "الماء",
+            "مصادر المياه",
+            "البئر",
+            "عدم هدر الماء"
+          ],
+          "keywords_en": [
+            "water",
+            "water sources",
+            "well",
+            "saving water"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "تربة بلادي خصبة",
+          "title_en": "My country's soil is fertile",
+          "start_page": 42,
+          "end_page": 47,
+          "summary_ar": "يتعرف الطالب مكونات اليابسة كالتراب والرمل والصخور والحصى، ويقارن بين التربة الطينية والرملية.",
+          "summary_en": "Students learn what land is made of (soil, sand, rocks, pebbles) and compare clay soil with sandy soil.",
+          "key_ideas_ar": [
+            "مكونات اليابسة",
+            "التربة الطينية",
+            "التربة الرملية"
+          ],
+          "key_ideas_en": [
+            "Land components",
+            "Clay soil",
+            "Sandy soil"
+          ],
+          "keywords_ar": [
+            "التربة",
+            "تربة رملية",
+            "تربة طينية",
+            "الصخور"
+          ],
+          "keywords_en": [
+            "soil",
+            "sandy soil",
+            "clay soil",
+            "rocks"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 47
+    },
+    {
+      "number": 3,
+      "title": null,
+      "title_en": "Unit 3",
+      "start_page": 48,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "نباتات بلادي",
+          "title_en": "Plants of my country",
+          "start_page": 49,
+          "end_page": 51,
+          "summary_ar": "يتعرف الطالب نباتات بلاده وأحجامها المختلفة كالأشجار والشجيرات والأعشاب، والنباتات البرية والمزروعة.",
+          "summary_en": "Students learn about the plants of their country and their sizes (trees, shrubs, herbs), and wild versus cultivated plants.",
+          "key_ideas_ar": [
+            "أحجام النباتات",
+            "أمثلة نباتات فلسطينية",
+            "نباتات برية ومزروعة"
+          ],
+          "key_ideas_en": [
+            "Plant sizes",
+            "Examples of Palestinian plants",
+            "Wild and cultivated plants"
+          ],
+          "keywords_ar": [
+            "نباتات بلادي",
+            "أشجار",
+            "أعشاب",
+            "نباتات برية"
+          ],
+          "keywords_en": [
+            "plants",
+            "trees",
+            "herbs",
+            "wild plants"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "تعد أمي فطائر الزعتر",
+          "title_en": "My mother makes thyme pies",
+          "start_page": 52,
+          "end_page": 56,
+          "summary_ar": "يتعرف الطالب نباتات فلسطينية كالزيتون والزعتر والقطن والميرمية واستخداماتها كإعداد فطائر الزعتر.",
+          "summary_en": "Students learn about Palestinian plants such as olive, thyme, cotton and sage and their uses, like making thyme pies.",
+          "key_ideas_ar": [
+            "نباتات فلسطينية",
+            "فوائد النباتات",
+            "تكوين جملة مفيدة"
+          ],
+          "key_ideas_en": [
+            "Palestinian plants",
+            "Uses of plants",
+            "Building a sentence"
+          ],
+          "keywords_ar": [
+            "الزعتر",
+            "فطائر الزعتر",
+            "الزيتون",
+            "الميرمية"
+          ],
+          "keywords_en": [
+            "thyme",
+            "olive",
+            "sage",
+            "Palestinian plants"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "المحافظة على الغطاء النباتي",
+          "title_en": "Protecting vegetation cover",
+          "start_page": 57,
+          "end_page": 58,
+          "summary_ar": "يتعرف الطالب طرق المحافظة على النباتات وأخطار مثل الحرائق والرعي الجائر وتجريف الأراضي.",
+          "summary_en": "Students learn how to protect plants and the dangers of fires, overgrazing and land clearing.",
+          "key_ideas_ar": [
+            "المحافظة على النباتات",
+            "أخطار تهدد الغطاء النباتي",
+            "العناية بالمزروعات"
+          ],
+          "key_ideas_en": [
+            "Protecting plants",
+            "Threats to vegetation",
+            "Caring for crops"
+          ],
+          "keywords_ar": [
+            "الغطاء النباتي",
+            "المحافظة على النباتات",
+            "الرعي الجائر"
+          ],
+          "keywords_en": [
+            "vegetation cover",
+            "protecting plants",
+            "overgrazing"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "خصائص الحيوانات",
+          "title_en": "Characteristics of animals",
+          "start_page": 59,
+          "end_page": 67,
+          "summary_ar": "يصنّف الطالب الحيوانات إلى برية وداجنة ويتعرف بعض خصائصها.",
+          "summary_en": "Students classify animals as wild or domestic and learn some of their characteristics.",
+          "key_ideas_ar": [
+            "حيوانات برية",
+            "حيوانات داجنة",
+            "خصائص الحيوانات"
+          ],
+          "key_ideas_en": [
+            "Wild animals",
+            "Domestic animals",
+            "Animal characteristics"
+          ],
+          "keywords_ar": [
+            "حيوانات برية وداجنة",
+            "خصائص الحيوانات",
+            "تصنيف الحيوانات"
+          ],
+          "keywords_en": [
+            "wild animals",
+            "domestic animals",
+            "animal characteristics"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "الحيوانات مفيدة",
+          "title_en": "Animals are useful",
+          "start_page": 68,
+          "end_page": 72,
+          "summary_ar": "يتعرف الطالب فوائد الحيوانات من بيض ولحم وحليب وصوف وجلد، واستخدامها في الحراسة والحراثة والجر.",
+          "summary_en": "Students learn the benefits of animals: eggs, meat, milk, wool and leather, and their use for guarding, ploughing and pulling carts.",
+          "key_ideas_ar": [
+            "منتجات الحيوانات",
+            "حيوانات تساعد الإنسان"
+          ],
+          "key_ideas_en": [
+            "Animal products",
+            "Animals that help people"
+          ],
+          "keywords_ar": [
+            "فوائد الحيوانات",
+            "الحيوانات مفيدة",
+            "صوف",
+            "حليب"
+          ],
+          "keywords_en": [
+            "useful animals",
+            "animal products",
+            "milk",
+            "wool"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 72
+    },
+    {
+      "number": 4,
+      "title": null,
+      "title_en": "Unit 4",
+      "start_page": 73,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "الرفق بالحيوان",
+          "title_en": "Kindness to animals",
+          "start_page": 74,
+          "end_page": 77,
+          "summary_ar": "يتعرف الطالب الرفق بالحيوان بسقيه وإطعامه، ومساكن الحيوانات كالعش والجحر والخلية والحظيرة.",
+          "summary_en": "Students learn kindness to animals by giving them water and food, and animal homes such as nests, burrows, hives and pens.",
+          "key_ideas_ar": [
+            "الرفق بالحيوان",
+            "مساكن الحيوانات"
+          ],
+          "key_ideas_en": [
+            "Kindness to animals",
+            "Animal homes"
+          ],
+          "keywords_ar": [
+            "الرفق بالحيوان",
+            "مساكن الحيوانات",
+            "عش",
+            "خلية النحل"
+          ],
+          "keywords_en": [
+            "kindness to animals",
+            "animal homes",
+            "nest",
+            "beehive"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "حول المدفأة",
+          "title_en": "Around the heater",
+          "start_page": 78,
+          "end_page": 82,
+          "summary_ar": "يتعرف الطالب شهور السنة وفصولها، وفصل الشتاء ووسائل التدفئة.",
+          "summary_en": "Students learn the months and seasons of the year, the winter season and ways of keeping warm.",
+          "key_ideas_ar": [
+            "شهور السنة",
+            "فصول السنة",
+            "فصل الشتاء والتدفئة"
+          ],
+          "key_ideas_en": [
+            "Months of the year",
+            "Seasons",
+            "Winter and heating"
+          ],
+          "keywords_ar": [
+            "شهور السنة",
+            "فصل الشتاء",
+            "الفصول الأربعة",
+            "المدفأة"
+          ],
+          "keywords_en": [
+            "months of the year",
+            "winter",
+            "seasons",
+            "heater"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "رحلة مدرسية",
+          "title_en": "A school trip",
+          "start_page": 83,
+          "end_page": 84,
+          "summary_ar": "يتعرف الطالب فصل الربيع وتفتح الأزهار وطيران الفراشات والرحلات المدرسية.",
+          "summary_en": "Students learn about spring: blooming flowers, butterflies and school trips.",
+          "key_ideas_ar": [
+            "فصل الربيع",
+            "مظاهر الربيع",
+            "الرحلة المدرسية"
+          ],
+          "key_ideas_en": [
+            "Spring season",
+            "Signs of spring",
+            "School trip"
+          ],
+          "keywords_ar": [
+            "فصل الربيع",
+            "رحلة مدرسية",
+            "الأزهار"
+          ],
+          "keywords_en": [
+            "spring",
+            "school trip",
+            "flowers"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "عطلة صيفية",
+          "title_en": "Summer holiday",
+          "start_page": 85,
+          "end_page": 87,
+          "summary_ar": "يتعرف الطالب فصل الصيف: الجو حار والنهار أطول من الليل، من خلال قصة.",
+          "summary_en": "Students learn about summer: hot weather and days longer than nights, through a story.",
+          "key_ideas_ar": [
+            "خصائص فصل الصيف",
+            "طول النهار",
+            "العطلة الصيفية"
+          ],
+          "key_ideas_en": [
+            "Features of summer",
+            "Long days",
+            "Summer holiday"
+          ],
+          "keywords_ar": [
+            "فصل الصيف",
+            "عطلة صيفية",
+            "الجو الحار"
+          ],
+          "keywords_en": [
+            "summer",
+            "summer holiday",
+            "hot weather"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "أوراق متساقطة",
+          "title_en": "Falling leaves",
+          "start_page": 88,
+          "end_page": 92,
+          "summary_ar": "يتعرف الطالب فصل الخريف: الملابس المناسبة وتساقط الأوراق وثمار الخريف.",
+          "summary_en": "Students learn about autumn: suitable clothes, falling leaves and autumn fruits.",
+          "key_ideas_ar": [
+            "فصل الخريف",
+            "الملابس المناسبة للطقس",
+            "النباتات في الخريف"
+          ],
+          "key_ideas_en": [
+            "Autumn season",
+            "Clothes for the weather",
+            "Plants in autumn"
+          ],
+          "keywords_ar": [
+            "فصل الخريف",
+            "تساقط الأوراق",
+            "ثمار الخريف"
+          ],
+          "keywords_en": [
+            "autumn",
+            "falling leaves",
+            "fall season"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 92
+    }
+  ]
+}

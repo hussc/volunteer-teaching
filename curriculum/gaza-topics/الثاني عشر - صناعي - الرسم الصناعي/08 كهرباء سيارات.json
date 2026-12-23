@@ -1,0 +1,487 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 12,
+  "track": "صناعي - الرسم الصناعي",
+  "section": "الثاني عشر - صناعي - الرسم الصناعي",
+  "subject": "كهرباء سيارات",
+  "subject_en": "Technical Drawing (Automotive Electrics)",
+  "language": "ar",
+  "book_title": "الرسم الصناعي - كهرباء السيارات - المسار المهني - الفرع الصناعي - رزمة تعليمية - غزة",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Industrial/Industrial_drawing/Car_electricity.pdf",
+  "pdf": "gaza/الثاني عشر - صناعي - الرسم الصناعي/08 كهرباء سيارات.pdf",
+  "page_count": 29,
+  "same_book_as": [],
+  "notes": "Condensed Gaza learning package (excerpt of the full Grade 12 technical drawing book): no TOC; built from headings. Only unit 1 (general) and unit 9 (automotive electrics, printed pages 304-314) are included; book unit numbers kept. Year not printed on the cover; 2024 assumed from the learning-package series. Unit 9 consists of drawing exercises only.",
+  "units": [
+    {
+      "number": 1,
+      "title": "كهرباء عام (عام لجميع التخصصات)",
+      "title_en": "General electricity (common to all specializations)",
+      "start_page": 2,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "الموجات الكهربائية",
+          "title_en": "Electrical waveforms",
+          "start_page": 3,
+          "end_page": 4,
+          "summary_ar": "يتعرف الطالب على تمثيل الموجات الكهربائية بعلاقة رياضية أو برسم بياني، والعوامل التي تحدد دقة رسم المنحنيات.",
+          "summary_en": "Students learn how electrical waveforms are represented as a mathematical relation or a graph, and what affects the accuracy of drawing the curves.",
+          "key_ideas_ar": [
+            "تمثيل الإشارة الكهربائية بالرسم البياني",
+            "تحديد المحاور للعلاقة الرياضية",
+            "العوامل المؤثرة في دقة رسم المنحنى"
+          ],
+          "key_ideas_en": [
+            "Representing a signal as a graph",
+            "Setting the axes for a relation",
+            "Factors affecting curve accuracy"
+          ],
+          "keywords_ar": [
+            "الموجات الكهربائية",
+            "رسم الإشارات",
+            "رسم صناعي",
+            "كهرباء"
+          ],
+          "keywords_en": [
+            "electrical waveforms",
+            "drawing signals",
+            "technical drawing",
+            "electricity"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "رسم الموجة الجيبية",
+          "title_en": "Drawing the sine wave",
+          "start_page": 5,
+          "end_page": 8,
+          "summary_ar": "يتعلم الطالب رسم الموجة الجيبية لإشارة التيار المتردد باستخدام أدوات رسم بسيطة، اعتمادًا على العلاقة V = Vmax sin ωt.",
+          "summary_en": "Students learn to draw the sine wave of an AC signal with simple drawing tools, based on the relation V = Vmax sin ωt.",
+          "key_ideas_ar": [
+            "الموجة الجيبية وإشارة التيار المتردد",
+            "علاقة الجهد مع الزمن V = Vmax sin ωt",
+            "خطوات رسم الموجة الجيبية"
+          ],
+          "key_ideas_en": [
+            "Sine wave and AC signals",
+            "Voltage-time relation V = Vmax sin ωt",
+            "Steps to draw a sine wave"
+          ],
+          "keywords_ar": [
+            "الموجة الجيبية",
+            "رسم موجة جيبية",
+            "التيار المتردد",
+            "AC"
+          ],
+          "keywords_en": [
+            "sine wave",
+            "drawing a sine wave",
+            "alternating current",
+            "AC signal"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الموجة المربعة",
+          "title_en": "The square wave",
+          "start_page": 9,
+          "end_page": 13,
+          "summary_ar": "يتعرف الطالب على الموجة المربعة، وهي موجة متغيرة غير جيبية تتبدل بين مستويين ثابتين، وطريقة رسمها.",
+          "summary_en": "Students learn the square wave, a non-sinusoidal alternating wave that switches between two fixed levels, and how to draw it.",
+          "key_ideas_ar": [
+            "تعريف الموجة المربعة",
+            "تغير الإشارة بين قيمتين ثابتتين",
+            "حالات الموجة فوق الصفر أو تحته"
+          ],
+          "key_ideas_en": [
+            "Definition of the square wave",
+            "Signal switching between two fixed values",
+            "Waves above, below or across zero"
+          ],
+          "keywords_ar": [
+            "الموجة المربعة",
+            "موجة غير جيبية",
+            "رسم الإشارات",
+            "إلكترونيات"
+          ],
+          "keywords_en": [
+            "square wave",
+            "non-sinusoidal wave",
+            "drawing signals",
+            "electronics"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "الدارات التماثلية",
+          "title_en": "Analog circuits",
+          "start_page": 14,
+          "end_page": 14,
+          "summary_ar": "يتعرف الطالب على أهمية قراءة المخططات الكهربائية والإلكترونية ورموز العناصر الإلكترونية في الأنظمة العالمية المختلفة.",
+          "summary_en": "Students learn why reading electrical and electronic schematics matters and the symbols for electronic components in different international systems.",
+          "key_ideas_ar": [
+            "قراءة المخططات الإلكترونية ومخططات الصيانة",
+            "رموز العناصر الإلكترونية",
+            "اختلاف أنظمة الرموز العالمية"
+          ],
+          "key_ideas_en": [
+            "Reading electronic schematics and service manuals",
+            "Electronic component symbols",
+            "Different international symbol standards"
+          ],
+          "keywords_ar": [
+            "الدارات التماثلية",
+            "رموز إلكترونية",
+            "المخططات الكهربائية",
+            "قراءة المخطط"
+          ],
+          "keywords_en": [
+            "analog circuits",
+            "electronic symbols",
+            "schematics",
+            "circuit diagrams"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "المقاومات",
+          "title_en": "Resistors",
+          "start_page": 15,
+          "end_page": 16,
+          "summary_ar": "يتعرف الطالب على أنواع المقاومات الثابتة والمتغيرة ورموزها، وتمييز قيمتها بالألوان وقدرتها من حجمها.",
+          "summary_en": "Students learn the types of fixed and variable resistors and their symbols, reading their value from colour codes and their power rating from size.",
+          "key_ideas_ar": [
+            "المقاومات الثابتة الكربونية والسلكية",
+            "نظام ترميز الألوان",
+            "القدرة الاسمية للمقاومة",
+            "رموز المقاومات في المخططات"
+          ],
+          "key_ideas_en": [
+            "Fixed carbon and wire-wound resistors",
+            "Colour code system",
+            "Power rating of a resistor",
+            "Resistor symbols in diagrams"
+          ],
+          "keywords_ar": [
+            "المقاومات",
+            "ألوان المقاومة",
+            "رمز المقاومة",
+            "المقاومة المتغيرة"
+          ],
+          "keywords_en": [
+            "resistors",
+            "resistor colour code",
+            "resistor symbol",
+            "variable resistor"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "المكثفات",
+          "title_en": "Capacitors",
+          "start_page": 17,
+          "end_page": 18,
+          "summary_ar": "يتعرف الطالب على تركيب المكثف من صفيحتين بينهما عازل، وأنواع المكثفات الثابتة والمتغيرة ورموزها.",
+          "summary_en": "Students learn that a capacitor is two conducting plates with an insulator between them, and the types of fixed and variable capacitors and their symbols.",
+          "key_ideas_ar": [
+            "تركيب المكثف",
+            "تصنيف المكثفات حسب العازل",
+            "رموز المكثفات في المخططات"
+          ],
+          "key_ideas_en": [
+            "Structure of a capacitor",
+            "Classifying capacitors by insulator",
+            "Capacitor symbols in diagrams"
+          ],
+          "keywords_ar": [
+            "المكثفات",
+            "المكثف",
+            "رمز المكثف",
+            "أنواع المكثفات"
+          ],
+          "keywords_en": [
+            "capacitors",
+            "capacitor",
+            "capacitor symbol",
+            "types of capacitors"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الملفات",
+          "title_en": "Coils",
+          "start_page": 19,
+          "end_page": 19,
+          "summary_ar": "يتعرف الطالب على الملفات وتركيبها من لفات سلكية حول قلب حديدي أو فرايت أو هوائي حسب الاستخدام، ورموزها.",
+          "summary_en": "Students learn that coils are windings of wire around an iron, ferrite or air core depending on the use, and their drawing symbols.",
+          "key_ideas_ar": [
+            "تركيب الملف",
+            "أنواع القلوب: حديدي وفرايت وهوائي",
+            "رموز الملفات في المخططات"
+          ],
+          "key_ideas_en": [
+            "Structure of a coil",
+            "Core types: iron, ferrite and air",
+            "Coil symbols in diagrams"
+          ],
+          "keywords_ar": [
+            "الملفات",
+            "الملف",
+            "رمز الملف",
+            "الحث"
+          ],
+          "keywords_en": [
+            "coils",
+            "inductors",
+            "coil symbol",
+            "inductance"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "المحولات",
+          "title_en": "Transformers",
+          "start_page": 20,
+          "end_page": 20,
+          "summary_ar": "يتعرف الطالب على المحولات الرافعة والخافضة للجهد وتركيبها من ملف أولي وملف ثانوي، ورموزها في المخططات.",
+          "summary_en": "Students learn step-up and step-down transformers, built from primary and secondary windings, and their diagram symbols.",
+          "key_ideas_ar": [
+            "المحول الرافع والمحول الخافض",
+            "الملف الأولي والملف الثانوي",
+            "أنواع قلوب المحولات ورموزها"
+          ],
+          "key_ideas_en": [
+            "Step-up and step-down transformers",
+            "Primary and secondary windings",
+            "Core types and symbols"
+          ],
+          "keywords_ar": [
+            "المحولات",
+            "المحول الكهربائي",
+            "رمز المحول",
+            "محول رافع وخافض"
+          ],
+          "keywords_en": [
+            "transformers",
+            "transformer symbol",
+            "step-up transformer",
+            "step-down transformer"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الثنائيات",
+          "title_en": "Diodes",
+          "start_page": 21,
+          "end_page": 21,
+          "summary_ar": "يتعرف الطالب على الثنائيات المصنوعة من مواد شبه موصلة كالسليكون، وطرفيها المصعد والمهبط، ورموز أنواعها.",
+          "summary_en": "Students learn about diodes made from semiconductors such as silicon, their anode and cathode, and the symbols of different diode types.",
+          "key_ideas_ar": [
+            "المواد شبه الموصلة",
+            "طرفا الثنائي المصعد والمهبط",
+            "رموز أنواع الثنائيات"
+          ],
+          "key_ideas_en": [
+            "Semiconductor materials",
+            "The anode and cathode",
+            "Symbols of diode types"
+          ],
+          "keywords_ar": [
+            "الثنائيات",
+            "الدايود",
+            "رمز الثنائي",
+            "أشباه الموصلات"
+          ],
+          "keywords_en": [
+            "diodes",
+            "diode symbol",
+            "semiconductors",
+            "anode and cathode"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 21
+    },
+    {
+      "number": 9,
+      "title": "كهرباء السيارات",
+      "title_en": "Automotive electrics",
+      "start_page": 22,
+      "lessons": [
+        {
+          "number": null,
+          "title": "رموز خاصة بكهرباء السيارات",
+          "title_en": "Automotive electrical symbols",
+          "start_page": 23,
+          "end_page": 24,
+          "summary_ar": "يرسم الطالب الرموز الخاصة بكهرباء السيارات مثل البطارية والمرحل والمصباح والزامور وشمعة الاحتراق والمفاتيح.",
+          "summary_en": "Students draw symbols used in automotive electrics such as the battery, relay, lamp, horn, spark plug and switches.",
+          "key_ideas_ar": [
+            "رموز البطارية والمرحل والمصابيح",
+            "رموز المفاتيح والبدالات",
+            "نقاط الوصل القابلة وغير القابلة للفك"
+          ],
+          "key_ideas_en": [
+            "Symbols for battery, relay and lamps",
+            "Symbols for switches",
+            "Detachable and fixed connection points"
+          ],
+          "keywords_ar": [
+            "رموز كهرباء السيارات",
+            "كهرباء السيارات",
+            "رسم صناعي",
+            "رموز المخططات"
+          ],
+          "keywords_en": [
+            "automotive electrical symbols",
+            "car electrics",
+            "technical drawing",
+            "wiring symbols"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "دارات الإنارة الأمامية",
+          "title_en": "Headlight circuits",
+          "start_page": 25,
+          "end_page": 26,
+          "summary_ar": "يرسم الطالب مخطط دارة الإنارة الأمامية للسيارة باستخدام مرحل خطوة بخطوة.",
+          "summary_en": "Students draw the wiring diagram of a car headlight circuit using a relay, step by step.",
+          "key_ideas_ar": [
+            "مخطط دارة الإنارة الأمامية",
+            "استخدام المرحل في الدارة",
+            "الرسم خطوة بخطوة"
+          ],
+          "key_ideas_en": [
+            "Headlight circuit diagram",
+            "Using a relay in the circuit",
+            "Drawing step by step"
+          ],
+          "keywords_ar": [
+            "دارة الإنارة الأمامية",
+            "أضواء السيارة",
+            "مرحل",
+            "مخطط كهربائي"
+          ],
+          "keywords_en": [
+            "headlight circuit",
+            "car lights",
+            "relay",
+            "wiring diagram"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "دارة مصابيح الضباب الأمامية",
+          "title_en": "Front fog lamp circuit",
+          "start_page": 27,
+          "end_page": 27,
+          "summary_ar": "يرسم الطالب مخطط دارة مصابيح الضباب الأمامية في السيارة.",
+          "summary_en": "Students draw the wiring diagram of the front fog lamp circuit of a car.",
+          "key_ideas_ar": [
+            "مخطط دارة مصابيح الضباب",
+            "توصيل المصابيح والمفاتيح",
+            "قراءة المخطط الكهربائي"
+          ],
+          "key_ideas_en": [
+            "Fog lamp circuit diagram",
+            "Connecting lamps and switches",
+            "Reading a wiring diagram"
+          ],
+          "keywords_ar": [
+            "مصابيح الضباب",
+            "دارة الضباب",
+            "كهرباء السيارات",
+            "مخطط كهربائي"
+          ],
+          "keywords_en": [
+            "fog lamps",
+            "fog light circuit",
+            "car electrics",
+            "wiring diagram"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "المخطط الكهربائي لبادئ الحركة",
+          "title_en": "Starter motor wiring diagram",
+          "start_page": 28,
+          "end_page": 28,
+          "summary_ar": "يرسم الطالب المخطط الكهربائي لبادئ الحركة المركب على التوالي والتوازي في السيارة.",
+          "summary_en": "Students draw the electrical diagram of a compound (series-parallel) starter motor in a car.",
+          "key_ideas_ar": [
+            "مخطط بادئ الحركة",
+            "توصيل التوالي والتوازي",
+            "مكونات دارة بدء التشغيل"
+          ],
+          "key_ideas_en": [
+            "Starter motor diagram",
+            "Series and parallel connection",
+            "Parts of the starting circuit"
+          ],
+          "keywords_ar": [
+            "بادئ الحركة",
+            "السلف",
+            "دارة التشغيل",
+            "كهرباء السيارات"
+          ],
+          "keywords_en": [
+            "starter motor",
+            "starting circuit",
+            "series-parallel",
+            "car electrics"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "دارة تشغيل سخان إزالة الضباب",
+          "title_en": "Defogger heater circuit",
+          "start_page": 29,
+          "end_page": 29,
+          "summary_ar": "يرسم الطالب مخطط دارة تشغيل سخان إزالة البخار عن الزجاج الخلفي للسيارة.",
+          "summary_en": "Students draw the circuit diagram for operating the rear window defogger heater of a car.",
+          "key_ideas_ar": [
+            "مخطط دارة سخان الزجاج الخلفي",
+            "عناصر التحكم في الدارة",
+            "قراءة المخطط الكهربائي"
+          ],
+          "key_ideas_en": [
+            "Rear window defogger circuit",
+            "Control elements in the circuit",
+            "Reading a wiring diagram"
+          ],
+          "keywords_ar": [
+            "سخان إزالة الضباب",
+            "الزجاج الخلفي",
+            "كهرباء السيارات",
+            "مخطط كهربائي"
+          ],
+          "keywords_en": [
+            "rear defogger",
+            "defroster circuit",
+            "car electrics",
+            "wiring diagram"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 29
+    }
+  ]
+}

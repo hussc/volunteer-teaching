@@ -1,0 +1,1635 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 6,
+  "track": null,
+  "section": "الصف السادس",
+  "subject": "لغتنا الجميلة",
+  "subject_en": "Arabic Language (Our Beautiful Language)",
+  "language": "ar",
+  "book_title": "اللغة العربية – الصف السادس – الرزمة التعليمية",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/m/4077",
+  "pdf": "gaza/الصف السادس/04 لغتنا الجميلة.pdf",
+  "page_count": 89,
+  "same_book_as": [],
+  "notes": "12 units, each built around a reading text; lessons are the unit's skill sections (reading, poem, grammar, spelling, handwriting, composition). Unit titles are not printed separately for most units; the reading-text title is used. Unit evaluations (تقويم الوحدة) at pp. 23-25, 47-48, 67-68, 88-89 skipped. Printed page = PDF page.",
+  "units": [
+    {
+      "number": 1,
+      "title": "حديث ضيف إبراهيم",
+      "title_en": "The Story of Abraham's Guests",
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": null,
+          "title": "القراءة: حديث ضيف إبراهيم (عليه السلام)",
+          "title_en": "Reading: The story of Abraham's guests",
+          "start_page": 4,
+          "end_page": 4,
+          "summary_ar": "قراءة آيات قرآنية تروي قصة ضيوف إبراهيم عليه السلام وكرمه في استقبالهم، مع فهم المعاني والعبر.",
+          "summary_en": "Reading Quranic verses telling the story of Abraham's guests and his generous hospitality, with meanings and lessons.",
+          "key_ideas_ar": [
+            "فهم أحداث القصة",
+            "كرم الضيافة",
+            "معاني المفردات",
+            "العبرة من القصة"
+          ],
+          "key_ideas_en": [
+            "Understanding the story's events",
+            "Generous hospitality",
+            "Word meanings",
+            "Lesson of the story"
+          ],
+          "keywords_ar": [
+            "حديث ضيف إبراهيم",
+            "ضيوف إبراهيم",
+            "كرم الضيافة",
+            "عربي سادس"
+          ],
+          "keywords_en": [
+            "Abraham's guests",
+            "hospitality",
+            "grade 6 Arabic reading",
+            "Quranic story"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "النص الشعري: أهلاً بالضيف",
+          "title_en": "Poem: Welcome to the guest",
+          "start_page": 5,
+          "end_page": 5,
+          "summary_ar": "نص شعري بعنوان «أهلاً بالضيف» عن استقبال الضيف ببشاشة وتقديم ما يستطيع المضيف من طعام.",
+          "summary_en": "A poem, \"Welcome to the guest\", about receiving guests with a cheerful face and offering them what one can.",
+          "key_ideas_ar": [
+            "الفكرة العامة للقصيدة",
+            "آداب استقبال الضيف",
+            "بشاشة الوجه",
+            "شرح الأبيات"
+          ],
+          "key_ideas_en": [
+            "Main idea of the poem",
+            "Manners of receiving guests",
+            "A cheerful face",
+            "Explaining the verses"
+          ],
+          "keywords_ar": [
+            "أهلا بالضيف",
+            "نص شعري سادس",
+            "إكرام الضيف",
+            "قصيدة"
+          ],
+          "keywords_en": [
+            "Welcome to the guest",
+            "poem grade 6",
+            "honouring guests",
+            "Arabic poetry"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد اللغوية: من علامات الاسم (مراجعة)",
+          "title_en": "Grammar: Signs of the noun (review)",
+          "start_page": 6,
+          "end_page": 7,
+          "summary_ar": "مراجعة علامات الاسم التي تميزه عن الفعل والحرف، مثل الجر والتنوين وأل التعريف والنداء.",
+          "summary_en": "Reviewing the signs that distinguish a noun from a verb or particle, such as genitive case, tanween, the definite article and vocative.",
+          "key_ideas_ar": [
+            "من علامات الاسم: الجر والتنوين",
+            "دخول أل التعريف",
+            "النداء",
+            "التمييز بين الاسم والفعل والحرف"
+          ],
+          "key_ideas_en": [
+            "Noun signs: genitive and tanween",
+            "Taking the definite article al-",
+            "Vocative",
+            "Distinguishing nouns, verbs and particles"
+          ],
+          "keywords_ar": [
+            "علامات الاسم",
+            "الاسم والفعل والحرف",
+            "التنوين",
+            "قواعد سادس"
+          ],
+          "keywords_en": [
+            "signs of the noun",
+            "noun verb particle",
+            "tanween",
+            "Arabic grammar"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الإملاء: همزة الوصل وهمزة القطع",
+          "title_en": "Spelling: Connective and disjunctive hamza",
+          "start_page": 8,
+          "end_page": 9,
+          "summary_ar": "التمييز بين همزة الوصل التي تنطق في بداية الكلام فقط وهمزة القطع التي تنطق وتكتب دائماً.",
+          "summary_en": "Distinguishing the connective hamza, pronounced only at the start of speech, from the disjunctive hamza, always pronounced and written.",
+          "key_ideas_ar": [
+            "تعريف همزة الوصل",
+            "تعريف همزة القطع",
+            "طريقة التمييز بينهما في النطق والكتابة"
+          ],
+          "key_ideas_en": [
+            "Definition of hamzat al-wasl",
+            "Definition of hamzat al-qat'",
+            "Telling them apart in speech and writing"
+          ],
+          "keywords_ar": [
+            "همزة الوصل وهمزة القطع",
+            "الهمزة",
+            "إملاء سادس",
+            "همزة القطع"
+          ],
+          "keywords_en": [
+            "connective hamza",
+            "disjunctive hamza",
+            "hamza spelling",
+            "Arabic spelling"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الإملاء: من مواضع همزة الوصل",
+          "title_en": "Spelling: Positions of the connective hamza",
+          "start_page": 10,
+          "end_page": 10,
+          "summary_ar": "مواضع همزة الوصل في الأسماء والأفعال والحروف.",
+          "summary_en": "Where the connective hamza occurs in nouns, verbs and particles.",
+          "key_ideas_ar": [
+            "همزة الوصل في أسماء مثل اسم وابن",
+            "همزة الوصل في أمر الفعل الثلاثي",
+            "همزة الوصل في ال التعريف"
+          ],
+          "key_ideas_en": [
+            "Connective hamza in nouns such as ism and ibn",
+            "In the imperative of three-letter verbs",
+            "In the definite article al-"
+          ],
+          "keywords_ar": [
+            "مواضع همزة الوصل",
+            "همزة الوصل",
+            "إملاء",
+            "عربي سادس"
+          ],
+          "keywords_en": [
+            "positions of connective hamza",
+            "hamzat al-wasl",
+            "spelling",
+            "grade 6 Arabic"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 10
+    },
+    {
+      "number": 2,
+      "title": "مدينة من بلادي فلسطين (الناصرة)",
+      "title_en": "A City of My Country Palestine (Nazareth)",
+      "start_page": 11,
+      "lessons": [
+        {
+          "number": null,
+          "title": "القراءة: مدينة من بلادي فلسطين (الناصرة)",
+          "title_en": "Reading: A city of my country Palestine (Nazareth)",
+          "start_page": 11,
+          "end_page": 12,
+          "summary_ar": "نص قرائي عن مدينة الناصرة الفلسطينية: أصلها الكنعاني وتاريخها ومعالمها وعادات أهلها.",
+          "summary_en": "A reading text about the Palestinian city of Nazareth: its Canaanite origin, history, landmarks and customs.",
+          "key_ideas_ar": [
+            "أصل مدينة الناصرة الكنعاني",
+            "معالم الناصرة",
+            "الهوية العربية الفلسطينية للمدينة",
+            "فهم النص وتحليله"
+          ],
+          "key_ideas_en": [
+            "Nazareth's Canaanite origin",
+            "Landmarks of Nazareth",
+            "The city's Palestinian Arab identity",
+            "Comprehension and analysis"
+          ],
+          "keywords_ar": [
+            "الناصرة",
+            "مدينة من بلادي",
+            "مدن فلسطين",
+            "عربي سادس"
+          ],
+          "keywords_en": [
+            "Nazareth",
+            "Palestinian cities",
+            "reading grade 6",
+            "my country Palestine"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "النص الشعري: الجليل",
+          "title_en": "Poem: Galilee",
+          "start_page": 13,
+          "end_page": 13,
+          "summary_ar": "قصيدة «الجليل» للشاعر الفلسطيني تميم البرغوثي في وصف الجليل ومدنه، مع الفهم والتحليل.",
+          "summary_en": "The poem \"Galilee\" by Palestinian poet Tamim al-Barghouti describing Galilee and its towns, with comprehension and analysis.",
+          "key_ideas_ar": [
+            "التعريف بالشاعر تميم البرغوثي",
+            "الفكرة العامة للأبيات",
+            "وصف الجليل ومدنه"
+          ],
+          "key_ideas_en": [
+            "About the poet Tamim al-Barghouti",
+            "Main idea of the verses",
+            "Description of Galilee and its towns"
+          ],
+          "keywords_ar": [
+            "الجليل",
+            "تميم البرغوثي",
+            "نص شعري",
+            "عربي سادس"
+          ],
+          "keywords_en": [
+            "Galilee poem",
+            "Tamim al-Barghouti",
+            "Palestinian poetry",
+            "grade 6 Arabic"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد اللغوية: المثنى",
+          "title_en": "Grammar: The dual",
+          "start_page": 14,
+          "end_page": 15,
+          "summary_ar": "المثنى: تعريفه وطريقة تثنية الاسم بإضافة ألف ونون أو ياء ونون.",
+          "summary_en": "The dual: its definition and forming it by adding -aan or -ayn to a noun.",
+          "key_ideas_ar": [
+            "تعريف المثنى",
+            "التثنية بالألف والنون رفعاً",
+            "التثنية بالياء والنون نصباً وجراً"
+          ],
+          "key_ideas_en": [
+            "Definition of the dual",
+            "Dual with -aan in the nominative",
+            "Dual with -ayn in accusative and genitive"
+          ],
+          "keywords_ar": [
+            "المثنى",
+            "تثنية الاسم",
+            "قواعد سادس",
+            "علامات المثنى"
+          ],
+          "keywords_en": [
+            "the dual",
+            "dual noun",
+            "Arabic grammar",
+            "muthanna"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الخط: حرفا (أ، ل)",
+          "title_en": "Handwriting: Letters alif and lam",
+          "start_page": 16,
+          "end_page": 16,
+          "summary_ar": "كتابة حرفي الألف واللام بخط النسخ وخط الرقعة بطريقة صحيحة.",
+          "summary_en": "Writing the letters alif and lam correctly in naskh and ruq'a scripts.",
+          "key_ideas_ar": [
+            "رسم حرف الألف",
+            "رسم حرف اللام",
+            "الفرق بين خط النسخ وخط الرقعة"
+          ],
+          "key_ideas_en": [
+            "Forming alif",
+            "Forming lam",
+            "Difference between naskh and ruq'a"
+          ],
+          "keywords_ar": [
+            "خط النسخ",
+            "خط الرقعة",
+            "حرف الألف واللام",
+            "الخط العربي"
+          ],
+          "keywords_en": [
+            "naskh script",
+            "ruq'a script",
+            "Arabic calligraphy",
+            "letters alif lam"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "التعبير: كتابة فقرة",
+          "title_en": "Composition: Writing a paragraph",
+          "start_page": 16,
+          "end_page": 16,
+          "summary_ar": "كتابة فقرة مترابطة بالاستعانة بعناصر مقترحة.",
+          "summary_en": "Writing a coherent paragraph using suggested points.",
+          "key_ideas_ar": [
+            "تنظيم الأفكار في فقرة",
+            "استخدام العناصر المعطاة",
+            "الترابط وعلامات الترقيم"
+          ],
+          "key_ideas_en": [
+            "Organising ideas in a paragraph",
+            "Using the given points",
+            "Coherence and punctuation"
+          ],
+          "keywords_ar": [
+            "كتابة فقرة",
+            "تعبير سادس",
+            "التعبير الكتابي",
+            "إنشاء"
+          ],
+          "keywords_en": [
+            "writing a paragraph",
+            "composition",
+            "Arabic writing",
+            "grade 6 Arabic"
+          ],
+          "summary_low_confidence": true
+        }
+      ],
+      "end_page": 16
+    },
+    {
+      "number": 3,
+      "title": "الإحسان يصنع الإنسان",
+      "title_en": "Kindness Makes the Person",
+      "start_page": 17,
+      "lessons": [
+        {
+          "number": null,
+          "title": "القراءة: الإحسان يصنع الإنسان",
+          "title_en": "Reading: Kindness makes the person",
+          "start_page": 17,
+          "end_page": 18,
+          "summary_ar": "نص قرائي عن قصة إنقاذ فلاح فقير لصبي غارق في مستنقع في إسكتلندا، وكيف يعود الإحسان بالخير على صاحبه.",
+          "summary_en": "A reading about a poor farmer in Scotland who rescues a boy from a swamp, showing how kindness comes back to the doer.",
+          "key_ideas_ar": [
+            "أحداث القصة وشخصياتها",
+            "قيمة الإحسان وأثره",
+            "فهم النص وتحليله"
+          ],
+          "key_ideas_en": [
+            "Story events and characters",
+            "Value of kindness and its effect",
+            "Comprehension and analysis"
+          ],
+          "keywords_ar": [
+            "الإحسان يصنع الإنسان",
+            "الإحسان",
+            "قصة",
+            "عربي سادس"
+          ],
+          "keywords_en": [
+            "Kindness makes the person",
+            "kindness",
+            "story",
+            "grade 6 Arabic"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد اللغوية: الجموع",
+          "title_en": "Grammar: Plurals",
+          "start_page": 19,
+          "end_page": 20,
+          "summary_ar": "أنواع الجموع: جمع المذكر السالم وجمع المؤنث السالم وجمع التكسير، وتصنيف الأسماء حسبها.",
+          "summary_en": "Types of plurals: sound masculine, sound feminine and broken plurals, and classifying nouns accordingly.",
+          "key_ideas_ar": [
+            "جمع المذكر السالم",
+            "جمع المؤنث السالم",
+            "جمع التكسير",
+            "تصنيف الأسماء حسب نوع الجمع"
+          ],
+          "key_ideas_en": [
+            "Sound masculine plural",
+            "Sound feminine plural",
+            "Broken plural",
+            "Classifying nouns by plural type"
+          ],
+          "keywords_ar": [
+            "الجموع",
+            "جمع التكسير",
+            "جمع المذكر السالم",
+            "جمع المؤنث السالم"
+          ],
+          "keywords_en": [
+            "plurals",
+            "broken plural",
+            "sound masculine plural",
+            "sound feminine plural"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الإملاء: من مواضع همزة القطع",
+          "title_en": "Spelling: Positions of the disjunctive hamza",
+          "start_page": 21,
+          "end_page": 25,
+          "summary_ar": "مواضع همزة القطع في الأسماء والأفعال والحروف.",
+          "summary_en": "Where the disjunctive hamza occurs in nouns, verbs and particles.",
+          "key_ideas_ar": [
+            "همزة القطع في الأسماء",
+            "همزة القطع في الأفعال الماضية والمصادر الرباعية",
+            "همزة القطع في الحروف"
+          ],
+          "key_ideas_en": [
+            "Disjunctive hamza in nouns",
+            "In past verbs and four-letter verbal nouns",
+            "In particles"
+          ],
+          "keywords_ar": [
+            "مواضع همزة القطع",
+            "همزة القطع",
+            "إملاء",
+            "عربي سادس"
+          ],
+          "keywords_en": [
+            "positions of disjunctive hamza",
+            "hamzat al-qat'",
+            "spelling",
+            "grade 6 Arabic"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 25
+    },
+    {
+      "number": 4,
+      "title": "سنابل الحكمة",
+      "title_en": "Ears of Wisdom",
+      "start_page": 26,
+      "lessons": [
+        {
+          "number": null,
+          "title": "القراءة: سنابل الحكمة",
+          "title_en": "Reading: Ears of wisdom",
+          "start_page": 26,
+          "end_page": 26,
+          "summary_ar": "نص قرائي عن الحكمة والمفكرين الذين نقلوا خلاصة تجاربهم للبشرية عبر العصور، مع فهم النص.",
+          "summary_en": "A reading about wisdom and the thinkers who passed on their experience to humanity across the ages.",
+          "key_ideas_ar": [
+            "مفهوم الحكمة",
+            "نقل الحكمة عبر العصور",
+            "معاني المفردات",
+            "فهم النص وتحليله"
+          ],
+          "key_ideas_en": [
+            "Concept of wisdom",
+            "Passing on wisdom through history",
+            "Word meanings",
+            "Comprehension and analysis"
+          ],
+          "keywords_ar": [
+            "سنابل الحكمة",
+            "الحكمة",
+            "أقوال الحكماء",
+            "عربي سادس"
+          ],
+          "keywords_en": [
+            "Ears of Wisdom",
+            "wisdom",
+            "sayings",
+            "grade 6 Arabic"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد اللغوية: الفعل المجرد والفعل المزيد",
+          "title_en": "Grammar: Bare and augmented verbs",
+          "start_page": 27,
+          "end_page": 28,
+          "summary_ar": "الفعل المجرد الذي حروفه كلها أصلية والفعل المزيد الذي زيد عليه حرف أو أكثر.",
+          "summary_en": "Bare verbs whose letters are all root letters and augmented verbs with one or more added letters.",
+          "key_ideas_ar": [
+            "الفعل المجرد الثلاثي والرباعي",
+            "الفعل المزيد بحرف أو حرفين أو ثلاثة",
+            "تمييز الحروف الأصلية من الزائدة"
+          ],
+          "key_ideas_en": [
+            "Bare three- and four-letter verbs",
+            "Verbs augmented by one, two or three letters",
+            "Distinguishing root from added letters"
+          ],
+          "keywords_ar": [
+            "الفعل المجرد والمزيد",
+            "الفعل المزيد",
+            "الميزان الصرفي",
+            "قواعد سادس"
+          ],
+          "keywords_en": [
+            "bare and augmented verbs",
+            "augmented verb",
+            "verb patterns",
+            "Arabic grammar"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الخط: حرفا (ر، هـ)",
+          "title_en": "Handwriting: Letters ra and ha",
+          "start_page": 29,
+          "end_page": 29,
+          "summary_ar": "كتابة حرفي الراء والهاء بخط النسخ وخط الرقعة.",
+          "summary_en": "Writing the letters ra and ha in naskh and ruq'a scripts.",
+          "key_ideas_ar": [
+            "رسم حرف الراء",
+            "رسم حرف الهاء في مواضعه",
+            "المقارنة بين النسخ والرقعة"
+          ],
+          "key_ideas_en": [
+            "Forming ra",
+            "Forming ha in its positions",
+            "Comparing naskh and ruq'a"
+          ],
+          "keywords_ar": [
+            "خط النسخ",
+            "خط الرقعة",
+            "حرف الراء والهاء",
+            "الخط العربي"
+          ],
+          "keywords_en": [
+            "naskh script",
+            "ruq'a script",
+            "letters ra ha",
+            "Arabic handwriting"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 29
+    },
+    {
+      "number": 5,
+      "title": "حب الوطن",
+      "title_en": "Love of the Homeland",
+      "start_page": 30,
+      "lessons": [
+        {
+          "number": null,
+          "title": "القراءة: حب الوطن",
+          "title_en": "Reading: Love of the homeland",
+          "start_page": 30,
+          "end_page": 32,
+          "summary_ar": "نص قرائي عن حب الوطن وذكريات الطفولة فيه وتعلق الإنسان بأرضه وسمائه وجباله.",
+          "summary_en": "A reading about love of the homeland, childhood memories, and attachment to its land, sky and mountains.",
+          "key_ideas_ar": [
+            "التعبير عن حب الوطن",
+            "الانتماء والحنين",
+            "معاني المفردات",
+            "فهم النص وتحليله"
+          ],
+          "key_ideas_en": [
+            "Expressing love of the homeland",
+            "Belonging and longing",
+            "Word meanings",
+            "Comprehension and analysis"
+          ],
+          "keywords_ar": [
+            "حب الوطن",
+            "الوطن",
+            "الانتماء",
+            "عربي سادس"
+          ],
+          "keywords_en": [
+            "love of the homeland",
+            "homeland",
+            "belonging",
+            "grade 6 Arabic"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "النص الشعري: بلادي",
+          "title_en": "Poem: My country",
+          "start_page": 33,
+          "end_page": 33,
+          "summary_ar": "قصيدة «بلادي» في التعبير عن حب البلاد وتمجيدها وتشبيه الأوطان بالشمس، مع الفهم والتحليل.",
+          "summary_en": "The poem \"My country\" expressing love and praise for the homeland, likening homelands to the sun, with comprehension and analysis.",
+          "key_ideas_ar": [
+            "الفكرة العامة للقصيدة",
+            "الصور الفنية مثل تشبيه الوطن بالشمس",
+            "حفظ الأبيات وفهمها"
+          ],
+          "key_ideas_en": [
+            "Main idea of the poem",
+            "Imagery such as the homeland as the sun",
+            "Memorising and understanding the verses"
+          ],
+          "keywords_ar": [
+            "بلادي بلادي",
+            "نص شعري",
+            "قصيدة الوطن",
+            "عربي سادس"
+          ],
+          "keywords_en": [
+            "My country poem",
+            "homeland poem",
+            "Arabic poetry",
+            "grade 6 Arabic"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد اللغوية: الضمائر المتصلة بالفعل الماضي",
+          "title_en": "Grammar: Pronouns attached to the past verb",
+          "start_page": 34,
+          "end_page": 35,
+          "summary_ar": "الضمائر المتصلة بالفعل الماضي مثل تاء الفاعل وألف الاثنين وواو الجماعة ونون النسوة.",
+          "summary_en": "Pronouns attached to past-tense verbs, such as the subject ta, the dual alif, the plural waw and the feminine plural nun.",
+          "key_ideas_ar": [
+            "تاء الفاعل",
+            "ألف الاثنين",
+            "واو الجماعة",
+            "نون النسوة"
+          ],
+          "key_ideas_en": [
+            "Subject suffix ta",
+            "Dual alif",
+            "Plural waw",
+            "Feminine plural nun"
+          ],
+          "keywords_ar": [
+            "الضمائر المتصلة",
+            "الفعل الماضي",
+            "واو الجماعة",
+            "قواعد سادس"
+          ],
+          "keywords_en": [
+            "attached pronouns",
+            "past tense verb",
+            "pronoun suffixes",
+            "Arabic grammar"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الإملاء: من مواضع حذف الألف",
+          "title_en": "Spelling: Cases of dropping alif",
+          "start_page": 36,
+          "end_page": 37,
+          "summary_ar": "مواضع حذف الألف في الكتابة مثل لفظ الجلالة وبعض أسماء الإشارة.",
+          "summary_en": "Cases where alif is dropped in writing, such as in the word Allah and some demonstratives.",
+          "key_ideas_ar": [
+            "حذف الألف من لفظ الجلالة",
+            "حذف الألف من بعض أسماء الإشارة مثل هذا وذلك",
+            "كلمات تحذف ألفها كتابة وتلفظ"
+          ],
+          "key_ideas_en": [
+            "Dropping alif in the word Allah",
+            "Dropping alif in demonstratives like hatha and thalika",
+            "Words with alif pronounced but not written"
+          ],
+          "keywords_ar": [
+            "حذف الألف",
+            "مواضع حذف الألف",
+            "إملاء",
+            "عربي سادس"
+          ],
+          "keywords_en": [
+            "dropping alif",
+            "silent alif",
+            "spelling",
+            "grade 6 Arabic"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الإملاء: من مواضع حذف الواو",
+          "title_en": "Spelling: Cases of dropping waw",
+          "start_page": 38,
+          "end_page": 38,
+          "summary_ar": "مواضع حذف الواو في الكتابة مثل بعض الأسماء كداود.",
+          "summary_en": "Cases where waw is dropped in writing, such as in some names like Dawud.",
+          "key_ideas_ar": [
+            "حذف الواو من بعض الأسماء مثل داود",
+            "اسم عمرو في حالة النصب",
+            "أمثلة وتدريبات"
+          ],
+          "key_ideas_en": [
+            "Dropping waw in names like Dawud",
+            "The name Amr in the accusative",
+            "Examples and exercises"
+          ],
+          "keywords_ar": [
+            "حذف الواو",
+            "مواضع حذف الواو",
+            "إملاء",
+            "عمرو"
+          ],
+          "keywords_en": [
+            "dropping waw",
+            "spelling rules",
+            "Arabic spelling",
+            "grade 6 Arabic"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 38
+    },
+    {
+      "number": 6,
+      "title": "من لآلئ العربية",
+      "title_en": "Pearls of Arabic",
+      "start_page": 39,
+      "lessons": [
+        {
+          "number": null,
+          "title": "القراءة: من لآلئ العربية",
+          "title_en": "Reading: Pearls of Arabic",
+          "start_page": 39,
+          "end_page": 40,
+          "summary_ar": "نص قرائي عن اللغة العربية ومكانتها وجمالها، ويومها العالمي في الثامن عشر من كانون الأول.",
+          "summary_en": "A reading about the Arabic language, its status and beauty, and World Arabic Language Day on 18 December.",
+          "key_ideas_ar": [
+            "اليوم العالمي للغة العربية",
+            "مكانة اللغة العربية",
+            "جمال العربية وخصائصها",
+            "فهم النص"
+          ],
+          "key_ideas_en": [
+            "World Arabic Language Day",
+            "Status of Arabic",
+            "Beauty and features of Arabic",
+            "Comprehension"
+          ],
+          "keywords_ar": [
+            "من لآلئ العربية",
+            "اللغة العربية",
+            "اليوم العالمي للغة العربية",
+            "عربي سادس"
+          ],
+          "keywords_en": [
+            "Pearls of Arabic",
+            "Arabic language",
+            "World Arabic Language Day",
+            "grade 6 Arabic"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد اللغوية: من الحروف: حروف الجر وحروف العطف",
+          "title_en": "Grammar: Particles: prepositions and conjunctions",
+          "start_page": 41,
+          "end_page": 42,
+          "summary_ar": "من الحروف: حروف الجر وأثرها في الاسم بعدها، وحروف العطف ومعانيها.",
+          "summary_en": "Particles: prepositions and their effect on the following noun, and conjunctions and their meanings.",
+          "key_ideas_ar": [
+            "حروف الجر تجر الاسم بعدها",
+            "أمثلة على حروف الجر",
+            "حروف العطف مثل الواو والفاء وثم وأو",
+            "معاني حروف العطف"
+          ],
+          "key_ideas_en": [
+            "Prepositions put the next noun in the genitive",
+            "Examples of prepositions",
+            "Conjunctions such as wa, fa, thumma, aw",
+            "Meanings of conjunctions"
+          ],
+          "keywords_ar": [
+            "حروف الجر",
+            "حروف العطف",
+            "الحروف",
+            "قواعد سادس"
+          ],
+          "keywords_en": [
+            "prepositions",
+            "conjunctions",
+            "Arabic particles",
+            "Arabic grammar"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد اللغوية: حرفا الاستفهام (هل، أ)",
+          "title_en": "Grammar: Interrogative particles hal and a",
+          "start_page": 43,
+          "end_page": 45,
+          "summary_ar": "حرفا الاستفهام «هل» والهمزة واستخدامهما في السؤال والإجابة عنهما.",
+          "summary_en": "The interrogative particles hal and the hamza, how to use them to ask questions and how to answer.",
+          "key_ideas_ar": [
+            "الاستفهام بهل",
+            "الاستفهام بالهمزة",
+            "الإجابة بنعم أو لا",
+            "الفرق بين هل والهمزة"
+          ],
+          "key_ideas_en": [
+            "Asking with hal",
+            "Asking with the hamza",
+            "Answering yes or no",
+            "Difference between hal and the hamza"
+          ],
+          "keywords_ar": [
+            "حرفا الاستفهام",
+            "هل والهمزة",
+            "الاستفهام",
+            "قواعد سادس"
+          ],
+          "keywords_en": [
+            "interrogative particles",
+            "hal",
+            "question hamza",
+            "Arabic grammar"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الخط: حرفا (ق، ة)",
+          "title_en": "Handwriting: Letters qaf and ta marbuta",
+          "start_page": 46,
+          "end_page": 48,
+          "summary_ar": "كتابة حرفي القاف والتاء المربوطة بخط النسخ وخط الرقعة.",
+          "summary_en": "Writing the letters qaf and ta marbuta in naskh and ruq'a scripts.",
+          "key_ideas_ar": [
+            "رسم حرف القاف",
+            "رسم التاء المربوطة",
+            "المقارنة بين النسخ والرقعة"
+          ],
+          "key_ideas_en": [
+            "Forming qaf",
+            "Forming ta marbuta",
+            "Comparing naskh and ruq'a"
+          ],
+          "keywords_ar": [
+            "خط النسخ",
+            "خط الرقعة",
+            "حرف القاف",
+            "التاء المربوطة"
+          ],
+          "keywords_en": [
+            "naskh script",
+            "ruq'a script",
+            "letter qaf",
+            "ta marbuta"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 48
+    },
+    {
+      "number": 7,
+      "title": "فضائل بيت المقدس",
+      "title_en": "The Virtues of Jerusalem",
+      "start_page": 49,
+      "lessons": [
+        {
+          "number": null,
+          "title": "القراءة: فضائل بيت المقدس",
+          "title_en": "Reading: The virtues of Jerusalem",
+          "start_page": 49,
+          "end_page": 50,
+          "summary_ar": "نص قرائي عن فضائل بيت المقدس ومكانته الدينية وبركته كما ورد في القرآن الكريم.",
+          "summary_en": "A reading about the virtues of Jerusalem, its religious status and blessedness as mentioned in the Quran.",
+          "key_ideas_ar": [
+            "مكانة بيت المقدس",
+            "بركة الأرض المقدسة",
+            "المسجد الأقصى",
+            "فهم النص وتحليله"
+          ],
+          "key_ideas_en": [
+            "Status of Jerusalem",
+            "The blessed holy land",
+            "Al-Aqsa Mosque",
+            "Comprehension and analysis"
+          ],
+          "keywords_ar": [
+            "فضائل بيت المقدس",
+            "القدس",
+            "المسجد الأقصى",
+            "عربي سادس"
+          ],
+          "keywords_en": [
+            "virtues of Jerusalem",
+            "Jerusalem",
+            "Al-Aqsa",
+            "grade 6 Arabic"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد اللغوية: علامات الإعراب الفرعية",
+          "title_en": "Grammar: Secondary case markers",
+          "start_page": 51,
+          "end_page": 52,
+          "summary_ar": "علامات الإعراب الفرعية في المثنى (الألف والياء) وجمع المذكر السالم (الواو والياء).",
+          "summary_en": "Secondary case markers in the dual (alif and ya) and the sound masculine plural (waw and ya).",
+          "key_ideas_ar": [
+            "المثنى يرفع بالألف وينصب ويجر بالياء",
+            "جمع المذكر السالم يرفع بالواو وينصب ويجر بالياء",
+            "إعراب أمثلة"
+          ],
+          "key_ideas_en": [
+            "Dual: nominative with alif, accusative/genitive with ya",
+            "Sound masculine plural: nominative with waw, accusative/genitive with ya",
+            "Parsing examples"
+          ],
+          "keywords_ar": [
+            "علامات الإعراب الفرعية",
+            "إعراب المثنى",
+            "إعراب جمع المذكر السالم",
+            "قواعد سادس"
+          ],
+          "keywords_en": [
+            "secondary case markers",
+            "dual case endings",
+            "sound masculine plural",
+            "i'rab"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الإملاء: من الأحرف التي تكتب ولا تلفظ",
+          "title_en": "Spelling: Letters written but not pronounced",
+          "start_page": 53,
+          "end_page": 54,
+          "summary_ar": "الأحرف التي تكتب ولا تلفظ مثل الألف الفارقة بعد واو الجماعة والواو في عمرو.",
+          "summary_en": "Letters written but not pronounced, such as the alif after the plural waw and the waw in Amr.",
+          "key_ideas_ar": [
+            "الألف الفارقة بعد واو الجماعة",
+            "الواو في اسم عمرو",
+            "أمثلة على حروف تكتب ولا تنطق"
+          ],
+          "key_ideas_en": [
+            "The separating alif after the plural waw",
+            "The waw in the name Amr",
+            "Examples of silent letters"
+          ],
+          "keywords_ar": [
+            "حروف تكتب ولا تلفظ",
+            "الألف الفارقة",
+            "إملاء",
+            "عربي سادس"
+          ],
+          "keywords_en": [
+            "silent letters",
+            "separating alif",
+            "spelling",
+            "grade 6 Arabic"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 54
+    },
+    {
+      "number": 8,
+      "title": "يبنا في الذاكرة",
+      "title_en": "Yibna in Memory",
+      "start_page": 55,
+      "lessons": [
+        {
+          "number": null,
+          "title": "القراءة: يبنا في الذاكرة",
+          "title_en": "Reading: Yibna in memory",
+          "start_page": 55,
+          "end_page": 56,
+          "summary_ar": "نص قرائي عن بلدة يبنا الفلسطينية وتاريخها وتراثها وزراعتها ومقاماتها وحالها عند احتلالها.",
+          "summary_en": "A reading about the Palestinian town of Yibna, its history, heritage, farming and shrines, and what happened when it was occupied.",
+          "key_ideas_ar": [
+            "تاريخ يبنا وتراثها",
+            "الزراعة الحرفة الأبرز فيها",
+            "حرص أهلها على العلم",
+            "التهجير والذاكرة"
+          ],
+          "key_ideas_en": [
+            "History and heritage of Yibna",
+            "Farming as its main trade",
+            "Its people's love of learning",
+            "Displacement and memory"
+          ],
+          "keywords_ar": [
+            "يبنا في الذاكرة",
+            "يبنا",
+            "القرى المهجرة",
+            "عربي سادس"
+          ],
+          "keywords_en": [
+            "Yibna in memory",
+            "Yibna",
+            "depopulated villages",
+            "grade 6 Arabic"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "النص الشعري: الشريد",
+          "title_en": "Poem: The refugee",
+          "start_page": 57,
+          "end_page": 57,
+          "summary_ar": "قصيدة «الشريد» عن معاناة اللاجئ وحقه في الحياة الحرة في وطنه، مع الفهم والتحليل.",
+          "summary_en": "The poem \"The refugee\" about a refugee's suffering and his right to live freely in his homeland, with analysis.",
+          "key_ideas_ar": [
+            "الفكرة العامة للقصيدة",
+            "معاناة اللاجئ",
+            "الحق في الحرية والعودة"
+          ],
+          "key_ideas_en": [
+            "Main idea of the poem",
+            "The refugee's suffering",
+            "Right to freedom and return"
+          ],
+          "keywords_ar": [
+            "الشريد",
+            "اللاجئ",
+            "نص شعري",
+            "عربي سادس"
+          ],
+          "keywords_en": [
+            "The refugee poem",
+            "refugee",
+            "Arabic poetry",
+            "grade 6 Arabic"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد اللغوية: المبتدأ والخبر (علامة رفعهما)",
+          "title_en": "Grammar: Subject and predicate (nominative marker)",
+          "start_page": 58,
+          "end_page": 60,
+          "summary_ar": "المبتدأ والخبر في الجملة الاسمية وعلامة رفعهما.",
+          "summary_en": "The subject and predicate of the nominal sentence and their nominative case marker.",
+          "key_ideas_ar": [
+            "الجملة الاسمية",
+            "المبتدأ والخبر",
+            "علامة الرفع الضمة وما ينوب عنها"
+          ],
+          "key_ideas_en": [
+            "The nominal sentence",
+            "Subject (mubtada) and predicate (khabar)",
+            "Nominative marker damma and its substitutes"
+          ],
+          "keywords_ar": [
+            "المبتدأ والخبر",
+            "الجملة الاسمية",
+            "علامة الرفع",
+            "قواعد سادس"
+          ],
+          "keywords_en": [
+            "subject and predicate",
+            "nominal sentence",
+            "nominative case",
+            "mubtada khabar"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الخط: حرف (ك)",
+          "title_en": "Handwriting: Letter kaf",
+          "start_page": 61,
+          "end_page": 61,
+          "summary_ar": "كتابة حرف الكاف بخط النسخ وخط الرقعة.",
+          "summary_en": "Writing the letter kaf in naskh and ruq'a scripts.",
+          "key_ideas_ar": [
+            "رسم حرف الكاف",
+            "الفرق في رسمه بين النسخ والرقعة",
+            "محاكاة النموذج"
+          ],
+          "key_ideas_en": [
+            "Forming kaf",
+            "Its difference in naskh and ruq'a",
+            "Copying the model"
+          ],
+          "keywords_ar": [
+            "خط النسخ",
+            "خط الرقعة",
+            "حرف الكاف",
+            "الخط العربي"
+          ],
+          "keywords_en": [
+            "naskh script",
+            "ruq'a script",
+            "letter kaf",
+            "Arabic handwriting"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "التعبير: كتابة قصة بالاستعانة باللوحة",
+          "title_en": "Composition: Writing a story from a picture",
+          "start_page": 61,
+          "end_page": 61,
+          "summary_ar": "كتابة قصة بالاستعانة بلوحة (صورة) عن تهجير الناس من ديارهم ليلاً.",
+          "summary_en": "Writing a story based on a picture about people forced from their homes at night.",
+          "key_ideas_ar": [
+            "وصف ما في اللوحة",
+            "بناء أحداث القصة",
+            "عناصر القصة: الشخصيات والمكان والزمان"
+          ],
+          "key_ideas_en": [
+            "Describing the picture",
+            "Building the story's events",
+            "Story elements: characters, place, time"
+          ],
+          "keywords_ar": [
+            "كتابة قصة",
+            "تعبير",
+            "قصة من صورة",
+            "عربي سادس"
+          ],
+          "keywords_en": [
+            "writing a story",
+            "composition",
+            "picture story",
+            "grade 6 Arabic"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 61
+    },
+    {
+      "number": 9,
+      "title": "قوة الإيمان",
+      "title_en": "The Power of Faith",
+      "start_page": 62,
+      "lessons": [
+        {
+          "number": null,
+          "title": "القراءة: قوة الإيمان",
+          "title_en": "Reading: The power of faith",
+          "start_page": 62,
+          "end_page": 64,
+          "summary_ar": "نص قرائي عن الخليفة هارون الرشيد ورجل من بني أمية في دمشق، يبين أثر قوة الإيمان في الثبات والشجاعة.",
+          "summary_en": "A reading about Caliph Harun al-Rashid and a man of the Umayyads in Damascus, showing how strong faith gives steadfastness and courage.",
+          "key_ideas_ar": [
+            "أحداث القصة وشخصياتها",
+            "قوة الإيمان والثبات",
+            "فهم النص وتحليله"
+          ],
+          "key_ideas_en": [
+            "Story events and characters",
+            "Strength of faith and steadfastness",
+            "Comprehension and analysis"
+          ],
+          "keywords_ar": [
+            "قوة الإيمان",
+            "هارون الرشيد",
+            "قصة",
+            "عربي سادس"
+          ],
+          "keywords_en": [
+            "power of faith",
+            "Harun al-Rashid",
+            "story",
+            "grade 6 Arabic"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد اللغوية: أنواع الفعل",
+          "title_en": "Grammar: Types of verbs",
+          "start_page": 65,
+          "end_page": 65,
+          "summary_ar": "أنواع الفعل من حيث الزمن: الماضي والمضارع والأمر، والتمييز بينها.",
+          "summary_en": "Types of verbs by tense: past, present and imperative, and how to tell them apart.",
+          "key_ideas_ar": [
+            "الفعل الماضي",
+            "الفعل المضارع",
+            "فعل الأمر",
+            "علامات كل نوع"
+          ],
+          "key_ideas_en": [
+            "Past verb",
+            "Present verb",
+            "Imperative verb",
+            "Signs of each type"
+          ],
+          "keywords_ar": [
+            "أنواع الفعل",
+            "الماضي والمضارع والأمر",
+            "الفعل",
+            "قواعد سادس"
+          ],
+          "keywords_en": [
+            "types of verbs",
+            "past present imperative",
+            "Arabic verbs",
+            "Arabic grammar"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الإملاء: كتابة الأسماء الموصولة",
+          "title_en": "Spelling: Writing relative pronouns",
+          "start_page": 66,
+          "end_page": 68,
+          "summary_ar": "كتابة الأسماء الموصولة، وما يكتب منها بلام واحدة مثل الذي والتي والذين، وما يكتب بلامين.",
+          "summary_en": "Spelling relative pronouns: which are written with one lam (alladhi, allati, alladhina) and which with two.",
+          "key_ideas_ar": [
+            "الأسماء الموصولة بلام واحدة",
+            "الأسماء الموصولة بلامين مثل اللذان واللتان",
+            "دلالة كل اسم موصول"
+          ],
+          "key_ideas_en": [
+            "Relative pronouns with one lam",
+            "With two lams such as alladhan, allatan",
+            "Meaning of each"
+          ],
+          "keywords_ar": [
+            "الأسماء الموصولة",
+            "كتابة الذي والتي",
+            "إملاء",
+            "عربي سادس"
+          ],
+          "keywords_en": [
+            "relative pronouns",
+            "alladhi allati",
+            "spelling",
+            "grade 6 Arabic"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 68
+    },
+    {
+      "number": 10,
+      "title": "النباتات العطرية في فلسطين",
+      "title_en": "Aromatic Plants in Palestine",
+      "start_page": 69,
+      "lessons": [
+        {
+          "number": null,
+          "title": "القراءة: النباتات العطرية في فلسطين",
+          "title_en": "Reading: Aromatic plants in Palestine",
+          "start_page": 69,
+          "end_page": 70,
+          "summary_ar": "نص قرائي عن النباتات العطرية في فلسطين وتنوعها بفضل موقعها الجغرافي وتضاريسها، ومنها الزعتر.",
+          "summary_en": "A reading about aromatic plants in Palestine and their variety thanks to its location and landscape, including thyme (za'tar).",
+          "key_ideas_ar": [
+            "تنوع النباتات في فلسطين",
+            "أبرز النباتات العطرية",
+            "الزعتر والميرمية",
+            "فهم النص وتحليله"
+          ],
+          "key_ideas_en": [
+            "Plant variety in Palestine",
+            "Main aromatic plants",
+            "Thyme and sage",
+            "Comprehension and analysis"
+          ],
+          "keywords_ar": [
+            "النباتات العطرية في فلسطين",
+            "الزعتر",
+            "النباتات الطبية",
+            "عربي سادس"
+          ],
+          "keywords_en": [
+            "aromatic plants in Palestine",
+            "za'tar",
+            "herbs",
+            "grade 6 Arabic"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "النص الشعري: بيسان",
+          "title_en": "Poem: Beisan",
+          "start_page": 71,
+          "end_page": 71,
+          "summary_ar": "قصيدة «بيسان» في الحنين إلى مدينة بيسان الفلسطينية، مع الفهم والتحليل.",
+          "summary_en": "The poem \"Beisan\" expressing longing for the Palestinian city of Beisan, with comprehension and analysis.",
+          "key_ideas_ar": [
+            "الفكرة العامة للقصيدة",
+            "الحنين إلى المدن الفلسطينية",
+            "شرح الأبيات والصور"
+          ],
+          "key_ideas_en": [
+            "Main idea of the poem",
+            "Longing for Palestinian cities",
+            "Explaining verses and images"
+          ],
+          "keywords_ar": [
+            "بيسان",
+            "نص شعري",
+            "قصيدة بيسان",
+            "عربي سادس"
+          ],
+          "keywords_en": [
+            "Beisan poem",
+            "Palestinian cities",
+            "Arabic poetry",
+            "grade 6 Arabic"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد اللغوية: الفعل المضارع، فعل الأمر",
+          "title_en": "Grammar: Present and imperative verbs",
+          "start_page": 72,
+          "end_page": 75,
+          "summary_ar": "الفعل المضارع وفعل الأمر: تكوينهما وعلاماتهما وتحويل المضارع إلى أمر.",
+          "summary_en": "The present and imperative verbs: forms, signs, and turning a present verb into an imperative.",
+          "key_ideas_ar": [
+            "علامات الفعل المضارع وأحرف المضارعة",
+            "صياغة فعل الأمر من المضارع",
+            "أمثلة وتدريبات"
+          ],
+          "key_ideas_en": [
+            "Signs of the present verb and its prefixes",
+            "Forming the imperative from the present",
+            "Examples and exercises"
+          ],
+          "keywords_ar": [
+            "الفعل المضارع",
+            "فعل الأمر",
+            "صياغة الأمر",
+            "قواعد سادس"
+          ],
+          "keywords_en": [
+            "present verb",
+            "imperative verb",
+            "forming the imperative",
+            "Arabic grammar"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الإملاء: علامات الترقيم",
+          "title_en": "Spelling: Punctuation marks",
+          "start_page": 76,
+          "end_page": 77,
+          "summary_ar": "علامات الترقيم مثل الفاصلة والنقطة ومواضع استخدامها.",
+          "summary_en": "Punctuation marks such as the comma and full stop and where to use them.",
+          "key_ideas_ar": [
+            "الفاصلة ومواضعها",
+            "النقطة ومواضعها",
+            "استخدام علامات الترقيم في الكتابة"
+          ],
+          "key_ideas_en": [
+            "The comma and where it goes",
+            "The full stop and where it goes",
+            "Using punctuation in writing"
+          ],
+          "keywords_ar": [
+            "علامات الترقيم",
+            "الفاصلة والنقطة",
+            "إملاء",
+            "عربي سادس"
+          ],
+          "keywords_en": [
+            "punctuation marks",
+            "comma and full stop",
+            "Arabic punctuation",
+            "grade 6 Arabic"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 77
+    },
+    {
+      "number": 11,
+      "title": "مدينة القيروان رابعة الثلاث",
+      "title_en": "Kairouan, the Fourth of the Three",
+      "start_page": 78,
+      "lessons": [
+        {
+          "number": null,
+          "title": "القراءة: مدينة القيروان رابعة الثلاث",
+          "title_en": "Reading: Kairouan, the fourth of the three (holy cities)",
+          "start_page": 78,
+          "end_page": 79,
+          "summary_ar": "نص قرائي عن مدينة القيروان التونسية ومكانتها في التاريخ الإسلامي.",
+          "summary_en": "A reading about the Tunisian city of Kairouan and its place in Islamic history.",
+          "key_ideas_ar": [
+            "موقع القيروان وتاريخها",
+            "مكانتها في التاريخ الإسلامي",
+            "معالم المدينة",
+            "فهم النص"
+          ],
+          "key_ideas_en": [
+            "Location and history of Kairouan",
+            "Its place in Islamic history",
+            "City landmarks",
+            "Comprehension"
+          ],
+          "keywords_ar": [
+            "القيروان",
+            "مدينة القيروان رابعة الثلاث",
+            "تونس",
+            "عربي سادس"
+          ],
+          "keywords_en": [
+            "Kairouan",
+            "Tunisia",
+            "Islamic cities",
+            "grade 6 Arabic"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد اللغوية: الفاعل",
+          "title_en": "Grammar: The subject (fa'il)",
+          "start_page": 80,
+          "end_page": 81,
+          "summary_ar": "الفاعل: تعريفه وموقعه بعد الفعل وعلامة رفعه، وأنواعه اسماً ظاهراً أو ضميراً.",
+          "summary_en": "The subject (fa'il): definition, position after the verb, nominative marker, and forms as a noun or pronoun.",
+          "key_ideas_ar": [
+            "تعريف الفاعل",
+            "الفاعل اسم مرفوع بعد الفعل",
+            "الفاعل اسم ظاهر أو ضمير",
+            "إعراب الفاعل"
+          ],
+          "key_ideas_en": [
+            "Definition of the fa'il",
+            "A nominative noun after the verb",
+            "Explicit noun or pronoun",
+            "Parsing the fa'il"
+          ],
+          "keywords_ar": [
+            "الفاعل",
+            "إعراب الفاعل",
+            "الجملة الفعلية",
+            "قواعد سادس"
+          ],
+          "keywords_en": [
+            "subject fa'il",
+            "verbal sentence",
+            "nominative",
+            "Arabic grammar"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "التعبير: التحدث بلسان الآخرين",
+          "title_en": "Composition: Speaking in the voice of others",
+          "start_page": 82,
+          "end_page": 82,
+          "summary_ar": "التعبير بالتحدث بلسان الآخرين، أي الكتابة على لسان شخص أو شيء آخر.",
+          "summary_en": "Composition by speaking in someone else's voice, writing as if you were another person or thing.",
+          "key_ideas_ar": [
+            "الكتابة بضمير المتكلم على لسان غيرك",
+            "تخيل مشاعر الشخصية",
+            "تنظيم الأفكار"
+          ],
+          "key_ideas_en": [
+            "Writing in the first person as someone else",
+            "Imagining the character's feelings",
+            "Organising ideas"
+          ],
+          "keywords_ar": [
+            "التحدث بلسان الآخرين",
+            "تعبير",
+            "التعبير الكتابي",
+            "عربي سادس"
+          ],
+          "keywords_en": [
+            "speaking in another's voice",
+            "composition",
+            "creative writing",
+            "grade 6 Arabic"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 82
+    },
+    {
+      "number": 12,
+      "title": "البخيل",
+      "title_en": "The Miser",
+      "start_page": 83,
+      "lessons": [
+        {
+          "number": null,
+          "title": "القراءة: البخيل",
+          "title_en": "Reading: The miser",
+          "start_page": 83,
+          "end_page": 84,
+          "summary_ar": "قصة رجل بخيل في قرية نائية رغم ما ورثه من ثروة، وعاقبة البخل.",
+          "summary_en": "A story of a miserly man in a remote village despite his inherited wealth, and the consequences of miserliness.",
+          "key_ideas_ar": [
+            "أحداث القصة وشخصياتها",
+            "صفة البخل وعاقبته",
+            "فهم النص وتحليله"
+          ],
+          "key_ideas_en": [
+            "Story events and characters",
+            "Miserliness and its consequences",
+            "Comprehension and analysis"
+          ],
+          "keywords_ar": [
+            "البخيل",
+            "البخل",
+            "قصة",
+            "عربي سادس"
+          ],
+          "keywords_en": [
+            "The Miser",
+            "miserliness",
+            "story",
+            "grade 6 Arabic"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القواعد اللغوية: المفعول به",
+          "title_en": "Grammar: The direct object",
+          "start_page": 85,
+          "end_page": 86,
+          "summary_ar": "المفعول به: تعريفه وعلامة نصبه وتمييزه عن الفاعل.",
+          "summary_en": "The direct object: definition, accusative marker, and distinguishing it from the subject.",
+          "key_ideas_ar": [
+            "تعريف المفعول به",
+            "المفعول به منصوب",
+            "التمييز بين الفاعل والمفعول به",
+            "إعراب المفعول به"
+          ],
+          "key_ideas_en": [
+            "Definition of the object",
+            "The object is accusative",
+            "Telling subject from object",
+            "Parsing the object"
+          ],
+          "keywords_ar": [
+            "المفعول به",
+            "إعراب المفعول به",
+            "الفاعل والمفعول به",
+            "قواعد سادس"
+          ],
+          "keywords_en": [
+            "direct object",
+            "maf'ul bihi",
+            "accusative",
+            "Arabic grammar"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الخط: حرفا (ع، و)",
+          "title_en": "Handwriting: Letters ayn and waw",
+          "start_page": 87,
+          "end_page": 89,
+          "summary_ar": "كتابة حرفي العين والواو بخط النسخ وخط الرقعة.",
+          "summary_en": "Writing the letters ayn and waw in naskh and ruq'a scripts.",
+          "key_ideas_ar": [
+            "رسم حرف العين في مواضعه",
+            "رسم حرف الواو",
+            "المقارنة بين النسخ والرقعة"
+          ],
+          "key_ideas_en": [
+            "Forming ayn in its positions",
+            "Forming waw",
+            "Comparing naskh and ruq'a"
+          ],
+          "keywords_ar": [
+            "خط النسخ",
+            "خط الرقعة",
+            "حرف العين والواو",
+            "الخط العربي"
+          ],
+          "keywords_en": [
+            "naskh script",
+            "ruq'a script",
+            "letters ayn waw",
+            "Arabic handwriting"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 89
+    }
+  ]
+}

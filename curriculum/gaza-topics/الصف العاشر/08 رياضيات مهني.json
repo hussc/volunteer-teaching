@@ -1,0 +1,807 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 10,
+  "track": null,
+  "section": "الصف العاشر",
+  "subject": "رياضيات مهني",
+  "subject_en": "Vocational Mathematics",
+  "language": "ar",
+  "book_title": "رياضيات مهني ١٠ - الرزمة التعليمية",
+  "year": 2021,
+  "source_url": "https://moe.edu.ps/m/4100",
+  "pdf": "gaza/الصف العاشر/08 رياضيات مهني.pdf",
+  "page_count": 90,
+  "same_book_as": [],
+  "notes": "Grade 10 vocational stream. Second edition 2021 (printed on cover). Units are untitled in the book (TOC groups lessons only); topics: 1 function transformations, sign, piecewise and absolute value; 2 logarithms/exponential functions, correlation and regression, counting/permutations/combinations; 3 angles and trigonometric functions; 4 geometric constructions, triangles, equal-area shapes, and shares. The body numbers lessons continuously 1-23. Worksheets and self-tests at pages 17-18, 45-46, 66-68, 88-90.",
+  "units": [
+    {
+      "number": 1,
+      "title": null,
+      "title_en": null,
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "تمثيل الاقترانات باستخدام الانسحاب",
+          "title_en": "Graphing Functions Using Translation",
+          "start_page": 4,
+          "end_page": 5,
+          "summary_ar": "تمثيل منحنيات الاقترانات بيانياً بإزاحتها إلى الأعلى أو الأسفل أو اليمين أو اليسار انطلاقاً من منحنى اقتران معروف.",
+          "summary_en": "Graphing functions by shifting a known curve up, down, left or right (translation).",
+          "key_ideas_ar": [
+            "منحنى ق(س)+جـ انسحاب رأسي بمقدار جـ",
+            "الانسحاب الأفقي للمنحنى",
+            "رسم اقتران جديد من منحنى اقتران أساسي"
+          ],
+          "key_ideas_en": [
+            "f(x)+c shifts the graph vertically by c",
+            "Horizontal translation of a graph",
+            "Sketching a new function from a basic one"
+          ],
+          "keywords_ar": [
+            "انسحاب الاقتران",
+            "تمثيل الاقترانات بيانيا",
+            "إزاحة المنحنى",
+            "الانسحاب للأعلى والأسفل"
+          ],
+          "keywords_en": [
+            "translation of functions",
+            "graph shifting",
+            "vertical shift",
+            "horizontal shift"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "تمثيل الاقترانات باستخدام الانعكاس",
+          "title_en": "Graphing Functions Using Reflection",
+          "start_page": 6,
+          "end_page": 7,
+          "summary_ar": "تمثيل الاقترانات بيانياً باستخدام الانعكاس في محور السينات ومحور الصادات.",
+          "summary_en": "Graphing functions using reflection in the x-axis and the y-axis.",
+          "key_ideas_ar": [
+            "انعكاس النقطة (س،ص) في محور السينات هو (س،-ص)",
+            "منحنى -ق(س) انعكاس في محور السينات",
+            "منحنى ق(-س) انعكاس في محور الصادات"
+          ],
+          "key_ideas_en": [
+            "Reflecting (x,y) in the x-axis gives (x,-y)",
+            "-f(x) is a reflection in the x-axis",
+            "f(-x) is a reflection in the y-axis"
+          ],
+          "keywords_ar": [
+            "انعكاس الاقتران",
+            "الانعكاس في محور السينات",
+            "الانعكاس في محور الصادات",
+            "تمثيل بياني"
+          ],
+          "keywords_en": [
+            "reflection of functions",
+            "reflect in x-axis",
+            "reflect in y-axis",
+            "graphing"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "إشارة الاقتران",
+          "title_en": "Sign of a Function",
+          "start_page": 8,
+          "end_page": 12,
+          "summary_ar": "تحديد إشارة الاقتران (موجب أو سالب) على مجاله، بدءاً من الاقتران الثابت ثم الخطي والتربيعي.",
+          "summary_en": "Determining where a function is positive or negative, starting with constant, then linear and quadratic functions.",
+          "key_ideas_ar": [
+            "إشارة الاقتران الثابت",
+            "إشارة الاقتران الخطي وأصفاره",
+            "إشارة الاقتران التربيعي",
+            "تمثيل الإشارة على خط الأعداد"
+          ],
+          "key_ideas_en": [
+            "Sign of a constant function",
+            "Sign of a linear function and its zero",
+            "Sign of a quadratic function",
+            "Showing the sign on a number line"
+          ],
+          "keywords_ar": [
+            "إشارة الاقتران",
+            "أصفار الاقتران",
+            "متى يكون الاقتران موجبا",
+            "دراسة الإشارة"
+          ],
+          "keywords_en": [
+            "sign of a function",
+            "zeros of a function",
+            "positive negative intervals",
+            "sign chart"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "الاقترانات متعددة القاعدة",
+          "title_en": "Piecewise Functions",
+          "start_page": 13,
+          "end_page": 13,
+          "summary_ar": "الاقتران متعدد القاعدة: اقتران له أكثر من قاعدة كل منها معرّفة على جزء من المجال، وكيفية حساب قيمه.",
+          "summary_en": "Piecewise functions: functions with more than one rule, each defined on part of the domain, and how to evaluate them.",
+          "key_ideas_ar": [
+            "تعريف الاقتران متعدد القاعدة",
+            "اختيار القاعدة المناسبة حسب قيمة س",
+            "حساب قيم الاقتران متعدد القاعدة"
+          ],
+          "key_ideas_en": [
+            "Definition of a piecewise function",
+            "Choosing the right rule for a given x",
+            "Evaluating piecewise functions"
+          ],
+          "keywords_ar": [
+            "اقتران متعدد القاعدة",
+            "اقتران متشعب",
+            "قاعدة الاقتران",
+            "مجال الاقتران"
+          ],
+          "keywords_en": [
+            "piecewise function",
+            "piecewise defined",
+            "evaluate piecewise",
+            "domain"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "اقتران القيمة المطلقة",
+          "title_en": "Absolute Value Function",
+          "start_page": 14,
+          "end_page": 19,
+          "summary_ar": "اقتران القيمة المطلقة: كتابته على صورة اقتران متعدد القاعدة وتمثيله بيانياً.",
+          "summary_en": "The absolute value function: rewriting it as a piecewise function and graphing it.",
+          "key_ideas_ar": [
+            "حساب القيمة المطلقة للأعداد",
+            "كتابة |س| كاقتران متعدد القاعدة",
+            "تمثيل اقتران القيمة المطلقة بيانياً"
+          ],
+          "key_ideas_en": [
+            "Computing absolute values of numbers",
+            "Writing |x| as a piecewise function",
+            "Graphing absolute value functions"
+          ],
+          "keywords_ar": [
+            "القيمة المطلقة",
+            "اقتران القيمة المطلقة",
+            "رسم القيمة المطلقة",
+            "متعدد القاعدة"
+          ],
+          "keywords_en": [
+            "absolute value",
+            "absolute value function",
+            "graph absolute value",
+            "modulus"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 19
+    },
+    {
+      "number": 2,
+      "title": null,
+      "title_en": null,
+      "start_page": 20,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "الأسس واللوغاريتمات",
+          "title_en": "Exponents and Logarithms",
+          "start_page": 20,
+          "end_page": 24,
+          "summary_ar": "الأسس وخصائصها وتعريف اللوغاريتم وعلاقته بالصورة الأسية وقوانين اللوغاريتمات.",
+          "summary_en": "Exponents and their properties, the definition of a logarithm, its link to exponential form, and log laws.",
+          "key_ideas_ar": [
+            "قوانين الأسس",
+            "تعريف اللوغاريتم: لو أ(ص)=س تعني ص=أ^س",
+            "التحويل بين الصورة الأسية واللوغاريتمية",
+            "خصائص اللوغاريتمات"
+          ],
+          "key_ideas_en": [
+            "Laws of exponents",
+            "Definition: log_a(y)=x means y=a^x",
+            "Converting between exponential and log form",
+            "Properties of logarithms"
+          ],
+          "keywords_ar": [
+            "الأسس",
+            "اللوغاريتمات",
+            "قوانين اللوغاريتم",
+            "الصورة الأسية"
+          ],
+          "keywords_en": [
+            "exponents",
+            "logarithms",
+            "log rules",
+            "exponential form"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "الاقتران الأسي",
+          "title_en": "Exponential Function",
+          "start_page": 25,
+          "end_page": 28,
+          "summary_ar": "الاقتران الأسي ق(س)=أ^س: شروط الأساس وتمثيله بيانياً وخصائص منحناه.",
+          "summary_en": "The exponential function f(x)=a^x: conditions on the base, its graph and properties.",
+          "key_ideas_ar": [
+            "تعريف الاقتران الأسي وشرط الأساس",
+            "تمييز الاقترانات الأسية",
+            "رسم منحنى الاقتران الأسي",
+            "النمو والاضمحلال الأسي"
+          ],
+          "key_ideas_en": [
+            "Definition and base conditions",
+            "Recognising exponential functions",
+            "Graphing exponential functions",
+            "Exponential growth and decay"
+          ],
+          "keywords_ar": [
+            "الاقتران الأسي",
+            "رسم الاقتران الأسي",
+            "الأساس",
+            "النمو الأسي"
+          ],
+          "keywords_en": [
+            "exponential function",
+            "graph of a^x",
+            "exponential growth",
+            "base of exponent"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "الاقتران اللوغاريتمي",
+          "title_en": "Logarithmic Function",
+          "start_page": 29,
+          "end_page": 31,
+          "summary_ar": "الاقتران اللوغاريتمي ق(س)=لو أ(س) وعلاقته بالاقتران الأسي، وتمثيله بيانياً وحساب قيمه.",
+          "summary_en": "The logarithmic function f(x)=log_a(x), its relation to the exponential function, graphing and evaluating it.",
+          "key_ideas_ar": [
+            "إيجاد قيم لوغاريتمية",
+            "تعريف الاقتران اللوغاريتمي ومجاله",
+            "العلاقة بين الاقتران الأسي واللوغاريتمي",
+            "رسم منحنى الاقتران اللوغاريتمي"
+          ],
+          "key_ideas_en": [
+            "Evaluating logarithms",
+            "Definition and domain of the log function",
+            "Relation between exponential and log functions",
+            "Graphing the log function"
+          ],
+          "keywords_ar": [
+            "الاقتران اللوغاريتمي",
+            "اللوغاريتم",
+            "رسم اللوغاريتم",
+            "لو"
+          ],
+          "keywords_en": [
+            "logarithmic function",
+            "log graph",
+            "logarithm",
+            "inverse of exponential"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "الارتباط الخطي",
+          "title_en": "Linear Correlation",
+          "start_page": 32,
+          "end_page": 33,
+          "summary_ar": "الارتباط الخطي بين متغيرين باستخدام شكل الانتشار وتحديد نوعه (طردي أو عكسي) وقوته.",
+          "summary_en": "Linear correlation between two variables using a scatter plot, identifying its type (positive/negative) and strength.",
+          "key_ideas_ar": [
+            "رسم شكل الانتشار",
+            "الارتباط الطردي والعكسي",
+            "تقدير قوة الارتباط من الشكل"
+          ],
+          "key_ideas_en": [
+            "Drawing a scatter plot",
+            "Positive and negative correlation",
+            "Estimating correlation strength from the plot"
+          ],
+          "keywords_ar": [
+            "الارتباط الخطي",
+            "شكل الانتشار",
+            "ارتباط طردي",
+            "ارتباط عكسي"
+          ],
+          "keywords_en": [
+            "linear correlation",
+            "scatter plot",
+            "positive correlation",
+            "negative correlation"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "معامل ارتباط بيرسون",
+          "title_en": "Pearson Correlation Coefficient",
+          "start_page": 34,
+          "end_page": 36,
+          "summary_ar": "حساب معامل ارتباط بيرسون بين مجموعتين من القيم المتناظرة وتفسير قيمته.",
+          "summary_en": "Calculating Pearson's correlation coefficient for paired data and interpreting its value.",
+          "key_ideas_ar": [
+            "قانون معامل ارتباط بيرسون",
+            "استخدام الوسط الحسابي في الحساب",
+            "تفسير قيمة المعامل بين -1 و1"
+          ],
+          "key_ideas_en": [
+            "Pearson coefficient formula",
+            "Using the means in the calculation",
+            "Interpreting values between -1 and 1"
+          ],
+          "keywords_ar": [
+            "معامل ارتباط بيرسون",
+            "معامل الارتباط",
+            "حساب الارتباط",
+            "إحصاء"
+          ],
+          "keywords_en": [
+            "Pearson correlation",
+            "correlation coefficient",
+            "calculate r",
+            "statistics"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 6,
+          "title": "الانحدار الخطي البسيط",
+          "title_en": "Simple Linear Regression",
+          "start_page": 37,
+          "end_page": 39,
+          "summary_ar": "إيجاد معادلة خط الانحدار الخطي البسيط لـ ص على س واستخدامها في التنبؤ.",
+          "summary_en": "Finding the simple linear regression line of y on x and using it for prediction.",
+          "key_ideas_ar": [
+            "معادلة خط الانحدار ص=أس+ب",
+            "حساب الميل والمقطع من البيانات",
+            "التنبؤ بقيمة ص لقيمة س معطاة"
+          ],
+          "key_ideas_en": [
+            "Regression line equation y=ax+b",
+            "Computing slope and intercept from data",
+            "Predicting y for a given x"
+          ],
+          "keywords_ar": [
+            "الانحدار الخطي",
+            "خط الانحدار",
+            "معادلة الانحدار",
+            "التنبؤ"
+          ],
+          "keywords_en": [
+            "linear regression",
+            "regression line",
+            "line of best fit",
+            "prediction"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 7,
+          "title": "مبدأ العد",
+          "title_en": "Counting Principle",
+          "start_page": 40,
+          "end_page": 41,
+          "summary_ar": "مبدأ العد الأساسي لحساب عدد طرق إجراء عملية تتم على عدة خطوات متتالية.",
+          "summary_en": "The fundamental counting principle for counting the ways to complete a multi-step process.",
+          "key_ideas_ar": [
+            "مبدأ العد الأساسي (الضرب)",
+            "عدّ النواتج الممكنة",
+            "استخدام الشجرة أو الجدول للعد"
+          ],
+          "key_ideas_en": [
+            "Fundamental (multiplication) counting principle",
+            "Counting possible outcomes",
+            "Using tree diagrams or tables"
+          ],
+          "keywords_ar": [
+            "مبدأ العد",
+            "عدد الطرق",
+            "مبدأ العد الأساسي",
+            "الاحتمالات"
+          ],
+          "keywords_en": [
+            "counting principle",
+            "number of ways",
+            "fundamental counting",
+            "outcomes"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 8,
+          "title": "التباديل",
+          "title_en": "Permutations",
+          "start_page": 42,
+          "end_page": 43,
+          "summary_ar": "التباديل: عدد طرق ترتيب عناصر مجموعة، ومفهوم المضروب وقانون ل(ن،ر).",
+          "summary_en": "Permutations: the number of ways to arrange items, factorial notation and the nPr formula.",
+          "key_ideas_ar": [
+            "مفهوم المضروب ن!",
+            "عدد تباديل ن عنصراً",
+            "تباديل ر عنصراً من ن"
+          ],
+          "key_ideas_en": [
+            "Factorial n!",
+            "Permutations of n items",
+            "Permutations of r items from n"
+          ],
+          "keywords_ar": [
+            "التباديل",
+            "المضروب",
+            "ترتيب العناصر",
+            "ل(ن،ر)"
+          ],
+          "keywords_en": [
+            "permutations",
+            "factorial",
+            "arrangements",
+            "nPr"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 9,
+          "title": "التوافيق",
+          "title_en": "Combinations",
+          "start_page": 44,
+          "end_page": 46,
+          "summary_ar": "التوافيق: عدد طرق اختيار عناصر من مجموعة دون اعتبار الترتيب، والفرق بينها وبين التباديل.",
+          "summary_en": "Combinations: the number of ways to choose items without regard to order, and how they differ from permutations.",
+          "key_ideas_ar": [
+            "قانون التوافيق",
+            "الفرق بين التباديل والتوافيق",
+            "حل مسائل اختيار حياتية"
+          ],
+          "key_ideas_en": [
+            "Combinations formula",
+            "Permutations vs combinations",
+            "Solving real-life selection problems"
+          ],
+          "keywords_ar": [
+            "التوافيق",
+            "عدد طرق الاختيار",
+            "ق(ن،ر)",
+            "توافيق وتباديل"
+          ],
+          "keywords_en": [
+            "combinations",
+            "choose",
+            "nCr",
+            "selection problems"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 46
+    },
+    {
+      "number": 3,
+      "title": null,
+      "title_en": null,
+      "start_page": 47,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "الزاوية في الوضع القياسي",
+          "title_en": "The Angle in Standard Position",
+          "start_page": 47,
+          "end_page": 50,
+          "summary_ar": "الزاوية في الوضع القياسي: ضلع الابتداء وضلع الانتهاء والزوايا الموجبة والسالبة والربع الذي تقع فيه.",
+          "summary_en": "Angles in standard position: initial and terminal sides, positive and negative angles, and quadrants.",
+          "key_ideas_ar": [
+            "ضلع الابتداء وضلع الانتهاء",
+            "الزاوية الموجبة والسالبة",
+            "تحديد ربع الزاوية",
+            "الزوايا المتكافئة"
+          ],
+          "key_ideas_en": [
+            "Initial and terminal sides",
+            "Positive and negative angles",
+            "Identifying the quadrant",
+            "Coterminal angles"
+          ],
+          "keywords_ar": [
+            "الزاوية في الوضع القياسي",
+            "ضلع الانتهاء",
+            "الأرباع",
+            "زاوية موجبة وسالبة"
+          ],
+          "keywords_en": [
+            "standard position angle",
+            "terminal side",
+            "quadrants",
+            "coterminal angles"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "قياس الزوايا",
+          "title_en": "Measuring Angles",
+          "start_page": 51,
+          "end_page": 53,
+          "summary_ar": "قياس الزوايا بالدرجات والراديان والتحويل بين الوحدتين.",
+          "summary_en": "Measuring angles in degrees and radians and converting between them.",
+          "key_ideas_ar": [
+            "القياس الستيني (الدرجة)",
+            "القياس الدائري (الراديان)",
+            "التحويل بين الدرجات والراديان"
+          ],
+          "key_ideas_en": [
+            "Degree measure",
+            "Radian measure",
+            "Converting degrees and radians"
+          ],
+          "keywords_ar": [
+            "قياس الزوايا",
+            "الراديان",
+            "الدرجات",
+            "التحويل من درجات إلى راديان"
+          ],
+          "keywords_en": [
+            "angle measure",
+            "radians",
+            "degrees",
+            "convert degrees to radians"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "الاقترانات المثلثية",
+          "title_en": "Trigonometric Functions",
+          "start_page": 54,
+          "end_page": 60,
+          "summary_ar": "الاقترانات المثلثية (جا، جتا، ظا) لأي زاوية باستخدام دائرة الوحدة، وإشاراتها في الأرباع.",
+          "summary_en": "Trigonometric functions (sin, cos, tan) of any angle using the unit circle, and their signs in each quadrant.",
+          "key_ideas_ar": [
+            "النسب المثلثية في المثلث القائم",
+            "تعريف جا وجتا وظا باستخدام دائرة الوحدة",
+            "إشارات الاقترانات في الأرباع",
+            "قيم الزوايا الخاصة"
+          ],
+          "key_ideas_en": [
+            "Trig ratios in a right triangle",
+            "Defining sin, cos, tan on the unit circle",
+            "Signs in each quadrant",
+            "Values of special angles"
+          ],
+          "keywords_ar": [
+            "الاقترانات المثلثية",
+            "جا جتا ظا",
+            "دائرة الوحدة",
+            "النسب المثلثية"
+          ],
+          "keywords_en": [
+            "trigonometric functions",
+            "sin cos tan",
+            "unit circle",
+            "trig ratios"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "تمثيل الاقترانات المثلثية بيانياً",
+          "title_en": "Graphing Trigonometric Functions",
+          "start_page": 61,
+          "end_page": 68,
+          "summary_ar": "تمثيل الاقترانات المثلثية جا س وجتا س بيانياً ودراسة الدورة والسعة.",
+          "summary_en": "Graphing sine and cosine functions and studying period and amplitude.",
+          "key_ideas_ar": [
+            "جدول قيم ورسم منحنى جا س",
+            "رسم منحنى جتا س",
+            "الدورة والسعة",
+            "المدى والقيم العظمى والصغرى"
+          ],
+          "key_ideas_en": [
+            "Table of values and graph of sin x",
+            "Graph of cos x",
+            "Period and amplitude",
+            "Range, maximum and minimum"
+          ],
+          "keywords_ar": [
+            "رسم جا س",
+            "منحنى جتا",
+            "تمثيل الاقترانات المثلثية",
+            "الدورة والسعة"
+          ],
+          "keywords_en": [
+            "graph of sine",
+            "cosine graph",
+            "period amplitude",
+            "trig graphs"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 68
+    },
+    {
+      "number": 4,
+      "title": null,
+      "title_en": null,
+      "start_page": 69,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "إنشاءات هندسية (1)",
+          "title_en": "Geometric Constructions (1)",
+          "start_page": 69,
+          "end_page": 72,
+          "summary_ar": "الإنشاءات الهندسية باستخدام المسطرة والفرجار فقط، مثل نقل القطع والزوايا وتنصيفها.",
+          "summary_en": "Geometric constructions using only a straightedge and compass, such as copying and bisecting segments and angles.",
+          "key_ideas_ar": [
+            "معنى الإنشاء الهندسي",
+            "تنصيف قطعة مستقيمة",
+            "تنصيف زاوية",
+            "إثبات صحة الإنشاء"
+          ],
+          "key_ideas_en": [
+            "What a geometric construction is",
+            "Bisecting a segment",
+            "Bisecting an angle",
+            "Proving a construction"
+          ],
+          "keywords_ar": [
+            "إنشاءات هندسية",
+            "الفرجار",
+            "تنصيف زاوية",
+            "منصف قطعة"
+          ],
+          "keywords_en": [
+            "geometric constructions",
+            "compass and straightedge",
+            "angle bisector",
+            "perpendicular bisector"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "إنشاءات هندسية (2)",
+          "title_en": "Geometric Constructions (2)",
+          "start_page": 73,
+          "end_page": 76,
+          "summary_ar": "إنشاءات هندسية أخرى: إقامة عمود على مستقيم من نقطة عليه أو خارجه، ورسم مستقيمات متوازية.",
+          "summary_en": "More constructions: drawing a perpendicular to a line from a point on or off it, and parallel lines.",
+          "key_ideas_ar": [
+            "إقامة عمود من نقطة على المستقيم",
+            "إسقاط عمود من نقطة خارج المستقيم",
+            "رسم مستقيم موازٍ"
+          ],
+          "key_ideas_en": [
+            "Perpendicular from a point on a line",
+            "Perpendicular from a point off a line",
+            "Constructing a parallel line"
+          ],
+          "keywords_ar": [
+            "إقامة عمود",
+            "إسقاط عمود",
+            "إنشاء هندسي",
+            "مستقيم مواز"
+          ],
+          "keywords_en": [
+            "construct perpendicular",
+            "drop a perpendicular",
+            "parallel line construction",
+            "compass"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "المثلث",
+          "title_en": "The Triangle",
+          "start_page": 77,
+          "end_page": 80,
+          "summary_ar": "رسم المثلثات (متساوي الساقين ومتساوي الأضلاع وغيرها) بالمسطرة والفرجار بمعلومية أطوال أو زوايا.",
+          "summary_en": "Constructing triangles (isosceles, equilateral, etc.) with compass and straightedge from given sides or angles.",
+          "key_ideas_ar": [
+            "رسم مثلث متساوي الساقين",
+            "رسم مثلث متساوي الأضلاع",
+            "رسم مثلث بمعلومية أضلاعه الثلاثة"
+          ],
+          "key_ideas_en": [
+            "Constructing an isosceles triangle",
+            "Constructing an equilateral triangle",
+            "Constructing a triangle from three sides"
+          ],
+          "keywords_ar": [
+            "رسم مثلث",
+            "مثلث متساوي الساقين",
+            "مثلث متساوي الأضلاع",
+            "إنشاء المثلث"
+          ],
+          "keywords_en": [
+            "construct triangle",
+            "isosceles triangle",
+            "equilateral triangle",
+            "triangle construction"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "تكافؤ الأشكال الهندسية",
+          "title_en": "Equivalence of Geometric Shapes (Equal Area)",
+          "start_page": 81,
+          "end_page": 85,
+          "summary_ar": "الأشكال الهندسية المتكافئة: أشكال مختلفة لها المساحة نفسها، وحساب مساحات المربع والمستطيل والمثلث ومتوازي الأضلاع.",
+          "summary_en": "Equivalent figures: different shapes with equal area, and computing areas of squares, rectangles, triangles and parallelograms.",
+          "key_ideas_ar": [
+            "حساب مساحات الأشكال الأساسية",
+            "مفهوم تكافؤ الأشكال (تساوي المساحة)",
+            "تحويل شكل إلى شكل مكافئ"
+          ],
+          "key_ideas_en": [
+            "Areas of basic shapes",
+            "Meaning of equivalent (equal-area) figures",
+            "Transforming a shape into an equivalent one"
+          ],
+          "keywords_ar": [
+            "تكافؤ الأشكال",
+            "تساوي المساحات",
+            "مساحة متوازي الأضلاع",
+            "مساحة المثلث"
+          ],
+          "keywords_en": [
+            "equivalent figures",
+            "equal area",
+            "area of parallelogram",
+            "area of triangle"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "الأسهم",
+          "title_en": "Shares (Stocks)",
+          "start_page": 86,
+          "end_page": 90,
+          "summary_ar": "الأسهم: معنى السهم وقيمته الاسمية والسوقية وحساب الأرباح والعوائد.",
+          "summary_en": "Shares: what a share is, its nominal and market value, and calculating profits and returns.",
+          "key_ideas_ar": [
+            "تعريف السهم",
+            "القيمة الاسمية والقيمة السوقية",
+            "حساب ربح الأسهم"
+          ],
+          "key_ideas_en": [
+            "Definition of a share",
+            "Nominal vs market value",
+            "Calculating share profits"
+          ],
+          "keywords_ar": [
+            "الأسهم",
+            "القيمة الاسمية للسهم",
+            "أرباح الأسهم",
+            "الشركة المساهمة"
+          ],
+          "keywords_en": [
+            "shares",
+            "stocks",
+            "nominal value",
+            "dividends"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 90
+    }
+  ]
+}

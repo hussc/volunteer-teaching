@@ -1,0 +1,670 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 12,
+  "track": "ريادة الأعمال",
+  "section": "الثاني عشر - ريادة الأعمال",
+  "subject": "الرياضيات",
+  "subject_en": "Mathematics",
+  "language": "ar",
+  "book_title": "الرياضيات - الصف الثاني عشر (الريادي والفندقي والاقتصاد المنزلي والزراعي) - الرزمة التعليمية",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/storage/app/gaza/subjects/12b/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA%20%D8%B1%D9%8A%D8%A7%D8%AF%D9%8A%20%D9%A1%D9%A2%20%D8%BA%D8%B2%D8%A9%20%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9.pdf",
+  "pdf": "gaza/الثاني عشر - ريادة الأعمال/05 الرياضيات.pdf",
+  "page_count": 85,
+  "same_book_as": [],
+  "notes": "Lessons are unnumbered; no units. The TOC marks a \"second term\" (الفترة الثانية) starting at العلامة المعيارية (PDF page 43). TOC says items printed in red are excluded for the hotel, home economics and agricultural streams (colour not recoverable from text, so which lessons is unknown). Shared by the entrepreneurship, hotel, home economics and agricultural streams. PDF page = printed page + 2.",
+  "units": [
+    {
+      "number": null,
+      "title": null,
+      "title_en": null,
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": null,
+          "title": "المصفوفة",
+          "title_en": "Matrices",
+          "start_page": 4,
+          "end_page": 6,
+          "summary_ar": "تعريف المصفوفة كترتيب مستطيل من الأعداد في صفوف وأعمدة، وتحديد رتبتها ومدخلاتها.",
+          "summary_en": "Definition of a matrix as a rectangular array of numbers in rows and columns, and finding its order and entries.",
+          "key_ideas_ar": [
+            "تعريف المصفوفة",
+            "رتبة المصفوفة م × ن",
+            "تحديد موقع المدخلات"
+          ],
+          "key_ideas_en": [
+            "Definition of a matrix",
+            "Order of a matrix (m × n)",
+            "Locating entries"
+          ],
+          "keywords_ar": [
+            "المصفوفة",
+            "رتبة المصفوفة",
+            "صفوف وأعمدة",
+            "مصفوفات"
+          ],
+          "keywords_en": [
+            "matrix",
+            "order of a matrix",
+            "rows and columns",
+            "matrices"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "جمع المصفوفات وطرحها",
+          "title_en": "Adding and subtracting matrices",
+          "start_page": 7,
+          "end_page": 10,
+          "summary_ar": "جمع المصفوفات وطرحها بجمع أو طرح المدخلات المتناظرة لمصفوفتين من الرتبة نفسها.",
+          "summary_en": "Adding and subtracting matrices by adding or subtracting corresponding entries of two matrices of the same order.",
+          "key_ideas_ar": [
+            "شرط جمع المصفوفات وطرحها: نفس الرتبة",
+            "جمع المدخلات المتناظرة",
+            "رتبة الناتج"
+          ],
+          "key_ideas_en": [
+            "Condition: same order",
+            "Adding corresponding entries",
+            "Order of the result"
+          ],
+          "keywords_ar": [
+            "جمع المصفوفات",
+            "طرح المصفوفات",
+            "مصفوفات"
+          ],
+          "keywords_en": [
+            "matrix addition",
+            "matrix subtraction",
+            "matrices"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "ضرب المصفوفات",
+          "title_en": "Matrix multiplication",
+          "start_page": 11,
+          "end_page": 13,
+          "summary_ar": "ضرب مصفوفتين عندما يساوي عدد أعمدة الأولى عدد صفوف الثانية، وتحديد رتبة الناتج.",
+          "summary_en": "Multiplying two matrices when the columns of the first equal the rows of the second, and finding the order of the product.",
+          "key_ideas_ar": [
+            "شرط ضرب المصفوفتين",
+            "حساب مدخلات حاصل الضرب",
+            "رتبة مصفوفة الناتج"
+          ],
+          "key_ideas_en": [
+            "Condition for multiplying matrices",
+            "Computing product entries",
+            "Order of the product matrix"
+          ],
+          "keywords_ar": [
+            "ضرب المصفوفات",
+            "مصفوفات",
+            "رتبة الناتج"
+          ],
+          "keywords_en": [
+            "matrix multiplication",
+            "matrices",
+            "product of matrices"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "المحددات",
+          "title_en": "Determinants",
+          "start_page": 14,
+          "end_page": 15,
+          "summary_ar": "حساب محدد المصفوفة المربعة من الرتبة الثانية.",
+          "summary_en": "Calculating the determinant of a 2×2 square matrix.",
+          "key_ideas_ar": [
+            "تعريف المحدد ورمزه",
+            "حساب محدد مصفوفة 2×2"
+          ],
+          "key_ideas_en": [
+            "Definition and notation of the determinant",
+            "Computing a 2×2 determinant"
+          ],
+          "keywords_ar": [
+            "المحددات",
+            "محدد المصفوفة",
+            "مصفوفة 2×2"
+          ],
+          "keywords_en": [
+            "determinant",
+            "2x2 matrix",
+            "matrices"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "النظير الضربي للمصفوفة المربعة",
+          "title_en": "Inverse of a square matrix",
+          "start_page": 16,
+          "end_page": 18,
+          "summary_ar": "إيجاد النظير الضربي لمصفوفة مربعة من الرتبة الثانية والتحقق منه باستخدام مصفوفة الوحدة.",
+          "summary_en": "Finding the multiplicative inverse of a 2×2 matrix and checking it with the identity matrix.",
+          "key_ideas_ar": [
+            "تعريف النظير الضربي",
+            "المصفوفة المحايدة (مصفوفة الوحدة)",
+            "إيجاد النظير باستخدام المحدد"
+          ],
+          "key_ideas_en": [
+            "Definition of the inverse matrix",
+            "The identity matrix",
+            "Finding the inverse using the determinant"
+          ],
+          "keywords_ar": [
+            "النظير الضربي",
+            "معكوس المصفوفة",
+            "مصفوفة الوحدة"
+          ],
+          "keywords_en": [
+            "inverse matrix",
+            "identity matrix",
+            "matrix inverse"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "حل أنظمة المعادلات الخطية باستخدام المصفوفات",
+          "title_en": "Solving systems of linear equations using matrices",
+          "start_page": 19,
+          "end_page": 21,
+          "summary_ar": "حل نظام من معادلتين خطيتين باستخدام المصفوفات، مثل طريقة النظير الضربي.",
+          "summary_en": "Solving a system of two linear equations using matrices, such as the inverse-matrix method.",
+          "key_ideas_ar": [
+            "كتابة النظام على صورة معادلة مصفوفية",
+            "الحل باستخدام النظير الضربي",
+            "التحقق من الحل"
+          ],
+          "key_ideas_en": [
+            "Writing the system as a matrix equation",
+            "Solving with the inverse matrix",
+            "Checking the solution"
+          ],
+          "keywords_ar": [
+            "حل المعادلات بالمصفوفات",
+            "نظام معادلات خطية",
+            "النظير الضربي"
+          ],
+          "keywords_en": [
+            "solving equations with matrices",
+            "system of linear equations",
+            "inverse method"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "متوسط التغير",
+          "title_en": "Average rate of change",
+          "start_page": 22,
+          "end_page": 23,
+          "summary_ar": "حساب التغير في س والتغير في ص ومتوسط التغير لاقتران عندما تتغير س من قيمة إلى أخرى.",
+          "summary_en": "Finding the change in x, the change in y and the average rate of change of a function as x changes.",
+          "key_ideas_ar": [
+            "التغير في س (دلتا س)",
+            "التغير في ص (دلتا ص)",
+            "متوسط التغير = دلتا ص ÷ دلتا س"
+          ],
+          "key_ideas_en": [
+            "Change in x (delta x)",
+            "Change in y (delta y)",
+            "Average rate of change = Δy/Δx"
+          ],
+          "keywords_ar": [
+            "متوسط التغير",
+            "دلتا س",
+            "معدل التغير"
+          ],
+          "keywords_en": [
+            "average rate of change",
+            "delta x",
+            "rate of change"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "مفهوم المشتقة الأولى",
+          "title_en": "The concept of the first derivative",
+          "start_page": 24,
+          "end_page": 26,
+          "summary_ar": "مفهوم المشتقة الأولى لاقتران عند نقطة وإيجادها باستخدام التعريف (النهاية).",
+          "summary_en": "The concept of the first derivative of a function at a point and finding it using the limit definition.",
+          "key_ideas_ar": [
+            "تعريف المشتقة الأولى عند نقطة",
+            "رموز المشتقة",
+            "إيجاد المشتقة بالتعريف"
+          ],
+          "key_ideas_en": [
+            "Definition of the derivative at a point",
+            "Derivative notation",
+            "Finding the derivative from the definition"
+          ],
+          "keywords_ar": [
+            "المشتقة الأولى",
+            "تعريف المشتقة",
+            "التفاضل"
+          ],
+          "keywords_en": [
+            "first derivative",
+            "definition of derivative",
+            "differentiation"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "قواعد الاشتقاق",
+          "title_en": "Differentiation rules",
+          "start_page": 27,
+          "end_page": 35,
+          "summary_ar": "قواعد الاشتقاق مثل مشتقة الثابت ومشتقة س أس ن لإيجاد المشتقة الأولى بسرعة.",
+          "summary_en": "Differentiation rules such as the derivative of a constant and of x to the power n, to find derivatives quickly.",
+          "key_ideas_ar": [
+            "مشتقة الاقتران الثابت",
+            "مشتقة س^ن",
+            "مشتقة المجموع والفرق ومضاعفات الاقتران"
+          ],
+          "key_ideas_en": [
+            "Derivative of a constant",
+            "Derivative of x^n",
+            "Derivative of sums, differences and multiples"
+          ],
+          "keywords_ar": [
+            "قواعد الاشتقاق",
+            "المشتقة",
+            "قاعدة القوة",
+            "تفاضل"
+          ],
+          "keywords_en": [
+            "differentiation rules",
+            "power rule",
+            "derivative",
+            "calculus"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "قاعدة السلسلة (مشتقة الاقتران المركب)",
+          "title_en": "Chain rule (derivative of a composite function)",
+          "start_page": 36,
+          "end_page": 38,
+          "summary_ar": "إيجاد مشتقة الاقتران المركب باستخدام قاعدة السلسلة.",
+          "summary_en": "Finding the derivative of a composite function using the chain rule.",
+          "key_ideas_ar": [
+            "الاقتران المركب (ق∘هـ)(س)",
+            "قاعدة السلسلة",
+            "تطبيقات على قاعدة السلسلة"
+          ],
+          "key_ideas_en": [
+            "Composite function (f∘g)(x)",
+            "The chain rule",
+            "Applying the chain rule"
+          ],
+          "keywords_ar": [
+            "قاعدة السلسلة",
+            "الاقتران المركب",
+            "مشتقة"
+          ],
+          "keywords_en": [
+            "chain rule",
+            "composite function",
+            "derivative"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "القيم القصوى",
+          "title_en": "Extreme values",
+          "start_page": 39,
+          "end_page": 42,
+          "summary_ar": "إيجاد القيم العظمى والصغرى المحلية لاقترانات كثيرة الحدود باستخدام المشتقة.",
+          "summary_en": "Finding local maximum and minimum values of polynomial functions using the derivative.",
+          "key_ideas_ar": [
+            "تعريف القيمة العظمى والصغرى المحلية",
+            "النقاط الحرجة",
+            "استخدام إشارة المشتقة لتحديد نوع القيمة"
+          ],
+          "key_ideas_en": [
+            "Local maximum and minimum",
+            "Critical points",
+            "Using the sign of the derivative"
+          ],
+          "keywords_ar": [
+            "القيم القصوى",
+            "قيمة عظمى",
+            "قيمة صغرى",
+            "النقاط الحرجة"
+          ],
+          "keywords_en": [
+            "extreme values",
+            "maximum",
+            "minimum",
+            "critical points"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "العلامة المعيارية",
+          "title_en": "Standard score",
+          "start_page": 43,
+          "end_page": 45,
+          "summary_ar": "حساب العلامة المعيارية لمقارنة تحصيل الطالب في مواد مختلفة باستخدام الوسط والانحراف المعياري.",
+          "summary_en": "Calculating the standard score (z-score) to compare a student's performance across subjects using mean and standard deviation.",
+          "key_ideas_ar": [
+            "مفهوم العلامة المعيارية",
+            "قانون العلامة المعيارية",
+            "المقارنة بين علامات مختلفة"
+          ],
+          "key_ideas_en": [
+            "What a standard score is",
+            "Standard score formula",
+            "Comparing different marks"
+          ],
+          "keywords_ar": [
+            "العلامة المعيارية",
+            "الانحراف المعياري",
+            "الوسط الحسابي",
+            "إحصاء"
+          ],
+          "keywords_en": [
+            "standard score",
+            "z-score",
+            "standard deviation",
+            "statistics"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "التوزيع الطبيعي المعياري",
+          "title_en": "Standard normal distribution",
+          "start_page": 46,
+          "end_page": 54,
+          "summary_ar": "التوزيع الطبيعي وشكله الجرسي، والتوزيع الطبيعي المعياري واستخدام جدوله لإيجاد الاحتمالات والنسب.",
+          "summary_en": "The bell-shaped normal distribution, the standard normal distribution and using its table to find probabilities and percentages.",
+          "key_ideas_ar": [
+            "خصائص التوزيع الطبيعي",
+            "التوزيع الطبيعي المعياري",
+            "استخدام جدول التوزيع الطبيعي"
+          ],
+          "key_ideas_en": [
+            "Properties of the normal distribution",
+            "The standard normal distribution",
+            "Using the normal table"
+          ],
+          "keywords_ar": [
+            "التوزيع الطبيعي",
+            "المنحنى الجرسي",
+            "جدول التوزيع الطبيعي",
+            "احتمالات"
+          ],
+          "keywords_en": [
+            "normal distribution",
+            "bell curve",
+            "z table",
+            "probability"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "التكامل غير المحدود",
+          "title_en": "Indefinite integral",
+          "start_page": 55,
+          "end_page": 56,
+          "summary_ar": "التكامل غير المحدود كعملية عكسية للاشتقاق لإيجاد الاقتران الأصلي.",
+          "summary_en": "The indefinite integral as the reverse of differentiation, to find the original function (antiderivative).",
+          "key_ideas_ar": [
+            "الاقتران الأصلي",
+            "التكامل عكس الاشتقاق",
+            "ثابت التكامل جـ"
+          ],
+          "key_ideas_en": [
+            "The antiderivative",
+            "Integration reverses differentiation",
+            "Constant of integration C"
+          ],
+          "keywords_ar": [
+            "التكامل غير المحدود",
+            "الاقتران الأصلي",
+            "تكامل"
+          ],
+          "keywords_en": [
+            "indefinite integral",
+            "antiderivative",
+            "integration"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "قواعد التكامل غير المحدود",
+          "title_en": "Rules of indefinite integration",
+          "start_page": 57,
+          "end_page": 61,
+          "summary_ar": "قواعد إيجاد التكامل غير المحدود للاقترانات كثيرة الحدود.",
+          "summary_en": "Rules for finding indefinite integrals of polynomial functions.",
+          "key_ideas_ar": [
+            "تكامل الثابت",
+            "تكامل س^ن",
+            "تكامل المجموع والفرق"
+          ],
+          "key_ideas_en": [
+            "Integral of a constant",
+            "Integral of x^n",
+            "Integral of sums and differences"
+          ],
+          "keywords_ar": [
+            "قواعد التكامل",
+            "التكامل غير المحدود",
+            "تكامل"
+          ],
+          "keywords_en": [
+            "integration rules",
+            "indefinite integral",
+            "power rule integration"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "التكامل المحدود",
+          "title_en": "Definite integral",
+          "start_page": 62,
+          "end_page": 64,
+          "summary_ar": "حساب التكامل المحدود بين حدين باستخدام الاقتران الأصلي.",
+          "summary_en": "Evaluating a definite integral between two limits using the antiderivative.",
+          "key_ideas_ar": [
+            "تعريف التكامل المحدود",
+            "الحد العلوي والحد السفلي",
+            "حساب قيمة التكامل = ق(ب) − ق(أ)"
+          ],
+          "key_ideas_en": [
+            "Definition of the definite integral",
+            "Upper and lower limits",
+            "Value = F(b) − F(a)"
+          ],
+          "keywords_ar": [
+            "التكامل المحدود",
+            "حدود التكامل",
+            "تكامل"
+          ],
+          "keywords_en": [
+            "definite integral",
+            "limits of integration",
+            "integration"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "خصائص التكامل المحدود",
+          "title_en": "Properties of the definite integral",
+          "start_page": 65,
+          "end_page": 68,
+          "summary_ar": "خصائص التكامل المحدود واستخدامها في تبسيط حساب التكاملات.",
+          "summary_en": "Properties of the definite integral and using them to simplify calculations.",
+          "key_ideas_ar": [
+            "التكامل عندما يتساوى الحدان",
+            "تبديل حدود التكامل",
+            "تجزئة فترة التكامل"
+          ],
+          "key_ideas_en": [
+            "Integral with equal limits",
+            "Swapping the limits",
+            "Splitting the interval"
+          ],
+          "keywords_ar": [
+            "خصائص التكامل المحدود",
+            "التكامل المحدود",
+            "تكامل"
+          ],
+          "keywords_en": [
+            "properties of definite integral",
+            "definite integral",
+            "integration"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "التكامل بالتعويض",
+          "title_en": "Integration by substitution",
+          "start_page": 69,
+          "end_page": 71,
+          "summary_ar": "إيجاد تكامل بعض الاقترانات بطريقة التعويض.",
+          "summary_en": "Integrating certain functions using the substitution method.",
+          "key_ideas_ar": [
+            "متى نستخدم التعويض",
+            "اختيار المتغير الجديد",
+            "إيجاد التكامل ثم الرجوع للمتغير الأصلي"
+          ],
+          "key_ideas_en": [
+            "When to use substitution",
+            "Choosing the new variable",
+            "Integrating then substituting back"
+          ],
+          "keywords_ar": [
+            "التكامل بالتعويض",
+            "تكامل",
+            "طرق التكامل"
+          ],
+          "keywords_en": [
+            "integration by substitution",
+            "u-substitution",
+            "integration"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "تطبيقات على التكامل المحدود (إيجاد المساحات)",
+          "title_en": "Applications of the definite integral (areas)",
+          "start_page": 72,
+          "end_page": 74,
+          "summary_ar": "استخدام التكامل المحدود لإيجاد مساحة المنطقة المحصورة بين منحنى اقتران ومحور السينات.",
+          "summary_en": "Using the definite integral to find the area between a function's curve and the x-axis.",
+          "key_ideas_ar": [
+            "المساحة تحت منحنى اقتران موجب",
+            "تحديد حدود المنطقة",
+            "حساب المساحة بالتكامل"
+          ],
+          "key_ideas_en": [
+            "Area under a positive function",
+            "Finding the region's limits",
+            "Computing area with integration"
+          ],
+          "keywords_ar": [
+            "المساحة تحت المنحنى",
+            "تطبيقات التكامل",
+            "التكامل المحدود"
+          ],
+          "keywords_en": [
+            "area under curve",
+            "applications of integration",
+            "definite integral"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الفائدة",
+          "title_en": "Interest",
+          "start_page": 75,
+          "end_page": 79,
+          "summary_ar": "مفهوم الفائدة على الإيداع والقرض في البنوك ونسبة الفائدة وحساب الفائدة.",
+          "summary_en": "The concept of interest on bank deposits and loans, the interest rate and calculating interest.",
+          "key_ideas_ar": [
+            "مفهوم الفائدة ونسبة الفائدة",
+            "الفائدة على الإيداع والقرض",
+            "حساب الفائدة والمبلغ الكلي"
+          ],
+          "key_ideas_en": [
+            "What interest and interest rate are",
+            "Interest on deposits and loans",
+            "Calculating interest and total amount"
+          ],
+          "keywords_ar": [
+            "الفائدة",
+            "الفائدة البسيطة",
+            "نسبة الفائدة",
+            "البنوك"
+          ],
+          "keywords_en": [
+            "interest",
+            "simple interest",
+            "interest rate",
+            "banks"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "الفائدة المركبة",
+          "title_en": "Compound interest",
+          "start_page": 80,
+          "end_page": 85,
+          "summary_ar": "حساب الفائدة المركبة ومقارنتها بالفائدة البسيطة عند استثمار مبلغ في البنك لعدة سنوات.",
+          "summary_en": "Calculating compound interest and comparing it with simple interest when investing money in a bank for several years.",
+          "key_ideas_ar": [
+            "مفهوم الفائدة المركبة",
+            "حساب جملة المبلغ بعد عدة سنوات",
+            "المقارنة بين الفائدة البسيطة والمركبة"
+          ],
+          "key_ideas_en": [
+            "What compound interest is",
+            "Total amount after several years",
+            "Comparing simple and compound interest"
+          ],
+          "keywords_ar": [
+            "الفائدة المركبة",
+            "استثمار",
+            "البنوك",
+            "رياضيات مالية"
+          ],
+          "keywords_en": [
+            "compound interest",
+            "investment",
+            "banks",
+            "financial math"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 85
+    }
+  ]
+}

@@ -1,0 +1,686 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 5,
+  "track": null,
+  "section": "الصف الخامس",
+  "subject": "الرياضيات",
+  "subject_en": "Mathematics",
+  "language": "ar",
+  "book_title": "الرياضيات - الصف الخامس - الرزم التعليمية",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/m/4072",
+  "pdf": "gaza/الصف الخامس/03 الرياضيات.pdf",
+  "page_count": 88,
+  "same_book_as": [],
+  "notes": "No units: single sequence of 22 numbered lessons (TOC on page 2; printed page + 2 = PDF page, verified against lesson headings).",
+  "units": [
+    {
+      "number": null,
+      "title": null,
+      "title_en": null,
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "العدد الأولي",
+          "title_en": "Prime numbers",
+          "start_page": 4,
+          "end_page": 6,
+          "summary_ar": "العدد الأولي: العدد الذي له عاملان فقط هما 1 والعدد نفسه، والتمييز بينه وبين العدد غير الأولي.",
+          "summary_en": "Prime numbers: numbers with exactly two factors, 1 and themselves, and telling them apart from composite numbers.",
+          "key_ideas_ar": [
+            "إيجاد عوامل العدد",
+            "تعريف العدد الأولي",
+            "العدد غير الأولي"
+          ],
+          "key_ideas_en": [
+            "Finding factors",
+            "Definition of a prime",
+            "Composite numbers"
+          ],
+          "keywords_ar": [
+            "العدد الأولي",
+            "الأعداد الأولية",
+            "عوامل العدد"
+          ],
+          "keywords_en": [
+            "prime numbers",
+            "factors",
+            "composite numbers"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "التحليل إلى العوامل الأولية",
+          "title_en": "Prime factorization",
+          "start_page": 7,
+          "end_page": 8,
+          "summary_ar": "تحليل العدد إلى عوامله الأولية باستخدام شجرة العوامل أو القسمة المتكررة.",
+          "summary_en": "Prime factorisation using a factor tree or repeated division.",
+          "key_ideas_ar": [
+            "شجرة العوامل",
+            "القسمة المتكررة",
+            "كتابة العدد كحاصل ضرب عوامل أولية"
+          ],
+          "key_ideas_en": [
+            "Factor tree",
+            "Repeated division",
+            "Writing a number as a product of primes"
+          ],
+          "keywords_ar": [
+            "التحليل إلى العوامل الأولية",
+            "شجرة العوامل",
+            "العوامل الأولية"
+          ],
+          "keywords_en": [
+            "prime factorization",
+            "factor tree",
+            "prime factors"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "العامل المشترك الأكبر",
+          "title_en": "Greatest common factor",
+          "start_page": 9,
+          "end_page": 10,
+          "summary_ar": "إيجاد العامل المشترك الأكبر (ع.م.أ) لعددين بسرد العوامل أو بالتحليل.",
+          "summary_en": "Finding the greatest common factor (GCF) of two numbers by listing factors or by factorisation.",
+          "key_ideas_ar": [
+            "العوامل المشتركة",
+            "إيجاد ع.م.أ",
+            "مسائل حياتية"
+          ],
+          "key_ideas_en": [
+            "Common factors",
+            "Finding the GCF",
+            "Word problems"
+          ],
+          "keywords_ar": [
+            "العامل المشترك الأكبر",
+            "ع.م.أ",
+            "عوامل مشتركة"
+          ],
+          "keywords_en": [
+            "greatest common factor",
+            "GCF",
+            "HCF"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "المضاعف المشترك الأصغر",
+          "title_en": "Least common multiple",
+          "start_page": 11,
+          "end_page": 13,
+          "summary_ar": "إيجاد المضاعف المشترك الأصغر (م.م.أ) لعددين بسرد المضاعفات أو بالتحليل.",
+          "summary_en": "Finding the least common multiple (LCM) of two numbers by listing multiples or by factorisation.",
+          "key_ideas_ar": [
+            "المضاعفات المشتركة",
+            "إيجاد م.م.أ",
+            "مسائل حياتية"
+          ],
+          "key_ideas_en": [
+            "Common multiples",
+            "Finding the LCM",
+            "Word problems"
+          ],
+          "keywords_ar": [
+            "المضاعف المشترك الأصغر",
+            "م.م.أ",
+            "المضاعفات"
+          ],
+          "keywords_en": [
+            "least common multiple",
+            "LCM",
+            "multiples"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "ضرب الكسور العادية",
+          "title_en": "Multiplying fractions",
+          "start_page": 14,
+          "end_page": 16,
+          "summary_ar": "ضرب الكسور العادية: ضرب البسط في البسط والمقام في المقام، وضرب كسر في عدد صحيح.",
+          "summary_en": "Multiplying fractions: numerator times numerator and denominator times denominator, and multiplying a fraction by a whole number.",
+          "key_ideas_ar": [
+            "ضرب كسر في عدد صحيح",
+            "ضرب كسر في كسر",
+            "التبسيط"
+          ],
+          "key_ideas_en": [
+            "Fraction × whole number",
+            "Fraction × fraction",
+            "Simplifying"
+          ],
+          "keywords_ar": [
+            "ضرب الكسور",
+            "الكسور العادية",
+            "ضرب كسر في كسر"
+          ],
+          "keywords_en": [
+            "multiplying fractions",
+            "fractions",
+            "fraction times fraction"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 6,
+          "title": "قسمة الكسور العادية",
+          "title_en": "Dividing fractions",
+          "start_page": 17,
+          "end_page": 19,
+          "summary_ar": "قسمة الكسور العادية بالضرب في مقلوب المقسوم عليه.",
+          "summary_en": "Dividing fractions by multiplying by the reciprocal of the divisor.",
+          "key_ideas_ar": [
+            "مقلوب الكسر",
+            "القسمة = الضرب في المقلوب",
+            "قسمة عدد صحيح على كسر"
+          ],
+          "key_ideas_en": [
+            "Reciprocal",
+            "Divide = multiply by the reciprocal",
+            "Whole number ÷ fraction"
+          ],
+          "keywords_ar": [
+            "قسمة الكسور",
+            "مقلوب الكسر",
+            "الكسور العادية"
+          ],
+          "keywords_en": [
+            "dividing fractions",
+            "reciprocal",
+            "fractions"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 7,
+          "title": "ضرب الكسور العشرية",
+          "title_en": "Multiplying decimal fractions",
+          "start_page": 20,
+          "end_page": 22,
+          "summary_ar": "ضرب الكسور العشرية في 10 و100 و1000 وفي عدد صحيح.",
+          "summary_en": "Multiplying decimals by 10, 100 and 1000 and by a whole number.",
+          "key_ideas_ar": [
+            "الضرب في 10 و100 و1000",
+            "نقل الفاصلة العشرية",
+            "ضرب كسر عشري في عدد صحيح"
+          ],
+          "key_ideas_en": [
+            "Multiplying by 10, 100, 1000",
+            "Moving the decimal point",
+            "Decimal × whole number"
+          ],
+          "keywords_ar": [
+            "ضرب الكسور العشرية",
+            "الفاصلة العشرية",
+            "الضرب في 10"
+          ],
+          "keywords_en": [
+            "multiplying decimals",
+            "decimal point",
+            "multiply by 10"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 8,
+          "title": "قسمة الكسور العشرية",
+          "title_en": "Dividing decimal fractions",
+          "start_page": 23,
+          "end_page": 29,
+          "summary_ar": "قسمة الكسور العشرية على 10 و100 و1000 وتحريك الفاصلة.",
+          "summary_en": "Dividing decimals by 10, 100 and 1000 and moving the decimal point.",
+          "key_ideas_ar": [
+            "القسمة على 10 و100 و1000",
+            "تحريك الفاصلة لليسار"
+          ],
+          "key_ideas_en": [
+            "Dividing by 10, 100, 1000",
+            "Moving the decimal point left"
+          ],
+          "keywords_ar": [
+            "قسمة الكسور العشرية",
+            "القسمة على 100",
+            "الفاصلة العشرية"
+          ],
+          "keywords_en": [
+            "dividing decimals",
+            "divide by 100",
+            "decimal point"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 9,
+          "title": "أنواع المثلثات",
+          "title_en": "Types of triangles",
+          "start_page": 30,
+          "end_page": 32,
+          "summary_ar": "أنواع المثلثات حسب الزوايا: حاد الزوايا وقائم الزاوية ومنفرج الزاوية، وحسب الأضلاع.",
+          "summary_en": "Types of triangles by angles (acute, right, obtuse) and by sides.",
+          "key_ideas_ar": [
+            "المثلث حاد الزوايا",
+            "قائم ومنفرج الزاوية",
+            "تصنيف المثلثات حسب الأضلاع"
+          ],
+          "key_ideas_en": [
+            "Acute triangle",
+            "Right and obtuse triangles",
+            "Classifying by sides"
+          ],
+          "keywords_ar": [
+            "أنواع المثلثات",
+            "مثلث قائم",
+            "مثلث منفرج",
+            "مثلث متساوي الأضلاع"
+          ],
+          "keywords_en": [
+            "types of triangles",
+            "right triangle",
+            "obtuse triangle",
+            "equilateral"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 10,
+          "title": "وحدات المساحة",
+          "title_en": "Units of area",
+          "start_page": 33,
+          "end_page": 34,
+          "summary_ar": "وحدات المساحة: الوحدة المربعة والسنتيمتر المربع، وإيجاد المساحة بالعد.",
+          "summary_en": "Units of area: square units and square centimetres, and finding area by counting.",
+          "key_ideas_ar": [
+            "الوحدة المربعة",
+            "السنتيمتر المربع",
+            "إيجاد المساحة بالعد"
+          ],
+          "key_ideas_en": [
+            "Square unit",
+            "Square centimetre",
+            "Finding area by counting"
+          ],
+          "keywords_ar": [
+            "وحدات المساحة",
+            "سم مربع",
+            "المساحة"
+          ],
+          "keywords_en": [
+            "units of area",
+            "square centimetre",
+            "area"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 11,
+          "title": "مساحة المستطيل والمربع",
+          "title_en": "Area of the rectangle and square",
+          "start_page": 35,
+          "end_page": 38,
+          "summary_ar": "قانون مساحة المستطيل (الطول × العرض) ومساحة المربع (الضلع × الضلع).",
+          "summary_en": "Area of a rectangle (length × width) and a square (side × side).",
+          "key_ideas_ar": [
+            "مساحة المستطيل",
+            "مساحة المربع",
+            "مسائل حياتية"
+          ],
+          "key_ideas_en": [
+            "Area of a rectangle",
+            "Area of a square",
+            "Word problems"
+          ],
+          "keywords_ar": [
+            "مساحة المستطيل",
+            "مساحة المربع",
+            "قانون المساحة"
+          ],
+          "keywords_en": [
+            "area of rectangle",
+            "area of square",
+            "area formula"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 12,
+          "title": "الجداول التكرارية",
+          "title_en": "Frequency tables",
+          "start_page": 39,
+          "end_page": 42,
+          "summary_ar": "تنظيم البيانات في جداول تكرارية باستخدام الإشارات وحساب التكرار.",
+          "summary_en": "Organising data in frequency tables using tally marks and counting frequency.",
+          "key_ideas_ar": [
+            "إشارات العد",
+            "الجدول التكراري",
+            "قراءة الجدول"
+          ],
+          "key_ideas_en": [
+            "Tally marks",
+            "Frequency table",
+            "Reading the table"
+          ],
+          "keywords_ar": [
+            "الجداول التكرارية",
+            "التكرار",
+            "إشارات العد"
+          ],
+          "keywords_en": [
+            "frequency table",
+            "tally marks",
+            "frequency"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 13,
+          "title": "تمثيل البيانات بالأعمدة والخطوط",
+          "title_en": "Bar and line graphs",
+          "start_page": 43,
+          "end_page": 51,
+          "summary_ar": "تمثيل البيانات بالأعمدة البيانية والخطوط وقراءتها وتفسيرها.",
+          "summary_en": "Representing data with bar graphs and line graphs, reading and interpreting them.",
+          "key_ideas_ar": [
+            "التمثيل بالأعمدة",
+            "التمثيل بالخطوط",
+            "قراءة التمثيل"
+          ],
+          "key_ideas_en": [
+            "Bar graphs",
+            "Line graphs",
+            "Reading graphs"
+          ],
+          "keywords_ar": [
+            "تمثيل البيانات بالأعمدة",
+            "التمثيل بالخطوط",
+            "الإحصاء"
+          ],
+          "keywords_en": [
+            "bar graph",
+            "line graph",
+            "data representation"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 14,
+          "title": "ضرب الكسور والأعداد الكسرية",
+          "title_en": "Multiplying fractions and mixed numbers",
+          "start_page": 52,
+          "end_page": 56,
+          "summary_ar": "ضرب الكسور والأعداد الكسرية بتحويل العدد الكسري إلى كسر غير فعلي.",
+          "summary_en": "Multiplying fractions and mixed numbers by converting mixed numbers to improper fractions.",
+          "key_ideas_ar": [
+            "تحويل العدد الكسري لكسر غير فعلي",
+            "ضرب عدد كسري في عدد أو كسر"
+          ],
+          "key_ideas_en": [
+            "Mixed to improper fraction",
+            "Multiplying mixed numbers"
+          ],
+          "keywords_ar": [
+            "الأعداد الكسرية",
+            "ضرب الأعداد الكسرية",
+            "كسر غير فعلي"
+          ],
+          "keywords_en": [
+            "mixed numbers",
+            "multiplying mixed numbers",
+            "improper fraction"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 15,
+          "title": "قسمة الأعداد الكسرية",
+          "title_en": "Dividing mixed numbers",
+          "start_page": 57,
+          "end_page": 60,
+          "summary_ar": "قسمة الأعداد الكسرية بتحويلها لكسور غير فعلية والضرب في المقلوب.",
+          "summary_en": "Dividing mixed numbers by converting to improper fractions and multiplying by the reciprocal.",
+          "key_ideas_ar": [
+            "التحويل إلى كسر غير فعلي",
+            "الضرب في المقلوب",
+            "مسائل حياتية"
+          ],
+          "key_ideas_en": [
+            "Converting to improper fractions",
+            "Multiplying by the reciprocal",
+            "Word problems"
+          ],
+          "keywords_ar": [
+            "قسمة الأعداد الكسرية",
+            "الأعداد الكسرية",
+            "مقلوب"
+          ],
+          "keywords_en": [
+            "dividing mixed numbers",
+            "mixed numbers",
+            "reciprocal"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 16,
+          "title": "ضرب الأعداد العشرية",
+          "title_en": "Multiplying decimals",
+          "start_page": 61,
+          "end_page": 66,
+          "summary_ar": "ضرب الأعداد العشرية في أعداد صحيحة وفي أعداد عشرية أخرى وتحديد موضع الفاصلة.",
+          "summary_en": "Multiplying decimals by whole numbers and by other decimals, and placing the decimal point.",
+          "key_ideas_ar": [
+            "ضرب عشري في صحيح",
+            "ضرب عشري في عشري",
+            "عدد المنازل العشرية في الناتج"
+          ],
+          "key_ideas_en": [
+            "Decimal × whole number",
+            "Decimal × decimal",
+            "Decimal places in the answer"
+          ],
+          "keywords_ar": [
+            "ضرب الأعداد العشرية",
+            "الكسور العشرية",
+            "الفاصلة"
+          ],
+          "keywords_en": [
+            "multiplying decimals",
+            "decimals",
+            "decimal places"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 17,
+          "title": "قسمة الأعداد العشرية",
+          "title_en": "Dividing decimals",
+          "start_page": 67,
+          "end_page": 75,
+          "summary_ar": "قسمة عدد عشري على عدد صحيح وعلى عدد عشري.",
+          "summary_en": "Dividing a decimal by a whole number and by another decimal.",
+          "key_ideas_ar": [
+            "قسمة عشري على صحيح",
+            "قسمة عشري على عشري",
+            "مسائل حياتية"
+          ],
+          "key_ideas_en": [
+            "Decimal ÷ whole number",
+            "Decimal ÷ decimal",
+            "Word problems"
+          ],
+          "keywords_ar": [
+            "قسمة الأعداد العشرية",
+            "القسمة",
+            "الكسور العشرية"
+          ],
+          "keywords_en": [
+            "dividing decimals",
+            "decimal division",
+            "decimals"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 18,
+          "title": "الأشكال الرباعية",
+          "title_en": "Quadrilaterals",
+          "start_page": 76,
+          "end_page": 77,
+          "summary_ar": "الشكل الرباعي وعناصره، ومجموع قياسات زواياه 360° بتقسيمه بقطر إلى مثلثين.",
+          "summary_en": "Quadrilaterals and their parts, and the sum of their angles (360°) by splitting them into two triangles with a diagonal.",
+          "key_ideas_ar": [
+            "تعريف الشكل الرباعي",
+            "القطر",
+            "مجموع الزوايا 360°"
+          ],
+          "key_ideas_en": [
+            "What a quadrilateral is",
+            "Diagonal",
+            "Angle sum 360°"
+          ],
+          "keywords_ar": [
+            "الشكل الرباعي",
+            "زوايا الشكل الرباعي",
+            "الأشكال الرباعية"
+          ],
+          "keywords_en": [
+            "quadrilateral",
+            "angle sum",
+            "diagonal"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 19,
+          "title": "المستطيل والمربع",
+          "title_en": "The rectangle and the square",
+          "start_page": 78,
+          "end_page": 80,
+          "summary_ar": "خصائص المستطيل والمربع وحساب محيطيهما.",
+          "summary_en": "Properties of rectangles and squares and calculating their perimeters.",
+          "key_ideas_ar": [
+            "خصائص المستطيل",
+            "خصائص المربع",
+            "محيط المستطيل والمربع"
+          ],
+          "key_ideas_en": [
+            "Rectangle properties",
+            "Square properties",
+            "Perimeter of rectangle and square"
+          ],
+          "keywords_ar": [
+            "المستطيل",
+            "المربع",
+            "محيط المستطيل"
+          ],
+          "keywords_en": [
+            "rectangle",
+            "square",
+            "perimeter"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 20,
+          "title": "المعين",
+          "title_en": "The rhombus",
+          "start_page": 81,
+          "end_page": 83,
+          "summary_ar": "المعين وخصائصه: أضلاع متساوية وزوايا متقابلة متساوية، والفرق بينه وبين المربع.",
+          "summary_en": "The rhombus and its properties: equal sides and equal opposite angles, and how it differs from a square.",
+          "key_ideas_ar": [
+            "خصائص المعين",
+            "قياس الأضلاع والزوايا",
+            "المقارنة بالمربع"
+          ],
+          "key_ideas_en": [
+            "Rhombus properties",
+            "Measuring sides and angles",
+            "Comparing with a square"
+          ],
+          "keywords_ar": [
+            "المعين",
+            "خصائص المعين",
+            "الأشكال الرباعية"
+          ],
+          "keywords_en": [
+            "rhombus",
+            "rhombus properties",
+            "quadrilaterals"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 21,
+          "title": "حجم متوازي المستطيلات والمكعب",
+          "title_en": "Volume of the cuboid and cube",
+          "start_page": 84,
+          "end_page": 85,
+          "summary_ar": "حجم متوازي المستطيلات (الطول × العرض × الارتفاع) وحجم المكعب.",
+          "summary_en": "Volume of a cuboid (length × width × height) and of a cube.",
+          "key_ideas_ar": [
+            "مفهوم الحجم",
+            "قانون حجم متوازي المستطيلات",
+            "حجم المكعب"
+          ],
+          "key_ideas_en": [
+            "What volume is",
+            "Cuboid volume formula",
+            "Cube volume"
+          ],
+          "keywords_ar": [
+            "حجم متوازي المستطيلات",
+            "حجم المكعب",
+            "الحجم"
+          ],
+          "keywords_en": [
+            "volume of cuboid",
+            "volume of cube",
+            "volume"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 22,
+          "title": "وحدات القياس",
+          "title_en": "Units of measurement",
+          "start_page": 86,
+          "end_page": 88,
+          "summary_ar": "التحويل بين وحدات قياس الطول والكتلة وغيرها، مثل كم إلى م وم إلى سم.",
+          "summary_en": "Converting between units of length, mass and others, like km to m and m to cm.",
+          "key_ideas_ar": [
+            "وحدات الطول والتحويل بينها",
+            "وحدات الكتلة",
+            "الضرب والقسمة في التحويل"
+          ],
+          "key_ideas_en": [
+            "Length units and converting",
+            "Mass units",
+            "Multiplying and dividing to convert"
+          ],
+          "keywords_ar": [
+            "تحويل الوحدات",
+            "وحدات القياس",
+            "كيلومتر متر"
+          ],
+          "keywords_en": [
+            "unit conversion",
+            "units of measurement",
+            "km to m"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 88
+    }
+  ]
+}

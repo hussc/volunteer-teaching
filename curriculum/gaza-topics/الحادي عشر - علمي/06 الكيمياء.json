@@ -1,0 +1,909 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 11,
+  "track": "علمي",
+  "section": "الحادي عشر - علمي",
+  "subject": "الكيمياء",
+  "subject_en": "Chemistry",
+  "language": "ar",
+  "book_title": "الكيمياء ١١ - العلمي والزراعي - الرزمة التعليمية",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/m/4106",
+  "pdf": "gaza/الحادي عشر - علمي/06 الكيمياء.pdf",
+  "page_count": 98,
+  "same_book_as": [],
+  "notes": "Grade 11 scientific and agricultural streams. The book numbers lessons as 'lesson.unit' (e.g. 2.3 = lesson 2 of unit 3). Unit 2 has two chapters (Solutions: lessons 1-4; Thermochemistry: 5-6); unit 3 has two chapters (Reaction Rate: 1-3; Chemical Equilibrium: 4-7); unit 4 has no printed unit title and three parts (Hydrocarbons: 1-2; Functional Groups: 3-7; Oxidation-Reduction: 8-9), so its title here is composed from those parts. Self-tests (أختبر نفسي) and self-assessments (تقييم ذاتي) at the end of each chapter/unit.",
+  "units": [
+    {
+      "number": 1,
+      "title": "الروابط الكيميائية",
+      "title_en": "Chemical Bonds",
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "الروابط الكيميائية وأنواعها",
+          "title_en": "Chemical Bonds and Their Types",
+          "start_page": 4,
+          "end_page": 4,
+          "summary_ar": "سبب ارتباط الذرات ببعضها للوصول إلى تركيب إلكتروني مستقر، وأنواع الروابط الكيميائية الأولية والثانوية.",
+          "summary_en": "Why atoms bond to reach a stable electron arrangement, and the main types of chemical bonds.",
+          "key_ideas_ar": [
+            "استقرار الغازات النبيلة",
+            "هدف تكوين الروابط",
+            "تصنيف الروابط إلى أولية وثانوية"
+          ],
+          "key_ideas_en": [
+            "Stability of noble gases",
+            "Why atoms form bonds",
+            "Primary vs secondary bonds"
+          ],
+          "keywords_ar": [
+            "الروابط الكيميائية",
+            "أنواع الروابط",
+            "الاستقرار الإلكتروني",
+            "الغازات النبيلة"
+          ],
+          "keywords_en": [
+            "chemical bonds",
+            "types of bonds",
+            "noble gases",
+            "electron stability"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "الروابط الأولية",
+          "title_en": "Primary Bonds",
+          "start_page": 5,
+          "end_page": 10,
+          "summary_ar": "الروابط الأولية: الأيونية والتساهمية والفلزية، ورمز لويس للذرات والأيونات.",
+          "summary_en": "Primary bonds: ionic, covalent and metallic, and Lewis symbols for atoms and ions.",
+          "key_ideas_ar": [
+            "رسم رمز لويس للذرات والأيونات",
+            "الرابطة الأيونية وانتقال الإلكترونات",
+            "الرابطة التساهمية ومشاركة الإلكترونات",
+            "الرابطة الفلزية"
+          ],
+          "key_ideas_en": [
+            "Drawing Lewis symbols",
+            "Ionic bonds by electron transfer",
+            "Covalent bonds by sharing electrons",
+            "Metallic bonds"
+          ],
+          "keywords_ar": [
+            "الرابطة الأيونية",
+            "الرابطة التساهمية",
+            "الرابطة الفلزية",
+            "رمز لويس"
+          ],
+          "keywords_en": [
+            "ionic bond",
+            "covalent bond",
+            "metallic bond",
+            "Lewis symbol"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "الكهروسالبية وقطبية الرابطة",
+          "title_en": "Electronegativity and Bond Polarity",
+          "start_page": 11,
+          "end_page": 12,
+          "summary_ar": "الكهروسالبية وأثرها في توزيع إلكترونات الرابطة، والتمييز بين الروابط القطبية وغير القطبية.",
+          "summary_en": "Electronegativity and how it shifts bonding electrons, distinguishing polar from non-polar bonds.",
+          "key_ideas_ar": [
+            "مفهوم الكهروسالبية",
+            "الرابطة التساهمية القطبية وغير القطبية",
+            "استخدام فرق الكهروسالبية لتحديد نوع الرابطة",
+            "التعبير عن القطبية بسهم"
+          ],
+          "key_ideas_en": [
+            "What electronegativity is",
+            "Polar vs non-polar covalent bonds",
+            "Using electronegativity difference to classify bonds",
+            "Showing polarity with an arrow"
+          ],
+          "keywords_ar": [
+            "الكهروسالبية",
+            "قطبية الرابطة",
+            "رابطة قطبية",
+            "فرق الكهروسالبية"
+          ],
+          "keywords_en": [
+            "electronegativity",
+            "bond polarity",
+            "polar bond",
+            "non-polar bond"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "أشكال الجزيئات",
+          "title_en": "Molecular Geometry",
+          "start_page": 13,
+          "end_page": 20,
+          "summary_ar": "تحديد الأشكال الهندسية للجزيئات باستخدام نظرية تنافر أزواج الإلكترونات، وقطبية الجزيء.",
+          "summary_en": "Predicting molecular shapes using electron-pair repulsion (VSEPR) and determining molecular polarity.",
+          "key_ideas_ar": [
+            "نظرية تنافر أزواج إلكترونات التكافؤ",
+            "الأشكال: خطي، مثلث مستو، رباعي الأوجه، هرمي، منحنٍ",
+            "أثر الأزواج غير الرابطة في الشكل",
+            "قطبية الجزيئات"
+          ],
+          "key_ideas_en": [
+            "VSEPR theory",
+            "Linear, trigonal planar, tetrahedral, pyramidal, bent shapes",
+            "Effect of lone pairs",
+            "Molecular polarity"
+          ],
+          "keywords_ar": [
+            "أشكال الجزيئات",
+            "نظرية التنافر",
+            "الشكل الهندسي للجزيء",
+            "قطبية الجزيء"
+          ],
+          "keywords_en": [
+            "molecular geometry",
+            "VSEPR",
+            "molecule shape",
+            "molecular polarity"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 20
+    },
+    {
+      "number": 2,
+      "title": "المحاليل والكيمياء الحرارية",
+      "title_en": "Solutions and Thermochemistry",
+      "start_page": 21,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "أنواع المحاليل",
+          "title_en": "Types of Solutions",
+          "start_page": 21,
+          "end_page": 21,
+          "summary_ar": "المحاليل كمخاليط متجانسة، ومكوناتها (المذيب والمذاب) وأنواعها حسب الحالة الفيزيائية.",
+          "summary_en": "Solutions as homogeneous mixtures, their components (solvent and solute) and types by physical state.",
+          "key_ideas_ar": [
+            "المخلوط المتجانس وغير المتجانس",
+            "المذيب والمذاب",
+            "أنواع المحاليل حسب حالة المادة"
+          ],
+          "key_ideas_en": [
+            "Homogeneous vs heterogeneous mixtures",
+            "Solvent and solute",
+            "Types of solutions by state"
+          ],
+          "keywords_ar": [
+            "أنواع المحاليل",
+            "المذيب والمذاب",
+            "المخاليط",
+            "محلول متجانس"
+          ],
+          "keywords_en": [
+            "types of solutions",
+            "solvent solute",
+            "mixtures",
+            "homogeneous"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "الذائبية",
+          "title_en": "Solubility",
+          "start_page": 22,
+          "end_page": 22,
+          "summary_ar": "الذائبية والمحاليل المشبعة وغير المشبعة وفوق المشبعة، والعوامل المؤثرة في الذائبية.",
+          "summary_en": "Solubility, saturated, unsaturated and supersaturated solutions, and factors affecting solubility.",
+          "key_ideas_ar": [
+            "المحلول المشبع وغير المشبع وفوق المشبع",
+            "تعريف الذائبية",
+            "أثر درجة الحرارة والضغط في الذائبية"
+          ],
+          "key_ideas_en": [
+            "Saturated, unsaturated and supersaturated solutions",
+            "Definition of solubility",
+            "Effect of temperature and pressure"
+          ],
+          "keywords_ar": [
+            "الذائبية",
+            "محلول مشبع",
+            "منحنى الذائبية",
+            "العوامل المؤثرة في الذوبان"
+          ],
+          "keywords_en": [
+            "solubility",
+            "saturated solution",
+            "solubility curve",
+            "factors affecting solubility"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "طرق التعبير عن تركيز المحاليل",
+          "title_en": "Ways of Expressing Solution Concentration",
+          "start_page": 23,
+          "end_page": 26,
+          "summary_ar": "طرق التعبير الكمي عن تركيز المحاليل مثل النسبة المئوية والمولارية والمولالية.",
+          "summary_en": "Quantitative ways to express solution concentration such as percentage, molarity and molality.",
+          "key_ideas_ar": [
+            "النسبة المئوية بالكتلة والحجم",
+            "المولارية (مول/لتر)",
+            "المولالية",
+            "حل مسائل التركيز"
+          ],
+          "key_ideas_en": [
+            "Mass and volume percentage",
+            "Molarity (mol/L)",
+            "Molality",
+            "Solving concentration problems"
+          ],
+          "keywords_ar": [
+            "تركيز المحاليل",
+            "المولارية",
+            "المولالية",
+            "النسبة المئوية الكتلية"
+          ],
+          "keywords_en": [
+            "solution concentration",
+            "molarity",
+            "molality",
+            "percent by mass"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "التخفيف",
+          "title_en": "Dilution",
+          "start_page": 27,
+          "end_page": 30,
+          "summary_ar": "تخفيف المحاليل بإضافة المذيب وحساب التركيز الجديد باستخدام علاقة التخفيف.",
+          "summary_en": "Diluting solutions by adding solvent and calculating the new concentration with the dilution equation.",
+          "key_ideas_ar": [
+            "مفهوم التخفيف",
+            "ثبات عدد مولات المذاب",
+            "قانون التخفيف ت1×ح1 = ت2×ح2"
+          ],
+          "key_ideas_en": [
+            "What dilution means",
+            "Moles of solute stay constant",
+            "Dilution equation M1V1 = M2V2"
+          ],
+          "keywords_ar": [
+            "التخفيف",
+            "قانون التخفيف",
+            "تخفيف المحاليل",
+            "حساب التركيز"
+          ],
+          "keywords_en": [
+            "dilution",
+            "M1V1=M2V2",
+            "diluting solutions",
+            "concentration calculation"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "مفاهيم أساسية في الكيمياء الحرارية",
+          "title_en": "Basic Concepts in Thermochemistry",
+          "start_page": 31,
+          "end_page": 31,
+          "summary_ar": "مفاهيم أساسية في الكيمياء الحرارية: النظام والمحيط والطاقة والحرارة ودرجة الحرارة.",
+          "summary_en": "Basic thermochemistry concepts: system, surroundings, energy, heat and temperature.",
+          "key_ideas_ar": [
+            "النظام والمحيط",
+            "الفرق بين الحرارة ودرجة الحرارة",
+            "تغيرات الطاقة المصاحبة للتفاعلات"
+          ],
+          "key_ideas_en": [
+            "System and surroundings",
+            "Heat vs temperature",
+            "Energy changes in reactions"
+          ],
+          "keywords_ar": [
+            "الكيمياء الحرارية",
+            "النظام والمحيط",
+            "الحرارة",
+            "الطاقة"
+          ],
+          "keywords_en": [
+            "thermochemistry",
+            "system and surroundings",
+            "heat",
+            "energy"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 6,
+          "title": "أنواع الأنظمة الحرارية",
+          "title_en": "Types of Thermal Systems",
+          "start_page": 32,
+          "end_page": 34,
+          "summary_ar": "أنواع الأنظمة الحرارية (المفتوح والمغلق والمعزول) حسب تبادل المادة والطاقة مع المحيط.",
+          "summary_en": "Types of thermal systems (open, closed, isolated) based on exchange of matter and energy with surroundings.",
+          "key_ideas_ar": [
+            "النظام المفتوح",
+            "النظام المغلق",
+            "النظام المعزول",
+            "التفاعلات الماصة والطاردة للحرارة"
+          ],
+          "key_ideas_en": [
+            "Open system",
+            "Closed system",
+            "Isolated system",
+            "Endothermic and exothermic changes"
+          ],
+          "keywords_ar": [
+            "الأنظمة الحرارية",
+            "نظام مفتوح",
+            "نظام معزول",
+            "نظام مغلق"
+          ],
+          "keywords_en": [
+            "thermal systems",
+            "open system",
+            "isolated system",
+            "closed system"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 34
+    },
+    {
+      "number": 3,
+      "title": "سرعة التفاعل والاتزان الكيميائي",
+      "title_en": "Reaction Rate and Chemical Equilibrium",
+      "start_page": 35,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "مفهوم معدل سرعة التفاعل",
+          "title_en": "Concept of Reaction Rate",
+          "start_page": 35,
+          "end_page": 40,
+          "summary_ar": "مفهوم معدل سرعة التفاعل الكيميائي وحسابه من تغير تراكيز المواد المتفاعلة أو الناتجة مع الزمن.",
+          "summary_en": "The rate of a chemical reaction and calculating it from changes in reactant or product concentrations over time.",
+          "key_ideas_ar": [
+            "تعريف معدل سرعة التفاعل",
+            "معدل استهلاك المتفاعلات ومعدل تكون النواتج",
+            "ربط المعدلات بمعاملات المعادلة الموزونة"
+          ],
+          "key_ideas_en": [
+            "Definition of reaction rate",
+            "Rate of consumption and formation",
+            "Relating rates to balanced-equation coefficients"
+          ],
+          "keywords_ar": [
+            "سرعة التفاعل",
+            "معدل التفاعل",
+            "حساب سرعة التفاعل",
+            "معدل الاستهلاك"
+          ],
+          "keywords_en": [
+            "reaction rate",
+            "rate of reaction",
+            "calculate rate",
+            "rate of consumption"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "نظرية التصادم",
+          "title_en": "Collision Theory",
+          "start_page": 41,
+          "end_page": 41,
+          "summary_ar": "نظرية التصادم: شروط التصادم الفعال وطاقة التنشيط لتكوين النواتج.",
+          "summary_en": "Collision theory: conditions for effective collisions and activation energy.",
+          "key_ideas_ar": [
+            "التصادم الفعال",
+            "الاتجاه المناسب للتصادم",
+            "طاقة التنشيط",
+            "المعقد المنشط"
+          ],
+          "key_ideas_en": [
+            "Effective collisions",
+            "Correct orientation",
+            "Activation energy",
+            "Activated complex"
+          ],
+          "keywords_ar": [
+            "نظرية التصادم",
+            "طاقة التنشيط",
+            "التصادم الفعال",
+            "المعقد المنشط"
+          ],
+          "keywords_en": [
+            "collision theory",
+            "activation energy",
+            "effective collision",
+            "activated complex"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "العوامل المؤثرة في سرعة التفاعل الكيميائي",
+          "title_en": "Factors Affecting Reaction Rate",
+          "start_page": 42,
+          "end_page": 46,
+          "summary_ar": "العوامل المؤثرة في سرعة التفاعل: طبيعة المواد والتركيز ودرجة الحرارة ومساحة السطح والعوامل المساعدة.",
+          "summary_en": "Factors affecting reaction rate: nature of reactants, concentration, temperature, surface area and catalysts.",
+          "key_ideas_ar": [
+            "أثر التركيز",
+            "أثر درجة الحرارة",
+            "أثر مساحة السطح",
+            "دور العامل المساعد"
+          ],
+          "key_ideas_en": [
+            "Effect of concentration",
+            "Effect of temperature",
+            "Effect of surface area",
+            "Role of catalysts"
+          ],
+          "keywords_ar": [
+            "العوامل المؤثرة في سرعة التفاعل",
+            "العامل المساعد",
+            "درجة الحرارة",
+            "مساحة السطح"
+          ],
+          "keywords_en": [
+            "factors affecting reaction rate",
+            "catalyst",
+            "temperature effect",
+            "surface area"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "مفهوم الاتزان الكيميائي",
+          "title_en": "Concept of Chemical Equilibrium",
+          "start_page": 47,
+          "end_page": 49,
+          "summary_ar": "الاتزان الكيميائي في التفاعلات المنعكسة: تساوي سرعتي التفاعل الأمامي والعكسي.",
+          "summary_en": "Chemical equilibrium in reversible reactions: forward and reverse rates become equal.",
+          "key_ideas_ar": [
+            "التفاعلات المنعكسة",
+            "الاتزان الديناميكي",
+            "ثبات التراكيز عند الاتزان"
+          ],
+          "key_ideas_en": [
+            "Reversible reactions",
+            "Dynamic equilibrium",
+            "Constant concentrations at equilibrium"
+          ],
+          "keywords_ar": [
+            "الاتزان الكيميائي",
+            "تفاعل منعكس",
+            "الاتزان الديناميكي",
+            "التفاعل الأمامي والعكسي"
+          ],
+          "keywords_en": [
+            "chemical equilibrium",
+            "reversible reaction",
+            "dynamic equilibrium",
+            "forward reverse rate"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "ثابت الاتزان",
+          "title_en": "Equilibrium Constant",
+          "start_page": 50,
+          "end_page": 51,
+          "summary_ar": "ثابت الاتزان Kc وكتابة تعبيره للتفاعلات المتزنة وتفسير قيمته.",
+          "summary_en": "The equilibrium constant Kc, writing its expression for equilibrium reactions and interpreting its value.",
+          "key_ideas_ar": [
+            "كتابة تعبير ثابت الاتزان",
+            "استبعاد المواد الصلبة والسائلة النقية",
+            "دلالة قيمة ثابت الاتزان"
+          ],
+          "key_ideas_en": [
+            "Writing the Kc expression",
+            "Excluding pure solids and liquids",
+            "Meaning of large or small Kc"
+          ],
+          "keywords_ar": [
+            "ثابت الاتزان",
+            "Kc",
+            "تعبير ثابت الاتزان",
+            "قانون الاتزان"
+          ],
+          "keywords_en": [
+            "equilibrium constant",
+            "Kc",
+            "equilibrium expression",
+            "law of mass action"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 6,
+          "title": "العوامل المؤثرة في الاتزان الكيميائي",
+          "title_en": "Factors Affecting Chemical Equilibrium",
+          "start_page": 52,
+          "end_page": 56,
+          "summary_ar": "العوامل المؤثرة في الاتزان الكيميائي ومبدأ لوتشاتلييه: التركيز والضغط ودرجة الحرارة.",
+          "summary_en": "Factors affecting equilibrium and Le Chatelier's principle: concentration, pressure and temperature.",
+          "key_ideas_ar": [
+            "مبدأ لوتشاتلييه",
+            "أثر تغيير التركيز",
+            "أثر الضغط",
+            "أثر درجة الحرارة"
+          ],
+          "key_ideas_en": [
+            "Le Chatelier's principle",
+            "Effect of concentration changes",
+            "Effect of pressure",
+            "Effect of temperature"
+          ],
+          "keywords_ar": [
+            "مبدأ لوتشاتلييه",
+            "العوامل المؤثرة في الاتزان",
+            "إزاحة الاتزان",
+            "الاتزان الكيميائي"
+          ],
+          "keywords_en": [
+            "Le Chatelier",
+            "factors affecting equilibrium",
+            "equilibrium shift",
+            "pressure effect"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 7,
+          "title": "حسابات الاتزان الكيميائي",
+          "title_en": "Chemical Equilibrium Calculations",
+          "start_page": 57,
+          "end_page": 62,
+          "summary_ar": "حسابات الاتزان الكيميائي: إيجاد ثابت الاتزان أو التراكيز عند الاتزان باستخدام جدول التغير.",
+          "summary_en": "Equilibrium calculations: finding Kc or equilibrium concentrations using a change (ICE) table.",
+          "key_ideas_ar": [
+            "حساب ثابت الاتزان من التراكيز",
+            "استخدام جدول التراكيز الابتدائية والتغير والاتزان",
+            "حساب التراكيز عند الاتزان"
+          ],
+          "key_ideas_en": [
+            "Calculating Kc from concentrations",
+            "Using initial-change-equilibrium tables",
+            "Finding equilibrium concentrations"
+          ],
+          "keywords_ar": [
+            "حسابات الاتزان",
+            "حساب ثابت الاتزان",
+            "جدول الاتزان",
+            "تراكيز الاتزان"
+          ],
+          "keywords_en": [
+            "equilibrium calculations",
+            "calculate Kc",
+            "ICE table",
+            "equilibrium concentrations"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 62
+    },
+    {
+      "number": 4,
+      "title": "الهيدروكربونات والمجموعات الوظيفية والتأكسد والاختزال",
+      "title_en": "Hydrocarbons, Functional Groups, and Oxidation-Reduction",
+      "start_page": 63,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "الهيدروكربونات الأليفاتية",
+          "title_en": "Aliphatic Hydrocarbons",
+          "start_page": 63,
+          "end_page": 64,
+          "summary_ar": "الهيدروكربونات الأليفاتية: الألكانات والألكينات والألكاينات وصيغها العامة.",
+          "summary_en": "Aliphatic hydrocarbons: alkanes, alkenes and alkynes and their general formulas.",
+          "key_ideas_ar": [
+            "الهيدروكربونات المشبعة وغير المشبعة",
+            "الصيغة العامة للألكانات والألكينات والألكاينات",
+            "نوع الروابط بين ذرات الكربون"
+          ],
+          "key_ideas_en": [
+            "Saturated vs unsaturated hydrocarbons",
+            "General formulas of alkanes, alkenes, alkynes",
+            "Types of carbon-carbon bonds"
+          ],
+          "keywords_ar": [
+            "الهيدروكربونات",
+            "الألكانات",
+            "الألكينات",
+            "الألكاينات"
+          ],
+          "keywords_en": [
+            "hydrocarbons",
+            "alkanes",
+            "alkenes",
+            "alkynes"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "التسمية النظامية للهيدروكربونات الأليفاتية حسب نظام الأيوباك",
+          "title_en": "IUPAC Nomenclature of Aliphatic Hydrocarbons",
+          "start_page": 65,
+          "end_page": 75,
+          "summary_ar": "التسمية النظامية للألكانات والألكينات والألكاينات حسب نظام الأيوباك.",
+          "summary_en": "Systematic IUPAC naming of alkanes, alkenes and alkynes.",
+          "key_ideas_ar": [
+            "اختيار أطول سلسلة كربونية",
+            "ترقيم السلسلة وتحديد التفرعات",
+            "تسمية الروابط الثنائية والثلاثية",
+            "كتابة الصيغة من الاسم"
+          ],
+          "key_ideas_en": [
+            "Choosing the longest carbon chain",
+            "Numbering the chain and naming branches",
+            "Naming double and triple bonds",
+            "Drawing a structure from its name"
+          ],
+          "keywords_ar": [
+            "تسمية الأيوباك",
+            "التسمية النظامية",
+            "تسمية الألكانات",
+            "تسمية المركبات العضوية"
+          ],
+          "keywords_en": [
+            "IUPAC naming",
+            "nomenclature",
+            "naming alkanes",
+            "organic naming"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "تصنيف المركبات العضوية",
+          "title_en": "Classification of Organic Compounds",
+          "start_page": 76,
+          "end_page": 77,
+          "summary_ar": "تصنيف المركبات العضوية حسب المجموعات الوظيفية التي تحدد خواصها.",
+          "summary_en": "Classifying organic compounds by functional groups that determine their properties.",
+          "key_ideas_ar": [
+            "مفهوم المجموعة الوظيفية",
+            "عائلات المركبات العضوية",
+            "التعرف على المجموعة الوظيفية في صيغة"
+          ],
+          "key_ideas_en": [
+            "What a functional group is",
+            "Families of organic compounds",
+            "Identifying functional groups in formulas"
+          ],
+          "keywords_ar": [
+            "المجموعات الوظيفية",
+            "تصنيف المركبات العضوية",
+            "الكيمياء العضوية",
+            "العائلات العضوية"
+          ],
+          "keywords_en": [
+            "functional groups",
+            "classification of organic compounds",
+            "organic chemistry",
+            "organic families"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "الهاليدات",
+          "title_en": "Halides",
+          "start_page": 78,
+          "end_page": 79,
+          "summary_ar": "الهاليدات العضوية: مركبات حلت فيها ذرة هالوجين محل ذرة هيدروجين، وتسميتها واستخداماتها.",
+          "summary_en": "Organic halides: compounds where a halogen replaces a hydrogen atom, their naming and uses.",
+          "key_ideas_ar": [
+            "تعريف الهاليدات العضوية",
+            "تسمية الهاليدات",
+            "أمثلة واستخدامات"
+          ],
+          "key_ideas_en": [
+            "Definition of organic halides",
+            "Naming halides",
+            "Examples and uses"
+          ],
+          "keywords_ar": [
+            "الهاليدات",
+            "هاليدات الألكيل",
+            "الهالوجينات",
+            "تسمية الهاليدات"
+          ],
+          "keywords_en": [
+            "halides",
+            "alkyl halides",
+            "halogens",
+            "naming haloalkanes"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "الكحولات",
+          "title_en": "Alcohols",
+          "start_page": 80,
+          "end_page": 81,
+          "summary_ar": "الكحولات: صيغتها العامة ومجموعة الهيدروكسيل وتسميتها واستخدامات الإيثانول.",
+          "summary_en": "Alcohols: general formula, the hydroxyl group, naming and uses of ethanol.",
+          "key_ideas_ar": [
+            "مجموعة الهيدروكسيل -OH",
+            "الصيغة العامة للكحولات",
+            "تسمية الكحولات",
+            "استخدامات الإيثانول"
+          ],
+          "key_ideas_en": [
+            "The hydroxyl group -OH",
+            "General formula of alcohols",
+            "Naming alcohols",
+            "Uses of ethanol"
+          ],
+          "keywords_ar": [
+            "الكحولات",
+            "الإيثانول",
+            "مجموعة الهيدروكسيل",
+            "تسمية الكحولات"
+          ],
+          "keywords_en": [
+            "alcohols",
+            "ethanol",
+            "hydroxyl group",
+            "naming alcohols"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 6,
+          "title": "الألدهيدات والكيتونات",
+          "title_en": "Aldehydes and Ketones",
+          "start_page": 82,
+          "end_page": 82,
+          "summary_ar": "الألدهيدات والكيتونات: مركبات تحتوي على مجموعة الكربونيل، والتمييز بينها وتسميتها.",
+          "summary_en": "Aldehydes and ketones: compounds containing the carbonyl group, telling them apart and naming them.",
+          "key_ideas_ar": [
+            "مجموعة الكربونيل C=O",
+            "الفرق بين الألدهيد والكيتون",
+            "تسمية الألدهيدات والكيتونات"
+          ],
+          "key_ideas_en": [
+            "The carbonyl group C=O",
+            "Aldehyde vs ketone",
+            "Naming aldehydes and ketones"
+          ],
+          "keywords_ar": [
+            "الألدهيدات",
+            "الكيتونات",
+            "مجموعة الكربونيل",
+            "تسمية الكيتونات"
+          ],
+          "keywords_en": [
+            "aldehydes",
+            "ketones",
+            "carbonyl group",
+            "naming ketones"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 7,
+          "title": "الحموض الكربوكسيلية",
+          "title_en": "Carboxylic Acids",
+          "start_page": 83,
+          "end_page": 86,
+          "summary_ar": "الحموض الكربوكسيلية: مجموعة الكربوكسيل وتسميتها وبعض خواصها.",
+          "summary_en": "Carboxylic acids: the carboxyl group, naming and some properties.",
+          "key_ideas_ar": [
+            "مجموعة الكربوكسيل -COOH",
+            "تسمية الحموض الكربوكسيلية",
+            "خواص واستخدامات"
+          ],
+          "key_ideas_en": [
+            "The carboxyl group -COOH",
+            "Naming carboxylic acids",
+            "Properties and uses"
+          ],
+          "keywords_ar": [
+            "الحموض الكربوكسيلية",
+            "مجموعة الكربوكسيل",
+            "حمض الإيثانويك",
+            "الأحماض العضوية"
+          ],
+          "keywords_en": [
+            "carboxylic acids",
+            "carboxyl group",
+            "acetic acid",
+            "organic acids"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 8,
+          "title": "مفهوم التأكسد والاختزال",
+          "title_en": "Oxidation-Reduction Concept",
+          "start_page": 87,
+          "end_page": 88,
+          "summary_ar": "تطور مفهوم التأكسد والاختزال من اكتساب الأكسجين وفقده إلى فقد الإلكترونات واكتسابها.",
+          "summary_en": "How the concept of oxidation and reduction developed from oxygen gain/loss to electron loss/gain.",
+          "key_ideas_ar": [
+            "التأكسد والاختزال بدلالة الأكسجين",
+            "التأكسد فقد إلكترونات والاختزال كسبها",
+            "أنصاف تفاعلات التأكسد والاختزال"
+          ],
+          "key_ideas_en": [
+            "Oxidation/reduction in terms of oxygen",
+            "Oxidation is electron loss, reduction is gain",
+            "Oxidation and reduction half-reactions"
+          ],
+          "keywords_ar": [
+            "التأكسد والاختزال",
+            "الأكسدة",
+            "نصف التفاعل",
+            "فقد الإلكترونات"
+          ],
+          "keywords_en": [
+            "oxidation reduction",
+            "redox",
+            "half reaction",
+            "electron transfer"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 9,
+          "title": "أعداد التأكسد",
+          "title_en": "Oxidation Numbers",
+          "start_page": 89,
+          "end_page": 98,
+          "summary_ar": "أعداد التأكسد وقواعد حسابها، وتحديد العامل المؤكسد والعامل المختزل في التفاعل.",
+          "summary_en": "Oxidation numbers, rules for finding them, and identifying oxidising and reducing agents.",
+          "key_ideas_ar": [
+            "قواعد تحديد عدد التأكسد",
+            "حساب عدد تأكسد عنصر في مركب أو أيون",
+            "العامل المؤكسد والعامل المختزل",
+            "تفاعلات التأكسد والاختزال"
+          ],
+          "key_ideas_en": [
+            "Rules for oxidation numbers",
+            "Finding an element's oxidation number",
+            "Oxidising and reducing agents",
+            "Redox reactions"
+          ],
+          "keywords_ar": [
+            "أعداد التأكسد",
+            "عدد التأكسد",
+            "العامل المؤكسد",
+            "العامل المختزل"
+          ],
+          "keywords_en": [
+            "oxidation numbers",
+            "oxidation state",
+            "oxidising agent",
+            "reducing agent"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 98
+    }
+  ]
+}

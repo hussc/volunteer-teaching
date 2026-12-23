@@ -1,0 +1,1448 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 8,
+  "track": null,
+  "section": "الصف الثامن",
+  "subject": "اللغة الانجليزية",
+  "subject_en": "English",
+  "language": "en",
+  "book_title": "English for Palestine – Grade 8 – Pupil's Book (Learning Modules, New Edition)",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/m/4085",
+  "pdf": "gaza/الصف الثامن/02 اللغة الانجليزية.pdf",
+  "page_count": 66,
+  "same_book_as": [],
+  "notes": "Condensed package: 12 units, each with one-page periods followed by a unit worksheet; an 'Evaluation Model Test' after every 3 units (pp. 18-19, 31-32, 47-49, 64-66). Period labels in the source are inconsistent (some misnumbered); lessons here are numbered sequentially by page. Grammar focus per phase (p. 3): present simple/continuous/perfect, used to, can/could; present perfect continuous with since/for, possessives, conditionals with if/when, adjectives vs adverbs; comparisons, countable/uncountable nouns, how much/many, relative pronouns who/which/that; offers with would like/love/prefer, irregular plurals, reported speech, topic sentences. Printed page = PDF page.",
+  "units": [
+    {
+      "number": 1,
+      "title": "Hello World!",
+      "title_en": "Hello World!",
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 4,
+          "end_page": 4,
+          "summary_ar": "الاستماع إلى حوار عن عائلة نادية الفلسطينية التي تعيش في لندن وتعلم مفردات عن الهاتف والتواصل مثل landline و go online.",
+          "summary_en": "Listening to and reading a dialogue about Nadia's Palestinian family living in London, and learning vocabulary about phones and communication such as landline and go online.",
+          "key_ideas_ar": [
+            "مفردات جديدة: at the moment و landline و go online",
+            "فهم حوار هاتفي",
+            "التمييز بين Mr و Mrs"
+          ],
+          "key_ideas_en": [
+            "New words: at the moment, landline, go online",
+            "Understanding a phone conversation",
+            "Mr vs Mrs"
+          ],
+          "keywords_ar": [
+            "انجليزي ثامن الوحدة الأولى",
+            "Hello World",
+            "مفردات الهاتف",
+            "محادثة هاتفية"
+          ],
+          "keywords_en": [
+            "Hello World unit 1",
+            "phone vocabulary",
+            "landline",
+            "go online",
+            "family conversation"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 5,
+          "end_page": 5,
+          "summary_ar": "التمييز بين المضارع البسيط والمضارع المستمر واستخدام كل منهما في جمل عن عائلة نادية.",
+          "summary_en": "Distinguishing the present simple from the present continuous and using each in sentences about Nadia's family.",
+          "key_ideas_ar": [
+            "المضارع البسيط للعادات والأمور المتكررة",
+            "المضارع المستمر لما يحدث الآن",
+            "إكمال جمل بالزمن المناسب"
+          ],
+          "key_ideas_en": [
+            "Present simple for habits and routines",
+            "Present continuous for actions happening now",
+            "Completing sentences with the right tense"
+          ],
+          "keywords_ar": [
+            "المضارع البسيط",
+            "المضارع المستمر",
+            "الفرق بين المضارع البسيط والمستمر",
+            "قواعد انجليزي"
+          ],
+          "keywords_en": [
+            "present simple",
+            "present continuous",
+            "present simple vs present continuous",
+            "English grammar"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 6,
+          "end_page": 7,
+          "summary_ar": "التدرب على كتابة الأفعال بالمضارع البسيط أو المستمر في حوار بين الأم والجدة، مع تمارين مراجعة.",
+          "summary_en": "Practising verbs in the present simple or present continuous in a dialogue between Mum and Grandma, with review exercises.",
+          "key_ideas_ar": [
+            "اختيار الزمن الصحيح للفعل",
+            "الأفعال التي لا تأتي عادة بالمستمر",
+            "الأسئلة والنفي في الزمنين"
+          ],
+          "key_ideas_en": [
+            "Choosing the correct verb tense",
+            "Verbs not usually used in the continuous",
+            "Questions and negatives in both tenses"
+          ],
+          "keywords_ar": [
+            "تمارين المضارع البسيط والمستمر",
+            "أزمنة المضارع",
+            "قواعد انجليزي ثامن",
+            "Hello World"
+          ],
+          "keywords_en": [
+            "present simple and continuous practice",
+            "present tenses",
+            "verb forms",
+            "grade 8 English"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 7
+    },
+    {
+      "number": 2,
+      "title": "A taste of Palestinian culture",
+      "title_en": "A taste of Palestinian culture",
+      "start_page": 8,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 8,
+          "end_page": 8,
+          "summary_ar": "قراءة حوار في مطعم عربي عن الطعام والموسيقى الفلسطينية وتعلم مفردات مثل culture و taste و sound.",
+          "summary_en": "Reading a dialogue at an Arab restaurant about Palestinian food and music, and learning words such as culture, taste and sound.",
+          "key_ideas_ar": [
+            "مفردات: culture و develop و feel like و seem",
+            "التعرف إلى أطعمة وآلات موسيقية عربية مثل العود والطبلة",
+            "اشتقاق taste و tasty"
+          ],
+          "key_ideas_en": [
+            "Vocabulary: culture, develop, feel like, seem",
+            "Arab food and instruments like the oud and tablah",
+            "Word formation: taste and tasty"
+          ],
+          "keywords_ar": [
+            "الثقافة الفلسطينية",
+            "A taste of Palestinian culture",
+            "الطعام الفلسطيني",
+            "مفردات انجليزي"
+          ],
+          "keywords_en": [
+            "Palestinian culture",
+            "A taste of Palestinian culture",
+            "Arab food",
+            "oud",
+            "vocabulary"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 9,
+          "end_page": 9,
+          "summary_ar": "استخدام أفعال الحواس مثل look و sound و taste مع الصفات، واستخدام can و could للتعبير عن القدرة في الحاضر والماضي.",
+          "summary_en": "Using sense verbs like look, sound and taste with adjectives, and using can and could for ability in the present and past.",
+          "key_ideas_ar": [
+            "أفعال الحواس + صفة: It looks beautiful",
+            "can للقدرة في الحاضر",
+            "could للقدرة في الماضي"
+          ],
+          "key_ideas_en": [
+            "Sense verb + adjective: It looks beautiful",
+            "can for present ability",
+            "could for past ability"
+          ],
+          "keywords_ar": [
+            "أفعال الحواس",
+            "can و could",
+            "القدرة في الماضي",
+            "look sound taste"
+          ],
+          "keywords_en": [
+            "sense verbs",
+            "linking verbs",
+            "can and could",
+            "ability in the past"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 10,
+          "end_page": 11,
+          "summary_ar": "استخدام used to للتحدث عن العادات في الماضي التي لم تعد موجودة، في سياق الأغاني الشعبية والموسيقى.",
+          "summary_en": "Using 'used to' to talk about past habits that no longer happen, in the context of folk songs and music.",
+          "key_ideas_ar": [
+            "صيغة used to + الفعل",
+            "السؤال بـ Did ... use to",
+            "النفي did not use to"
+          ],
+          "key_ideas_en": [
+            "Form: used to + verb",
+            "Questions with Did ... use to",
+            "Negative: did not use to"
+          ],
+          "keywords_ar": [
+            "used to",
+            "العادات في الماضي",
+            "قواعد used to",
+            "الأغاني الشعبية"
+          ],
+          "keywords_en": [
+            "used to",
+            "past habits",
+            "did you use to",
+            "folk songs"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 11
+    },
+    {
+      "number": 3,
+      "title": "Going to a National Park",
+      "title_en": "Going to a National Park",
+      "start_page": 12,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 12,
+          "end_page": 12,
+          "summary_ar": "قراءة حوار عن رحلة عمر مع أقاربه في أمريكا إلى حديقة وطنية وتعلم مفردات التخييم والمشي.",
+          "summary_en": "Reading a dialogue about Omar's trip with his cousins in America to a national park, and learning camping and hiking vocabulary.",
+          "key_ideas_ar": [
+            "مفردات: go camping و go hiking و entrance و national",
+            "التخطيط لرحلة",
+            "حديقة يوسمايت الوطنية"
+          ],
+          "key_ideas_en": [
+            "Vocabulary: go camping, go hiking, entrance, national",
+            "Planning a trip",
+            "Yosemite National Park"
+          ],
+          "keywords_ar": [
+            "الحديقة الوطنية",
+            "Going to a National Park",
+            "التخييم",
+            "رحلة",
+            "مفردات"
+          ],
+          "keywords_en": [
+            "national park",
+            "Going to a National Park",
+            "go camping",
+            "go hiking",
+            "Yosemite"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 13,
+          "end_page": 13,
+          "summary_ar": "استخدام المضارع التام مع just و yet للحديث عن أحداث قريبة أو لم تحدث بعد.",
+          "summary_en": "Using the present perfect with just and yet to talk about recent actions or things that haven't happened yet.",
+          "key_ideas_ar": [
+            "صيغة المضارع التام have/has + التصريف الثالث",
+            "just لحدث وقع للتو",
+            "yet في السؤال والنفي"
+          ],
+          "key_ideas_en": [
+            "Present perfect form: have/has + past participle",
+            "just for something that has only now happened",
+            "yet in questions and negatives"
+          ],
+          "keywords_ar": [
+            "المضارع التام",
+            "just و yet",
+            "present perfect",
+            "قواعد انجليزي"
+          ],
+          "keywords_en": [
+            "present perfect",
+            "just and yet",
+            "have has past participle",
+            "grammar"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 14,
+          "end_page": 14,
+          "summary_ar": "قراءة نص عن حديقة يوسمايت الوطنية وحمايتها والإجابة بصح أو خطأ عن معلومات النص.",
+          "summary_en": "Reading a text about Yosemite National Park and its protection, and marking statements true or false.",
+          "key_ideas_ar": [
+            "فهم المقروء عن يوسمايت",
+            "حماية الطبيعة والحدائق الوطنية",
+            "العمل التطوعي في الحديقة"
+          ],
+          "key_ideas_en": [
+            "Reading comprehension about Yosemite",
+            "Protecting nature and national parks",
+            "Volunteer work in the park"
+          ],
+          "keywords_ar": [
+            "قراءة يوسمايت",
+            "حماية الطبيعة",
+            "صح أو خطأ",
+            "فهم المقروء"
+          ],
+          "keywords_en": [
+            "Yosemite reading",
+            "protecting nature",
+            "true or false",
+            "reading comprehension"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "Period 4",
+          "title_en": "Period 4",
+          "start_page": 15,
+          "end_page": 15,
+          "summary_ar": "إيجاد الكلمات المتضادة من النص وإكمال جمل بأزواج من الكلمات.",
+          "summary_en": "Finding opposites in the text and completing sentences with pairs of words.",
+          "key_ideas_ar": [
+            "الأضداد مثل lowest و highest",
+            "إكمال الجمل بأزواج كلمات",
+            "توسيع المفردات"
+          ],
+          "key_ideas_en": [
+            "Opposites such as lowest and highest",
+            "Completing sentences with word pairs",
+            "Building vocabulary"
+          ],
+          "keywords_ar": [
+            "الأضداد",
+            "الكلمات المتضادة",
+            "مفردات انجليزي",
+            "opposites"
+          ],
+          "keywords_en": [
+            "opposites",
+            "antonyms",
+            "word pairs",
+            "vocabulary"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "Period 5",
+          "title_en": "Period 5",
+          "start_page": 16,
+          "end_page": 19,
+          "summary_ar": "كتابة صفحة من مذكرات عمر عن رحلته باستخدام المضارع التام والمضارع البسيط.",
+          "summary_en": "Writing a page of Omar's diary about his trip using the present perfect and present simple.",
+          "key_ideas_ar": [
+            "كتابة المذكرات اليومية",
+            "استخدام المضارع التام مع already و just",
+            "الربط بين المعلومات المقروءة والمسموعة"
+          ],
+          "key_ideas_en": [
+            "Writing a diary entry",
+            "Using the present perfect with already and just",
+            "Using information from reading and listening"
+          ],
+          "keywords_ar": [
+            "كتابة مذكرات",
+            "diary",
+            "المضارع التام",
+            "كتابة انجليزي"
+          ],
+          "keywords_en": [
+            "diary writing",
+            "diary entry",
+            "present perfect",
+            "writing"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 19
+    },
+    {
+      "number": 4,
+      "title": "How to get healthy",
+      "title_en": "How to get healthy",
+      "start_page": 20,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 20,
+          "end_page": 20,
+          "summary_ar": "قراءة حوار بين سامي والطبيب عن عاداته الصحية وتعلم مفردات مثل junk food و fit و had better.",
+          "summary_en": "Reading a dialogue between Sami and a doctor about his health habits, and learning words like junk food, fit and had better.",
+          "key_ideas_ar": [
+            "مفردات الصحة: fit و junk food و wake up",
+            "حوار عند الطبيب",
+            "أهمية الطعام الصحي والفطور"
+          ],
+          "key_ideas_en": [
+            "Health vocabulary: fit, junk food, wake up",
+            "A conversation at the doctor's",
+            "Importance of healthy food and breakfast"
+          ],
+          "keywords_ar": [
+            "الصحة",
+            "How to get healthy",
+            "الوجبات السريعة",
+            "عند الطبيب"
+          ],
+          "keywords_en": [
+            "health",
+            "How to get healthy",
+            "junk food",
+            "at the doctor's"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 21,
+          "end_page": 21,
+          "summary_ar": "استخدام المضارع التام المستمر للحديث عن أفعال بدأت في الماضي وما زالت مستمرة حتى الآن.",
+          "summary_en": "Using the present perfect continuous for actions that started in the past and are still going on.",
+          "key_ideas_ar": [
+            "صيغة have/has been + فعل ing",
+            "استخدام since و for",
+            "السؤال بـ Have you been"
+          ],
+          "key_ideas_en": [
+            "Form: have/has been + verb-ing",
+            "Using since and for",
+            "Questions with Have you been"
+          ],
+          "keywords_ar": [
+            "المضارع التام المستمر",
+            "present perfect continuous",
+            "since و for",
+            "قواعد"
+          ],
+          "keywords_en": [
+            "present perfect continuous",
+            "have been doing",
+            "since and for",
+            "grammar"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 22,
+          "end_page": 23,
+          "summary_ar": "استخدام had better و had better not لتقديم النصائح، والتحدث عن الفواكه والخضراوات.",
+          "summary_en": "Using had better and had better not to give advice, and talking about fruit and vegetables.",
+          "key_ideas_ar": [
+            "You had better لتقديم النصيحة",
+            "You had better not للتحذير",
+            "استخدام الفواصل في القوائم"
+          ],
+          "key_ideas_en": [
+            "You'd better for advice",
+            "You'd better not for warnings",
+            "Using commas in lists"
+          ],
+          "keywords_ar": [
+            "had better",
+            "تقديم النصيحة",
+            "الفواكه والخضراوات",
+            "قواعد"
+          ],
+          "keywords_en": [
+            "had better",
+            "giving advice",
+            "fruit and vegetables",
+            "commas in lists"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 23
+    },
+    {
+      "number": 5,
+      "title": "People and games",
+      "title_en": "People and games",
+      "start_page": 24,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 24,
+          "end_page": 24,
+          "summary_ar": "قراءة حوار عن الرياضة والتدريب وتعلم مفردات مثل coach و training و whose.",
+          "summary_en": "Reading a dialogue about sport and training, and learning words such as coach, training and whose.",
+          "key_ideas_ar": [
+            "مفردات الرياضة: club و coach و training و practise",
+            "السؤال بـ Whose",
+            "حوار عن حقيبة رياضية"
+          ],
+          "key_ideas_en": [
+            "Sport vocabulary: club, coach, training, practise",
+            "Questions with Whose",
+            "A dialogue about a sports bag"
+          ],
+          "keywords_ar": [
+            "الرياضة",
+            "People and games",
+            "whose",
+            "مفردات الرياضة"
+          ],
+          "keywords_en": [
+            "sports",
+            "People and games",
+            "whose",
+            "sports vocabulary"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 25,
+          "end_page": 26,
+          "summary_ar": "استخدام ضمائر الملكية مثل mine و yours و ours، واستخدام too و either للموافقة.",
+          "summary_en": "Using possessive pronouns such as mine, yours and ours, and using too and either to agree.",
+          "key_ideas_ar": [
+            "صفات الملكية مقابل ضمائر الملكية",
+            "too للموافقة في الإثبات",
+            "either للموافقة في النفي"
+          ],
+          "key_ideas_en": [
+            "Possessive adjectives vs possessive pronouns",
+            "too to agree with positives",
+            "either to agree with negatives"
+          ],
+          "keywords_ar": [
+            "ضمائر الملكية",
+            "mine yours",
+            "too و either",
+            "قواعد"
+          ],
+          "keywords_en": [
+            "possessive pronouns",
+            "mine yours ours",
+            "too and either",
+            "grammar"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 26
+    },
+    {
+      "number": 6,
+      "title": "Friends",
+      "title_en": "Friends",
+      "start_page": 27,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 27,
+          "end_page": 27,
+          "summary_ar": "قراءة حوار بين صديقتين عن المشاعر والصداقة وتعلم صفات المشاعر مثل scared و worried و embarrassed.",
+          "summary_en": "Reading a dialogue between two friends about feelings and friendship, and learning feeling words like scared, worried and embarrassed.",
+          "key_ideas_ar": [
+            "مفردات المشاعر",
+            "اشتقاق الصفة من الفعل مثل worry و worried",
+            "دعم الأصدقاء والاعتذار"
+          ],
+          "key_ideas_en": [
+            "Feelings vocabulary",
+            "Word formation: worry → worried",
+            "Supporting friends and apologising"
+          ],
+          "keywords_ar": [
+            "الأصدقاء",
+            "Friends",
+            "المشاعر",
+            "scared worried"
+          ],
+          "keywords_en": [
+            "friends",
+            "feelings vocabulary",
+            "scared worried embarrassed",
+            "friendship"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 28,
+          "end_page": 28,
+          "summary_ar": "استخدام جمل when بالمضارع البسيط للتعبير عن أمور تحدث دائماً، وربطها بالمشاعر وردود الفعل.",
+          "summary_en": "Using when-clauses in the present simple to describe things that always happen, linked to feelings and reactions.",
+          "key_ideas_ar": [
+            "جمل when مع المضارع البسيط في الجزأين",
+            "يمكن أن يأتي جزء when أولاً أو ثانياً",
+            "الحديث عن ردود الفعل"
+          ],
+          "key_ideas_en": [
+            "when-clauses with the present simple in both parts",
+            "The when part can come first or second",
+            "Describing reactions"
+          ],
+          "keywords_ar": [
+            "جمل when",
+            "المضارع البسيط",
+            "zero conditional",
+            "قواعد"
+          ],
+          "keywords_en": [
+            "when clauses",
+            "present simple",
+            "zero conditional",
+            "grammar"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 29,
+          "end_page": 32,
+          "summary_ar": "تحويل الصفات إلى ظروف بإضافة ly واستخدامها في جمل، مع تمارين على الاشتقاق.",
+          "summary_en": "Turning adjectives into adverbs by adding -ly and using them in sentences, with word formation practice.",
+          "key_ideas_ar": [
+            "الصفة والظرف مثل dangerous و dangerously",
+            "إضافة ly",
+            "اشتقاق الأسماء والصفات"
+          ],
+          "key_ideas_en": [
+            "Adjectives and adverbs: dangerous → dangerously",
+            "Adding -ly",
+            "Word formation of nouns and adjectives"
+          ],
+          "keywords_ar": [
+            "الصفات والظروف",
+            "ly",
+            "adverbs",
+            "اشتقاق الكلمات"
+          ],
+          "keywords_en": [
+            "adjectives and adverbs",
+            "adding ly",
+            "adverbs",
+            "word formation"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 32
+    },
+    {
+      "number": 7,
+      "title": "Different people, different clothes",
+      "title_en": "Different people, different clothes",
+      "start_page": 33,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 33,
+          "end_page": 33,
+          "summary_ar": "قراءة حوار عن شراء حذاء رياضي في محل وتعلم مفردات التسوق والمقاسات والكلمات المركبة مثل sports shop.",
+          "summary_en": "Reading a dialogue about buying trainers in a shop, and learning shopping and size words and compounds like sports shop.",
+          "key_ideas_ar": [
+            "مفردات التسوق: size و assistant و smart",
+            "الكلمات المركبة مثل clothes shop",
+            "حوار في المتجر"
+          ],
+          "key_ideas_en": [
+            "Shopping vocabulary: size, assistant, smart",
+            "Compound nouns like clothes shop",
+            "A dialogue in a shop"
+          ],
+          "keywords_ar": [
+            "الملابس",
+            "Different people different clothes",
+            "التسوق",
+            "مفردات الملابس"
+          ],
+          "keywords_en": [
+            "clothes",
+            "Different people, different clothes",
+            "shopping",
+            "compound nouns"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 34,
+          "end_page": 34,
+          "summary_ar": "مقارنة الأشياء باستخدام صيغ المقارنة والتفضيل مثل cheaper و the cheapest و more expensive.",
+          "summary_en": "Comparing things with comparative and superlative forms such as cheaper, the cheapest and more expensive.",
+          "key_ideas_ar": [
+            "صيغة المقارنة er / more",
+            "صيغة التفضيل the est / the most",
+            "المقارنة بالأسعار والمقاسات"
+          ],
+          "key_ideas_en": [
+            "Comparative with -er / more",
+            "Superlative with the -est / the most",
+            "Comparing prices and sizes"
+          ],
+          "keywords_ar": [
+            "المقارنة والتفضيل",
+            "comparatives",
+            "superlatives",
+            "قواعد"
+          ],
+          "keywords_en": [
+            "comparatives and superlatives",
+            "comparative adjectives",
+            "the cheapest",
+            "grammar"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 35,
+          "end_page": 36,
+          "summary_ar": "تكوين الظروف من الصفات المنتظمة وغير المنتظمة مثل good و well و hard، واستخدامها في جمل.",
+          "summary_en": "Forming adverbs from regular and irregular adjectives such as good → well and hard, and using them in sentences.",
+          "key_ideas_ar": [
+            "الظروف المنتظمة: إضافة ly و ily و ably",
+            "الظروف الشاذة مثل well و hard و fast",
+            "إكمال جمل بالصفة أو الظرف"
+          ],
+          "key_ideas_en": [
+            "Regular adverbs: -ly, -ily, -ably",
+            "Irregular adverbs like well, hard, fast",
+            "Choosing adjective or adverb"
+          ],
+          "keywords_ar": [
+            "الظروف الشاذة",
+            "good well",
+            "adverbs",
+            "الصفة والظرف"
+          ],
+          "keywords_en": [
+            "irregular adverbs",
+            "good and well",
+            "adjective or adverb",
+            "adverbs"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 36
+    },
+    {
+      "number": 8,
+      "title": "The world of food",
+      "title_en": "The world of food",
+      "start_page": 37,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 37,
+          "end_page": 37,
+          "summary_ar": "قراءة حوار عن التسوق للطعام وتعلم مفردات العبوات والكميات مثل can و carton و jar و litre.",
+          "summary_en": "Reading a dialogue about food shopping and learning container and quantity words like can, carton, jar and litre.",
+          "key_ideas_ar": [
+            "مفردات العبوات: can و carton و jar و tub",
+            "قوائم التسوق",
+            "وحدات مثل litre"
+          ],
+          "key_ideas_en": [
+            "Container words: can, carton, jar, tub",
+            "Shopping lists",
+            "Units like litre"
+          ],
+          "keywords_ar": [
+            "الطعام",
+            "The world of food",
+            "مفردات الطعام",
+            "قائمة التسوق"
+          ],
+          "keywords_en": [
+            "food",
+            "The world of food",
+            "food containers",
+            "shopping list"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 38,
+          "end_page": 38,
+          "summary_ar": "استخدام some و any مع الأسماء، والسؤال بـ How many و How much عن الكميات.",
+          "summary_en": "Using some and any with nouns, and asking How many and How much about quantities.",
+          "key_ideas_ar": [
+            "some في الإثبات و any في السؤال والنفي",
+            "How many مع المعدود",
+            "How much مع غير المعدود"
+          ],
+          "key_ideas_en": [
+            "some in positives, any in questions and negatives",
+            "How many with countable nouns",
+            "How much with uncountable nouns"
+          ],
+          "keywords_ar": [
+            "some و any",
+            "How many و How much",
+            "المعدود وغير المعدود",
+            "قواعد"
+          ],
+          "keywords_en": [
+            "some and any",
+            "how many how much",
+            "countable uncountable",
+            "quantities"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 39,
+          "end_page": 39,
+          "summary_ar": "تكوين تعابير من كلمتين مثل olive oil و tomato paste و ground meat واستخدامها في جمل.",
+          "summary_en": "Forming two-word expressions such as olive oil, tomato paste and ground meat and using them in sentences.",
+          "key_ideas_ar": [
+            "الكلمات التي تأتي معاً (المتلازمات)",
+            "أسماء أطعمة مركبة",
+            "إكمال جمل بالتعابير المناسبة"
+          ],
+          "key_ideas_en": [
+            "Words that go together (collocations)",
+            "Compound food names",
+            "Completing sentences with the right phrase"
+          ],
+          "keywords_ar": [
+            "كلمات مركبة",
+            "olive oil",
+            "مفردات الطعام",
+            "collocations"
+          ],
+          "keywords_en": [
+            "compound words",
+            "collocations",
+            "food words",
+            "olive oil"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "Period 4",
+          "title_en": "Period 4",
+          "start_page": 40,
+          "end_page": 41,
+          "summary_ar": "التمييز بين الأسماء المعدودة وغير المعدودة وكيفية ظهورها في القاموس بالرمزين C و U.",
+          "summary_en": "Distinguishing countable and uncountable nouns and how dictionaries mark them with [C] and [U].",
+          "key_ideas_ar": [
+            "الأسماء المعدودة [C]",
+            "الأسماء غير المعدودة [U]",
+            "أسماء تأتي معدودة وغير معدودة بمعنيين مختلفين"
+          ],
+          "key_ideas_en": [
+            "Countable nouns [C]",
+            "Uncountable nouns [U]",
+            "Nouns that are both, with different meanings"
+          ],
+          "keywords_ar": [
+            "الأسماء المعدودة وغير المعدودة",
+            "countable uncountable",
+            "استخدام القاموس",
+            "قواعد"
+          ],
+          "keywords_en": [
+            "countable and uncountable nouns",
+            "dictionary C U",
+            "nouns",
+            "grammar"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 41
+    },
+    {
+      "number": 9,
+      "title": "Back home in Palestine",
+      "title_en": "Back home in Palestine",
+      "start_page": 42,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 42,
+          "end_page": 42,
+          "summary_ar": "قراءة حوار عن صورة عائلية في فلسطين وتعلم مفردات وصف الأشخاص مثل beard و curly و glasses.",
+          "summary_en": "Reading a dialogue about a family photo in Palestine and learning words to describe people such as beard, curly and glasses.",
+          "key_ideas_ar": [
+            "مفردات وصف المظهر: beard و moustache و curly و straight",
+            "وصف صورة",
+            "الجمع الشاذ wife و wives"
+          ],
+          "key_ideas_en": [
+            "Appearance words: beard, moustache, curly, straight",
+            "Describing a photo",
+            "Irregular plural wife → wives"
+          ],
+          "keywords_ar": [
+            "وصف الأشخاص",
+            "Back home in Palestine",
+            "وصف المظهر",
+            "صورة العائلة"
+          ],
+          "keywords_en": [
+            "describing people",
+            "Back home in Palestine",
+            "appearance vocabulary",
+            "family photo"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 43,
+          "end_page": 43,
+          "summary_ar": "وصف الأشخاص في صورة وتحديد أماكنهم باستخدام the one و with و on the left.",
+          "summary_en": "Describing people in a picture and saying where they are using 'the one', 'with' and 'on the left'.",
+          "key_ideas_ar": [
+            "the one in a red jacket",
+            "the boy with glasses",
+            "تحديد المكان: on the left و next to"
+          ],
+          "key_ideas_en": [
+            "the one in a red jacket",
+            "the boy with glasses",
+            "Position words: on the left, next to"
+          ],
+          "keywords_ar": [
+            "وصف الصورة",
+            "the one",
+            "on the left",
+            "وصف الأشخاص"
+          ],
+          "keywords_en": [
+            "describing a picture",
+            "the one with",
+            "on the left",
+            "describing people"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 44,
+          "end_page": 44,
+          "summary_ar": "اشتقاق أسماء الأشخاص والأنشطة مثل teacher و teaching، واستخدام which و that لوصف الأماكن والأشياء.",
+          "summary_en": "Forming nouns for people and activities such as teacher and teaching, and using which and that to describe places and things.",
+          "key_ideas_ar": [
+            "اسم الشخص واسم النشاط: farmer و farming",
+            "جمل الصلة بـ which و that",
+            "وصف أماكن في فلسطين مثل أريحا"
+          ],
+          "key_ideas_en": [
+            "Person and activity nouns: farmer, farming",
+            "Relative clauses with which and that",
+            "Describing places in Palestine like Jericho"
+          ],
+          "keywords_ar": [
+            "جمل الصلة",
+            "which و that",
+            "اشتقاق الأسماء",
+            "أريحا"
+          ],
+          "keywords_en": [
+            "relative clauses",
+            "which and that",
+            "noun formation",
+            "Jericho"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "Period 4",
+          "title_en": "Period 4",
+          "start_page": 45,
+          "end_page": 49,
+          "summary_ar": "مراجعة أنواع الضمائر (الفاعل والمفعول والملكية) واستخدامها بدل الأسماء.",
+          "summary_en": "Reviewing types of pronouns (subject, object and possessive) and using them instead of nouns.",
+          "key_ideas_ar": [
+            "ضمائر الفاعل",
+            "ضمائر المفعول",
+            "ضمائر الملكية",
+            "استخدام الضمير لتجنب تكرار الاسم"
+          ],
+          "key_ideas_en": [
+            "Subject pronouns",
+            "Object pronouns",
+            "Possessive pronouns",
+            "Using pronouns to avoid repeating nouns"
+          ],
+          "keywords_ar": [
+            "الضمائر",
+            "ضمائر الفاعل والمفعول",
+            "ضمائر الملكية",
+            "قواعد"
+          ],
+          "keywords_en": [
+            "pronouns",
+            "subject and object pronouns",
+            "possessive pronouns",
+            "grammar"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 49
+    },
+    {
+      "number": 10,
+      "title": "A Palestinian wedding",
+      "title_en": "A Palestinian wedding",
+      "start_page": 50,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 50,
+          "end_page": 50,
+          "summary_ar": "قراءة حوار عن العرس الفلسطيني وتعلم مفردات مثل bride و groom و guest و congratulations.",
+          "summary_en": "Reading a dialogue about a Palestinian wedding and learning words like bride, groom, guest and congratulations.",
+          "key_ideas_ar": [
+            "مفردات العرس: bride و groom و guest",
+            "التهنئة congratulations",
+            "عادات العرس الفلسطيني"
+          ],
+          "key_ideas_en": [
+            "Wedding vocabulary: bride, groom, guest",
+            "Saying congratulations",
+            "Palestinian wedding customs"
+          ],
+          "keywords_ar": [
+            "العرس الفلسطيني",
+            "A Palestinian wedding",
+            "مفردات العرس",
+            "العروس والعريس"
+          ],
+          "keywords_en": [
+            "Palestinian wedding",
+            "A Palestinian wedding",
+            "bride and groom",
+            "wedding vocabulary"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 51,
+          "end_page": 51,
+          "summary_ar": "استخدام would like و would love و would prefer لتقديم العروض وقبولها ورفضها بأدب.",
+          "summary_en": "Using would like, would love and would prefer to make, accept and politely refuse offers.",
+          "key_ideas_ar": [
+            "Would you like ... ? للعرض",
+            "I'd love to للقبول",
+            "I'd prefer to للتفضيل"
+          ],
+          "key_ideas_en": [
+            "Would you like ...? to offer",
+            "I'd love to to accept",
+            "I'd prefer to for preferences"
+          ],
+          "keywords_ar": [
+            "would like",
+            "would prefer",
+            "العروض المهذبة",
+            "قواعد"
+          ],
+          "keywords_en": [
+            "would like",
+            "would prefer",
+            "polite offers",
+            "I'd love to"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 52,
+          "end_page": 53,
+          "summary_ar": "تكوين جمع الأسماء بإضافة s و es و ies، والجمع الشاذ مثل lives و knives و wives.",
+          "summary_en": "Forming plurals with -s, -es and -ies, and irregular plurals like lives, knives and wives.",
+          "key_ideas_ar": [
+            "الجمع بإضافة s و es",
+            "الجمع بتحويل y إلى ies",
+            "الأسماء المنتهية بـ f/fe تتحول إلى ves",
+            "الجمع الشاذ مثل men و children"
+          ],
+          "key_ideas_en": [
+            "Plurals with -s and -es",
+            "y → -ies",
+            "f/fe → -ves",
+            "Irregular plurals like men and children"
+          ],
+          "keywords_ar": [
+            "جمع الأسماء",
+            "الجمع الشاذ",
+            "plurals",
+            "قواعد"
+          ],
+          "keywords_en": [
+            "plural nouns",
+            "irregular plurals",
+            "plurals ies ves",
+            "grammar"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 53
+    },
+    {
+      "number": 11,
+      "title": "Finding out about names",
+      "title_en": "Finding out about names",
+      "start_page": 54,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 54,
+          "end_page": 54,
+          "summary_ar": "قراءة حوار مع المرشدة المدرسية عن البيانات الشخصية وتعلم مفردات مثل date of birth و given name.",
+          "summary_en": "Reading a dialogue with a school counsellor about personal details and learning words like date of birth and given name.",
+          "key_ideas_ar": [
+            "مفردات البيانات الشخصية: date of birth و given name و personal details",
+            "دور المرشد المدرسي",
+            "اشتقاق study و student"
+          ],
+          "key_ideas_en": [
+            "Personal details vocabulary: date of birth, given name",
+            "The school counsellor's role",
+            "Word formation: study → student"
+          ],
+          "keywords_ar": [
+            "الأسماء",
+            "Finding out about names",
+            "البيانات الشخصية",
+            "تاريخ الميلاد"
+          ],
+          "keywords_en": [
+            "names",
+            "Finding out about names",
+            "personal details",
+            "date of birth"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 55,
+          "end_page": 55,
+          "summary_ar": "نقل كلام الآخرين بالكلام غير المباشر في الحاضر مثل She says ... وتغيير الضمائر.",
+          "summary_en": "Reporting what others say in present reported speech, e.g. She says ..., and changing the pronouns.",
+          "key_ideas_ar": [
+            "الكلام المنقول بـ says",
+            "تغيير الضمائر وصفات الملكية",
+            "نقل الجمل الخبرية"
+          ],
+          "key_ideas_en": [
+            "Reported speech with says",
+            "Changing pronouns and possessives",
+            "Reporting statements"
+          ],
+          "keywords_ar": [
+            "الكلام المنقول",
+            "reported speech",
+            "says",
+            "قواعد"
+          ],
+          "keywords_en": [
+            "reported speech",
+            "she says",
+            "indirect speech",
+            "pronoun changes"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 56,
+          "end_page": 56,
+          "summary_ar": "الاستماع إلى برنامج إذاعي وقراءته عن أصول أسماء العائلات وتحديد العبارات الصحيحة والخاطئة.",
+          "summary_en": "Listening to and reading a radio programme about the origins of family names, and marking statements true or false.",
+          "key_ideas_ar": [
+            "أصول أسماء العائلات من أسماء الأماكن والمهن",
+            "فهم المسموع والمقروء",
+            "صح أو خطأ"
+          ],
+          "key_ideas_en": [
+            "Family names from places and jobs",
+            "Listening and reading comprehension",
+            "True or false"
+          ],
+          "keywords_ar": [
+            "أسماء العائلات",
+            "أصل الأسماء",
+            "فهم المقروء",
+            "صح أو خطأ"
+          ],
+          "keywords_en": [
+            "family names",
+            "origins of names",
+            "reading comprehension",
+            "true or false"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 4,
+          "title": "Period 4",
+          "title_en": "Period 4",
+          "start_page": 57,
+          "end_page": 57,
+          "summary_ar": "نقل الأسئلة بالكلام غير المباشر مثل He asks what his name means مع تغيير ترتيب الكلمات.",
+          "summary_en": "Reporting questions in indirect speech, e.g. He asks what his name means, with the change in word order.",
+          "key_ideas_ar": [
+            "نقل أسئلة wh مثل asks what/where/when",
+            "ترتيب الكلمات في السؤال المنقول",
+            "wants to know"
+          ],
+          "key_ideas_en": [
+            "Reporting wh-questions: asks what/where/when",
+            "Word order in reported questions",
+            "wants to know"
+          ],
+          "keywords_ar": [
+            "الأسئلة المنقولة",
+            "reported questions",
+            "asks",
+            "قواعد"
+          ],
+          "keywords_en": [
+            "reported questions",
+            "indirect questions",
+            "he asks what",
+            "wants to know"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 5,
+          "title": "Period 5",
+          "title_en": "Period 5",
+          "start_page": 58,
+          "end_page": 59,
+          "summary_ar": "كتابة رسالة رسمية بالشكل الصحيح من حيث العنوان والتاريخ والبداية والخاتمة.",
+          "summary_en": "Writing a formal letter in the correct format, including addresses, date, opening and closing.",
+          "key_ideas_ar": [
+            "مكان عنوان المرسل والمرسل إليه",
+            "بداية الرسالة الرسمية وخاتمتها",
+            "الفرق بين الرسالة الرسمية والودية"
+          ],
+          "key_ideas_en": [
+            "Where the sender's and receiver's addresses go",
+            "Formal opening and closing",
+            "Formal vs friendly letters"
+          ],
+          "keywords_ar": [
+            "الرسالة الرسمية",
+            "كتابة رسالة",
+            "formal letter",
+            "كتابة انجليزي"
+          ],
+          "keywords_en": [
+            "formal letter",
+            "letter writing",
+            "addresses and date",
+            "writing"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 59
+    },
+    {
+      "number": 12,
+      "title": "When Islam came to Spain",
+      "title_en": "When Islam came to Spain",
+      "start_page": 60,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Period 1",
+          "title_en": "Period 1",
+          "start_page": 60,
+          "end_page": 60,
+          "summary_ar": "قراءة حوار عن مشروع مدرسي عن الأندلس وتعلم الأفعال المركبة مثل pick up و put down و turn off.",
+          "summary_en": "Reading a dialogue about a school project on Al-Andalus and learning phrasal verbs like pick up, put down and turn off.",
+          "key_ideas_ar": [
+            "الأفعال المركبة: pick up و look up و turn off و take over",
+            "اشتقاق Islam و Islamic",
+            "مفردات المشروع المدرسي"
+          ],
+          "key_ideas_en": [
+            "Phrasal verbs: pick up, look up, turn off, take over",
+            "Word formation: Islam → Islamic",
+            "School project vocabulary"
+          ],
+          "keywords_ar": [
+            "الأفعال المركبة",
+            "phrasal verbs",
+            "When Islam came to Spain",
+            "الأندلس"
+          ],
+          "keywords_en": [
+            "phrasal verbs",
+            "When Islam came to Spain",
+            "Al-Andalus",
+            "pick up put down"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 2,
+          "title": "Period 2",
+          "title_en": "Period 2",
+          "start_page": 61,
+          "end_page": 61,
+          "summary_ar": "قراءة نص عن المسلمين في الأندلس وأثرهم في العمارة والطب والزراعة وتحديد العبارات الصحيحة والخاطئة.",
+          "summary_en": "Reading a text about Muslims in Al-Andalus and their impact on architecture, medicine and farming, and marking statements true or false.",
+          "key_ideas_ar": [
+            "التقاء الشرق والغرب في إسبانيا",
+            "إنجازات الأندلس في العمارة والطب والزراعة",
+            "مدن مثل قرطبة وغرناطة"
+          ],
+          "key_ideas_en": [
+            "East and West meeting in Spain",
+            "Achievements of Al-Andalus in architecture, medicine and farming",
+            "Cities like Cordoba and Granada"
+          ],
+          "keywords_ar": [
+            "الأندلس",
+            "قرطبة",
+            "غرناطة",
+            "فهم المقروء"
+          ],
+          "keywords_en": [
+            "Al-Andalus",
+            "Cordoba",
+            "Granada",
+            "Alhambra",
+            "reading comprehension"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": 3,
+          "title": "Period 3",
+          "title_en": "Period 3",
+          "start_page": 62,
+          "end_page": 66,
+          "summary_ar": "كتابة فقرة لمشروع عن الزراعة في الأندلس باستخدام الجملة المفتاحية وأدوات الربط مثل however و because و so.",
+          "summary_en": "Writing a paragraph for a project on farming in Al-Andalus using a topic sentence and linking words such as however, because and so.",
+          "key_ideas_ar": [
+            "اختيار الجملة المفتاحية للفقرة",
+            "أدوات الربط: however و so و because و although",
+            "كتابة فقرة متماسكة"
+          ],
+          "key_ideas_en": [
+            "Choosing a topic sentence",
+            "Linking words: however, so, because, although",
+            "Writing a coherent paragraph"
+          ],
+          "keywords_ar": [
+            "كتابة فقرة",
+            "أدوات الربط",
+            "الجملة المفتاحية",
+            "linking words"
+          ],
+          "keywords_en": [
+            "paragraph writing",
+            "linking words",
+            "topic sentence",
+            "connectors"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 66
+    }
+  ]
+}

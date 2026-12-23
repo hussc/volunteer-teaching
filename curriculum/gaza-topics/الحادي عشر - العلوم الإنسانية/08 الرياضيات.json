@@ -1,0 +1,320 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 11,
+  "track": "العلوم الإنسانية",
+  "section": "الحادي عشر - العلوم الإنسانية",
+  "subject": "الرياضيات",
+  "subject_en": "Mathematics",
+  "language": "ar",
+  "book_title": "الرياضيات - الفرع الأدبي والشرعي - الرزمة التعليمية",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/m/4116",
+  "pdf": "gaza/الحادي عشر - العلوم الإنسانية/08 الرياضيات.pdf",
+  "page_count": 45,
+  "same_book_as": [],
+  "notes": "Grade 11 humanities (literary and Sharia streams), 2024 learning package. Printed page = PDF page - 2. A sample test follows each unit (pp13, 27, 44), not listed. Text extraction has a broken font mapping (e.g. 'املعادالت'); titles corrected.",
+  "units": [
+    {
+      "number": 1,
+      "title": "المعادلات والمتباينات",
+      "title_en": "Equations and inequalities",
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": "1-1",
+          "title": "حل معادلة خطية بمتغير واحد",
+          "title_en": "Solving a linear equation in one variable",
+          "start_page": 4,
+          "end_page": 5,
+          "summary_ar": "حل المعادلة الخطية بمتغير واحد على الصورة أ س + ب = 0 باستخدام النظير الجمعي والضربي، وتطبيقها على مسائل حياتية.",
+          "summary_en": "Solving a linear equation in one variable of the form ax + b = 0 using additive and multiplicative inverses, and applying it to word problems.",
+          "key_ideas_ar": [
+            "تعريف المعادلة الخطية بمتغير واحد",
+            "الحل بالنظير الجمعي والضربي",
+            "مسائل كلامية"
+          ],
+          "key_ideas_en": [
+            "Definition of a one-variable linear equation",
+            "Solving with additive and multiplicative inverses",
+            "Word problems"
+          ],
+          "keywords_ar": [
+            "معادلة خطية",
+            "حل معادلة",
+            "متغير واحد",
+            "رياضيات حادي عشر"
+          ],
+          "keywords_en": [
+            "linear equation",
+            "solve equation",
+            "one variable",
+            "word problems"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": "1-2",
+          "title": "حل نظام من معادلتين خطيتين بمتغيرين",
+          "title_en": "Solving a system of two linear equations in two variables",
+          "start_page": 6,
+          "end_page": 9,
+          "summary_ar": "حل نظام من معادلتين خطيتين بمتغيرين بطريقة التعويض وطرق أخرى.",
+          "summary_en": "Solving a system of two linear equations in two variables by substitution and other methods.",
+          "key_ideas_ar": [
+            "مفهوم نظام المعادلات",
+            "طريقة التعويض",
+            "طريقة الحذف"
+          ],
+          "key_ideas_en": [
+            "What a system of equations is",
+            "Substitution method",
+            "Elimination method"
+          ],
+          "keywords_ar": [
+            "نظام معادلتين",
+            "طريقة التعويض",
+            "الحذف",
+            "معادلتين بمتغيرين"
+          ],
+          "keywords_en": [
+            "system of equations",
+            "substitution",
+            "elimination",
+            "two variables"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": "1-3",
+          "title": "حل نظام من معادلتين: إحداهما خطية، والأخرى تربيعية",
+          "title_en": "Solving a system of one linear and one quadratic equation",
+          "start_page": 10,
+          "end_page": 13,
+          "summary_ar": "حل نظام من معادلتين إحداهما خطية والأخرى تربيعية جبريًا بالتعويض.",
+          "summary_en": "Solving a system of one linear and one quadratic equation algebraically by substitution.",
+          "key_ideas_ar": [
+            "التعويض من المعادلة الخطية",
+            "حل المعادلة التربيعية الناتجة",
+            "إيجاد أزواج الحل"
+          ],
+          "key_ideas_en": [
+            "Substituting from the linear equation",
+            "Solving the resulting quadratic",
+            "Finding solution pairs"
+          ],
+          "keywords_ar": [
+            "معادلة تربيعية وخطية",
+            "نظام معادلات",
+            "تعويض"
+          ],
+          "keywords_en": [
+            "linear and quadratic system",
+            "quadratic equation",
+            "substitution"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 13
+    },
+    {
+      "number": 2,
+      "title": "المتتاليات",
+      "title_en": "Sequences",
+      "start_page": 14,
+      "lessons": [
+        {
+          "number": "2-1",
+          "title": "المتتاليات",
+          "title_en": "Sequences",
+          "start_page": 14,
+          "end_page": 16,
+          "summary_ar": "مفهوم المتتالية وحدودها، والمتتاليات المنتهية وغير المنتهية وإيجاد الحد العام.",
+          "summary_en": "The concept of a sequence and its terms, finite and infinite sequences, and finding the general term.",
+          "key_ideas_ar": [
+            "تعريف المتتالية",
+            "المتتالية المنتهية وغير المنتهية",
+            "الحد العام"
+          ],
+          "key_ideas_en": [
+            "Definition of a sequence",
+            "Finite and infinite sequences",
+            "General term"
+          ],
+          "keywords_ar": [
+            "المتتاليات",
+            "الحد العام",
+            "متتالية منتهية"
+          ],
+          "keywords_en": [
+            "sequences",
+            "general term",
+            "finite sequence"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": "2-2",
+          "title": "المتتالية الحسابية",
+          "title_en": "Arithmetic sequences",
+          "start_page": 17,
+          "end_page": 20,
+          "summary_ar": "المتتالية الحسابية: الفرق الثابت (الأساس د) والحد الأول وإيجاد الحد العام.",
+          "summary_en": "Arithmetic sequences: the common difference d, the first term, and finding the nth term.",
+          "key_ideas_ar": [
+            "تعريف المتتالية الحسابية",
+            "الأساس والحد الأول",
+            "قانون الحد النوني"
+          ],
+          "key_ideas_en": [
+            "Definition of an arithmetic sequence",
+            "Common difference and first term",
+            "nth term formula"
+          ],
+          "keywords_ar": [
+            "متتالية حسابية",
+            "أساس المتتالية",
+            "الحد النوني"
+          ],
+          "keywords_en": [
+            "arithmetic sequence",
+            "common difference",
+            "nth term"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": "2-3",
+          "title": "المتتالية الهندسية",
+          "title_en": "Geometric sequences",
+          "start_page": 21,
+          "end_page": 28,
+          "summary_ar": "المتتالية الهندسية: النسبة الثابتة (الأساس ر) والحد الأول وإيجاد الحد العام.",
+          "summary_en": "Geometric sequences: the common ratio r, the first term, and finding the nth term.",
+          "key_ideas_ar": [
+            "تعريف المتتالية الهندسية",
+            "الأساس ر",
+            "الحد النوني"
+          ],
+          "key_ideas_en": [
+            "Definition of a geometric sequence",
+            "Common ratio r",
+            "nth term"
+          ],
+          "keywords_ar": [
+            "متتالية هندسية",
+            "النسبة الثابتة",
+            "أساس المتتالية الهندسية"
+          ],
+          "keywords_en": [
+            "geometric sequence",
+            "common ratio",
+            "nth term"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 28
+    },
+    {
+      "number": 3,
+      "title": "النهايات والاتصال",
+      "title_en": "Limits and continuity",
+      "start_page": 29,
+      "lessons": [
+        {
+          "number": "3-1",
+          "title": "نهاية الاقتران",
+          "title_en": "Limit of a function",
+          "start_page": 29,
+          "end_page": 31,
+          "summary_ar": "نهاية الاقتران عند نقطة من اليمين واليسار باستخدام الجداول والرسم.",
+          "summary_en": "The limit of a function at a point from the right and left, using tables and graphs.",
+          "key_ideas_ar": [
+            "النهاية من اليمين واليسار",
+            "شرط وجود النهاية",
+            "إيجاد النهاية من جدول أو رسم"
+          ],
+          "key_ideas_en": [
+            "Right- and left-hand limits",
+            "When a limit exists",
+            "Finding limits from tables or graphs"
+          ],
+          "keywords_ar": [
+            "نهاية الاقتران",
+            "النهايات",
+            "نهاية من اليمين"
+          ],
+          "keywords_en": [
+            "limit of a function",
+            "limits",
+            "one-sided limits"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": "3-2",
+          "title": "قوانين النهايات",
+          "title_en": "Limit laws",
+          "start_page": 32,
+          "end_page": 36,
+          "summary_ar": "قوانين النهايات لإيجاد نهايات الاقترانات كثيرة الحدود ومجموعها وفرقها ومضاعفها.",
+          "summary_en": "Limit laws for finding limits of polynomial functions, sums, differences and constant multiples.",
+          "key_ideas_ar": [
+            "نهاية الثابت",
+            "نهاية كثير الحدود بالتعويض",
+            "نهاية المجموع والفرق والضرب في ثابت"
+          ],
+          "key_ideas_en": [
+            "Limit of a constant",
+            "Limit of a polynomial by substitution",
+            "Limits of sums, differences, multiples"
+          ],
+          "keywords_ar": [
+            "قوانين النهايات",
+            "نهاية كثير حدود",
+            "حساب النهايات"
+          ],
+          "keywords_en": [
+            "limit laws",
+            "limit rules",
+            "polynomial limit"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": "3-3",
+          "title": "الاتصال",
+          "title_en": "Continuity",
+          "start_page": 37,
+          "end_page": 45,
+          "summary_ar": "اتصال الاقتران عند نقطة وشروطه الثلاثة، ودراسة الاتصال من الرسم.",
+          "summary_en": "Continuity of a function at a point, its three conditions, and studying continuity from graphs.",
+          "key_ideas_ar": [
+            "شروط الاتصال",
+            "الاتصال من الرسم البياني",
+            "الاقتران غير المتصل"
+          ],
+          "key_ideas_en": [
+            "Conditions for continuity",
+            "Continuity from graphs",
+            "Discontinuous functions"
+          ],
+          "keywords_ar": [
+            "الاتصال",
+            "اقتران متصل",
+            "شروط الاتصال"
+          ],
+          "keywords_en": [
+            "continuity",
+            "continuous function",
+            "discontinuity"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 45
+    }
+  ]
+}

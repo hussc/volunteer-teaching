@@ -1,0 +1,432 @@
+{
+  "country": "Palestine",
+  "region": "Gaza",
+  "grade": 12,
+  "track": "اقتصاد منزلي",
+  "section": "الثاني عشر - اقتصاد منزلي",
+  "subject": "الرسم المهني",
+  "subject_en": "Vocational Drawing (Home Economics)",
+  "language": "ar",
+  "book_title": "الرسم المهني - اقتصاد منزلي",
+  "year": 2024,
+  "source_url": "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/HomeEconomics/%D8%A7%D9%84%D8%B1%D8%B3%D9%85%20%D8%A7%D9%84%D9%85%D9%87%D9%86%D9%8A.pdf",
+  "pdf": "gaza/الثاني عشر - اقتصاد منزلي/01 الرسم المهني.pdf",
+  "page_count": 81,
+  "same_book_as": [],
+  "notes": "Grade 12 Home Economics, condensed Gaza package of the 2018 book. TOC (p3) has no page numbers. Omitted from the package: unit 1 'أسس التصميم' (design principles: unity, focal point, balance, proportion, arrangement, clarity, variation, harmony, rhythm), learning situation 3-1 'تطور الموضة عبر العصور', and unit 4 topics 'تطور صناعة الشموع' and 'الصابون وفوائده الصحية'. Units 2 and 4 have topics (أتعلم) rather than numbered lessons; unit 3 lessons are learning situations.",
+  "units": [
+    {
+      "number": 2,
+      "title": "رسم الجسم النموذجي",
+      "title_en": "Drawing the ideal human figure",
+      "start_page": 4,
+      "lessons": [
+        {
+          "number": null,
+          "title": "تقسيم الجسم البشري النموذجي",
+          "title_en": "Proportions of the ideal human body",
+          "start_page": 7,
+          "end_page": 10,
+          "summary_ar": "نسب تقسيم الجسم البشري النموذجي ومتوسط القياسات التي يعتمد عليها مصمم الأزياء في الرسم.",
+          "summary_en": "Proportions of the ideal human body and the average measurements fashion designers rely on when drawing.",
+          "key_ideas_ar": [
+            "اختلاف معايير الجمال والنسب بين الناس",
+            "تقسيم الجسم إلى وحدات قياس",
+            "استخدام النسب في رسم الجسم"
+          ],
+          "key_ideas_en": [
+            "Beauty standards and proportions vary",
+            "Dividing the body into measuring units",
+            "Using proportions when drawing the figure"
+          ],
+          "keywords_ar": [
+            "نسب الجسم",
+            "الجسم النموذجي",
+            "رسم الأزياء",
+            "تقسيم الجسم"
+          ],
+          "keywords_en": [
+            "body proportions",
+            "ideal figure",
+            "fashion drawing",
+            "figure drawing"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "أشكال الجسم وما يلائمها من ملابس",
+          "title_en": "Body shapes and suitable clothing",
+          "start_page": 11,
+          "end_page": 14,
+          "summary_ar": "أشكال الجسم المختلفة واختيار الملابس الملائمة لكل شكل بما يحقق الأناقة.",
+          "summary_en": "Different body shapes and choosing clothes that suit each shape for an elegant look.",
+          "key_ideas_ar": [
+            "مفهوم الأناقة",
+            "أنواع أشكال الجسم",
+            "اختيار الملابس المناسبة لكل شكل"
+          ],
+          "key_ideas_en": [
+            "What elegance means",
+            "Types of body shape",
+            "Matching clothes to body shape"
+          ],
+          "keywords_ar": [
+            "أشكال الجسم",
+            "الأناقة",
+            "اختيار الملابس",
+            "الموضة"
+          ],
+          "keywords_en": [
+            "body shapes",
+            "elegance",
+            "choosing clothes",
+            "fashion"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "رسم الأشكال الهيكلية للأجسام وفق الحركات",
+          "title_en": "Drawing body skeletal forms in motion",
+          "start_page": 15,
+          "end_page": 17,
+          "summary_ar": "رسم الأشكال الهيكلية لجسم الإنسان في أوضاع وحركات مختلفة مع الحفاظ على التوازن.",
+          "summary_en": "Drawing skeletal outlines of the human body in different poses and movements while keeping balance.",
+          "key_ideas_ar": [
+            "مراقبة حركات الجسم وأوضاعه",
+            "الحفاظ على التوازن في الرسم",
+            "رسم الهيكل للوقوف والجلوس والحركة"
+          ],
+          "key_ideas_en": [
+            "Observing body poses and movement",
+            "Keeping balance in the drawing",
+            "Skeleton sketches for standing, sitting and moving"
+          ],
+          "keywords_ar": [
+            "رسم الحركة",
+            "الهيكل",
+            "رسم الأشخاص",
+            "الموديل"
+          ],
+          "keywords_en": [
+            "figure in motion",
+            "skeleton sketch",
+            "drawing poses",
+            "fashion model"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "أشكال الوجه",
+          "title_en": "Face shapes",
+          "start_page": 18,
+          "end_page": 20,
+          "summary_ar": "أشكال الوجه المختلفة والمعايير التي تستخدم في وصف جمال الوجه وملامحه.",
+          "summary_en": "Different face shapes and the criteria used to describe facial features and beauty.",
+          "key_ideas_ar": [
+            "أنواع أشكال الوجه",
+            "ملامح الوجه ونسبها",
+            "معايير الجمال الشائعة"
+          ],
+          "key_ideas_en": [
+            "Types of face shapes",
+            "Facial features and proportions",
+            "Common beauty criteria"
+          ],
+          "keywords_ar": [
+            "أشكال الوجه",
+            "ملامح الوجه",
+            "الجمال",
+            "رسم الوجه"
+          ],
+          "keywords_en": [
+            "face shapes",
+            "facial features",
+            "beauty",
+            "face drawing"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "رسم الوجه",
+          "title_en": "Drawing the face",
+          "start_page": 21,
+          "end_page": 26,
+          "summary_ar": "خطوات رسم وجه المرأة من الأمام بقلم الرصاص: تحديد الإطار البيضاوي وخطوط التقسيم ثم رسم الملامح.",
+          "summary_en": "Steps to draw a woman's face from the front in pencil: oval outline, guide lines, then the features.",
+          "key_ideas_ar": [
+            "رسم الإطار البيضاوي للوجه",
+            "خطوط تقسيم أبعاد الوجه",
+            "رسم العينين والأنف والفم"
+          ],
+          "key_ideas_en": [
+            "Drawing the oval outline",
+            "Guide lines dividing the face",
+            "Drawing eyes, nose and mouth"
+          ],
+          "keywords_ar": [
+            "رسم الوجه",
+            "رسم بالرصاص",
+            "تقسيم الوجه",
+            "رسم بورتريه"
+          ],
+          "keywords_en": [
+            "face drawing",
+            "pencil drawing",
+            "face proportions",
+            "portrait"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 26
+    },
+    {
+      "number": 3,
+      "title": "الأناقة والجمال",
+      "title_en": "Elegance and beauty",
+      "start_page": 27,
+      "lessons": [
+        {
+          "number": "3-2",
+          "title": "اختيار الملابس المناسبة (وفق أوقات اليوم)",
+          "title_en": "Choosing suitable clothes for times of day",
+          "start_page": 30,
+          "end_page": 35,
+          "summary_ar": "اختيار الملابس ومكملات الزينة المناسبة لفترتي الصباح والمساء حسب عمر الشخص ووضعه والمناسبة.",
+          "summary_en": "Choosing clothes and accessories suitable for daytime and evening according to the person's age, situation and occasion.",
+          "key_ideas_ar": [
+            "ملابس الصباح وملابس المساء",
+            "مراعاة العمر والوضع الاجتماعي والاقتصادي",
+            "تنسيق الإكسسوارات مع الملابس"
+          ],
+          "key_ideas_en": [
+            "Day wear and evening wear",
+            "Considering age and social and economic situation",
+            "Coordinating accessories with outfits"
+          ],
+          "keywords_ar": [
+            "اختيار الملابس",
+            "ملابس سهرة",
+            "ملابس الصباح",
+            "أزياء"
+          ],
+          "keywords_en": [
+            "choosing clothes",
+            "evening wear",
+            "day wear",
+            "fashion"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": "3-3",
+          "title": "ملابس المرأة في التراث الفلسطيني",
+          "title_en": "Women's clothing in Palestinian heritage",
+          "start_page": 36,
+          "end_page": 43,
+          "summary_ar": "ملابس المرأة في التراث الفلسطيني وتصميم ثوب تراثي يواكب الموضة.",
+          "summary_en": "Women's clothing in Palestinian heritage and designing a traditional thobe that keeps up with fashion.",
+          "key_ideas_ar": [
+            "الثوب الفلسطيني التراثي",
+            "عناصر التطريز والزخارف",
+            "دمج التراث مع الموضة الحديثة"
+          ],
+          "key_ideas_en": [
+            "The traditional Palestinian thobe",
+            "Embroidery and decorative elements",
+            "Blending heritage with modern fashion"
+          ],
+          "keywords_ar": [
+            "الثوب الفلسطيني",
+            "التطريز",
+            "التراث الفلسطيني",
+            "أزياء تراثية"
+          ],
+          "keywords_en": [
+            "Palestinian thobe",
+            "embroidery",
+            "Palestinian heritage",
+            "traditional dress"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": "3-4",
+          "title": "اختيار الملابس المناسبة وفق الفئة العمرية",
+          "title_en": "Choosing suitable clothes by age group",
+          "start_page": 44,
+          "end_page": 49,
+          "summary_ar": "اختيار الملابس المناسبة لكل فئة عمرية من الأطفال إلى الكبار.",
+          "summary_en": "Choosing clothes that suit each age group, from children to adults.",
+          "key_ideas_ar": [
+            "احتياجات كل فئة عمرية في الملابس",
+            "اختيار الخامات والألوان المناسبة",
+            "مراعاة الراحة والمناسبة"
+          ],
+          "key_ideas_en": [
+            "Clothing needs of each age group",
+            "Choosing suitable fabrics and colours",
+            "Comfort and occasion"
+          ],
+          "keywords_ar": [
+            "ملابس الأطفال",
+            "الفئة العمرية",
+            "اختيار الملابس",
+            "أزياء"
+          ],
+          "keywords_en": [
+            "children's clothes",
+            "age group",
+            "choosing clothes",
+            "fashion"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": "3-5",
+          "title": "مكملات الزينة (الإكسسوارات)",
+          "title_en": "Accessories",
+          "start_page": 50,
+          "end_page": 59,
+          "summary_ar": "مكملات الزينة (الإكسسوارات) وأنواعها وكيفية اختيارها وشرائها لمحل متخصص.",
+          "summary_en": "Accessories, their types, and how to choose and buy them for a specialised shop.",
+          "key_ideas_ar": [
+            "أنواع الإكسسوارات",
+            "اختيار الإكسسوارات المناسبة للملابس",
+            "التخطيط لمحل إكسسوارات حسب الميزانية"
+          ],
+          "key_ideas_en": [
+            "Types of accessories",
+            "Matching accessories to clothes",
+            "Planning an accessories shop on a budget"
+          ],
+          "keywords_ar": [
+            "الإكسسوارات",
+            "مكملات الزينة",
+            "حقائب",
+            "مجوهرات"
+          ],
+          "keywords_en": [
+            "accessories",
+            "jewellery",
+            "handbags",
+            "fashion accessories"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 59
+    },
+    {
+      "number": 4,
+      "title": "التدوير",
+      "title_en": "Recycling",
+      "start_page": 60,
+      "lessons": [
+        {
+          "number": null,
+          "title": "تدوير البلاستيك",
+          "title_en": "Recycling plastic",
+          "start_page": 63,
+          "end_page": 66,
+          "summary_ar": "البلاستيك وخطره على البيئة وأفكار لإعادة تدويره وتحويله إلى منتجات مفيدة.",
+          "summary_en": "Plastic, its harm to the environment, and ideas for recycling it into useful products.",
+          "key_ideas_ar": [
+            "ما هو البلاستيك ومصدره",
+            "أضرار البلاستيك على البيئة والصحة",
+            "أفكار لتدوير البلاستيك"
+          ],
+          "key_ideas_en": [
+            "What plastic is and where it comes from",
+            "Harm to environment and health",
+            "Ideas for recycling plastic"
+          ],
+          "keywords_ar": [
+            "تدوير البلاستيك",
+            "إعادة التدوير",
+            "البيئة",
+            "أشغال يدوية"
+          ],
+          "keywords_en": [
+            "plastic recycling",
+            "recycling",
+            "environment",
+            "crafts"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "تدوير الورق",
+          "title_en": "Recycling paper",
+          "start_page": 67,
+          "end_page": 72,
+          "summary_ar": "الورق وأنواعه ومكوناته وإعادة تدويره لإنتاج أشغال وأدوات مفيدة.",
+          "summary_en": "Paper, its types and composition, and recycling it into useful crafts and items.",
+          "key_ideas_ar": [
+            "مكونات الورق من الألياف السليولوزية",
+            "أنواع الورق",
+            "خطوات تدوير الورق"
+          ],
+          "key_ideas_en": [
+            "Paper made of cellulose fibres",
+            "Types of paper",
+            "Steps to recycle paper"
+          ],
+          "keywords_ar": [
+            "تدوير الورق",
+            "أشغال الورق",
+            "إعادة التدوير",
+            "ورق"
+          ],
+          "keywords_en": [
+            "paper recycling",
+            "paper crafts",
+            "recycling",
+            "paper"
+          ],
+          "summary_low_confidence": false
+        },
+        {
+          "number": null,
+          "title": "أنواع الأقمشة وكيفية التعامل معها",
+          "title_en": "Types of fabrics and how to work with them",
+          "start_page": 73,
+          "end_page": 81,
+          "summary_ar": "أنواع الأقمشة وخصائصها وكيفية اختيار القماش المناسب للغرض والتعامل معه عند التشكيل.",
+          "summary_en": "Types of fabric, their properties, and how to choose and handle the right fabric for a purpose.",
+          "key_ideas_ar": [
+            "أنواع الأقمشة الطبيعية والصناعية",
+            "خصائص كل قماش",
+            "اختيار القماش حسب الغرض",
+            "طرق التعامل مع القماش"
+          ],
+          "key_ideas_en": [
+            "Natural and synthetic fabrics",
+            "Properties of each fabric",
+            "Choosing fabric for the purpose",
+            "Handling fabric"
+          ],
+          "keywords_ar": [
+            "أنواع الأقمشة",
+            "القماش",
+            "قطن",
+            "خياطة"
+          ],
+          "keywords_en": [
+            "fabric types",
+            "textiles",
+            "cotton",
+            "sewing"
+          ],
+          "summary_low_confidence": false
+        }
+      ],
+      "end_page": 81
+    }
+  ]
+}
